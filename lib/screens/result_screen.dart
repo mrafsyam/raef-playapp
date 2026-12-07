@@ -84,7 +84,7 @@ class _ResultScreenState extends State<ResultScreen> {
                     child: Column(
                       mainAxisSize: MainAxisSize.min,
                       children: [
-                        RaefAvatar(size: 130 * sc, mood: RaefMood.happy, moodTick: shown),
+                        RaefFigure(height: 230 * sc, mood: RaefMood.happy, moodTick: shown),
                         SizedBox(height: 12 * sc),
                         Container(
                           padding: EdgeInsets.all(20 * sc),

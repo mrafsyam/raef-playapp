@@ -194,3 +194,87 @@ class _TailPainter extends CustomPainter {
   @override
   bool shouldRepaint(covariant CustomPainter oldDelegate) => false;
 }
+
+/// Full-body Raef (dino backpack, crocs and his own star "R" shirt).
+class RaefFigure extends StatefulWidget {
+  const RaefFigure({super.key, required this.height, this.mood = RaefMood.idle, this.moodTick = 0});
+  final double height;
+  final RaefMood mood;
+  final int moodTick;
+
+  @override
+  State<RaefFigure> createState() => _RaefFigureState();
+}
+
+class _RaefFigureState extends State<RaefFigure> with TickerProviderStateMixin {
+  late final AnimationController _idle = AnimationController(vsync: this, duration: const Duration(milliseconds: 2200))
+    ..repeat();
+  late final AnimationController _mood = AnimationController(vsync: this, duration: const Duration(milliseconds: 750));
+
+  @override
+  void didUpdateWidget(covariant RaefFigure old) {
+    super.didUpdateWidget(old);
+    if (old.moodTick != widget.moodTick || old.mood != widget.mood) _mood.forward(from: 0);
+  }
+
+  @override
+  void initState() {
+    super.initState();
+    if (widget.mood != RaefMood.idle) _mood.forward(from: 0);
+  }
+
+  @override
+  void dispose() {
+    _idle.dispose();
+    _mood.dispose();
+    super.dispose();
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final h = widget.height;
+    final w = h * 424 / 1100;
+    return SizedBox(
+      width: w * 1.1,
+      height: h * 1.05,
+      child: AnimatedBuilder(
+        animation: Listenable.merge([_idle, _mood]),
+        builder: (context, child) {
+          final t = _idle.value * 2 * pi;
+          var lift = 0.0;
+          var angle = sin(t) * 0.02;
+          final m = _mood.value;
+          if (m > 0 && m < 1) {
+            if (widget.mood == RaefMood.happy) {
+              lift = sin(m * pi) * h * 0.12;
+            } else if (widget.mood == RaefMood.oops) {
+              angle += sin(m * pi * 4) * 0.08 * (1 - m);
+            }
+          }
+          final squash = 1 - (lift / h) * 0.6;
+          return Stack(
+            alignment: Alignment.bottomCenter,
+            children: [
+              Positioned(
+                bottom: 0,
+                child: Container(
+                  width: w * 0.8 * squash,
+                  height: h * 0.05,
+                  decoration: BoxDecoration(
+                    color: Colors.black.withValues(alpha: 0.18 * squash),
+                    borderRadius: BorderRadius.all(Radius.elliptical(w, h * 0.05)),
+                  ),
+                ),
+              ),
+              Positioned(
+                bottom: h * 0.02 + lift,
+                child: Transform.rotate(angle: angle, alignment: Alignment.bottomCenter, child: child),
+              ),
+            ],
+          );
+        },
+        child: Image.asset('assets/images/raef_full.png', height: h, width: w, fit: BoxFit.contain),
+      ),
+    );
+  }
+}

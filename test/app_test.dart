@@ -5,6 +5,9 @@ import 'package:raef_playapp/core/content_repo.dart';
 import 'package:raef_playapp/screens/adventure_screen.dart';
 import 'package:raef_playapp/screens/game_screen.dart';
 import 'package:raef_playapp/screens/intro_screen.dart';
+import 'package:raef_playapp/screens/result_screen.dart';
+import 'package:raef_playapp/screens/backpack_screen.dart';
+import 'package:raef_playapp/screens/settings_screen.dart';
 import 'package:raef_playapp/screens/stop_screen.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
@@ -39,6 +42,16 @@ void main() {
       await t.pumpWidget(_wrap(s, const IntroScreen()));
       await t.pump(const Duration(milliseconds: 500));
       expect(t.takeException(), isNull);
+      for (final w in [
+        ResultScreen(pack: s.adventure.packs['ujian_mini']!, stars: 3, score: 9, total: 10),
+        ResultScreen(pack: s.adventure.packs['kira']!, stars: 2, score: 5, total: 6),
+        const BackpackScreen(),
+        const SettingsScreen(),
+      ]) {
+        await t.pumpWidget(_wrap(s, w));
+        await t.pump(const Duration(seconds: 3));
+        expect(t.takeException(), isNull, reason: '$w at $size');
+      }
       for (final stop in s.adventure.stops) {
         await t.pumpWidget(_wrap(s, StopScreen(key: UniqueKey(), stop: stop)));
         await t.pump(const Duration(milliseconds: 300));

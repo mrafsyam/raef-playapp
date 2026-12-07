@@ -18,7 +18,7 @@ class IntroScreen extends StatefulWidget {
 
 class _IntroScreenState extends State<IntroScreen> {
   int page = 0;
-  static const pages = [('intro1', '🎒'), ('intro2', '🗺️'), ('intro3', '⭐')];
+  static const pages = [('intro1', '🦖'), ('intro2', '🗺️'), ('intro3', '⭐')];
 
   void _say() {
     final lang = AppScope.read(context).lang;
@@ -52,8 +52,8 @@ class _IntroScreenState extends State<IntroScreen> {
                   child: LayoutBuilder(
                     builder: (context, c) {
                       final wide = c.maxWidth > c.maxHeight;
-                      final avatar = RaefAvatar(
-                        size: (wide ? c.maxHeight * 0.6 : c.maxWidth * 0.55).clamp(120.0, 340.0),
+                      final avatar = RaefFigure(
+                        height: wide ? c.maxHeight * 0.92 : 600,
                         mood: RaefMood.happy,
                         moodTick: page,
                       );
@@ -91,8 +91,8 @@ class _IntroScreenState extends State<IntroScreen> {
                           : Column(
                               mainAxisAlignment: MainAxisAlignment.center,
                               children: [
-                                avatar,
-                                SizedBox(height: 24 * sc),
+                                Expanded(child: FittedBox(child: avatar)),
+                                SizedBox(height: 16 * sc),
                                 bubble,
                               ],
                             );

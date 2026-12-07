@@ -60,7 +60,8 @@ flutter build apk --release
 The release APK is signed with the debug key so it can be sideloaded. Set up a real keystore before publishing to Play Store.
 
 ## Credits
-- Raef caricature: family artwork. Shown as a head badge only, with an original "R" emblem.
+- Raef caricature: family artwork. Character logos and text on the shirt, trousers and shoe charm were painted out
+  (`tools/clean_raef.py`) and replaced with Raef's own star "R" emblem.
 - Malaysia state flags: [trtshen/Malaysia-State-Flags](https://github.com/trtshen/Malaysia-State-Flags), see `docs/ATTRIBUTION-state-flags.md`.
 - World flags: [lipis/flag-icons](https://github.com/lipis/flag-icons) (MIT).
 - Malaysia boundaries: [atifmustaffa/malaysia-geojson](https://github.com/atifmustaffa/malaysia-geojson) (MIT).

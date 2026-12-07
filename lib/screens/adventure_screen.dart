@@ -113,8 +113,8 @@ class _AdventureScreenState extends State<AdventureScreen> {
                       ];
                     }
                     final raefOffset = horizontal
-                        ? Offset(-35 * ns, -150 * ns)
-                        : Offset((current.isEven ? 58 : -128) * sc, -70 * sc);
+                        ? Offset(-28 * ns, -205 * ns)
+                        : Offset((current.isEven ? 62 : -118) * sc, -105 * sc);
                     final map = SizedBox(
                       width: w,
                       height: h,
@@ -140,7 +140,7 @@ class _AdventureScreenState extends State<AdventureScreen> {
                           Positioned(
                             left: positions[current].dx + raefOffset.dx,
                             top: positions[current].dy + raefOffset.dy,
-                            child: IgnorePointer(child: RaefAvatar(size: 70 * ns)),
+                            child: IgnorePointer(child: RaefFigure(height: 130 * ns)),
                           ),
                         ],
                       ),
