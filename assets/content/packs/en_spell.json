@@ -1,0 +1,532 @@
+{
+ "id": "en_spell",
+ "template": "build_word",
+ "lang": "en",
+ "rounds": 5,
+ "title": {
+  "ms": "Eja Perkataan",
+  "en": "Spell It",
+  "zh": "拼单词"
+ },
+ "icon": "✏️",
+ "sticker": "🐯",
+ "instruction": {
+  "ms": "Susun huruf untuk eja perkataan (English).",
+  "en": "Put the letters in order to spell the word.",
+  "zh": "排好字母拼出英文单词。"
+ },
+ "items": [
+  {
+   "visual": {
+    "emoji": "⚽"
+   },
+   "parts": [
+    "B",
+    "A",
+    "L",
+    "L"
+   ],
+   "given": [],
+   "extra": [],
+   "say": "ball"
+  },
+  {
+   "visual": {
+    "emoji": "🚗"
+   },
+   "parts": [
+    "C",
+    "A",
+    "R"
+   ],
+   "given": [],
+   "extra": [],
+   "say": "car"
+  },
+  {
+   "visual": {
+    "emoji": "🐱"
+   },
+   "parts": [
+    "C",
+    "A",
+    "T"
+   ],
+   "given": [],
+   "extra": [],
+   "say": "cat"
+  },
+  {
+   "visual": {
+    "emoji": "🍎"
+   },
+   "parts": [
+    "A",
+    "P",
+    "P",
+    "L",
+    "E"
+   ],
+   "given": [
+    0
+   ],
+   "extra": [],
+   "say": "apple"
+  },
+  {
+   "visual": {
+    "emoji": "🎩"
+   },
+   "parts": [
+    "H",
+    "A",
+    "T"
+   ],
+   "given": [],
+   "extra": [],
+   "say": "hat"
+  },
+  {
+   "visual": {
+    "emoji": "🎂"
+   },
+   "parts": [
+    "C",
+    "A",
+    "K",
+    "E"
+   ],
+   "given": [],
+   "extra": [],
+   "say": "cake"
+  },
+  {
+   "visual": {
+    "emoji": "🐶"
+   },
+   "parts": [
+    "D",
+    "O",
+    "G"
+   ],
+   "given": [],
+   "extra": [],
+   "say": "dog"
+  },
+  {
+   "visual": {
+    "emoji": "🥚"
+   },
+   "parts": [
+    "E",
+    "G",
+    "G"
+   ],
+   "given": [],
+   "extra": [],
+   "say": "egg"
+  },
+  {
+   "visual": {
+    "emoji": "🐟"
+   },
+   "parts": [
+    "F",
+    "I",
+    "S",
+    "H"
+   ],
+   "given": [],
+   "extra": [],
+   "say": "fish"
+  },
+  {
+   "visual": {
+    "emoji": "🐐"
+   },
+   "parts": [
+    "G",
+    "O",
+    "A",
+    "T"
+   ],
+   "given": [],
+   "extra": [],
+   "say": "goat"
+  },
+  {
+   "visual": {
+    "emoji": "🏠"
+   },
+   "parts": [
+    "H",
+    "O",
+    "U",
+    "S",
+    "E"
+   ],
+   "given": [
+    0
+   ],
+   "extra": [],
+   "say": "house"
+  },
+  {
+   "visual": {
+    "emoji": "🍓"
+   },
+   "parts": [
+    "J",
+    "A",
+    "M"
+   ],
+   "given": [],
+   "extra": [],
+   "say": "jam"
+  },
+  {
+   "visual": {
+    "emoji": "🪁"
+   },
+   "parts": [
+    "K",
+    "I",
+    "T",
+    "E"
+   ],
+   "given": [],
+   "extra": [],
+   "say": "kite"
+  },
+  {
+   "visual": {
+    "emoji": "🦁"
+   },
+   "parts": [
+    "L",
+    "I",
+    "O",
+    "N"
+   ],
+   "given": [],
+   "extra": [],
+   "say": "lion"
+  },
+  {
+   "visual": {
+    "emoji": "🌙"
+   },
+   "parts": [
+    "M",
+    "O",
+    "O",
+    "N"
+   ],
+   "given": [],
+   "extra": [],
+   "say": "moon"
+  },
+  {
+   "visual": {
+    "emoji": "🪺"
+   },
+   "parts": [
+    "N",
+    "E",
+    "S",
+    "T"
+   ],
+   "given": [],
+   "extra": [],
+   "say": "nest"
+  },
+  {
+   "visual": {
+    "emoji": "🐷"
+   },
+   "parts": [
+    "P",
+    "I",
+    "G"
+   ],
+   "given": [],
+   "extra": [],
+   "say": "pig"
+  },
+  {
+   "visual": {
+    "emoji": "👸"
+   },
+   "parts": [
+    "Q",
+    "U",
+    "E",
+    "E",
+    "N"
+   ],
+   "given": [
+    0
+   ],
+   "extra": [],
+   "say": "queen"
+  },
+  {
+   "visual": {
+    "emoji": "☀️"
+   },
+   "parts": [
+    "S",
+    "U",
+    "N"
+   ],
+   "given": [],
+   "extra": [],
+   "say": "sun"
+  },
+  {
+   "visual": {
+    "emoji": "🐯"
+   },
+   "parts": [
+    "T",
+    "I",
+    "G",
+    "E",
+    "R"
+   ],
+   "given": [
+    0
+   ],
+   "extra": [],
+   "say": "tiger"
+  },
+  {
+   "visual": {
+    "emoji": "🚐"
+   },
+   "parts": [
+    "V",
+    "A",
+    "N"
+   ],
+   "given": [],
+   "extra": [],
+   "say": "van"
+  },
+  {
+   "visual": {
+    "emoji": "⌚"
+   },
+   "parts": [
+    "W",
+    "A",
+    "T",
+    "C",
+    "H"
+   ],
+   "given": [
+    0
+   ],
+   "extra": [],
+   "say": "watch"
+  },
+  {
+   "visual": {
+    "emoji": "🦓"
+   },
+   "parts": [
+    "Z",
+    "E",
+    "B",
+    "R",
+    "A"
+   ],
+   "given": [
+    0
+   ],
+   "extra": [],
+   "say": "zebra"
+  },
+  {
+   "visual": {
+    "emoji": "🚌"
+   },
+   "parts": [
+    "B",
+    "U",
+    "S"
+   ],
+   "given": [],
+   "extra": [],
+   "say": "bus"
+  },
+  {
+   "visual": {
+    "emoji": "🥤"
+   },
+   "parts": [
+    "C",
+    "U",
+    "P"
+   ],
+   "given": [],
+   "extra": [],
+   "say": "cup"
+  },
+  {
+   "visual": {
+    "emoji": "🛏️"
+   },
+   "parts": [
+    "B",
+    "E",
+    "D"
+   ],
+   "given": [],
+   "extra": [],
+   "say": "bed"
+  },
+  {
+   "visual": {
+    "emoji": "🦊"
+   },
+   "parts": [
+    "F",
+    "O",
+    "X"
+   ],
+   "given": [],
+   "extra": [],
+   "say": "fox"
+  },
+  {
+   "visual": {
+    "emoji": "🐝"
+   },
+   "parts": [
+    "B",
+    "E",
+    "E"
+   ],
+   "given": [],
+   "extra": [],
+   "say": "bee"
+  },
+  {
+   "visual": {
+    "emoji": "🐜"
+   },
+   "parts": [
+    "A",
+    "N",
+    "T"
+   ],
+   "given": [],
+   "extra": [],
+   "say": "ant"
+  },
+  {
+   "visual": {
+    "emoji": "🍋"
+   },
+   "parts": [
+    "L",
+    "E",
+    "M",
+    "O",
+    "N"
+   ],
+   "given": [
+    0
+   ],
+   "extra": [],
+   "say": "lemon"
+  },
+  {
+   "visual": {
+    "emoji": "🍬"
+   },
+   "parts": [
+    "C",
+    "A",
+    "N",
+    "D",
+    "Y"
+   ],
+   "given": [
+    0
+   ],
+   "extra": [],
+   "say": "candy"
+  },
+  {
+   "visual": {
+    "emoji": "🦆"
+   },
+   "parts": [
+    "D",
+    "U",
+    "C",
+    "K"
+   ],
+   "given": [],
+   "extra": [],
+   "say": "duck"
+  },
+  {
+   "visual": {
+    "emoji": "🐸"
+   },
+   "parts": [
+    "F",
+    "R",
+    "O",
+    "G"
+   ],
+   "given": [],
+   "extra": [],
+   "say": "frog"
+  },
+  {
+   "visual": {
+    "emoji": "📖"
+   },
+   "parts": [
+    "B",
+    "O",
+    "O",
+    "K"
+   ],
+   "given": [],
+   "extra": [],
+   "say": "book"
+  },
+  {
+   "visual": {
+    "emoji": "🐄"
+   },
+   "parts": [
+    "C",
+    "O",
+    "W"
+   ],
+   "given": [],
+   "extra": [],
+   "say": "cow"
+  },
+  {
+   "visual": {
+    "emoji": "🧦"
+   },
+   "parts": [
+    "S",
+    "O",
+    "C",
+    "K"
+   ],
+   "given": [],
+   "extra": [],
+   "say": "sock"
+  }
+ ]
+}

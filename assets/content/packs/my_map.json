@@ -1,0 +1,368 @@
+{
+ "id": "my_map",
+ "template": "map",
+ "rounds": 6,
+ "title": {
+  "ms": "Peta Malaysia",
+  "en": "Map of Malaysia",
+  "zh": "马来西亚地图"
+ },
+ "icon": "🗺️",
+ "sticker": "🚂",
+ "instruction": {
+  "ms": "Tekan negeri {label} pada peta!",
+  "en": "Tap {label} on the map!",
+  "zh": "在地图上点{label}!"
+ },
+ "map": "maps/malaysia_states.json",
+ "mapPortrait": "maps/malaysia_states_portrait.json",
+ "regions": {
+  "johor": {
+   "ms": "Johor",
+   "en": "Johor",
+   "zh": "柔佛"
+  },
+  "kedah": {
+   "ms": "Kedah",
+   "en": "Kedah",
+   "zh": "吉打"
+  },
+  "kelantan": {
+   "ms": "Kelantan",
+   "en": "Kelantan",
+   "zh": "吉兰丹"
+  },
+  "malacca": {
+   "ms": "Melaka",
+   "en": "Malacca",
+   "zh": "马六甲"
+  },
+  "negeri-sembilan": {
+   "ms": "Negeri Sembilan",
+   "en": "Negeri Sembilan",
+   "zh": "森美兰"
+  },
+  "pahang": {
+   "ms": "Pahang",
+   "en": "Pahang",
+   "zh": "彭亨"
+  },
+  "penang": {
+   "ms": "Pulau Pinang",
+   "en": "Penang",
+   "zh": "槟城"
+  },
+  "perak": {
+   "ms": "Perak",
+   "en": "Perak",
+   "zh": "霹雳"
+  },
+  "perlis": {
+   "ms": "Perlis",
+   "en": "Perlis",
+   "zh": "玻璃市"
+  },
+  "sabah": {
+   "ms": "Sabah",
+   "en": "Sabah",
+   "zh": "沙巴"
+  },
+  "sarawak": {
+   "ms": "Sarawak",
+   "en": "Sarawak",
+   "zh": "砂拉越"
+  },
+  "selangor": {
+   "ms": "Selangor",
+   "en": "Selangor",
+   "zh": "雪兰莪"
+  },
+  "terengganu": {
+   "ms": "Terengganu",
+   "en": "Terengganu",
+   "zh": "登嘉楼"
+  },
+  "kuala-lumpur": {
+   "ms": "Kuala Lumpur",
+   "en": "Kuala Lumpur",
+   "zh": "吉隆坡"
+  },
+  "labuan": {
+   "ms": "Labuan",
+   "en": "Labuan",
+   "zh": "纳闽"
+  },
+  "putrajaya": {
+   "ms": "Putrajaya",
+   "en": "Putrajaya",
+   "zh": "布城"
+  }
+ },
+ "markers": [
+  "kuala-lumpur",
+  "putrajaya",
+  "labuan",
+  "penang",
+  "malacca",
+  "perlis"
+ ],
+ "markerRadius": 13,
+ "items": [
+  {
+   "target": "johor",
+   "label": {
+    "ms": "Johor",
+    "en": "Johor",
+    "zh": "柔佛"
+   },
+   "hint": {
+    "image": "flags/my/johor.png"
+   },
+   "say": {
+    "ms": "Johor",
+    "en": "Johor",
+    "zh": "柔佛"
+   }
+  },
+  {
+   "target": "kedah",
+   "label": {
+    "ms": "Kedah",
+    "en": "Kedah",
+    "zh": "吉打"
+   },
+   "hint": {
+    "image": "flags/my/kedah.png"
+   },
+   "say": {
+    "ms": "Kedah",
+    "en": "Kedah",
+    "zh": "吉打"
+   }
+  },
+  {
+   "target": "kelantan",
+   "label": {
+    "ms": "Kelantan",
+    "en": "Kelantan",
+    "zh": "吉兰丹"
+   },
+   "hint": {
+    "image": "flags/my/kelantan.png"
+   },
+   "say": {
+    "ms": "Kelantan",
+    "en": "Kelantan",
+    "zh": "吉兰丹"
+   }
+  },
+  {
+   "target": "malacca",
+   "label": {
+    "ms": "Melaka",
+    "en": "Malacca",
+    "zh": "马六甲"
+   },
+   "hint": {
+    "image": "flags/my/malacca.png"
+   },
+   "say": {
+    "ms": "Melaka",
+    "en": "Malacca",
+    "zh": "马六甲"
+   }
+  },
+  {
+   "target": "negeri-sembilan",
+   "label": {
+    "ms": "Negeri Sembilan",
+    "en": "Negeri Sembilan",
+    "zh": "森美兰"
+   },
+   "hint": {
+    "image": "flags/my/negeri-sembilan.png"
+   },
+   "say": {
+    "ms": "Negeri Sembilan",
+    "en": "Negeri Sembilan",
+    "zh": "森美兰"
+   }
+  },
+  {
+   "target": "pahang",
+   "label": {
+    "ms": "Pahang",
+    "en": "Pahang",
+    "zh": "彭亨"
+   },
+   "hint": {
+    "image": "flags/my/pahang.png"
+   },
+   "say": {
+    "ms": "Pahang",
+    "en": "Pahang",
+    "zh": "彭亨"
+   }
+  },
+  {
+   "target": "penang",
+   "label": {
+    "ms": "Pulau Pinang",
+    "en": "Penang",
+    "zh": "槟城"
+   },
+   "hint": {
+    "image": "flags/my/penang.png"
+   },
+   "say": {
+    "ms": "Pulau Pinang",
+    "en": "Penang",
+    "zh": "槟城"
+   }
+  },
+  {
+   "target": "perak",
+   "label": {
+    "ms": "Perak",
+    "en": "Perak",
+    "zh": "霹雳"
+   },
+   "hint": {
+    "image": "flags/my/perak.png"
+   },
+   "say": {
+    "ms": "Perak",
+    "en": "Perak",
+    "zh": "霹雳"
+   }
+  },
+  {
+   "target": "perlis",
+   "label": {
+    "ms": "Perlis",
+    "en": "Perlis",
+    "zh": "玻璃市"
+   },
+   "hint": {
+    "image": "flags/my/perlis.png"
+   },
+   "say": {
+    "ms": "Perlis",
+    "en": "Perlis",
+    "zh": "玻璃市"
+   }
+  },
+  {
+   "target": "sabah",
+   "label": {
+    "ms": "Sabah",
+    "en": "Sabah",
+    "zh": "沙巴"
+   },
+   "hint": {
+    "image": "flags/my/sabah.png"
+   },
+   "say": {
+    "ms": "Sabah",
+    "en": "Sabah",
+    "zh": "沙巴"
+   }
+  },
+  {
+   "target": "sarawak",
+   "label": {
+    "ms": "Sarawak",
+    "en": "Sarawak",
+    "zh": "砂拉越"
+   },
+   "hint": {
+    "image": "flags/my/sarawak.png"
+   },
+   "say": {
+    "ms": "Sarawak",
+    "en": "Sarawak",
+    "zh": "砂拉越"
+   }
+  },
+  {
+   "target": "selangor",
+   "label": {
+    "ms": "Selangor",
+    "en": "Selangor",
+    "zh": "雪兰莪"
+   },
+   "hint": {
+    "image": "flags/my/selangor.png"
+   },
+   "say": {
+    "ms": "Selangor",
+    "en": "Selangor",
+    "zh": "雪兰莪"
+   }
+  },
+  {
+   "target": "terengganu",
+   "label": {
+    "ms": "Terengganu",
+    "en": "Terengganu",
+    "zh": "登嘉楼"
+   },
+   "hint": {
+    "image": "flags/my/terengganu.png"
+   },
+   "say": {
+    "ms": "Terengganu",
+    "en": "Terengganu",
+    "zh": "登嘉楼"
+   }
+  },
+  {
+   "target": "kuala-lumpur",
+   "label": {
+    "ms": "Kuala Lumpur",
+    "en": "Kuala Lumpur",
+    "zh": "吉隆坡"
+   },
+   "hint": {
+    "image": "flags/my/kuala-lumpur.png"
+   },
+   "say": {
+    "ms": "Kuala Lumpur",
+    "en": "Kuala Lumpur",
+    "zh": "吉隆坡"
+   }
+  },
+  {
+   "target": "labuan",
+   "label": {
+    "ms": "Labuan",
+    "en": "Labuan",
+    "zh": "纳闽"
+   },
+   "hint": {
+    "image": "flags/my/labuan.png"
+   },
+   "say": {
+    "ms": "Labuan",
+    "en": "Labuan",
+    "zh": "纳闽"
+   }
+  },
+  {
+   "target": "putrajaya",
+   "label": {
+    "ms": "Putrajaya",
+    "en": "Putrajaya",
+    "zh": "布城"
+   },
+   "hint": {
+    "image": "flags/my/putrajaya.png"
+   },
+   "say": {
+    "ms": "Putrajaya",
+    "en": "Putrajaya",
+    "zh": "布城"
+   }
+  }
+ ]
+}

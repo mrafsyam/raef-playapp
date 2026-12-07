@@ -1,0 +1,611 @@
+{
+ "id": "my_flag_match",
+ "template": "match",
+ "rounds": 3,
+ "title": {
+  "ms": "Padan Bendera",
+  "en": "Match the Flags",
+  "zh": "州旗配对"
+ },
+ "icon": "🧷",
+ "sticker": "🏳️",
+ "instruction": {
+  "ms": "Padankan nama negeri dengan benderanya.",
+  "en": "Match each state with its flag.",
+  "zh": "把州名和州旗配对。"
+ },
+ "items": [
+  {
+   "pairs": [
+    [
+     {
+      "text": {
+       "ms": "Putrajaya",
+       "en": "Putrajaya",
+       "zh": "布城"
+      }
+     },
+     {
+      "image": "flags/my/putrajaya.png"
+     }
+    ],
+    [
+     {
+      "text": {
+       "ms": "Sabah",
+       "en": "Sabah",
+       "zh": "沙巴"
+      }
+     },
+     {
+      "image": "flags/my/sabah.png"
+     }
+    ],
+    [
+     {
+      "text": {
+       "ms": "Terengganu",
+       "en": "Terengganu",
+       "zh": "登嘉楼"
+      }
+     },
+     {
+      "image": "flags/my/terengganu.png"
+     }
+    ],
+    [
+     {
+      "text": {
+       "ms": "Johor",
+       "en": "Johor",
+       "zh": "柔佛"
+      }
+     },
+     {
+      "image": "flags/my/johor.png"
+     }
+    ]
+   ],
+   "say": [
+    {
+     "ms": "Putrajaya",
+     "en": "Putrajaya",
+     "zh": "布城"
+    },
+    {
+     "ms": "Sabah",
+     "en": "Sabah",
+     "zh": "沙巴"
+    },
+    {
+     "ms": "Terengganu",
+     "en": "Terengganu",
+     "zh": "登嘉楼"
+    },
+    {
+     "ms": "Johor",
+     "en": "Johor",
+     "zh": "柔佛"
+    }
+   ]
+  },
+  {
+   "pairs": [
+    [
+     {
+      "text": {
+       "ms": "Negeri Sembilan",
+       "en": "Negeri Sembilan",
+       "zh": "森美兰"
+      }
+     },
+     {
+      "image": "flags/my/negeri-sembilan.png"
+     }
+    ],
+    [
+     {
+      "text": {
+       "ms": "Kelantan",
+       "en": "Kelantan",
+       "zh": "吉兰丹"
+      }
+     },
+     {
+      "image": "flags/my/kelantan.png"
+     }
+    ],
+    [
+     {
+      "text": {
+       "ms": "Melaka",
+       "en": "Malacca",
+       "zh": "马六甲"
+      }
+     },
+     {
+      "image": "flags/my/malacca.png"
+     }
+    ],
+    [
+     {
+      "text": {
+       "ms": "Pahang",
+       "en": "Pahang",
+       "zh": "彭亨"
+      }
+     },
+     {
+      "image": "flags/my/pahang.png"
+     }
+    ]
+   ],
+   "say": [
+    {
+     "ms": "Negeri Sembilan",
+     "en": "Negeri Sembilan",
+     "zh": "森美兰"
+    },
+    {
+     "ms": "Kelantan",
+     "en": "Kelantan",
+     "zh": "吉兰丹"
+    },
+    {
+     "ms": "Melaka",
+     "en": "Malacca",
+     "zh": "马六甲"
+    },
+    {
+     "ms": "Pahang",
+     "en": "Pahang",
+     "zh": "彭亨"
+    }
+   ]
+  },
+  {
+   "pairs": [
+    [
+     {
+      "text": {
+       "ms": "Perak",
+       "en": "Perak",
+       "zh": "霹雳"
+      }
+     },
+     {
+      "image": "flags/my/perak.png"
+     }
+    ],
+    [
+     {
+      "text": {
+       "ms": "Pulau Pinang",
+       "en": "Penang",
+       "zh": "槟城"
+      }
+     },
+     {
+      "image": "flags/my/penang.png"
+     }
+    ],
+    [
+     {
+      "text": {
+       "ms": "Pahang",
+       "en": "Pahang",
+       "zh": "彭亨"
+      }
+     },
+     {
+      "image": "flags/my/pahang.png"
+     }
+    ],
+    [
+     {
+      "text": {
+       "ms": "Labuan",
+       "en": "Labuan",
+       "zh": "纳闽"
+      }
+     },
+     {
+      "image": "flags/my/labuan.png"
+     }
+    ]
+   ],
+   "say": [
+    {
+     "ms": "Perak",
+     "en": "Perak",
+     "zh": "霹雳"
+    },
+    {
+     "ms": "Pulau Pinang",
+     "en": "Penang",
+     "zh": "槟城"
+    },
+    {
+     "ms": "Pahang",
+     "en": "Pahang",
+     "zh": "彭亨"
+    },
+    {
+     "ms": "Labuan",
+     "en": "Labuan",
+     "zh": "纳闽"
+    }
+   ]
+  },
+  {
+   "pairs": [
+    [
+     {
+      "text": {
+       "ms": "Negeri Sembilan",
+       "en": "Negeri Sembilan",
+       "zh": "森美兰"
+      }
+     },
+     {
+      "image": "flags/my/negeri-sembilan.png"
+     }
+    ],
+    [
+     {
+      "text": {
+       "ms": "Sabah",
+       "en": "Sabah",
+       "zh": "沙巴"
+      }
+     },
+     {
+      "image": "flags/my/sabah.png"
+     }
+    ],
+    [
+     {
+      "text": {
+       "ms": "Perak",
+       "en": "Perak",
+       "zh": "霹雳"
+      }
+     },
+     {
+      "image": "flags/my/perak.png"
+     }
+    ],
+    [
+     {
+      "text": {
+       "ms": "Labuan",
+       "en": "Labuan",
+       "zh": "纳闽"
+      }
+     },
+     {
+      "image": "flags/my/labuan.png"
+     }
+    ]
+   ],
+   "say": [
+    {
+     "ms": "Negeri Sembilan",
+     "en": "Negeri Sembilan",
+     "zh": "森美兰"
+    },
+    {
+     "ms": "Sabah",
+     "en": "Sabah",
+     "zh": "沙巴"
+    },
+    {
+     "ms": "Perak",
+     "en": "Perak",
+     "zh": "霹雳"
+    },
+    {
+     "ms": "Labuan",
+     "en": "Labuan",
+     "zh": "纳闽"
+    }
+   ]
+  },
+  {
+   "pairs": [
+    [
+     {
+      "text": {
+       "ms": "Kedah",
+       "en": "Kedah",
+       "zh": "吉打"
+      }
+     },
+     {
+      "image": "flags/my/kedah.png"
+     }
+    ],
+    [
+     {
+      "text": {
+       "ms": "Sarawak",
+       "en": "Sarawak",
+       "zh": "砂拉越"
+      }
+     },
+     {
+      "image": "flags/my/sarawak.png"
+     }
+    ],
+    [
+     {
+      "text": {
+       "ms": "Sabah",
+       "en": "Sabah",
+       "zh": "沙巴"
+      }
+     },
+     {
+      "image": "flags/my/sabah.png"
+     }
+    ],
+    [
+     {
+      "text": {
+       "ms": "Kuala Lumpur",
+       "en": "Kuala Lumpur",
+       "zh": "吉隆坡"
+      }
+     },
+     {
+      "image": "flags/my/kuala-lumpur.png"
+     }
+    ]
+   ],
+   "say": [
+    {
+     "ms": "Kedah",
+     "en": "Kedah",
+     "zh": "吉打"
+    },
+    {
+     "ms": "Sarawak",
+     "en": "Sarawak",
+     "zh": "砂拉越"
+    },
+    {
+     "ms": "Sabah",
+     "en": "Sabah",
+     "zh": "沙巴"
+    },
+    {
+     "ms": "Kuala Lumpur",
+     "en": "Kuala Lumpur",
+     "zh": "吉隆坡"
+    }
+   ]
+  },
+  {
+   "pairs": [
+    [
+     {
+      "text": {
+       "ms": "Perak",
+       "en": "Perak",
+       "zh": "霹雳"
+      }
+     },
+     {
+      "image": "flags/my/perak.png"
+     }
+    ],
+    [
+     {
+      "text": {
+       "ms": "Pahang",
+       "en": "Pahang",
+       "zh": "彭亨"
+      }
+     },
+     {
+      "image": "flags/my/pahang.png"
+     }
+    ],
+    [
+     {
+      "text": {
+       "ms": "Selangor",
+       "en": "Selangor",
+       "zh": "雪兰莪"
+      }
+     },
+     {
+      "image": "flags/my/selangor.png"
+     }
+    ],
+    [
+     {
+      "text": {
+       "ms": "Johor",
+       "en": "Johor",
+       "zh": "柔佛"
+      }
+     },
+     {
+      "image": "flags/my/johor.png"
+     }
+    ]
+   ],
+   "say": [
+    {
+     "ms": "Perak",
+     "en": "Perak",
+     "zh": "霹雳"
+    },
+    {
+     "ms": "Pahang",
+     "en": "Pahang",
+     "zh": "彭亨"
+    },
+    {
+     "ms": "Selangor",
+     "en": "Selangor",
+     "zh": "雪兰莪"
+    },
+    {
+     "ms": "Johor",
+     "en": "Johor",
+     "zh": "柔佛"
+    }
+   ]
+  },
+  {
+   "pairs": [
+    [
+     {
+      "text": {
+       "ms": "Negeri Sembilan",
+       "en": "Negeri Sembilan",
+       "zh": "森美兰"
+      }
+     },
+     {
+      "image": "flags/my/negeri-sembilan.png"
+     }
+    ],
+    [
+     {
+      "text": {
+       "ms": "Perlis",
+       "en": "Perlis",
+       "zh": "玻璃市"
+      }
+     },
+     {
+      "image": "flags/my/perlis.png"
+     }
+    ],
+    [
+     {
+      "text": {
+       "ms": "Sabah",
+       "en": "Sabah",
+       "zh": "沙巴"
+      }
+     },
+     {
+      "image": "flags/my/sabah.png"
+     }
+    ],
+    [
+     {
+      "text": {
+       "ms": "Kuala Lumpur",
+       "en": "Kuala Lumpur",
+       "zh": "吉隆坡"
+      }
+     },
+     {
+      "image": "flags/my/kuala-lumpur.png"
+     }
+    ]
+   ],
+   "say": [
+    {
+     "ms": "Negeri Sembilan",
+     "en": "Negeri Sembilan",
+     "zh": "森美兰"
+    },
+    {
+     "ms": "Perlis",
+     "en": "Perlis",
+     "zh": "玻璃市"
+    },
+    {
+     "ms": "Sabah",
+     "en": "Sabah",
+     "zh": "沙巴"
+    },
+    {
+     "ms": "Kuala Lumpur",
+     "en": "Kuala Lumpur",
+     "zh": "吉隆坡"
+    }
+   ]
+  },
+  {
+   "pairs": [
+    [
+     {
+      "text": {
+       "ms": "Kelantan",
+       "en": "Kelantan",
+       "zh": "吉兰丹"
+      }
+     },
+     {
+      "image": "flags/my/kelantan.png"
+     }
+    ],
+    [
+     {
+      "text": {
+       "ms": "Labuan",
+       "en": "Labuan",
+       "zh": "纳闽"
+      }
+     },
+     {
+      "image": "flags/my/labuan.png"
+     }
+    ],
+    [
+     {
+      "text": {
+       "ms": "Selangor",
+       "en": "Selangor",
+       "zh": "雪兰莪"
+      }
+     },
+     {
+      "image": "flags/my/selangor.png"
+     }
+    ],
+    [
+     {
+      "text": {
+       "ms": "Negeri Sembilan",
+       "en": "Negeri Sembilan",
+       "zh": "森美兰"
+      }
+     },
+     {
+      "image": "flags/my/negeri-sembilan.png"
+     }
+    ]
+   ],
+   "say": [
+    {
+     "ms": "Kelantan",
+     "en": "Kelantan",
+     "zh": "吉兰丹"
+    },
+    {
+     "ms": "Labuan",
+     "en": "Labuan",
+     "zh": "纳闽"
+    },
+    {
+     "ms": "Selangor",
+     "en": "Selangor",
+     "zh": "雪兰莪"
+    },
+    {
+     "ms": "Negeri Sembilan",
+     "en": "Negeri Sembilan",
+     "zh": "森美兰"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,963 @@
+{
+ "id": "en_first_letter",
+ "template": "pick",
+ "lang": "en",
+ "rounds": 6,
+ "title": {
+  "ms": "First Letter",
+  "en": "First Letter",
+  "zh": "首字母"
+ },
+ "icon": "🅲",
+ "sticker": "🐱",
+ "instruction": {
+  "ms": "Gambar mana bermula dengan huruf ini (English)?",
+  "en": "Which picture begins with this letter?",
+  "zh": "哪个图片的英文以这个字母开头?"
+ },
+ "items": [
+  {
+   "prompt": {
+    "text": "Bb"
+   },
+   "options": [
+    {
+     "emoji": "🐷"
+    },
+    {
+     "emoji": "⚽"
+    },
+    {
+     "emoji": "🚗"
+    }
+   ],
+   "answer": 1,
+   "say": "B",
+   "optionSay": [
+    "pig",
+    "ball",
+    "car"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "Cc"
+   },
+   "options": [
+    {
+     "emoji": "🐟"
+    },
+    {
+     "emoji": "🌙"
+    },
+    {
+     "emoji": "🚗"
+    }
+   ],
+   "answer": 2,
+   "say": "C",
+   "optionSay": [
+    "fish",
+    "moon",
+    "car"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "Cc"
+   },
+   "options": [
+    {
+     "emoji": "🐷"
+    },
+    {
+     "emoji": "🐱"
+    },
+    {
+     "emoji": "🍋"
+    }
+   ],
+   "answer": 1,
+   "say": "C",
+   "optionSay": [
+    "pig",
+    "cat",
+    "lemon"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "Aa"
+   },
+   "options": [
+    {
+     "emoji": "🍎"
+    },
+    {
+     "emoji": "⚽"
+    },
+    {
+     "emoji": "🐐"
+    }
+   ],
+   "answer": 0,
+   "say": "A",
+   "optionSay": [
+    "apple",
+    "ball",
+    "goat"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "Hh"
+   },
+   "options": [
+    {
+     "emoji": "🐸"
+    },
+    {
+     "emoji": "🚗"
+    },
+    {
+     "emoji": "🎩"
+    }
+   ],
+   "answer": 2,
+   "say": "H",
+   "optionSay": [
+    "frog",
+    "car",
+    "hat"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "Cc"
+   },
+   "options": [
+    {
+     "emoji": "🍎"
+    },
+    {
+     "emoji": "🍊"
+    },
+    {
+     "emoji": "🎂"
+    }
+   ],
+   "answer": 2,
+   "say": "C",
+   "optionSay": [
+    "apple",
+    "orange",
+    "cake"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "Dd"
+   },
+   "options": [
+    {
+     "emoji": "🐯"
+    },
+    {
+     "emoji": "☂️"
+    },
+    {
+     "emoji": "🐶"
+    }
+   ],
+   "answer": 2,
+   "say": "D",
+   "optionSay": [
+    "tiger",
+    "umbrella",
+    "dog"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "Ee"
+   },
+   "options": [
+    {
+     "emoji": "🐸"
+    },
+    {
+     "emoji": "🥚"
+    },
+    {
+     "emoji": "🎩"
+    }
+   ],
+   "answer": 1,
+   "say": "E",
+   "optionSay": [
+    "frog",
+    "egg",
+    "hat"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "Ff"
+   },
+   "options": [
+    {
+     "emoji": "🐟"
+    },
+    {
+     "emoji": "🐶"
+    },
+    {
+     "emoji": "🪺"
+    }
+   ],
+   "answer": 0,
+   "say": "F",
+   "optionSay": [
+    "fish",
+    "dog",
+    "nest"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "Gg"
+   },
+   "options": [
+    {
+     "emoji": "🍓"
+    },
+    {
+     "emoji": "🐝"
+    },
+    {
+     "emoji": "🐐"
+    }
+   ],
+   "answer": 2,
+   "say": "G",
+   "optionSay": [
+    "jam",
+    "bee",
+    "goat"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "Hh"
+   },
+   "options": [
+    {
+     "emoji": "🏠"
+    },
+    {
+     "emoji": "🦓"
+    },
+    {
+     "emoji": "🍬"
+    }
+   ],
+   "answer": 0,
+   "say": "H",
+   "optionSay": [
+    "house",
+    "zebra",
+    "candy"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "Ii"
+   },
+   "options": [
+    {
+     "emoji": "🍦"
+    },
+    {
+     "emoji": "🥤"
+    },
+    {
+     "emoji": "🚐"
+    }
+   ],
+   "answer": 0,
+   "say": "I",
+   "optionSay": [
+    "ice cream",
+    "cup",
+    "van"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "Jj"
+   },
+   "options": [
+    {
+     "emoji": "🚌"
+    },
+    {
+     "emoji": "⚽"
+    },
+    {
+     "emoji": "🍓"
+    }
+   ],
+   "answer": 2,
+   "say": "J",
+   "optionSay": [
+    "bus",
+    "ball",
+    "jam"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "Kk"
+   },
+   "options": [
+    {
+     "emoji": "🐸"
+    },
+    {
+     "emoji": "🪁"
+    },
+    {
+     "emoji": "🐰"
+    }
+   ],
+   "answer": 1,
+   "say": "K",
+   "optionSay": [
+    "frog",
+    "kite",
+    "rabbit"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "Ll"
+   },
+   "options": [
+    {
+     "emoji": "🚐"
+    },
+    {
+     "emoji": "🪺"
+    },
+    {
+     "emoji": "🦁"
+    }
+   ],
+   "answer": 2,
+   "say": "L",
+   "optionSay": [
+    "van",
+    "nest",
+    "lion"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "Mm"
+   },
+   "options": [
+    {
+     "emoji": "🦆"
+    },
+    {
+     "emoji": "🐯"
+    },
+    {
+     "emoji": "🌙"
+    }
+   ],
+   "answer": 2,
+   "say": "M",
+   "optionSay": [
+    "duck",
+    "tiger",
+    "moon"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "Nn"
+   },
+   "options": [
+    {
+     "emoji": "👸"
+    },
+    {
+     "emoji": "🍓"
+    },
+    {
+     "emoji": "🪺"
+    }
+   ],
+   "answer": 2,
+   "say": "N",
+   "optionSay": [
+    "queen",
+    "jam",
+    "nest"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "Oo"
+   },
+   "options": [
+    {
+     "emoji": "🐟"
+    },
+    {
+     "emoji": "☀️"
+    },
+    {
+     "emoji": "🍊"
+    }
+   ],
+   "answer": 2,
+   "say": "O",
+   "optionSay": [
+    "fish",
+    "sun",
+    "orange"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "Pp"
+   },
+   "options": [
+    {
+     "emoji": "🐷"
+    },
+    {
+     "emoji": "🍋"
+    },
+    {
+     "emoji": "🦆"
+    }
+   ],
+   "answer": 0,
+   "say": "P",
+   "optionSay": [
+    "pig",
+    "lemon",
+    "duck"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "Qq"
+   },
+   "options": [
+    {
+     "emoji": "🦁"
+    },
+    {
+     "emoji": "🧦"
+    },
+    {
+     "emoji": "👸"
+    }
+   ],
+   "answer": 2,
+   "say": "Q",
+   "optionSay": [
+    "lion",
+    "sock",
+    "queen"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "Rr"
+   },
+   "options": [
+    {
+     "emoji": "🦊"
+    },
+    {
+     "emoji": "🐰"
+    },
+    {
+     "emoji": "🛏️"
+    }
+   ],
+   "answer": 1,
+   "say": "R",
+   "optionSay": [
+    "fox",
+    "rabbit",
+    "bed"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "Ss"
+   },
+   "options": [
+    {
+     "emoji": "🐸"
+    },
+    {
+     "emoji": "🐄"
+    },
+    {
+     "emoji": "☀️"
+    }
+   ],
+   "answer": 2,
+   "say": "S",
+   "optionSay": [
+    "frog",
+    "cow",
+    "sun"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "Tt"
+   },
+   "options": [
+    {
+     "emoji": "🍓"
+    },
+    {
+     "emoji": "🥤"
+    },
+    {
+     "emoji": "🐯"
+    }
+   ],
+   "answer": 2,
+   "say": "T",
+   "optionSay": [
+    "jam",
+    "cup",
+    "tiger"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "Uu"
+   },
+   "options": [
+    {
+     "emoji": "🍬"
+    },
+    {
+     "emoji": "☂️"
+    },
+    {
+     "emoji": "🦓"
+    }
+   ],
+   "answer": 1,
+   "say": "U",
+   "optionSay": [
+    "candy",
+    "umbrella",
+    "zebra"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "Vv"
+   },
+   "options": [
+    {
+     "emoji": "🚐"
+    },
+    {
+     "emoji": "⌚"
+    },
+    {
+     "emoji": "🐸"
+    }
+   ],
+   "answer": 0,
+   "say": "V",
+   "optionSay": [
+    "van",
+    "watch",
+    "frog"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "Ww"
+   },
+   "options": [
+    {
+     "emoji": "⌚"
+    },
+    {
+     "emoji": "🥚"
+    },
+    {
+     "emoji": "🚌"
+    }
+   ],
+   "answer": 0,
+   "say": "W",
+   "optionSay": [
+    "watch",
+    "egg",
+    "bus"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "Yy"
+   },
+   "options": [
+    {
+     "emoji": "🪀"
+    },
+    {
+     "emoji": "🛏️"
+    },
+    {
+     "emoji": "☀️"
+    }
+   ],
+   "answer": 0,
+   "say": "Y",
+   "optionSay": [
+    "yo-yo",
+    "bed",
+    "sun"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "Zz"
+   },
+   "options": [
+    {
+     "emoji": "🦊"
+    },
+    {
+     "emoji": "🦓"
+    },
+    {
+     "emoji": "🐝"
+    }
+   ],
+   "answer": 1,
+   "say": "Z",
+   "optionSay": [
+    "fox",
+    "zebra",
+    "bee"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "Bb"
+   },
+   "options": [
+    {
+     "emoji": "🥚"
+    },
+    {
+     "emoji": "🚌"
+    },
+    {
+     "emoji": "☀️"
+    }
+   ],
+   "answer": 1,
+   "say": "B",
+   "optionSay": [
+    "egg",
+    "bus",
+    "sun"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "Cc"
+   },
+   "options": [
+    {
+     "emoji": "🍊"
+    },
+    {
+     "emoji": "📖"
+    },
+    {
+     "emoji": "🥤"
+    }
+   ],
+   "answer": 2,
+   "say": "C",
+   "optionSay": [
+    "orange",
+    "book",
+    "cup"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "Bb"
+   },
+   "options": [
+    {
+     "emoji": "🛏️"
+    },
+    {
+     "emoji": "🦆"
+    },
+    {
+     "emoji": "🐰"
+    }
+   ],
+   "answer": 0,
+   "say": "B",
+   "optionSay": [
+    "bed",
+    "duck",
+    "rabbit"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "Ff"
+   },
+   "options": [
+    {
+     "emoji": "🐰"
+    },
+    {
+     "emoji": "🦊"
+    },
+    {
+     "emoji": "☂️"
+    }
+   ],
+   "answer": 1,
+   "say": "F",
+   "optionSay": [
+    "rabbit",
+    "fox",
+    "umbrella"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "Bb"
+   },
+   "options": [
+    {
+     "emoji": "🌙"
+    },
+    {
+     "emoji": "🐱"
+    },
+    {
+     "emoji": "🐝"
+    }
+   ],
+   "answer": 2,
+   "say": "B",
+   "optionSay": [
+    "moon",
+    "cat",
+    "bee"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "Aa"
+   },
+   "options": [
+    {
+     "emoji": "🐷"
+    },
+    {
+     "emoji": "🐟"
+    },
+    {
+     "emoji": "🐜"
+    }
+   ],
+   "answer": 2,
+   "say": "A",
+   "optionSay": [
+    "pig",
+    "fish",
+    "ant"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "Ll"
+   },
+   "options": [
+    {
+     "emoji": "☀️"
+    },
+    {
+     "emoji": "🍋"
+    },
+    {
+     "emoji": "🎂"
+    }
+   ],
+   "answer": 1,
+   "say": "L",
+   "optionSay": [
+    "sun",
+    "lemon",
+    "cake"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "Cc"
+   },
+   "options": [
+    {
+     "emoji": "🍬"
+    },
+    {
+     "emoji": "🍓"
+    },
+    {
+     "emoji": "🍊"
+    }
+   ],
+   "answer": 0,
+   "say": "C",
+   "optionSay": [
+    "candy",
+    "jam",
+    "orange"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "Dd"
+   },
+   "options": [
+    {
+     "emoji": "🍊"
+    },
+    {
+     "emoji": "🪁"
+    },
+    {
+     "emoji": "🦆"
+    }
+   ],
+   "answer": 2,
+   "say": "D",
+   "optionSay": [
+    "orange",
+    "kite",
+    "duck"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "Ff"
+   },
+   "options": [
+    {
+     "emoji": "🍦"
+    },
+    {
+     "emoji": "🐸"
+    },
+    {
+     "emoji": "🐜"
+    }
+   ],
+   "answer": 1,
+   "say": "F",
+   "optionSay": [
+    "ice cream",
+    "frog",
+    "ant"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "Bb"
+   },
+   "options": [
+    {
+     "emoji": "🍬"
+    },
+    {
+     "emoji": "📖"
+    },
+    {
+     "emoji": "🐐"
+    }
+   ],
+   "answer": 1,
+   "say": "B",
+   "optionSay": [
+    "candy",
+    "book",
+    "goat"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "Cc"
+   },
+   "options": [
+    {
+     "emoji": "🧦"
+    },
+    {
+     "emoji": "🐯"
+    },
+    {
+     "emoji": "🐄"
+    }
+   ],
+   "answer": 2,
+   "say": "C",
+   "optionSay": [
+    "sock",
+    "tiger",
+    "cow"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "Ss"
+   },
+   "options": [
+    {
+     "emoji": "🏠"
+    },
+    {
+     "emoji": "🪀"
+    },
+    {
+     "emoji": "🧦"
+    }
+   ],
+   "answer": 2,
+   "say": "S",
+   "optionSay": [
+    "house",
+    "yo-yo",
+    "sock"
+   ]
+  }
+ ]
+}

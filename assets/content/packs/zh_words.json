@@ -1,0 +1,500 @@
+{
+ "id": "zh_words",
+ "template": "pick",
+ "lang": "zh",
+ "rounds": 6,
+ "title": {
+  "ms": "Dengar & Pilih",
+  "en": "Listen & Pick",
+  "zh": "听一听"
+ },
+ "icon": "👂",
+ "sticker": "🐉",
+ "instruction": {
+  "ms": "Dengar perkataan Cina. Tekan gambar yang betul.",
+  "en": "Listen to the Chinese word. Tap the right picture.",
+  "zh": "听词语,点正确的图片。"
+ },
+ "items": [
+  {
+   "prompt": {
+    "listen": true
+   },
+   "options": [
+    {
+     "emoji": "🍎"
+    },
+    {
+     "emoji": "🐱"
+    },
+    {
+     "emoji": "🍌"
+    }
+   ],
+   "answer": 1,
+   "say": "猫",
+   "optionSay": [
+    "苹果",
+    "猫",
+    "香蕉"
+   ],
+   "sayAfter": "猫"
+  },
+  {
+   "prompt": {
+    "listen": true
+   },
+   "options": [
+    {
+     "emoji": "🌙"
+    },
+    {
+     "emoji": "⚽"
+    },
+    {
+     "emoji": "🐶"
+    }
+   ],
+   "answer": 2,
+   "say": "狗",
+   "optionSay": [
+    "月亮",
+    "球",
+    "狗"
+   ],
+   "sayAfter": "狗"
+  },
+  {
+   "prompt": {
+    "listen": true
+   },
+   "options": [
+    {
+     "emoji": "🍎"
+    },
+    {
+     "emoji": "🚗"
+    },
+    {
+     "emoji": "✈️"
+    }
+   ],
+   "answer": 0,
+   "say": "苹果",
+   "optionSay": [
+    "苹果",
+    "汽车",
+    "飞机"
+   ],
+   "sayAfter": "苹果"
+  },
+  {
+   "prompt": {
+    "listen": true
+   },
+   "options": [
+    {
+     "emoji": "👨"
+    },
+    {
+     "emoji": "🍉"
+    },
+    {
+     "emoji": "🍌"
+    }
+   ],
+   "answer": 2,
+   "say": "香蕉",
+   "optionSay": [
+    "爸爸",
+    "西瓜",
+    "香蕉"
+   ],
+   "sayAfter": "香蕉"
+  },
+  {
+   "prompt": {
+    "listen": true
+   },
+   "options": [
+    {
+     "emoji": "🍚"
+    },
+    {
+     "emoji": "⚽"
+    },
+    {
+     "emoji": "👨"
+    }
+   ],
+   "answer": 2,
+   "say": "爸爸",
+   "optionSay": [
+    "米饭",
+    "球",
+    "爸爸"
+   ],
+   "sayAfter": "爸爸"
+  },
+  {
+   "prompt": {
+    "listen": true
+   },
+   "options": [
+    {
+     "emoji": "👩"
+    },
+    {
+     "emoji": "⚽"
+    },
+    {
+     "emoji": "🐯"
+    }
+   ],
+   "answer": 0,
+   "say": "妈妈",
+   "optionSay": [
+    "妈妈",
+    "球",
+    "老虎"
+   ],
+   "sayAfter": "妈妈"
+  },
+  {
+   "prompt": {
+    "listen": true
+   },
+   "options": [
+    {
+     "emoji": "🍌"
+    },
+    {
+     "emoji": "🐶"
+    },
+    {
+     "emoji": "👶"
+    }
+   ],
+   "answer": 2,
+   "say": "宝宝",
+   "optionSay": [
+    "香蕉",
+    "狗",
+    "宝宝"
+   ],
+   "sayAfter": "宝宝"
+  },
+  {
+   "prompt": {
+    "listen": true
+   },
+   "options": [
+    {
+     "emoji": "🐼"
+    },
+    {
+     "emoji": "🐱"
+    },
+    {
+     "emoji": "🍉"
+    }
+   ],
+   "answer": 0,
+   "say": "熊猫",
+   "optionSay": [
+    "熊猫",
+    "猫",
+    "西瓜"
+   ],
+   "sayAfter": "熊猫"
+  },
+  {
+   "prompt": {
+    "listen": true
+   },
+   "options": [
+    {
+     "emoji": "👩"
+    },
+    {
+     "emoji": "🚗"
+    },
+    {
+     "emoji": "🌙"
+    }
+   ],
+   "answer": 1,
+   "say": "汽车",
+   "optionSay": [
+    "妈妈",
+    "汽车",
+    "月亮"
+   ],
+   "sayAfter": "汽车"
+  },
+  {
+   "prompt": {
+    "listen": true
+   },
+   "options": [
+    {
+     "emoji": "🐶"
+    },
+    {
+     "emoji": "✈️"
+    },
+    {
+     "emoji": "👶"
+    }
+   ],
+   "answer": 1,
+   "say": "飞机",
+   "optionSay": [
+    "狗",
+    "飞机",
+    "宝宝"
+   ],
+   "sayAfter": "飞机"
+  },
+  {
+   "prompt": {
+    "listen": true
+   },
+   "options": [
+    {
+     "emoji": "☀️"
+    },
+    {
+     "emoji": "🍎"
+    },
+    {
+     "emoji": "👩"
+    }
+   ],
+   "answer": 0,
+   "say": "太阳",
+   "optionSay": [
+    "太阳",
+    "苹果",
+    "妈妈"
+   ],
+   "sayAfter": "太阳"
+  },
+  {
+   "prompt": {
+    "listen": true
+   },
+   "options": [
+    {
+     "emoji": "🌙"
+    },
+    {
+     "emoji": "🍉"
+    },
+    {
+     "emoji": "☀️"
+    }
+   ],
+   "answer": 0,
+   "say": "月亮",
+   "optionSay": [
+    "月亮",
+    "西瓜",
+    "太阳"
+   ],
+   "sayAfter": "月亮"
+  },
+  {
+   "prompt": {
+    "listen": true
+   },
+   "options": [
+    {
+     "emoji": "🍉"
+    },
+    {
+     "emoji": "🐯"
+    },
+    {
+     "emoji": "🐶"
+    }
+   ],
+   "answer": 0,
+   "say": "西瓜",
+   "optionSay": [
+    "西瓜",
+    "老虎",
+    "狗"
+   ],
+   "sayAfter": "西瓜"
+  },
+  {
+   "prompt": {
+    "listen": true
+   },
+   "options": [
+    {
+     "emoji": "🍌"
+    },
+    {
+     "emoji": "🐯"
+    },
+    {
+     "emoji": "👩"
+    }
+   ],
+   "answer": 1,
+   "say": "老虎",
+   "optionSay": [
+    "香蕉",
+    "老虎",
+    "妈妈"
+   ],
+   "sayAfter": "老虎"
+  },
+  {
+   "prompt": {
+    "listen": true
+   },
+   "options": [
+    {
+     "emoji": "🍎"
+    },
+    {
+     "emoji": "🐟"
+    },
+    {
+     "emoji": "🌙"
+    }
+   ],
+   "answer": 1,
+   "say": "鱼",
+   "optionSay": [
+    "苹果",
+    "鱼",
+    "月亮"
+   ],
+   "sayAfter": "鱼"
+  },
+  {
+   "prompt": {
+    "listen": true
+   },
+   "options": [
+    {
+     "emoji": "🏠"
+    },
+    {
+     "emoji": "🐟"
+    },
+    {
+     "emoji": "🍎"
+    }
+   ],
+   "answer": 0,
+   "say": "房子",
+   "optionSay": [
+    "房子",
+    "鱼",
+    "苹果"
+   ],
+   "sayAfter": "房子"
+  },
+  {
+   "prompt": {
+    "listen": true
+   },
+   "options": [
+    {
+     "emoji": "🍉"
+    },
+    {
+     "emoji": "🎒"
+    },
+    {
+     "emoji": "🚗"
+    }
+   ],
+   "answer": 1,
+   "say": "书包",
+   "optionSay": [
+    "西瓜",
+    "书包",
+    "汽车"
+   ],
+   "sayAfter": "书包"
+  },
+  {
+   "prompt": {
+    "listen": true
+   },
+   "options": [
+    {
+     "emoji": "☀️"
+    },
+    {
+     "emoji": "🥛"
+    },
+    {
+     "emoji": "⚽"
+    }
+   ],
+   "answer": 2,
+   "say": "球",
+   "optionSay": [
+    "太阳",
+    "牛奶",
+    "球"
+   ],
+   "sayAfter": "球"
+  },
+  {
+   "prompt": {
+    "listen": true
+   },
+   "options": [
+    {
+     "emoji": "🥛"
+    },
+    {
+     "emoji": "🌙"
+    },
+    {
+     "emoji": "🐼"
+    }
+   ],
+   "answer": 0,
+   "say": "牛奶",
+   "optionSay": [
+    "牛奶",
+    "月亮",
+    "熊猫"
+   ],
+   "sayAfter": "牛奶"
+  },
+  {
+   "prompt": {
+    "listen": true
+   },
+   "options": [
+    {
+     "emoji": "🍚"
+    },
+    {
+     "emoji": "🍉"
+    },
+    {
+     "emoji": "🐯"
+    }
+   ],
+   "answer": 0,
+   "say": "米饭",
+   "optionSay": [
+    "米饭",
+    "西瓜",
+    "老虎"
+   ],
+   "sayAfter": "米饭"
+  }
+ ]
+}

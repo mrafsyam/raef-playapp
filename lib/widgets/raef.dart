@@ -1,0 +1,196 @@
+import 'dart:math';
+
+import 'package:flutter/material.dart';
+
+import '../core/theme.dart';
+
+enum RaefMood { idle, happy, oops }
+
+/// Raef's head in a hero badge (his own yellow "R" emblem).
+/// Bobs gently, jumps when happy, wobbles when the answer is wrong.
+class RaefAvatar extends StatefulWidget {
+  const RaefAvatar({super.key, required this.size, this.mood = RaefMood.idle, this.moodTick = 0, this.badge = true});
+  final double size;
+  final RaefMood mood;
+  final int moodTick; // change to replay the mood animation
+  final bool badge;
+
+  @override
+  State<RaefAvatar> createState() => _RaefAvatarState();
+}
+
+class _RaefAvatarState extends State<RaefAvatar> with TickerProviderStateMixin {
+  late final AnimationController _idle = AnimationController(vsync: this, duration: const Duration(milliseconds: 1800))
+    ..repeat();
+  late final AnimationController _mood = AnimationController(vsync: this, duration: const Duration(milliseconds: 700));
+
+  @override
+  void didUpdateWidget(covariant RaefAvatar old) {
+    super.didUpdateWidget(old);
+    if (old.moodTick != widget.moodTick || old.mood != widget.mood) {
+      _mood.forward(from: 0);
+    }
+  }
+
+  @override
+  void dispose() {
+    _idle.dispose();
+    _mood.dispose();
+    super.dispose();
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final s = widget.size;
+    return AnimatedBuilder(
+      animation: Listenable.merge([_idle, _mood]),
+      builder: (context, child) {
+        var dy = sin(_idle.value * 2 * pi) * s * 0.02;
+        var angle = 0.0;
+        var scale = 1.0;
+        final m = _mood.value;
+        if (_mood.isAnimating || m < 1) {
+          if (widget.mood == RaefMood.happy) {
+            dy -= sin(m * pi) * s * 0.18;
+            scale = 1 + sin(m * pi) * 0.08;
+          } else if (widget.mood == RaefMood.oops) {
+            angle = sin(m * pi * 4) * 0.12 * (1 - m);
+          }
+        }
+        return Transform.translate(
+          offset: Offset(0, dy),
+          child: Transform.rotate(
+            angle: angle,
+            child: Transform.scale(scale: scale, child: child),
+          ),
+        );
+      },
+      child: SizedBox(
+        width: s,
+        height: s,
+        child: Stack(
+          clipBehavior: Clip.none,
+          children: [
+            Positioned.fill(
+              child: Container(
+                decoration: BoxDecoration(
+                  shape: BoxShape.circle,
+                  gradient: const RadialGradient(colors: [Color(0xFFFFF3C4), Color(0xFFFFD45C)]),
+                  border: Border.all(color: Colors.white, width: s * 0.045),
+                  boxShadow: const [BoxShadow(color: Color(0x44000000), blurRadius: 8, offset: Offset(0, 4))],
+                ),
+              ),
+            ),
+            Positioned.fill(
+              child: ClipOval(
+                child: Padding(
+                  padding: EdgeInsets.only(top: s * 0.1),
+                  child: Image.asset('assets/images/raef.png', fit: BoxFit.contain, alignment: Alignment.bottomCenter),
+                ),
+              ),
+            ),
+            if (widget.badge)
+              Positioned(
+                right: -s * 0.02,
+                bottom: -s * 0.02,
+                child: Container(
+                  width: s * 0.32,
+                  height: s * 0.32,
+                  decoration: BoxDecoration(
+                    color: const Color(0xFF2B2B3A),
+                    shape: BoxShape.circle,
+                    border: Border.all(color: Palette.yellow, width: s * 0.025),
+                  ),
+                  alignment: Alignment.center,
+                  child: Text('R', style: txt(s * 0.19, weight: 700, color: Palette.yellow, height: 1)),
+                ),
+              ),
+          ],
+        ),
+      ),
+    );
+  }
+}
+
+/// Raef with a speech bubble. Tap to hear the message again.
+class RaefGuide extends StatelessWidget {
+  const RaefGuide({
+    super.key,
+    required this.message,
+    this.mood = RaefMood.idle,
+    this.moodTick = 0,
+    this.onTap,
+    this.avatarSize,
+    this.maxLines = 3,
+  });
+  final String message;
+  final RaefMood mood;
+  final int moodTick;
+  final VoidCallback? onTap;
+  final double? avatarSize;
+  final int maxLines;
+
+  @override
+  Widget build(BuildContext context) {
+    final sc = uiScale(context);
+    final a = avatarSize ?? 74 * sc;
+    return GestureDetector(
+      onTap: onTap,
+      behavior: HitTestBehavior.opaque,
+      child: Row(
+        crossAxisAlignment: CrossAxisAlignment.center,
+        children: [
+          RaefAvatar(size: a, mood: mood, moodTick: moodTick),
+          SizedBox(width: 6 * sc),
+          CustomPaint(painter: _TailPainter(), size: Size(14 * sc, 20 * sc)),
+          Flexible(
+            child: Container(
+              padding: EdgeInsets.symmetric(horizontal: 16 * sc, vertical: 10 * sc),
+              decoration: BoxDecoration(
+                color: Colors.white,
+                borderRadius: BorderRadius.circular(22 * sc),
+                boxShadow: const [BoxShadow(color: Color(0x22000000), blurRadius: 6, offset: Offset(0, 3))],
+              ),
+              child: Row(
+                mainAxisSize: MainAxisSize.min,
+                children: [
+                  Flexible(
+                    child: AnimatedSwitcher(
+                      duration: const Duration(milliseconds: 250),
+                      child: Text(
+                        message,
+                        key: ValueKey(message),
+                        maxLines: maxLines,
+                        overflow: TextOverflow.ellipsis,
+                        style: txt(20 * sc, height: 1.2),
+                      ),
+                    ),
+                  ),
+                  if (onTap != null) ...[
+                    SizedBox(width: 6 * sc),
+                    Icon(Icons.volume_up_rounded, color: Palette.orange, size: 26 * sc),
+                  ],
+                ],
+              ),
+            ),
+          ),
+        ],
+      ),
+    );
+  }
+}
+
+class _TailPainter extends CustomPainter {
+  @override
+  void paint(Canvas canvas, Size size) {
+    final p = Path()
+      ..moveTo(size.width, 0)
+      ..lineTo(0, size.height / 2)
+      ..lineTo(size.width, size.height)
+      ..close();
+    canvas.drawPath(p, Paint()..color = Colors.white);
+  }
+
+  @override
+  bool shouldRepaint(covariant CustomPainter oldDelegate) => false;
+}

@@ -1,0 +1,536 @@
+{
+ "id": "zh_hanzi",
+ "template": "pick",
+ "lang": "zh",
+ "rounds": 6,
+ "title": {
+  "ms": "Hanzi Mudah",
+  "en": "Simple Hanzi",
+  "zh": "简单汉字"
+ },
+ "icon": "🀄",
+ "sticker": "🐼",
+ "instruction": {
+  "ms": "Apa maksud huruf Cina ini? Tekan gambarnya.",
+  "en": "What does this Chinese character mean? Tap the picture.",
+  "zh": "这个字是什么意思?点图片。"
+ },
+ "items": [
+  {
+   "prompt": {
+    "text": "人",
+    "sub": "rén"
+   },
+   "options": [
+    {
+     "emoji": "🐎"
+    },
+    {
+     "emoji": "🧍"
+    },
+    {
+     "emoji": "🐱"
+    }
+   ],
+   "answer": 1,
+   "say": "人",
+   "optionSay": [
+    "马",
+    "人",
+    "猫"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "口",
+    "sub": "kǒu"
+   },
+   "options": [
+    {
+     "emoji": "🐟"
+    },
+    {
+     "emoji": "👄"
+    },
+    {
+     "emoji": "🌧️"
+    }
+   ],
+   "answer": 1,
+   "say": "口",
+   "optionSay": [
+    "鱼",
+    "口",
+    "雨"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "山",
+    "sub": "shān"
+   },
+   "options": [
+    {
+     "emoji": "⛰️"
+    },
+    {
+     "emoji": "✋"
+    },
+    {
+     "emoji": "🐱"
+    }
+   ],
+   "answer": 0,
+   "say": "山",
+   "optionSay": [
+    "山",
+    "手",
+    "猫"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "水",
+    "sub": "shuǐ"
+   },
+   "options": [
+    {
+     "emoji": "☀️"
+    },
+    {
+     "emoji": "💧"
+    },
+    {
+     "emoji": "📖"
+    }
+   ],
+   "answer": 1,
+   "say": "水",
+   "optionSay": [
+    "日",
+    "水",
+    "书"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "火",
+    "sub": "huǒ"
+   },
+   "options": [
+    {
+     "emoji": "🔥"
+    },
+    {
+     "emoji": "☀️"
+    },
+    {
+     "emoji": "🐱"
+    }
+   ],
+   "answer": 0,
+   "say": "火",
+   "optionSay": [
+    "火",
+    "日",
+    "猫"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "木",
+    "sub": "mù"
+   },
+   "options": [
+    {
+     "emoji": "🔥"
+    },
+    {
+     "emoji": "🌳"
+    },
+    {
+     "emoji": "🌧️"
+    }
+   ],
+   "answer": 1,
+   "say": "木",
+   "optionSay": [
+    "火",
+    "木",
+    "雨"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "日",
+    "sub": "rì"
+   },
+   "options": [
+    {
+     "emoji": "🐎"
+    },
+    {
+     "emoji": "☀️"
+    }
+   ],
+   "answer": 1,
+   "say": "日",
+   "optionSay": [
+    "马",
+    "日"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "月",
+    "sub": "yuè"
+   },
+   "options": [
+    {
+     "emoji": "⛰️"
+    },
+    {
+     "emoji": "🌙"
+    },
+    {
+     "emoji": "🚪"
+    }
+   ],
+   "answer": 1,
+   "say": "月",
+   "optionSay": [
+    "山",
+    "月",
+    "门"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "手",
+    "sub": "shǒu"
+   },
+   "options": [
+    {
+     "emoji": "🐑"
+    },
+    {
+     "emoji": "✋"
+    }
+   ],
+   "answer": 1,
+   "say": "手",
+   "optionSay": [
+    "羊",
+    "手"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "目",
+    "sub": "mù"
+   },
+   "options": [
+    {
+     "emoji": "👁️"
+    },
+    {
+     "emoji": "🐟"
+    },
+    {
+     "emoji": "🔥"
+    }
+   ],
+   "answer": 0,
+   "say": "目",
+   "optionSay": [
+    "目",
+    "鱼",
+    "火"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "鱼",
+    "sub": "yú"
+   },
+   "options": [
+    {
+     "emoji": "🐟"
+    },
+    {
+     "emoji": "🌧️"
+    },
+    {
+     "emoji": "🐦"
+    }
+   ],
+   "answer": 0,
+   "say": "鱼",
+   "optionSay": [
+    "鱼",
+    "雨",
+    "鸟"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "鸟",
+    "sub": "niǎo"
+   },
+   "options": [
+    {
+     "emoji": "🐦"
+    },
+    {
+     "emoji": "🌧️"
+    },
+    {
+     "emoji": "🐎"
+    }
+   ],
+   "answer": 0,
+   "say": "鸟",
+   "optionSay": [
+    "鸟",
+    "雨",
+    "马"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "马",
+    "sub": "mǎ"
+   },
+   "options": [
+    {
+     "emoji": "🐎"
+    },
+    {
+     "emoji": "🧍"
+    },
+    {
+     "emoji": "📖"
+    }
+   ],
+   "answer": 0,
+   "say": "马",
+   "optionSay": [
+    "马",
+    "人",
+    "书"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "牛",
+    "sub": "niú"
+   },
+   "options": [
+    {
+     "emoji": "👁️"
+    },
+    {
+     "emoji": "🚪"
+    },
+    {
+     "emoji": "🐄"
+    }
+   ],
+   "answer": 2,
+   "say": "牛",
+   "optionSay": [
+    "目",
+    "门",
+    "牛"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "羊",
+    "sub": "yáng"
+   },
+   "options": [
+    {
+     "emoji": "🐑"
+    },
+    {
+     "emoji": "🚗"
+    },
+    {
+     "emoji": "📖"
+    }
+   ],
+   "answer": 0,
+   "say": "羊",
+   "optionSay": [
+    "羊",
+    "车",
+    "书"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "雨",
+    "sub": "yǔ"
+   },
+   "options": [
+    {
+     "emoji": "🌧️"
+    },
+    {
+     "emoji": "💧"
+    }
+   ],
+   "answer": 0,
+   "say": "雨",
+   "optionSay": [
+    "雨",
+    "水"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "花",
+    "sub": "huā"
+   },
+   "options": [
+    {
+     "emoji": "🌸"
+    },
+    {
+     "emoji": "👁️"
+    },
+    {
+     "emoji": "🐑"
+    }
+   ],
+   "answer": 0,
+   "say": "花",
+   "optionSay": [
+    "花",
+    "目",
+    "羊"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "车",
+    "sub": "chē"
+   },
+   "options": [
+    {
+     "emoji": "💧"
+    },
+    {
+     "emoji": "🚗"
+    },
+    {
+     "emoji": "🌙"
+    }
+   ],
+   "answer": 1,
+   "say": "车",
+   "optionSay": [
+    "水",
+    "车",
+    "月"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "门",
+    "sub": "mén"
+   },
+   "options": [
+    {
+     "emoji": "🌸"
+    },
+    {
+     "emoji": "🧍"
+    },
+    {
+     "emoji": "🚪"
+    }
+   ],
+   "answer": 2,
+   "say": "门",
+   "optionSay": [
+    "花",
+    "人",
+    "门"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "书",
+    "sub": "shū"
+   },
+   "options": [
+    {
+     "emoji": "🐟"
+    },
+    {
+     "emoji": "🔥"
+    },
+    {
+     "emoji": "📖"
+    }
+   ],
+   "answer": 2,
+   "say": "书",
+   "optionSay": [
+    "鱼",
+    "火",
+    "书"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "猫",
+    "sub": "māo"
+   },
+   "options": [
+    {
+     "emoji": "🐱"
+    },
+    {
+     "emoji": "🌧️"
+    },
+    {
+     "emoji": "🌙"
+    }
+   ],
+   "answer": 0,
+   "say": "猫",
+   "optionSay": [
+    "猫",
+    "雨",
+    "月"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "狗",
+    "sub": "gǒu"
+   },
+   "options": [
+    {
+     "emoji": "🌳"
+    },
+    {
+     "emoji": "📖"
+    },
+    {
+     "emoji": "🐶"
+    }
+   ],
+   "answer": 2,
+   "say": "狗",
+   "optionSay": [
+    "木",
+    "书",
+    "狗"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,520 @@
+import 'dart:math';
+
+import 'package:flutter/material.dart';
+import 'package:flutter_svg/flutter_svg.dart';
+
+import '../core/app_state.dart';
+import '../core/audio.dart';
+import '../core/models.dart';
+import '../core/theme.dart';
+
+/// Shrinks a little when pressed, plays a tap sound.
+class Bouncy extends StatefulWidget {
+  const Bouncy({super.key, required this.child, this.onTap, this.onLongPress, this.sound = true});
+  final Widget child;
+  final VoidCallback? onTap;
+  final VoidCallback? onLongPress;
+  final bool sound;
+
+  @override
+  State<Bouncy> createState() => _BouncyState();
+}
+
+class _BouncyState extends State<Bouncy> {
+  bool _down = false;
+
+  @override
+  Widget build(BuildContext context) {
+    return GestureDetector(
+      behavior: HitTestBehavior.opaque,
+      onTapDown: (_) => setState(() => _down = true),
+      onTapCancel: () => setState(() => _down = false),
+      onTapUp: (_) => setState(() => _down = false),
+      onLongPress: widget.onLongPress,
+      onTap: widget.onTap == null
+          ? null
+          : () {
+              if (widget.sound) Sound.I.play(Sfx.tap);
+              widget.onTap!();
+            },
+      child: AnimatedScale(scale: _down ? 0.92 : 1, duration: const Duration(milliseconds: 90), child: widget.child),
+    );
+  }
+}
+
+/// A big round icon button used in top bars. Always the same look and place.
+class RoundButton extends StatelessWidget {
+  const RoundButton({
+    super.key,
+    required this.icon,
+    this.onTap,
+    this.color = Colors.white,
+    this.iconColor = Palette.ink,
+    this.size,
+    this.onLongPress,
+    this.child,
+  });
+  final IconData icon;
+  final VoidCallback? onTap;
+  final VoidCallback? onLongPress;
+  final Color color;
+  final Color iconColor;
+  final double? size;
+  final Widget? child;
+
+  @override
+  Widget build(BuildContext context) {
+    final s = size ?? 60 * uiScale(context).clamp(1.0, 1.4);
+    return Bouncy(
+      onTap: onTap,
+      onLongPress: onLongPress,
+      child: Container(
+        width: s,
+        height: s,
+        decoration: BoxDecoration(
+          color: color,
+          shape: BoxShape.circle,
+          boxShadow: const [BoxShadow(color: Color(0x33000000), blurRadius: 6, offset: Offset(0, 3))],
+        ),
+        child: child ?? Icon(icon, color: iconColor, size: s * 0.55),
+      ),
+    );
+  }
+}
+
+/// Shakes its child when [trigger] changes.
+class Shake extends StatefulWidget {
+  const Shake({super.key, required this.trigger, required this.child});
+  final int trigger;
+  final Widget child;
+  @override
+  State<Shake> createState() => _ShakeState();
+}
+
+class _ShakeState extends State<Shake> with SingleTickerProviderStateMixin {
+  late final AnimationController _c = AnimationController(vsync: this, duration: const Duration(milliseconds: 450));
+
+  @override
+  void didUpdateWidget(covariant Shake old) {
+    super.didUpdateWidget(old);
+    if (old.trigger != widget.trigger) _c.forward(from: 0);
+  }
+
+  @override
+  void dispose() {
+    _c.dispose();
+    super.dispose();
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    return AnimatedBuilder(
+      animation: _c,
+      builder: (_, child) =>
+          Transform.translate(offset: Offset(sin(_c.value * pi * 6) * 12 * (1 - _c.value), 0), child: child),
+      child: widget.child,
+    );
+  }
+}
+
+/// Draws simple shapes for the colours & shapes games.
+class ShapePainter extends CustomPainter {
+  ShapePainter(this.shape, this.color);
+  final String shape;
+  final Color color;
+
+  @override
+  void paint(Canvas canvas, Size size) {
+    final p = Paint()..color = color;
+    final border = Paint()
+      ..color = Colors.black.withValues(alpha: 0.18)
+      ..style = PaintingStyle.stroke
+      ..strokeWidth = size.shortestSide * 0.04;
+    final w = size.width, h = size.height;
+    final c = Offset(w / 2, h / 2);
+    final r = size.shortestSide * 0.45;
+    Path path;
+    switch (shape) {
+      case 'square':
+        path = Path()
+          ..addRRect(
+            RRect.fromRectAndRadius(
+              Rect.fromCenter(center: c, width: r * 1.7, height: r * 1.7),
+              Radius.circular(r * 0.08),
+            ),
+          );
+      case 'rectangle':
+        path = Path()
+          ..addRRect(
+            RRect.fromRectAndRadius(
+              Rect.fromCenter(center: c, width: r * 2, height: r * 1.2),
+              Radius.circular(r * 0.08),
+            ),
+          );
+      case 'triangle':
+        path = Path()
+          ..moveTo(c.dx, c.dy - r)
+          ..lineTo(c.dx + r * 0.95, c.dy + r * 0.75)
+          ..lineTo(c.dx - r * 0.95, c.dy + r * 0.75)
+          ..close();
+      case 'oval':
+        path = Path()..addOval(Rect.fromCenter(center: c, width: r * 2, height: r * 1.3));
+      case 'diamond':
+        path = Path()
+          ..moveTo(c.dx, c.dy - r)
+          ..lineTo(c.dx + r * 0.75, c.dy)
+          ..lineTo(c.dx, c.dy + r)
+          ..lineTo(c.dx - r * 0.75, c.dy)
+          ..close();
+      case 'star':
+        path = Path();
+        for (var i = 0; i < 10; i++) {
+          final rr = i.isEven ? r : r * 0.45;
+          final a = -pi / 2 + i * pi / 5;
+          final o = Offset(c.dx + rr * cos(a), c.dy + rr * sin(a) + r * 0.08);
+          i == 0 ? path.moveTo(o.dx, o.dy) : path.lineTo(o.dx, o.dy);
+        }
+        path.close();
+      case 'heart':
+        path = Path()
+          ..moveTo(c.dx, c.dy + r * 0.85)
+          ..cubicTo(c.dx - r * 1.4, c.dy - r * 0.1, c.dx - r * 0.6, c.dy - r * 1.1, c.dx, c.dy - r * 0.45)
+          ..cubicTo(c.dx + r * 0.6, c.dy - r * 1.1, c.dx + r * 1.4, c.dy - r * 0.1, c.dx, c.dy + r * 0.85)
+          ..close();
+      default:
+        path = Path()..addOval(Rect.fromCircle(center: c, radius: r));
+    }
+    canvas.drawPath(path, p);
+    canvas.drawPath(path, border);
+  }
+
+  @override
+  bool shouldRepaint(covariant ShapePainter old) => old.shape != shape || old.color != color;
+}
+
+/// Renders a [Visual] (emoji, text, picture, flag, colour, shape, counted items).
+class VisualView extends StatelessWidget {
+  const VisualView(this.v, {super.key, this.textColor = Palette.ink, this.onListen});
+  final Visual v;
+  final Color textColor;
+  final VoidCallback? onListen;
+
+  @override
+  Widget build(BuildContext context) {
+    final lang = AppScope.of(context).lang;
+    final sub = resolveText(v.sub, lang);
+    Widget main = _main(context, lang);
+    if (sub.isNotEmpty) {
+      main = Column(
+        mainAxisSize: MainAxisSize.min,
+        children: [
+          Flexible(flex: 5, child: main),
+          Flexible(
+            flex: 2,
+            child: FittedBox(
+              child: Padding(
+                padding: const EdgeInsets.symmetric(horizontal: 4),
+                child: Text(sub, style: txt(40, color: textColor)),
+              ),
+            ),
+          ),
+        ],
+      );
+    }
+    return main;
+  }
+
+  Widget _main(BuildContext context, String lang) {
+    if (v.listen) {
+      return FittedBox(
+        child: Padding(
+          padding: const EdgeInsets.all(8),
+          child: Container(
+            width: 120,
+            height: 120,
+            decoration: const BoxDecoration(color: Palette.orange, shape: BoxShape.circle),
+            child: const Icon(Icons.volume_up_rounded, color: Colors.white, size: 80),
+          ),
+        ),
+      );
+    }
+    if (v.image != null) {
+      return Padding(
+        padding: const EdgeInsets.all(4),
+        child: ClipRRect(
+          borderRadius: BorderRadius.circular(10),
+          child: Image.asset('assets/${v.image}', fit: BoxFit.contain),
+        ),
+      );
+    }
+    if (v.svg != null) {
+      return Padding(
+        padding: const EdgeInsets.all(6),
+        child: Container(
+          decoration: BoxDecoration(
+            border: Border.all(color: Colors.black12, width: 1),
+            boxShadow: const [BoxShadow(color: Color(0x22000000), blurRadius: 4, offset: Offset(0, 2))],
+          ),
+          child: AspectRatio(
+            aspectRatio: 4 / 3,
+            child: SvgPicture.asset('assets/${v.svg}', fit: BoxFit.cover),
+          ),
+        ),
+      );
+    }
+    if (v.shape != null) {
+      return AspectRatio(
+        aspectRatio: 1,
+        child: CustomPaint(painter: ShapePainter(v.shape!, hex(v.color, Palette.blue))),
+      );
+    }
+    if (v.color != null) {
+      return AspectRatio(
+        aspectRatio: 1,
+        child: Padding(
+          padding: const EdgeInsets.all(8),
+          child: Container(
+            decoration: BoxDecoration(
+              color: hex(v.color),
+              shape: BoxShape.circle,
+              border: Border.all(color: Colors.black26, width: 3),
+            ),
+          ),
+        ),
+      );
+    }
+    if (v.emoji != null && v.count != null) {
+      final n = v.count!;
+      final perRow = n <= 3 ? n : (n <= 4 ? 2 : (n <= 6 ? 3 : (n <= 8 ? 4 : 5)));
+      final rows = (n / perRow).ceil();
+      return FittedBox(
+        child: Column(
+          mainAxisSize: MainAxisSize.min,
+          children: [
+            for (var r = 0; r < rows; r++)
+              Row(
+                mainAxisSize: MainAxisSize.min,
+                children: [
+                  for (var i = r * perRow; i < min(n, (r + 1) * perRow); i++)
+                    Padding(
+                      padding: const EdgeInsets.all(4),
+                      child: Text(v.emoji!, style: const TextStyle(fontSize: 60)),
+                    ),
+                ],
+              ),
+          ],
+        ),
+      );
+    }
+    final text = resolveText(v.text, lang);
+    if (v.emoji != null && text.isNotEmpty) {
+      return Column(
+        mainAxisSize: MainAxisSize.min,
+        children: [
+          Flexible(
+            flex: 3,
+            child: FittedBox(child: Text(v.emoji!, style: const TextStyle(fontSize: 90))),
+          ),
+          Flexible(
+            flex: 2,
+            child: FittedBox(
+              child: Padding(
+                padding: const EdgeInsets.symmetric(horizontal: 6),
+                child: Text(text, style: txt(60, color: textColor)),
+              ),
+            ),
+          ),
+        ],
+      );
+    }
+    if (v.emoji != null) {
+      return FittedBox(
+        child: Padding(
+          padding: const EdgeInsets.all(4),
+          child: Text(v.emoji!, style: const TextStyle(fontSize: 100)),
+        ),
+      );
+    }
+    return FittedBox(
+      child: Padding(
+        padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 2),
+        child: Text(
+          text,
+          textAlign: TextAlign.center,
+          style: txt(80, color: textColor, height: 1.1),
+        ),
+      ),
+    );
+  }
+}
+
+class StarRow extends StatelessWidget {
+  const StarRow({super.key, required this.stars, this.size = 22, this.max = 3});
+  final int stars;
+  final double size;
+  final int max;
+  @override
+  Widget build(BuildContext context) {
+    return Row(
+      mainAxisSize: MainAxisSize.min,
+      children: [
+        for (var i = 0; i < max; i++)
+          Icon(
+            Icons.star_rounded,
+            size: size,
+            color: i < stars ? Palette.yellow : Colors.black.withValues(alpha: 0.15),
+          ),
+      ],
+    );
+  }
+}
+
+/// Soft sky with clouds and hills, used behind every screen.
+class SkyBackground extends StatelessWidget {
+  const SkyBackground({super.key, required this.child, this.top = Palette.skyTop, this.bottom = Palette.sky});
+  final Widget child;
+  final Color top;
+  final Color bottom;
+  @override
+  Widget build(BuildContext context) {
+    return DecoratedBox(
+      decoration: BoxDecoration(
+        gradient: LinearGradient(begin: Alignment.topCenter, end: Alignment.bottomCenter, colors: [top, bottom]),
+      ),
+      child: Stack(
+        children: [
+          Positioned.fill(child: CustomPaint(painter: _CloudsPainter())),
+          Positioned.fill(child: child),
+        ],
+      ),
+    );
+  }
+}
+
+class _CloudsPainter extends CustomPainter {
+  @override
+  void paint(Canvas canvas, Size size) {
+    final p = Paint()..color = Colors.white.withValues(alpha: 0.55);
+    void cloud(double x, double y, double s) {
+      canvas.drawCircle(Offset(x, y), 22 * s, p);
+      canvas.drawCircle(Offset(x + 24 * s, y - 10 * s), 28 * s, p);
+      canvas.drawCircle(Offset(x + 52 * s, y), 22 * s, p);
+      canvas.drawRRect(
+        RRect.fromRectAndRadius(Rect.fromLTWH(x - 10 * s, y, 74 * s, 20 * s), Radius.circular(10 * s)),
+        p,
+      );
+    }
+
+    cloud(size.width * 0.08, size.height * 0.12, 1);
+    cloud(size.width * 0.7, size.height * 0.07, 0.8);
+    cloud(size.width * 0.45, size.height * 0.3, 0.6);
+    final hill = Paint()..color = Palette.grass.withValues(alpha: 0.75);
+    final path = Path()
+      ..moveTo(0, size.height)
+      ..lineTo(0, size.height * 0.9)
+      ..quadraticBezierTo(size.width * 0.25, size.height * 0.84, size.width * 0.5, size.height * 0.9)
+      ..quadraticBezierTo(size.width * 0.75, size.height * 0.96, size.width, size.height * 0.88)
+      ..lineTo(size.width, size.height)
+      ..close();
+    canvas.drawPath(path, hill);
+  }
+
+  @override
+  bool shouldRepaint(covariant CustomPainter oldDelegate) => false;
+}
+
+/// Falling confetti, played once.
+class Confetti extends StatefulWidget {
+  const Confetti({super.key});
+  @override
+  State<Confetti> createState() => _ConfettiState();
+}
+
+class _ConfettiState extends State<Confetti> with SingleTickerProviderStateMixin {
+  late final AnimationController _c = AnimationController(vsync: this, duration: const Duration(seconds: 4))..forward();
+  final _rnd = Random();
+  late final List<List<double>> _bits = List.generate(
+    90,
+    (_) => [
+      _rnd.nextDouble(),
+      _rnd.nextDouble() * 0.6,
+      0.5 + _rnd.nextDouble(),
+      _rnd.nextDouble() * 6,
+      _rnd.nextInt(6).toDouble(),
+    ],
+  );
+
+  @override
+  void dispose() {
+    _c.dispose();
+    super.dispose();
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    return IgnorePointer(
+      child: AnimatedBuilder(
+        animation: _c,
+        builder: (_, __) => CustomPaint(painter: _ConfettiPainter(_bits, _c.value), size: Size.infinite),
+      ),
+    );
+  }
+}
+
+class _ConfettiPainter extends CustomPainter {
+  _ConfettiPainter(this.bits, this.t);
+  final List<List<double>> bits;
+  final double t;
+  static const colors = [Palette.red, Palette.yellow, Palette.blue, Palette.green, Palette.pink, Palette.purple];
+  @override
+  void paint(Canvas canvas, Size size) {
+    for (final b in bits) {
+      final tt = (t - b[1] * 0.5).clamp(0.0, 1.0);
+      if (tt <= 0) continue;
+      final y = -20 + tt * b[2] * (size.height + 40) * 1.3;
+      final x = b[0] * size.width + sin(tt * 10 + b[3]) * 20;
+      final p = Paint()..color = colors[b[4].toInt()].withValues(alpha: (1 - tt).clamp(0.0, 1.0) * 0.95 + 0.05);
+      canvas.save();
+      canvas.translate(x, y);
+      canvas.rotate(tt * 12 + b[3]);
+      canvas.drawRect(const Rect.fromLTWH(-5, -3, 10, 6), p);
+      canvas.restore();
+    }
+  }
+
+  @override
+  bool shouldRepaint(covariant _ConfettiPainter old) => old.t != t;
+}
+
+/// Language switch: three big chips.
+class LangSwitch extends StatelessWidget {
+  const LangSwitch({super.key});
+  static const langs = [('ms', 'BM'), ('en', 'EN'), ('zh', '中文')];
+  @override
+  Widget build(BuildContext context) {
+    final st = AppScope.of(context);
+    final s = uiScale(context).clamp(1.0, 1.3);
+    return Container(
+      padding: const EdgeInsets.all(4),
+      decoration: BoxDecoration(color: Colors.white.withValues(alpha: 0.85), borderRadius: BorderRadius.circular(40)),
+      child: Row(
+        mainAxisSize: MainAxisSize.min,
+        children: [
+          for (final (code, label) in langs)
+            Bouncy(
+              onTap: () => st.setLang(code),
+              child: AnimatedContainer(
+                duration: const Duration(milliseconds: 200),
+                padding: EdgeInsets.symmetric(horizontal: 12 * s, vertical: 8 * s),
+                decoration: BoxDecoration(
+                  color: st.lang == code ? Palette.orange : Colors.transparent,
+                  borderRadius: BorderRadius.circular(30),
+                ),
+                child: Text(label, style: txt(18 * s, color: st.lang == code ? Colors.white : Palette.ink)),
+              ),
+            ),
+        ],
+      ),
+    );
+  }
+}

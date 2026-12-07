@@ -1,0 +1,151 @@
+// Data models for content packs. All learning content lives in JSON under
+// assets/content, so new questions or whole new games are added as data.
+
+/// Text that can be a plain string or a per-language map {"ms":..,"en":..,"zh":..}.
+String resolveText(dynamic v, String lang) {
+  if (v == null) return '';
+  if (v is String) return v;
+  if (v is num) return v.toString();
+  if (v is Map) {
+    final m = v.cast<String, dynamic>();
+    return (m[lang] ?? m['en'] ?? m['ms'] ?? (m.values.isEmpty ? '' : m.values.first)).toString();
+  }
+  return v.toString();
+}
+
+/// Something spoken by the voice: text plus the language to speak it in.
+class Speech {
+  final String text;
+  final String lang;
+  const Speech(this.text, this.lang);
+}
+
+/// Resolve a "say" value. A per-language map is spoken in the UI language,
+/// a plain string is spoken in the pack's content language.
+Speech? resolveSpeech(dynamic v, String uiLang, String? contentLang) {
+  if (v == null) return null;
+  if (v is Map) return Speech(resolveText(v, uiLang), uiLang);
+  final s = v.toString();
+  if (s.isEmpty) return null;
+  return Speech(s, contentLang ?? uiLang);
+}
+
+/// A picture / text shown on a card.
+class Visual {
+  final dynamic text; // String or per-language map
+  final String? emoji;
+  final String? image; // asset path under assets/
+  final String? svg; // asset path under assets/
+  final String? color; // "#RRGGBB" colour blob (or shape colour)
+  final String? shape; // circle, square, triangle, star, heart, rectangle, oval, diamond
+  final int? count; // repeat emoji N times
+  final dynamic sub; // small caption under the visual
+  final bool listen; // shows a big speaker button instead of content
+
+  const Visual({
+    this.text,
+    this.emoji,
+    this.image,
+    this.svg,
+    this.color,
+    this.shape,
+    this.count,
+    this.sub,
+    this.listen = false,
+  });
+
+  factory Visual.fromJson(dynamic j) {
+    if (j == null) return const Visual();
+    if (j is String) return Visual(text: j);
+    final m = (j as Map).cast<String, dynamic>();
+    return Visual(
+      text: m['text'],
+      emoji: m['emoji'] as String?,
+      image: m['image'] as String?,
+      svg: m['svg'] as String?,
+      color: m['color'] as String?,
+      shape: m['shape'] as String?,
+      count: (m['count'] as num?)?.toInt(),
+      sub: m['sub'],
+      listen: m['listen'] == true,
+    );
+  }
+
+  /// Identity used to compare tiles / options.
+  String key(String lang) => '${resolveText(text, lang)}|$emoji|$image|$svg|$color|$shape|$count';
+}
+
+class Pack {
+  final String id;
+  final String template; // pick, build_word, match, map, test
+  final dynamic title;
+  final String icon;
+  final String sticker;
+  final dynamic instruction;
+  final String? lang; // content language: ms, en, zh
+  final int rounds;
+  final List<Map<String, dynamic>> items;
+  final Map<String, dynamic> raw;
+
+  Pack({
+    required this.id,
+    required this.template,
+    required this.title,
+    required this.icon,
+    required this.sticker,
+    required this.instruction,
+    required this.lang,
+    required this.rounds,
+    required this.items,
+    required this.raw,
+  });
+
+  factory Pack.fromJson(Map<String, dynamic> j) => Pack(
+    id: j['id'] as String,
+    template: j['template'] as String,
+    title: j['title'],
+    icon: (j['icon'] ?? '⭐') as String,
+    sticker: (j['sticker'] ?? j['icon'] ?? '⭐') as String,
+    instruction: j['instruction'],
+    lang: j['lang'] as String?,
+    rounds: (j['rounds'] as num?)?.toInt() ?? 6,
+    items: ((j['items'] as List?) ?? const []).map((e) => (e as Map).cast<String, dynamic>()).toList(),
+    raw: j,
+  );
+}
+
+class Stop {
+  final String id;
+  final dynamic title;
+  final dynamic story;
+  final String icon;
+  final String color;
+  final int unlockStars;
+  final List<String> games;
+
+  Stop({
+    required this.id,
+    required this.title,
+    required this.story,
+    required this.icon,
+    required this.color,
+    required this.unlockStars,
+    required this.games,
+  });
+
+  factory Stop.fromJson(Map<String, dynamic> j) => Stop(
+    id: j['id'] as String,
+    title: j['title'],
+    story: j['story'],
+    icon: (j['icon'] ?? '📍') as String,
+    color: (j['color'] ?? '#4CAF50') as String,
+    unlockStars: (j['unlockStars'] as num?)?.toInt() ?? 0,
+    games: ((j['games'] as List?) ?? const []).cast<String>(),
+  );
+}
+
+class Adventure {
+  final List<Stop> stops;
+  final Map<String, Pack> packs;
+  Adventure(this.stops, this.packs);
+}

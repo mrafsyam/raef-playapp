@@ -1,0 +1,89 @@
+import 'dart:convert';
+import 'dart:io';
+
+import 'package:flutter_test/flutter_test.dart';
+import 'package:raef_playapp/core/content_repo.dart';
+import 'package:raef_playapp/core/models.dart';
+import 'package:raef_playapp/games/registry.dart';
+
+void main() {
+  TestWidgetsFlutterBinding.ensureInitialized();
+
+  test('every content pack is valid', () async {
+    final adv = await ContentRepo.load();
+    expect(adv.stops, isNotEmpty);
+    final assets = <String>[];
+    void visual(dynamic v, String where) {
+      final x = Visual.fromJson(v);
+      if (x.image != null) assets.add(x.image!);
+      if (x.svg != null) assets.add(x.svg!);
+      final hasSomething =
+          x.text != null ||
+          x.emoji != null ||
+          x.image != null ||
+          x.svg != null ||
+          x.color != null ||
+          x.shape != null ||
+          x.listen;
+      expect(hasSomething, isTrue, reason: 'empty visual in $where');
+    }
+
+    for (final p in adv.packs.values) {
+      if (p.template == 'test') {
+        for (final s in p.raw['sources'] as List) {
+          expect(adv.packs.containsKey((s as Map)['pack']), isTrue, reason: '${p.id} source');
+        }
+        continue;
+      }
+      expect(templates.containsKey(p.template), isTrue, reason: '${p.id}: unknown template ${p.template}');
+      expect(p.items, isNotEmpty, reason: p.id);
+      for (final (i, it) in p.items.indexed) {
+        final where = '${p.id}#$i';
+        switch (p.template) {
+          case 'pick':
+            final opts = it['options'] as List;
+            expect(opts.length, greaterThanOrEqualTo(2), reason: where);
+            final a = (it['answer'] as num).toInt();
+            expect(a >= 0 && a < opts.length, isTrue, reason: where);
+            visual(it['prompt'], where);
+            for (final o in opts) {
+              visual(o, where);
+            }
+            final keys = opts.map((o) => Visual.fromJson(o).key('en')).toSet();
+            expect(keys.length, opts.length, reason: 'duplicate options in $where');
+          case 'build_word':
+            final parts = it['parts'] as List;
+            expect(parts, isNotEmpty, reason: where);
+            visual(it['visual'], where);
+          case 'match':
+            final pairs = it['pairs'] as List;
+            expect(pairs.length, greaterThanOrEqualTo(2), reason: where);
+            for (final pr in pairs) {
+              visual((pr as List)[0], where);
+              visual(pr[1], where);
+            }
+          case 'map':
+            final mapJson = jsonDecode(File('assets/${p.raw['map']}').readAsStringSync()) as Map;
+            final ids = (mapJson['regions'] as List).map((r) => (r as Map)['id']).toSet();
+            expect(ids.contains(it['target']), isTrue, reason: '$where target ${it['target']}');
+            if (it['hint'] != null) visual(it['hint'], where);
+        }
+      }
+    }
+    for (final a in assets.toSet()) {
+      expect(File('assets/$a').existsSync(), isTrue, reason: 'missing asset $a');
+    }
+    for (final s in adv.stops) {
+      for (final g in s.games) {
+        expect(adv.packs.containsKey(g), isTrue, reason: '${s.id} -> $g');
+      }
+    }
+  });
+
+  test('resolveText picks the language', () {
+    expect(resolveText({'ms': 'merah', 'en': 'red', 'zh': '红色'}, 'zh'), '红色');
+    expect(resolveText('Rusa', 'en'), 'Rusa');
+    expect(resolveSpeech('Rusa', 'en', 'ms')!.lang, 'ms');
+    expect(resolveSpeech({'ms': 'a', 'en': 'b'}, 'en', 'ms')!.lang, 'en');
+  });
+}

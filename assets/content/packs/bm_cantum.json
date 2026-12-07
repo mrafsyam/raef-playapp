@@ -1,0 +1,790 @@
+{
+ "id": "bm_cantum",
+ "template": "pick",
+ "lang": "ms",
+ "rounds": 6,
+ "title": {
+  "ms": "Cantum Suku Kata",
+  "en": "Join Syllables",
+  "zh": "拼音节"
+ },
+ "icon": "➕",
+ "sticker": "🧸",
+ "instruction": {
+  "ms": "Cantumkan suku kata. Pilih perkataan yang betul!",
+  "en": "Join the syllables. Pick the right word!",
+  "zh": "把音节拼起来,选出正确的词!"
+ },
+ "items": [
+  {
+   "prompt": {
+    "text": "Ru + sa"
+   },
+   "options": [
+    {
+     "emoji": "🦌",
+     "text": "Rusa"
+    },
+    {
+     "emoji": "🐱",
+     "text": "Kucing"
+    },
+    {
+     "emoji": "🏠",
+     "text": "Rumah"
+    }
+   ],
+   "answer": 0,
+   "say": "Ru, sa",
+   "sayAfter": "Rusa"
+  },
+  {
+   "prompt": {
+    "text": "Lo + ri"
+   },
+   "options": [
+    {
+     "emoji": "🚚",
+     "text": "Lori"
+    },
+    {
+     "emoji": "🍍",
+     "text": "Nanas"
+    },
+    {
+     "emoji": "🧢",
+     "text": "Topi"
+    }
+   ],
+   "answer": 0,
+   "say": "Lo, ri",
+   "sayAfter": "Lori"
+  },
+  {
+   "prompt": {
+    "text": "Ba + ju"
+   },
+   "options": [
+    {
+     "emoji": "🥄",
+     "text": "Sudu"
+    },
+    {
+     "emoji": "👕",
+     "text": "Baju"
+    },
+    {
+     "emoji": "⭐",
+     "text": "Bintang"
+    }
+   ],
+   "answer": 1,
+   "say": "Ba, ju",
+   "sayAfter": "Baju"
+  },
+  {
+   "prompt": {
+    "text": "Ke + ju"
+   },
+   "options": [
+    {
+     "emoji": "🍎",
+     "text": "Epal"
+    },
+    {
+     "emoji": "🌙",
+     "text": "Bulan"
+    },
+    {
+     "emoji": "🧀",
+     "text": "Keju"
+    }
+   ],
+   "answer": 2,
+   "say": "Ke, ju",
+   "sayAfter": "Keju"
+  },
+  {
+   "prompt": {
+    "text": "Gi + gi"
+   },
+   "options": [
+    {
+     "emoji": "🦷",
+     "text": "Gigi"
+    },
+    {
+     "emoji": "🦶",
+     "text": "Kaki"
+    },
+    {
+     "emoji": "📖",
+     "text": "Buku"
+    }
+   ],
+   "answer": 0,
+   "say": "Gi, gi",
+   "sayAfter": "Gigi"
+  },
+  {
+   "prompt": {
+    "text": "Bo + la"
+   },
+   "options": [
+    {
+     "emoji": "⚽",
+     "text": "Bola"
+    },
+    {
+     "emoji": "🚚",
+     "text": "Lori"
+    },
+    {
+     "emoji": "👟",
+     "text": "Kasut"
+    }
+   ],
+   "answer": 0,
+   "say": "Bo, la",
+   "sayAfter": "Bola"
+  },
+  {
+   "prompt": {
+    "text": "Bu + ku"
+   },
+   "options": [
+    {
+     "emoji": "🦆",
+     "text": "Itik"
+    },
+    {
+     "emoji": "📖",
+     "text": "Buku"
+    },
+    {
+     "emoji": "👟",
+     "text": "Kasut"
+    }
+   ],
+   "answer": 1,
+   "say": "Bu, ku",
+   "sayAfter": "Buku"
+  },
+  {
+   "prompt": {
+    "text": "Ku + da"
+   },
+   "options": [
+    {
+     "emoji": "🍌",
+     "text": "Pisang"
+    },
+    {
+     "emoji": "🐴",
+     "text": "Kuda"
+    },
+    {
+     "emoji": "🥚",
+     "text": "Telur"
+    }
+   ],
+   "answer": 1,
+   "say": "Ku, da",
+   "sayAfter": "Kuda"
+  },
+  {
+   "prompt": {
+    "text": "To + pi"
+   },
+   "options": [
+    {
+     "emoji": "🥛",
+     "text": "Susu"
+    },
+    {
+     "emoji": "👟",
+     "text": "Kasut"
+    },
+    {
+     "emoji": "🧢",
+     "text": "Topi"
+    }
+   ],
+   "answer": 2,
+   "say": "To, pi",
+   "sayAfter": "Topi"
+  },
+  {
+   "prompt": {
+    "text": "Ro + ti"
+   },
+   "options": [
+    {
+     "emoji": "🍞",
+     "text": "Roti"
+    },
+    {
+     "emoji": "👁️",
+     "text": "Mata"
+    },
+    {
+     "emoji": "🚚",
+     "text": "Lori"
+    }
+   ],
+   "answer": 0,
+   "say": "Ro, ti",
+   "sayAfter": "Roti"
+  },
+  {
+   "prompt": {
+    "text": "Su + su"
+   },
+   "options": [
+    {
+     "emoji": "🌸",
+     "text": "Bunga"
+    },
+    {
+     "emoji": "🦷",
+     "text": "Gigi"
+    },
+    {
+     "emoji": "🥛",
+     "text": "Susu"
+    }
+   ],
+   "answer": 2,
+   "say": "Su, su",
+   "sayAfter": "Susu"
+  },
+  {
+   "prompt": {
+    "text": "Ka + ki"
+   },
+   "options": [
+    {
+     "emoji": "🧢",
+     "text": "Topi"
+    },
+    {
+     "emoji": "🦶",
+     "text": "Kaki"
+    },
+    {
+     "emoji": "🍞",
+     "text": "Roti"
+    }
+   ],
+   "answer": 1,
+   "say": "Ka, ki",
+   "sayAfter": "Kaki"
+  },
+  {
+   "prompt": {
+    "text": "Ma + ta"
+   },
+   "options": [
+    {
+     "emoji": "🍌",
+     "text": "Pisang"
+    },
+    {
+     "emoji": "🦌",
+     "text": "Rusa"
+    },
+    {
+     "emoji": "👁️",
+     "text": "Mata"
+    }
+   ],
+   "answer": 2,
+   "say": "Ma, ta",
+   "sayAfter": "Mata"
+  },
+  {
+   "prompt": {
+    "text": "Bu + nga"
+   },
+   "options": [
+    {
+     "emoji": "✋",
+     "text": "Tangan"
+    },
+    {
+     "emoji": "🌸",
+     "text": "Bunga"
+    },
+    {
+     "emoji": "🦶",
+     "text": "Kaki"
+    }
+   ],
+   "answer": 1,
+   "say": "Bu, nga",
+   "sayAfter": "Bunga"
+  },
+  {
+   "prompt": {
+    "text": "Pi + sang"
+   },
+   "options": [
+    {
+     "emoji": "🏠",
+     "text": "Rumah"
+    },
+    {
+     "emoji": "🍌",
+     "text": "Pisang"
+    },
+    {
+     "emoji": "🐴",
+     "text": "Kuda"
+    }
+   ],
+   "answer": 1,
+   "say": "Pi, sang",
+   "sayAfter": "Pisang"
+  },
+  {
+   "prompt": {
+    "text": "Ru + mah"
+   },
+   "options": [
+    {
+     "emoji": "🚢",
+     "text": "Kapal"
+    },
+    {
+     "emoji": "🏠",
+     "text": "Rumah"
+    },
+    {
+     "emoji": "🌸",
+     "text": "Bunga"
+    }
+   ],
+   "answer": 1,
+   "say": "Ru, mah",
+   "sayAfter": "Rumah"
+  },
+  {
+   "prompt": {
+    "text": "I + kan"
+   },
+   "options": [
+    {
+     "emoji": "🌸",
+     "text": "Bunga"
+    },
+    {
+     "emoji": "🥛",
+     "text": "Susu"
+    },
+    {
+     "emoji": "🐟",
+     "text": "Ikan"
+    }
+   ],
+   "answer": 2,
+   "say": "I, kan",
+   "sayAfter": "Ikan"
+  },
+  {
+   "prompt": {
+    "text": "A + yam"
+   },
+   "options": [
+    {
+     "emoji": "🐔",
+     "text": "Ayam"
+    },
+    {
+     "emoji": "👕",
+     "text": "Baju"
+    },
+    {
+     "emoji": "🐴",
+     "text": "Kuda"
+    }
+   ],
+   "answer": 0,
+   "say": "A, yam",
+   "sayAfter": "Ayam"
+  },
+  {
+   "prompt": {
+    "text": "Ku + cing"
+   },
+   "options": [
+    {
+     "emoji": "⭐",
+     "text": "Bintang"
+    },
+    {
+     "emoji": "🐱",
+     "text": "Kucing"
+    },
+    {
+     "emoji": "🐝",
+     "text": "Lebah"
+    }
+   ],
+   "answer": 1,
+   "say": "Ku, cing",
+   "sayAfter": "Kucing"
+  },
+  {
+   "prompt": {
+    "text": "Lam + pu"
+   },
+   "options": [
+    {
+     "emoji": "💡",
+     "text": "Lampu"
+    },
+    {
+     "emoji": "🦆",
+     "text": "Itik"
+    },
+    {
+     "emoji": "🐴",
+     "text": "Kuda"
+    }
+   ],
+   "answer": 0,
+   "say": "Lam, pu",
+   "sayAfter": "Lampu"
+  },
+  {
+   "prompt": {
+    "text": "Pa + yung"
+   },
+   "options": [
+    {
+     "emoji": "🦷",
+     "text": "Gigi"
+    },
+    {
+     "emoji": "🦶",
+     "text": "Kaki"
+    },
+    {
+     "emoji": "☂️",
+     "text": "Payung"
+    }
+   ],
+   "answer": 2,
+   "say": "Pa, yung",
+   "sayAfter": "Payung"
+  },
+  {
+   "prompt": {
+    "text": "Bu + lan"
+   },
+   "options": [
+    {
+     "emoji": "🌙",
+     "text": "Bulan"
+    },
+    {
+     "emoji": "🐔",
+     "text": "Ayam"
+    },
+    {
+     "emoji": "🐱",
+     "text": "Kucing"
+    }
+   ],
+   "answer": 0,
+   "say": "Bu, lan",
+   "sayAfter": "Bulan"
+  },
+  {
+   "prompt": {
+    "text": "Ka + sut"
+   },
+   "options": [
+    {
+     "emoji": "🐘",
+     "text": "Gajah"
+    },
+    {
+     "emoji": "👟",
+     "text": "Kasut"
+    },
+    {
+     "emoji": "🏠",
+     "text": "Rumah"
+    }
+   ],
+   "answer": 1,
+   "say": "Ka, sut",
+   "sayAfter": "Kasut"
+  },
+  {
+   "prompt": {
+    "text": "E + pal"
+   },
+   "options": [
+    {
+     "emoji": "🧀",
+     "text": "Keju"
+    },
+    {
+     "emoji": "🍎",
+     "text": "Epal"
+    },
+    {
+     "emoji": "🥄",
+     "text": "Sudu"
+    }
+   ],
+   "answer": 1,
+   "say": "E, pal",
+   "sayAfter": "Epal"
+  },
+  {
+   "prompt": {
+    "text": "Ga + jah"
+   },
+   "options": [
+    {
+     "emoji": "👟",
+     "text": "Kasut"
+    },
+    {
+     "emoji": "🐘",
+     "text": "Gajah"
+    },
+    {
+     "emoji": "🔑",
+     "text": "Kunci"
+    }
+   ],
+   "answer": 1,
+   "say": "Ga, jah",
+   "sayAfter": "Gajah"
+  },
+  {
+   "prompt": {
+    "text": "I + tik"
+   },
+   "options": [
+    {
+     "emoji": "🦆",
+     "text": "Itik"
+    },
+    {
+     "emoji": "👕",
+     "text": "Baju"
+    },
+    {
+     "emoji": "🌙",
+     "text": "Bulan"
+    }
+   ],
+   "answer": 0,
+   "say": "I, tik",
+   "sayAfter": "Itik"
+  },
+  {
+   "prompt": {
+    "text": "Kun + ci"
+   },
+   "options": [
+    {
+     "emoji": "☂️",
+     "text": "Payung"
+    },
+    {
+     "emoji": "🔑",
+     "text": "Kunci"
+    },
+    {
+     "emoji": "🐍",
+     "text": "Ular"
+    }
+   ],
+   "answer": 1,
+   "say": "Kun, ci",
+   "sayAfter": "Kunci"
+  },
+  {
+   "prompt": {
+    "text": "Bin + tang"
+   },
+   "options": [
+    {
+     "emoji": "🦶",
+     "text": "Kaki"
+    },
+    {
+     "emoji": "⭐",
+     "text": "Bintang"
+    },
+    {
+     "emoji": "🏠",
+     "text": "Rumah"
+    }
+   ],
+   "answer": 1,
+   "say": "Bin, tang",
+   "sayAfter": "Bintang"
+  },
+  {
+   "prompt": {
+    "text": "Ka + pal"
+   },
+   "options": [
+    {
+     "emoji": "🚢",
+     "text": "Kapal"
+    },
+    {
+     "emoji": "🐱",
+     "text": "Kucing"
+    },
+    {
+     "emoji": "🥛",
+     "text": "Susu"
+    }
+   ],
+   "answer": 0,
+   "say": "Ka, pal",
+   "sayAfter": "Kapal"
+  },
+  {
+   "prompt": {
+    "text": "Te + lur"
+   },
+   "options": [
+    {
+     "emoji": "🍍",
+     "text": "Nanas"
+    },
+    {
+     "emoji": "🥚",
+     "text": "Telur"
+    },
+    {
+     "emoji": "🔑",
+     "text": "Kunci"
+    }
+   ],
+   "answer": 1,
+   "say": "Te, lur",
+   "sayAfter": "Telur"
+  },
+  {
+   "prompt": {
+    "text": "Le + bah"
+   },
+   "options": [
+    {
+     "emoji": "🔑",
+     "text": "Kunci"
+    },
+    {
+     "emoji": "⚽",
+     "text": "Bola"
+    },
+    {
+     "emoji": "🐝",
+     "text": "Lebah"
+    }
+   ],
+   "answer": 2,
+   "say": "Le, bah",
+   "sayAfter": "Lebah"
+  },
+  {
+   "prompt": {
+    "text": "U + lar"
+   },
+   "options": [
+    {
+     "emoji": "🦆",
+     "text": "Itik"
+    },
+    {
+     "emoji": "🐍",
+     "text": "Ular"
+    },
+    {
+     "emoji": "🐔",
+     "text": "Ayam"
+    }
+   ],
+   "answer": 1,
+   "say": "U, lar",
+   "sayAfter": "Ular"
+  },
+  {
+   "prompt": {
+    "text": "Na + nas"
+   },
+   "options": [
+    {
+     "emoji": "🦆",
+     "text": "Itik"
+    },
+    {
+     "emoji": "🐘",
+     "text": "Gajah"
+    },
+    {
+     "emoji": "🍍",
+     "text": "Nanas"
+    }
+   ],
+   "answer": 2,
+   "say": "Na, nas",
+   "sayAfter": "Nanas"
+  },
+  {
+   "prompt": {
+    "text": "Ta + ngan"
+   },
+   "options": [
+    {
+     "emoji": "🍞",
+     "text": "Roti"
+    },
+    {
+     "emoji": "✋",
+     "text": "Tangan"
+    },
+    {
+     "emoji": "🦷",
+     "text": "Gigi"
+    }
+   ],
+   "answer": 1,
+   "say": "Ta, ngan",
+   "sayAfter": "Tangan"
+  },
+  {
+   "prompt": {
+    "text": "Su + du"
+   },
+   "options": [
+    {
+     "emoji": "🥄",
+     "text": "Sudu"
+    },
+    {
+     "emoji": "🍍",
+     "text": "Nanas"
+    },
+    {
+     "emoji": "🌙",
+     "text": "Bulan"
+    }
+   ],
+   "answer": 0,
+   "say": "Su, du",
+   "sayAfter": "Sudu"
+  }
+ ]
+}
