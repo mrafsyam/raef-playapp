@@ -1,0 +1,1734 @@
+{
+ "id": "world_flags",
+ "template": "pick",
+ "rounds": 6,
+ "title": {
+  "ms": "Bendera Dunia",
+  "en": "World Flags",
+  "zh": "世界国旗"
+ },
+ "icon": "🏳️",
+ "sticker": "✈️",
+ "instruction": {
+  "ms": "Mana bendera {label}?",
+  "en": "Which is the flag of {label}?",
+  "zh": "哪一个是{label}的国旗?"
+ },
+ "items": [
+  {
+   "prompt": {
+    "text": {
+     "ms": "Malaysia",
+     "en": "Malaysia",
+     "zh": "马来西亚"
+    }
+   },
+   "options": [
+    {
+     "svg": "flags/world/ae.svg"
+    },
+    {
+     "svg": "flags/world/ng.svg"
+    },
+    {
+     "svg": "flags/world/my.svg"
+    }
+   ],
+   "answer": 2,
+   "label": {
+    "ms": "Malaysia",
+    "en": "Malaysia",
+    "zh": "马来西亚"
+   },
+   "say": {
+    "ms": "Malaysia",
+    "en": "Malaysia",
+    "zh": "马来西亚"
+   },
+   "optionSay": [
+    {
+     "ms": "Emiriah Arab Bersatu",
+     "en": "United Arab Emirates",
+     "zh": "阿联酋"
+    },
+    {
+     "ms": "Nigeria",
+     "en": "Nigeria",
+     "zh": "尼日利亚"
+    },
+    {
+     "ms": "Malaysia",
+     "en": "Malaysia",
+     "zh": "马来西亚"
+    }
+   ],
+   "optionAspect": 1.2
+  },
+  {
+   "prompt": {
+    "text": {
+     "ms": "Singapura",
+     "en": "Singapore",
+     "zh": "新加坡"
+    }
+   },
+   "options": [
+    {
+     "svg": "flags/world/br.svg"
+    },
+    {
+     "svg": "flags/world/ar.svg"
+    },
+    {
+     "svg": "flags/world/sg.svg"
+    }
+   ],
+   "answer": 2,
+   "label": {
+    "ms": "Singapura",
+    "en": "Singapore",
+    "zh": "新加坡"
+   },
+   "say": {
+    "ms": "Singapura",
+    "en": "Singapore",
+    "zh": "新加坡"
+   },
+   "optionSay": [
+    {
+     "ms": "Brazil",
+     "en": "Brazil",
+     "zh": "巴西"
+    },
+    {
+     "ms": "Argentina",
+     "en": "Argentina",
+     "zh": "阿根廷"
+    },
+    {
+     "ms": "Singapura",
+     "en": "Singapore",
+     "zh": "新加坡"
+    }
+   ],
+   "optionAspect": 1.2
+  },
+  {
+   "prompt": {
+    "text": {
+     "ms": "Indonesia",
+     "en": "Indonesia",
+     "zh": "印度尼西亚"
+    }
+   },
+   "options": [
+    {
+     "svg": "flags/world/id.svg"
+    },
+    {
+     "svg": "flags/world/nl.svg"
+    },
+    {
+     "svg": "flags/world/vn.svg"
+    }
+   ],
+   "answer": 0,
+   "label": {
+    "ms": "Indonesia",
+    "en": "Indonesia",
+    "zh": "印度尼西亚"
+   },
+   "say": {
+    "ms": "Indonesia",
+    "en": "Indonesia",
+    "zh": "印度尼西亚"
+   },
+   "optionSay": [
+    {
+     "ms": "Indonesia",
+     "en": "Indonesia",
+     "zh": "印度尼西亚"
+    },
+    {
+     "ms": "Belanda",
+     "en": "Netherlands",
+     "zh": "荷兰"
+    },
+    {
+     "ms": "Vietnam",
+     "en": "Vietnam",
+     "zh": "越南"
+    }
+   ],
+   "optionAspect": 1.2
+  },
+  {
+   "prompt": {
+    "text": {
+     "ms": "Thailand",
+     "en": "Thailand",
+     "zh": "泰国"
+    }
+   },
+   "options": [
+    {
+     "svg": "flags/world/th.svg"
+    },
+    {
+     "svg": "flags/world/ph.svg"
+    },
+    {
+     "svg": "flags/world/de.svg"
+    }
+   ],
+   "answer": 0,
+   "label": {
+    "ms": "Thailand",
+    "en": "Thailand",
+    "zh": "泰国"
+   },
+   "say": {
+    "ms": "Thailand",
+    "en": "Thailand",
+    "zh": "泰国"
+   },
+   "optionSay": [
+    {
+     "ms": "Thailand",
+     "en": "Thailand",
+     "zh": "泰国"
+    },
+    {
+     "ms": "Filipina",
+     "en": "Philippines",
+     "zh": "菲律宾"
+    },
+    {
+     "ms": "Jerman",
+     "en": "Germany",
+     "zh": "德国"
+    }
+   ],
+   "optionAspect": 1.2
+  },
+  {
+   "prompt": {
+    "text": {
+     "ms": "Brunei",
+     "en": "Brunei",
+     "zh": "文莱"
+    }
+   },
+   "options": [
+    {
+     "svg": "flags/world/ph.svg"
+    },
+    {
+     "svg": "flags/world/bn.svg"
+    },
+    {
+     "svg": "flags/world/ae.svg"
+    }
+   ],
+   "answer": 1,
+   "label": {
+    "ms": "Brunei",
+    "en": "Brunei",
+    "zh": "文莱"
+   },
+   "say": {
+    "ms": "Brunei",
+    "en": "Brunei",
+    "zh": "文莱"
+   },
+   "optionSay": [
+    {
+     "ms": "Filipina",
+     "en": "Philippines",
+     "zh": "菲律宾"
+    },
+    {
+     "ms": "Brunei",
+     "en": "Brunei",
+     "zh": "文莱"
+    },
+    {
+     "ms": "Emiriah Arab Bersatu",
+     "en": "United Arab Emirates",
+     "zh": "阿联酋"
+    }
+   ],
+   "optionAspect": 1.2
+  },
+  {
+   "prompt": {
+    "text": {
+     "ms": "Filipina",
+     "en": "Philippines",
+     "zh": "菲律宾"
+    }
+   },
+   "options": [
+    {
+     "svg": "flags/world/cn.svg"
+    },
+    {
+     "svg": "flags/world/nl.svg"
+    },
+    {
+     "svg": "flags/world/ph.svg"
+    }
+   ],
+   "answer": 2,
+   "label": {
+    "ms": "Filipina",
+    "en": "Philippines",
+    "zh": "菲律宾"
+   },
+   "say": {
+    "ms": "Filipina",
+    "en": "Philippines",
+    "zh": "菲律宾"
+   },
+   "optionSay": [
+    {
+     "ms": "China",
+     "en": "China",
+     "zh": "中国"
+    },
+    {
+     "ms": "Belanda",
+     "en": "Netherlands",
+     "zh": "荷兰"
+    },
+    {
+     "ms": "Filipina",
+     "en": "Philippines",
+     "zh": "菲律宾"
+    }
+   ],
+   "optionAspect": 1.2
+  },
+  {
+   "prompt": {
+    "text": {
+     "ms": "Vietnam",
+     "en": "Vietnam",
+     "zh": "越南"
+    }
+   },
+   "options": [
+    {
+     "svg": "flags/world/ng.svg"
+    },
+    {
+     "svg": "flags/world/vn.svg"
+    },
+    {
+     "svg": "flags/world/ke.svg"
+    }
+   ],
+   "answer": 1,
+   "label": {
+    "ms": "Vietnam",
+    "en": "Vietnam",
+    "zh": "越南"
+   },
+   "say": {
+    "ms": "Vietnam",
+    "en": "Vietnam",
+    "zh": "越南"
+   },
+   "optionSay": [
+    {
+     "ms": "Nigeria",
+     "en": "Nigeria",
+     "zh": "尼日利亚"
+    },
+    {
+     "ms": "Vietnam",
+     "en": "Vietnam",
+     "zh": "越南"
+    },
+    {
+     "ms": "Kenya",
+     "en": "Kenya",
+     "zh": "肯尼亚"
+    }
+   ],
+   "optionAspect": 1.2
+  },
+  {
+   "prompt": {
+    "text": {
+     "ms": "Laos",
+     "en": "Laos",
+     "zh": "老挝"
+    }
+   },
+   "options": [
+    {
+     "svg": "flags/world/la.svg"
+    },
+    {
+     "svg": "flags/world/au.svg"
+    },
+    {
+     "svg": "flags/world/ru.svg"
+    }
+   ],
+   "answer": 0,
+   "label": {
+    "ms": "Laos",
+    "en": "Laos",
+    "zh": "老挝"
+   },
+   "say": {
+    "ms": "Laos",
+    "en": "Laos",
+    "zh": "老挝"
+   },
+   "optionSay": [
+    {
+     "ms": "Laos",
+     "en": "Laos",
+     "zh": "老挝"
+    },
+    {
+     "ms": "Australia",
+     "en": "Australia",
+     "zh": "澳大利亚"
+    },
+    {
+     "ms": "Rusia",
+     "en": "Russia",
+     "zh": "俄罗斯"
+    }
+   ],
+   "optionAspect": 1.2
+  },
+  {
+   "prompt": {
+    "text": {
+     "ms": "Kemboja",
+     "en": "Cambodia",
+     "zh": "柬埔寨"
+    }
+   },
+   "options": [
+    {
+     "svg": "flags/world/kh.svg"
+    },
+    {
+     "svg": "flags/world/ca.svg"
+    },
+    {
+     "svg": "flags/world/vn.svg"
+    }
+   ],
+   "answer": 0,
+   "label": {
+    "ms": "Kemboja",
+    "en": "Cambodia",
+    "zh": "柬埔寨"
+   },
+   "say": {
+    "ms": "Kemboja",
+    "en": "Cambodia",
+    "zh": "柬埔寨"
+   },
+   "optionSay": [
+    {
+     "ms": "Kemboja",
+     "en": "Cambodia",
+     "zh": "柬埔寨"
+    },
+    {
+     "ms": "Kanada",
+     "en": "Canada",
+     "zh": "加拿大"
+    },
+    {
+     "ms": "Vietnam",
+     "en": "Vietnam",
+     "zh": "越南"
+    }
+   ],
+   "optionAspect": 1.2
+  },
+  {
+   "prompt": {
+    "text": {
+     "ms": "Myanmar",
+     "en": "Myanmar",
+     "zh": "缅甸"
+    }
+   },
+   "options": [
+    {
+     "svg": "flags/world/us.svg"
+    },
+    {
+     "svg": "flags/world/kh.svg"
+    },
+    {
+     "svg": "flags/world/mm.svg"
+    }
+   ],
+   "answer": 2,
+   "label": {
+    "ms": "Myanmar",
+    "en": "Myanmar",
+    "zh": "缅甸"
+   },
+   "say": {
+    "ms": "Myanmar",
+    "en": "Myanmar",
+    "zh": "缅甸"
+   },
+   "optionSay": [
+    {
+     "ms": "Amerika Syarikat",
+     "en": "United States",
+     "zh": "美国"
+    },
+    {
+     "ms": "Kemboja",
+     "en": "Cambodia",
+     "zh": "柬埔寨"
+    },
+    {
+     "ms": "Myanmar",
+     "en": "Myanmar",
+     "zh": "缅甸"
+    }
+   ],
+   "optionAspect": 1.2
+  },
+  {
+   "prompt": {
+    "text": {
+     "ms": "China",
+     "en": "China",
+     "zh": "中国"
+    }
+   },
+   "options": [
+    {
+     "svg": "flags/world/cn.svg"
+    },
+    {
+     "svg": "flags/world/ar.svg"
+    },
+    {
+     "svg": "flags/world/my.svg"
+    }
+   ],
+   "answer": 0,
+   "label": {
+    "ms": "China",
+    "en": "China",
+    "zh": "中国"
+   },
+   "say": {
+    "ms": "China",
+    "en": "China",
+    "zh": "中国"
+   },
+   "optionSay": [
+    {
+     "ms": "China",
+     "en": "China",
+     "zh": "中国"
+    },
+    {
+     "ms": "Argentina",
+     "en": "Argentina",
+     "zh": "阿根廷"
+    },
+    {
+     "ms": "Malaysia",
+     "en": "Malaysia",
+     "zh": "马来西亚"
+    }
+   ],
+   "optionAspect": 1.2
+  },
+  {
+   "prompt": {
+    "text": {
+     "ms": "Jepun",
+     "en": "Japan",
+     "zh": "日本"
+    }
+   },
+   "options": [
+    {
+     "svg": "flags/world/gb.svg"
+    },
+    {
+     "svg": "flags/world/ru.svg"
+    },
+    {
+     "svg": "flags/world/jp.svg"
+    }
+   ],
+   "answer": 2,
+   "label": {
+    "ms": "Jepun",
+    "en": "Japan",
+    "zh": "日本"
+   },
+   "say": {
+    "ms": "Jepun",
+    "en": "Japan",
+    "zh": "日本"
+   },
+   "optionSay": [
+    {
+     "ms": "United Kingdom",
+     "en": "United Kingdom",
+     "zh": "英国"
+    },
+    {
+     "ms": "Rusia",
+     "en": "Russia",
+     "zh": "俄罗斯"
+    },
+    {
+     "ms": "Jepun",
+     "en": "Japan",
+     "zh": "日本"
+    }
+   ],
+   "optionAspect": 1.2
+  },
+  {
+   "prompt": {
+    "text": {
+     "ms": "Korea Selatan",
+     "en": "South Korea",
+     "zh": "韩国"
+    }
+   },
+   "options": [
+    {
+     "svg": "flags/world/kr.svg"
+    },
+    {
+     "svg": "flags/world/it.svg"
+    },
+    {
+     "svg": "flags/world/ae.svg"
+    }
+   ],
+   "answer": 0,
+   "label": {
+    "ms": "Korea Selatan",
+    "en": "South Korea",
+    "zh": "韩国"
+   },
+   "say": {
+    "ms": "Korea Selatan",
+    "en": "South Korea",
+    "zh": "韩国"
+   },
+   "optionSay": [
+    {
+     "ms": "Korea Selatan",
+     "en": "South Korea",
+     "zh": "韩国"
+    },
+    {
+     "ms": "Itali",
+     "en": "Italy",
+     "zh": "意大利"
+    },
+    {
+     "ms": "Emiriah Arab Bersatu",
+     "en": "United Arab Emirates",
+     "zh": "阿联酋"
+    }
+   ],
+   "optionAspect": 1.2
+  },
+  {
+   "prompt": {
+    "text": {
+     "ms": "India",
+     "en": "India",
+     "zh": "印度"
+    }
+   },
+   "options": [
+    {
+     "svg": "flags/world/nz.svg"
+    },
+    {
+     "svg": "flags/world/in.svg"
+    },
+    {
+     "svg": "flags/world/de.svg"
+    }
+   ],
+   "answer": 1,
+   "label": {
+    "ms": "India",
+    "en": "India",
+    "zh": "印度"
+   },
+   "say": {
+    "ms": "India",
+    "en": "India",
+    "zh": "印度"
+   },
+   "optionSay": [
+    {
+     "ms": "New Zealand",
+     "en": "New Zealand",
+     "zh": "新西兰"
+    },
+    {
+     "ms": "India",
+     "en": "India",
+     "zh": "印度"
+    },
+    {
+     "ms": "Jerman",
+     "en": "Germany",
+     "zh": "德国"
+    }
+   ],
+   "optionAspect": 1.2
+  },
+  {
+   "prompt": {
+    "text": {
+     "ms": "Arab Saudi",
+     "en": "Saudi Arabia",
+     "zh": "沙特阿拉伯"
+    }
+   },
+   "options": [
+    {
+     "svg": "flags/world/ng.svg"
+    },
+    {
+     "svg": "flags/world/sa.svg"
+    },
+    {
+     "svg": "flags/world/bn.svg"
+    }
+   ],
+   "answer": 1,
+   "label": {
+    "ms": "Arab Saudi",
+    "en": "Saudi Arabia",
+    "zh": "沙特阿拉伯"
+   },
+   "say": {
+    "ms": "Arab Saudi",
+    "en": "Saudi Arabia",
+    "zh": "沙特阿拉伯"
+   },
+   "optionSay": [
+    {
+     "ms": "Nigeria",
+     "en": "Nigeria",
+     "zh": "尼日利亚"
+    },
+    {
+     "ms": "Arab Saudi",
+     "en": "Saudi Arabia",
+     "zh": "沙特阿拉伯"
+    },
+    {
+     "ms": "Brunei",
+     "en": "Brunei",
+     "zh": "文莱"
+    }
+   ],
+   "optionAspect": 1.2
+  },
+  {
+   "prompt": {
+    "text": {
+     "ms": "Emiriah Arab Bersatu",
+     "en": "United Arab Emirates",
+     "zh": "阿联酋"
+    }
+   },
+   "options": [
+    {
+     "svg": "flags/world/sg.svg"
+    },
+    {
+     "svg": "flags/world/ae.svg"
+    },
+    {
+     "svg": "flags/world/it.svg"
+    }
+   ],
+   "answer": 1,
+   "label": {
+    "ms": "Emiriah Arab Bersatu",
+    "en": "United Arab Emirates",
+    "zh": "阿联酋"
+   },
+   "say": {
+    "ms": "Emiriah Arab Bersatu",
+    "en": "United Arab Emirates",
+    "zh": "阿联酋"
+   },
+   "optionSay": [
+    {
+     "ms": "Singapura",
+     "en": "Singapore",
+     "zh": "新加坡"
+    },
+    {
+     "ms": "Emiriah Arab Bersatu",
+     "en": "United Arab Emirates",
+     "zh": "阿联酋"
+    },
+    {
+     "ms": "Itali",
+     "en": "Italy",
+     "zh": "意大利"
+    }
+   ],
+   "optionAspect": 1.2
+  },
+  {
+   "prompt": {
+    "text": {
+     "ms": "Turki",
+     "en": "Turkey",
+     "zh": "土耳其"
+    }
+   },
+   "options": [
+    {
+     "svg": "flags/world/eg.svg"
+    },
+    {
+     "svg": "flags/world/de.svg"
+    },
+    {
+     "svg": "flags/world/tr.svg"
+    }
+   ],
+   "answer": 2,
+   "label": {
+    "ms": "Turki",
+    "en": "Turkey",
+    "zh": "土耳其"
+   },
+   "say": {
+    "ms": "Turki",
+    "en": "Turkey",
+    "zh": "土耳其"
+   },
+   "optionSay": [
+    {
+     "ms": "Mesir",
+     "en": "Egypt",
+     "zh": "埃及"
+    },
+    {
+     "ms": "Jerman",
+     "en": "Germany",
+     "zh": "德国"
+    },
+    {
+     "ms": "Turki",
+     "en": "Turkey",
+     "zh": "土耳其"
+    }
+   ],
+   "optionAspect": 1.2
+  },
+  {
+   "prompt": {
+    "text": {
+     "ms": "United Kingdom",
+     "en": "United Kingdom",
+     "zh": "英国"
+    }
+   },
+   "options": [
+    {
+     "svg": "flags/world/gb.svg"
+    },
+    {
+     "svg": "flags/world/br.svg"
+    },
+    {
+     "svg": "flags/world/la.svg"
+    }
+   ],
+   "answer": 0,
+   "label": {
+    "ms": "United Kingdom",
+    "en": "United Kingdom",
+    "zh": "英国"
+   },
+   "say": {
+    "ms": "United Kingdom",
+    "en": "United Kingdom",
+    "zh": "英国"
+   },
+   "optionSay": [
+    {
+     "ms": "United Kingdom",
+     "en": "United Kingdom",
+     "zh": "英国"
+    },
+    {
+     "ms": "Brazil",
+     "en": "Brazil",
+     "zh": "巴西"
+    },
+    {
+     "ms": "Laos",
+     "en": "Laos",
+     "zh": "老挝"
+    }
+   ],
+   "optionAspect": 1.2
+  },
+  {
+   "prompt": {
+    "text": {
+     "ms": "Perancis",
+     "en": "France",
+     "zh": "法国"
+    }
+   },
+   "options": [
+    {
+     "svg": "flags/world/fr.svg"
+    },
+    {
+     "svg": "flags/world/ke.svg"
+    },
+    {
+     "svg": "flags/world/vn.svg"
+    }
+   ],
+   "answer": 0,
+   "label": {
+    "ms": "Perancis",
+    "en": "France",
+    "zh": "法国"
+   },
+   "say": {
+    "ms": "Perancis",
+    "en": "France",
+    "zh": "法国"
+   },
+   "optionSay": [
+    {
+     "ms": "Perancis",
+     "en": "France",
+     "zh": "法国"
+    },
+    {
+     "ms": "Kenya",
+     "en": "Kenya",
+     "zh": "肯尼亚"
+    },
+    {
+     "ms": "Vietnam",
+     "en": "Vietnam",
+     "zh": "越南"
+    }
+   ],
+   "optionAspect": 1.2
+  },
+  {
+   "prompt": {
+    "text": {
+     "ms": "Jerman",
+     "en": "Germany",
+     "zh": "德国"
+    }
+   },
+   "options": [
+    {
+     "svg": "flags/world/us.svg"
+    },
+    {
+     "svg": "flags/world/bn.svg"
+    },
+    {
+     "svg": "flags/world/de.svg"
+    }
+   ],
+   "answer": 2,
+   "label": {
+    "ms": "Jerman",
+    "en": "Germany",
+    "zh": "德国"
+   },
+   "say": {
+    "ms": "Jerman",
+    "en": "Germany",
+    "zh": "德国"
+   },
+   "optionSay": [
+    {
+     "ms": "Amerika Syarikat",
+     "en": "United States",
+     "zh": "美国"
+    },
+    {
+     "ms": "Brunei",
+     "en": "Brunei",
+     "zh": "文莱"
+    },
+    {
+     "ms": "Jerman",
+     "en": "Germany",
+     "zh": "德国"
+    }
+   ],
+   "optionAspect": 1.2
+  },
+  {
+   "prompt": {
+    "text": {
+     "ms": "Itali",
+     "en": "Italy",
+     "zh": "意大利"
+    }
+   },
+   "options": [
+    {
+     "svg": "flags/world/it.svg"
+    },
+    {
+     "svg": "flags/world/jp.svg"
+    },
+    {
+     "svg": "flags/world/ar.svg"
+    }
+   ],
+   "answer": 0,
+   "label": {
+    "ms": "Itali",
+    "en": "Italy",
+    "zh": "意大利"
+   },
+   "say": {
+    "ms": "Itali",
+    "en": "Italy",
+    "zh": "意大利"
+   },
+   "optionSay": [
+    {
+     "ms": "Itali",
+     "en": "Italy",
+     "zh": "意大利"
+    },
+    {
+     "ms": "Jepun",
+     "en": "Japan",
+     "zh": "日本"
+    },
+    {
+     "ms": "Argentina",
+     "en": "Argentina",
+     "zh": "阿根廷"
+    }
+   ],
+   "optionAspect": 1.2
+  },
+  {
+   "prompt": {
+    "text": {
+     "ms": "Sepanyol",
+     "en": "Spain",
+     "zh": "西班牙"
+    }
+   },
+   "options": [
+    {
+     "svg": "flags/world/in.svg"
+    },
+    {
+     "svg": "flags/world/es.svg"
+    },
+    {
+     "svg": "flags/world/nz.svg"
+    }
+   ],
+   "answer": 1,
+   "label": {
+    "ms": "Sepanyol",
+    "en": "Spain",
+    "zh": "西班牙"
+   },
+   "say": {
+    "ms": "Sepanyol",
+    "en": "Spain",
+    "zh": "西班牙"
+   },
+   "optionSay": [
+    {
+     "ms": "India",
+     "en": "India",
+     "zh": "印度"
+    },
+    {
+     "ms": "Sepanyol",
+     "en": "Spain",
+     "zh": "西班牙"
+    },
+    {
+     "ms": "New Zealand",
+     "en": "New Zealand",
+     "zh": "新西兰"
+    }
+   ],
+   "optionAspect": 1.2
+  },
+  {
+   "prompt": {
+    "text": {
+     "ms": "Belanda",
+     "en": "Netherlands",
+     "zh": "荷兰"
+    }
+   },
+   "options": [
+    {
+     "svg": "flags/world/nl.svg"
+    },
+    {
+     "svg": "flags/world/za.svg"
+    },
+    {
+     "svg": "flags/world/id.svg"
+    }
+   ],
+   "answer": 0,
+   "label": {
+    "ms": "Belanda",
+    "en": "Netherlands",
+    "zh": "荷兰"
+   },
+   "say": {
+    "ms": "Belanda",
+    "en": "Netherlands",
+    "zh": "荷兰"
+   },
+   "optionSay": [
+    {
+     "ms": "Belanda",
+     "en": "Netherlands",
+     "zh": "荷兰"
+    },
+    {
+     "ms": "Afrika Selatan",
+     "en": "South Africa",
+     "zh": "南非"
+    },
+    {
+     "ms": "Indonesia",
+     "en": "Indonesia",
+     "zh": "印度尼西亚"
+    }
+   ],
+   "optionAspect": 1.2
+  },
+  {
+   "prompt": {
+    "text": {
+     "ms": "Amerika Syarikat",
+     "en": "United States",
+     "zh": "美国"
+    }
+   },
+   "options": [
+    {
+     "svg": "flags/world/it.svg"
+    },
+    {
+     "svg": "flags/world/us.svg"
+    },
+    {
+     "svg": "flags/world/ar.svg"
+    }
+   ],
+   "answer": 1,
+   "label": {
+    "ms": "Amerika Syarikat",
+    "en": "United States",
+    "zh": "美国"
+   },
+   "say": {
+    "ms": "Amerika Syarikat",
+    "en": "United States",
+    "zh": "美国"
+   },
+   "optionSay": [
+    {
+     "ms": "Itali",
+     "en": "Italy",
+     "zh": "意大利"
+    },
+    {
+     "ms": "Amerika Syarikat",
+     "en": "United States",
+     "zh": "美国"
+    },
+    {
+     "ms": "Argentina",
+     "en": "Argentina",
+     "zh": "阿根廷"
+    }
+   ],
+   "optionAspect": 1.2
+  },
+  {
+   "prompt": {
+    "text": {
+     "ms": "Kanada",
+     "en": "Canada",
+     "zh": "加拿大"
+    }
+   },
+   "options": [
+    {
+     "svg": "flags/world/ca.svg"
+    },
+    {
+     "svg": "flags/world/mm.svg"
+    },
+    {
+     "svg": "flags/world/eg.svg"
+    }
+   ],
+   "answer": 0,
+   "label": {
+    "ms": "Kanada",
+    "en": "Canada",
+    "zh": "加拿大"
+   },
+   "say": {
+    "ms": "Kanada",
+    "en": "Canada",
+    "zh": "加拿大"
+   },
+   "optionSay": [
+    {
+     "ms": "Kanada",
+     "en": "Canada",
+     "zh": "加拿大"
+    },
+    {
+     "ms": "Myanmar",
+     "en": "Myanmar",
+     "zh": "缅甸"
+    },
+    {
+     "ms": "Mesir",
+     "en": "Egypt",
+     "zh": "埃及"
+    }
+   ],
+   "optionAspect": 1.2
+  },
+  {
+   "prompt": {
+    "text": {
+     "ms": "Brazil",
+     "en": "Brazil",
+     "zh": "巴西"
+    }
+   },
+   "options": [
+    {
+     "svg": "flags/world/eg.svg"
+    },
+    {
+     "svg": "flags/world/in.svg"
+    },
+    {
+     "svg": "flags/world/br.svg"
+    }
+   ],
+   "answer": 2,
+   "label": {
+    "ms": "Brazil",
+    "en": "Brazil",
+    "zh": "巴西"
+   },
+   "say": {
+    "ms": "Brazil",
+    "en": "Brazil",
+    "zh": "巴西"
+   },
+   "optionSay": [
+    {
+     "ms": "Mesir",
+     "en": "Egypt",
+     "zh": "埃及"
+    },
+    {
+     "ms": "India",
+     "en": "India",
+     "zh": "印度"
+    },
+    {
+     "ms": "Brazil",
+     "en": "Brazil",
+     "zh": "巴西"
+    }
+   ],
+   "optionAspect": 1.2
+  },
+  {
+   "prompt": {
+    "text": {
+     "ms": "Argentina",
+     "en": "Argentina",
+     "zh": "阿根廷"
+    }
+   },
+   "options": [
+    {
+     "svg": "flags/world/nz.svg"
+    },
+    {
+     "svg": "flags/world/ar.svg"
+    },
+    {
+     "svg": "flags/world/it.svg"
+    }
+   ],
+   "answer": 1,
+   "label": {
+    "ms": "Argentina",
+    "en": "Argentina",
+    "zh": "阿根廷"
+   },
+   "say": {
+    "ms": "Argentina",
+    "en": "Argentina",
+    "zh": "阿根廷"
+   },
+   "optionSay": [
+    {
+     "ms": "New Zealand",
+     "en": "New Zealand",
+     "zh": "新西兰"
+    },
+    {
+     "ms": "Argentina",
+     "en": "Argentina",
+     "zh": "阿根廷"
+    },
+    {
+     "ms": "Itali",
+     "en": "Italy",
+     "zh": "意大利"
+    }
+   ],
+   "optionAspect": 1.2
+  },
+  {
+   "prompt": {
+    "text": {
+     "ms": "Mexico",
+     "en": "Mexico",
+     "zh": "墨西哥"
+    }
+   },
+   "options": [
+    {
+     "svg": "flags/world/mx.svg"
+    },
+    {
+     "svg": "flags/world/sg.svg"
+    },
+    {
+     "svg": "flags/world/th.svg"
+    }
+   ],
+   "answer": 0,
+   "label": {
+    "ms": "Mexico",
+    "en": "Mexico",
+    "zh": "墨西哥"
+   },
+   "say": {
+    "ms": "Mexico",
+    "en": "Mexico",
+    "zh": "墨西哥"
+   },
+   "optionSay": [
+    {
+     "ms": "Mexico",
+     "en": "Mexico",
+     "zh": "墨西哥"
+    },
+    {
+     "ms": "Singapura",
+     "en": "Singapore",
+     "zh": "新加坡"
+    },
+    {
+     "ms": "Thailand",
+     "en": "Thailand",
+     "zh": "泰国"
+    }
+   ],
+   "optionAspect": 1.2
+  },
+  {
+   "prompt": {
+    "text": {
+     "ms": "Australia",
+     "en": "Australia",
+     "zh": "澳大利亚"
+    }
+   },
+   "options": [
+    {
+     "svg": "flags/world/nl.svg"
+    },
+    {
+     "svg": "flags/world/nz.svg"
+    },
+    {
+     "svg": "flags/world/au.svg"
+    }
+   ],
+   "answer": 2,
+   "label": {
+    "ms": "Australia",
+    "en": "Australia",
+    "zh": "澳大利亚"
+   },
+   "say": {
+    "ms": "Australia",
+    "en": "Australia",
+    "zh": "澳大利亚"
+   },
+   "optionSay": [
+    {
+     "ms": "Belanda",
+     "en": "Netherlands",
+     "zh": "荷兰"
+    },
+    {
+     "ms": "New Zealand",
+     "en": "New Zealand",
+     "zh": "新西兰"
+    },
+    {
+     "ms": "Australia",
+     "en": "Australia",
+     "zh": "澳大利亚"
+    }
+   ],
+   "optionAspect": 1.2
+  },
+  {
+   "prompt": {
+    "text": {
+     "ms": "New Zealand",
+     "en": "New Zealand",
+     "zh": "新西兰"
+    }
+   },
+   "options": [
+    {
+     "svg": "flags/world/nz.svg"
+    },
+    {
+     "svg": "flags/world/us.svg"
+    },
+    {
+     "svg": "flags/world/kr.svg"
+    }
+   ],
+   "answer": 0,
+   "label": {
+    "ms": "New Zealand",
+    "en": "New Zealand",
+    "zh": "新西兰"
+   },
+   "say": {
+    "ms": "New Zealand",
+    "en": "New Zealand",
+    "zh": "新西兰"
+   },
+   "optionSay": [
+    {
+     "ms": "New Zealand",
+     "en": "New Zealand",
+     "zh": "新西兰"
+    },
+    {
+     "ms": "Amerika Syarikat",
+     "en": "United States",
+     "zh": "美国"
+    },
+    {
+     "ms": "Korea Selatan",
+     "en": "South Korea",
+     "zh": "韩国"
+    }
+   ],
+   "optionAspect": 1.2
+  },
+  {
+   "prompt": {
+    "text": {
+     "ms": "Mesir",
+     "en": "Egypt",
+     "zh": "埃及"
+    }
+   },
+   "options": [
+    {
+     "svg": "flags/world/fr.svg"
+    },
+    {
+     "svg": "flags/world/eg.svg"
+    },
+    {
+     "svg": "flags/world/au.svg"
+    }
+   ],
+   "answer": 1,
+   "label": {
+    "ms": "Mesir",
+    "en": "Egypt",
+    "zh": "埃及"
+   },
+   "say": {
+    "ms": "Mesir",
+    "en": "Egypt",
+    "zh": "埃及"
+   },
+   "optionSay": [
+    {
+     "ms": "Perancis",
+     "en": "France",
+     "zh": "法国"
+    },
+    {
+     "ms": "Mesir",
+     "en": "Egypt",
+     "zh": "埃及"
+    },
+    {
+     "ms": "Australia",
+     "en": "Australia",
+     "zh": "澳大利亚"
+    }
+   ],
+   "optionAspect": 1.2
+  },
+  {
+   "prompt": {
+    "text": {
+     "ms": "Nigeria",
+     "en": "Nigeria",
+     "zh": "尼日利亚"
+    }
+   },
+   "options": [
+    {
+     "svg": "flags/world/ng.svg"
+    },
+    {
+     "svg": "flags/world/mx.svg"
+    },
+    {
+     "svg": "flags/world/cn.svg"
+    }
+   ],
+   "answer": 0,
+   "label": {
+    "ms": "Nigeria",
+    "en": "Nigeria",
+    "zh": "尼日利亚"
+   },
+   "say": {
+    "ms": "Nigeria",
+    "en": "Nigeria",
+    "zh": "尼日利亚"
+   },
+   "optionSay": [
+    {
+     "ms": "Nigeria",
+     "en": "Nigeria",
+     "zh": "尼日利亚"
+    },
+    {
+     "ms": "Mexico",
+     "en": "Mexico",
+     "zh": "墨西哥"
+    },
+    {
+     "ms": "China",
+     "en": "China",
+     "zh": "中国"
+    }
+   ],
+   "optionAspect": 1.2
+  },
+  {
+   "prompt": {
+    "text": {
+     "ms": "Kenya",
+     "en": "Kenya",
+     "zh": "肯尼亚"
+    }
+   },
+   "options": [
+    {
+     "svg": "flags/world/ke.svg"
+    },
+    {
+     "svg": "flags/world/kr.svg"
+    },
+    {
+     "svg": "flags/world/sg.svg"
+    }
+   ],
+   "answer": 0,
+   "label": {
+    "ms": "Kenya",
+    "en": "Kenya",
+    "zh": "肯尼亚"
+   },
+   "say": {
+    "ms": "Kenya",
+    "en": "Kenya",
+    "zh": "肯尼亚"
+   },
+   "optionSay": [
+    {
+     "ms": "Kenya",
+     "en": "Kenya",
+     "zh": "肯尼亚"
+    },
+    {
+     "ms": "Korea Selatan",
+     "en": "South Korea",
+     "zh": "韩国"
+    },
+    {
+     "ms": "Singapura",
+     "en": "Singapore",
+     "zh": "新加坡"
+    }
+   ],
+   "optionAspect": 1.2
+  },
+  {
+   "prompt": {
+    "text": {
+     "ms": "Afrika Selatan",
+     "en": "South Africa",
+     "zh": "南非"
+    }
+   },
+   "options": [
+    {
+     "svg": "flags/world/kr.svg"
+    },
+    {
+     "svg": "flags/world/br.svg"
+    },
+    {
+     "svg": "flags/world/za.svg"
+    }
+   ],
+   "answer": 2,
+   "label": {
+    "ms": "Afrika Selatan",
+    "en": "South Africa",
+    "zh": "南非"
+   },
+   "say": {
+    "ms": "Afrika Selatan",
+    "en": "South Africa",
+    "zh": "南非"
+   },
+   "optionSay": [
+    {
+     "ms": "Korea Selatan",
+     "en": "South Korea",
+     "zh": "韩国"
+    },
+    {
+     "ms": "Brazil",
+     "en": "Brazil",
+     "zh": "巴西"
+    },
+    {
+     "ms": "Afrika Selatan",
+     "en": "South Africa",
+     "zh": "南非"
+    }
+   ],
+   "optionAspect": 1.2
+  },
+  {
+   "prompt": {
+    "text": {
+     "ms": "Rusia",
+     "en": "Russia",
+     "zh": "俄罗斯"
+    }
+   },
+   "options": [
+    {
+     "svg": "flags/world/ru.svg"
+    },
+    {
+     "svg": "flags/world/ke.svg"
+    },
+    {
+     "svg": "flags/world/mx.svg"
+    }
+   ],
+   "answer": 0,
+   "label": {
+    "ms": "Rusia",
+    "en": "Russia",
+    "zh": "俄罗斯"
+   },
+   "say": {
+    "ms": "Rusia",
+    "en": "Russia",
+    "zh": "俄罗斯"
+   },
+   "optionSay": [
+    {
+     "ms": "Rusia",
+     "en": "Russia",
+     "zh": "俄罗斯"
+    },
+    {
+     "ms": "Kenya",
+     "en": "Kenya",
+     "zh": "肯尼亚"
+    },
+    {
+     "ms": "Mexico",
+     "en": "Mexico",
+     "zh": "墨西哥"
+    }
+   ],
+   "optionAspect": 1.2
+  }
+ ]
+}

@@ -1,0 +1,1009 @@
+{
+ "id": "besar_kecil",
+ "template": "pick",
+ "rounds": 6,
+ "title": {
+  "ms": "Besar & Kecil",
+  "en": "Big & Small",
+  "zh": "大和小"
+ },
+ "icon": "🐘",
+ "sticker": "🐭",
+ "instruction": {
+  "ms": "Bandingkan nombor!",
+  "en": "Compare the numbers!",
+  "zh": "比一比数字!"
+ },
+ "items": [
+  {
+   "prompt": {
+    "emoji": "🐭",
+    "sub": {
+     "ms": "paling kecil",
+     "en": "smallest",
+     "zh": "最小"
+    }
+   },
+   "options": [
+    {
+     "text": "2"
+    },
+    {
+     "text": "6"
+    },
+    {
+     "text": "5"
+    }
+   ],
+   "answer": 0,
+   "instruction": {
+    "ms": "Tekan nombor paling kecil!",
+    "en": "Tap the smallest number!",
+    "zh": "点出最小的数字!"
+   },
+   "optionSay": [
+    "2",
+    "6",
+    "5"
+   ],
+   "shuffle": false
+  },
+  {
+   "prompt": {
+    "emoji": "🐘",
+    "sub": {
+     "ms": "paling besar",
+     "en": "biggest",
+     "zh": "最大"
+    }
+   },
+   "options": [
+    {
+     "text": "10"
+    },
+    {
+     "text": "4"
+    },
+    {
+     "text": "8"
+    }
+   ],
+   "answer": 0,
+   "instruction": {
+    "ms": "Tekan nombor paling besar!",
+    "en": "Tap the biggest number!",
+    "zh": "点出最大的数字!"
+   },
+   "optionSay": [
+    "10",
+    "4",
+    "8"
+   ],
+   "shuffle": false
+  },
+  {
+   "prompt": {
+    "emoji": "🐭",
+    "sub": {
+     "ms": "paling kecil",
+     "en": "smallest",
+     "zh": "最小"
+    }
+   },
+   "options": [
+    {
+     "text": "10"
+    },
+    {
+     "text": "3"
+    },
+    {
+     "text": "9"
+    }
+   ],
+   "answer": 1,
+   "instruction": {
+    "ms": "Tekan nombor paling kecil!",
+    "en": "Tap the smallest number!",
+    "zh": "点出最小的数字!"
+   },
+   "optionSay": [
+    "10",
+    "3",
+    "9"
+   ],
+   "shuffle": false
+  },
+  {
+   "prompt": {
+    "emoji": "🐘",
+    "sub": {
+     "ms": "paling besar",
+     "en": "biggest",
+     "zh": "最大"
+    }
+   },
+   "options": [
+    {
+     "text": "4"
+    },
+    {
+     "text": "10"
+    },
+    {
+     "text": "2"
+    }
+   ],
+   "answer": 1,
+   "instruction": {
+    "ms": "Tekan nombor paling besar!",
+    "en": "Tap the biggest number!",
+    "zh": "点出最大的数字!"
+   },
+   "optionSay": [
+    "4",
+    "10",
+    "2"
+   ],
+   "shuffle": false
+  },
+  {
+   "prompt": {
+    "emoji": "🐭",
+    "sub": {
+     "ms": "paling kecil",
+     "en": "smallest",
+     "zh": "最小"
+    }
+   },
+   "options": [
+    {
+     "text": "9"
+    },
+    {
+     "text": "7"
+    },
+    {
+     "text": "0"
+    }
+   ],
+   "answer": 2,
+   "instruction": {
+    "ms": "Tekan nombor paling kecil!",
+    "en": "Tap the smallest number!",
+    "zh": "点出最小的数字!"
+   },
+   "optionSay": [
+    "9",
+    "7",
+    "0"
+   ],
+   "shuffle": false
+  },
+  {
+   "prompt": {
+    "emoji": "🐘",
+    "sub": {
+     "ms": "paling besar",
+     "en": "biggest",
+     "zh": "最大"
+    }
+   },
+   "options": [
+    {
+     "text": "0"
+    },
+    {
+     "text": "9"
+    },
+    {
+     "text": "8"
+    }
+   ],
+   "answer": 1,
+   "instruction": {
+    "ms": "Tekan nombor paling besar!",
+    "en": "Tap the biggest number!",
+    "zh": "点出最大的数字!"
+   },
+   "optionSay": [
+    "0",
+    "9",
+    "8"
+   ],
+   "shuffle": false
+  },
+  {
+   "prompt": {
+    "emoji": "🐘",
+    "sub": {
+     "ms": "paling besar",
+     "en": "biggest",
+     "zh": "最大"
+    }
+   },
+   "options": [
+    {
+     "text": "8"
+    },
+    {
+     "text": "4"
+    },
+    {
+     "text": "0"
+    }
+   ],
+   "answer": 0,
+   "instruction": {
+    "ms": "Tekan nombor paling besar!",
+    "en": "Tap the biggest number!",
+    "zh": "点出最大的数字!"
+   },
+   "optionSay": [
+    "8",
+    "4",
+    "0"
+   ],
+   "shuffle": false
+  },
+  {
+   "prompt": {
+    "emoji": "🐘",
+    "sub": {
+     "ms": "paling besar",
+     "en": "biggest",
+     "zh": "最大"
+    }
+   },
+   "options": [
+    {
+     "text": "0"
+    },
+    {
+     "text": "2"
+    },
+    {
+     "text": "1"
+    }
+   ],
+   "answer": 1,
+   "instruction": {
+    "ms": "Tekan nombor paling besar!",
+    "en": "Tap the biggest number!",
+    "zh": "点出最大的数字!"
+   },
+   "optionSay": [
+    "0",
+    "2",
+    "1"
+   ],
+   "shuffle": false
+  },
+  {
+   "prompt": {
+    "emoji": "🐭",
+    "sub": {
+     "ms": "paling kecil",
+     "en": "smallest",
+     "zh": "最小"
+    }
+   },
+   "options": [
+    {
+     "text": "0"
+    },
+    {
+     "text": "2"
+    },
+    {
+     "text": "3"
+    }
+   ],
+   "answer": 0,
+   "instruction": {
+    "ms": "Tekan nombor paling kecil!",
+    "en": "Tap the smallest number!",
+    "zh": "点出最小的数字!"
+   },
+   "optionSay": [
+    "0",
+    "2",
+    "3"
+   ],
+   "shuffle": false
+  },
+  {
+   "prompt": {
+    "emoji": "🐘",
+    "sub": {
+     "ms": "paling besar",
+     "en": "biggest",
+     "zh": "最大"
+    }
+   },
+   "options": [
+    {
+     "text": "3"
+    },
+    {
+     "text": "0"
+    },
+    {
+     "text": "9"
+    }
+   ],
+   "answer": 2,
+   "instruction": {
+    "ms": "Tekan nombor paling besar!",
+    "en": "Tap the biggest number!",
+    "zh": "点出最大的数字!"
+   },
+   "optionSay": [
+    "3",
+    "0",
+    "9"
+   ],
+   "shuffle": false
+  },
+  {
+   "prompt": {
+    "emoji": "🐘",
+    "sub": {
+     "ms": "paling besar",
+     "en": "biggest",
+     "zh": "最大"
+    }
+   },
+   "options": [
+    {
+     "text": "1"
+    },
+    {
+     "text": "3"
+    },
+    {
+     "text": "2"
+    }
+   ],
+   "answer": 1,
+   "instruction": {
+    "ms": "Tekan nombor paling besar!",
+    "en": "Tap the biggest number!",
+    "zh": "点出最大的数字!"
+   },
+   "optionSay": [
+    "1",
+    "3",
+    "2"
+   ],
+   "shuffle": false
+  },
+  {
+   "prompt": {
+    "emoji": "🐘",
+    "sub": {
+     "ms": "paling besar",
+     "en": "biggest",
+     "zh": "最大"
+    }
+   },
+   "options": [
+    {
+     "text": "1"
+    },
+    {
+     "text": "8"
+    },
+    {
+     "text": "5"
+    }
+   ],
+   "answer": 1,
+   "instruction": {
+    "ms": "Tekan nombor paling besar!",
+    "en": "Tap the biggest number!",
+    "zh": "点出最大的数字!"
+   },
+   "optionSay": [
+    "1",
+    "8",
+    "5"
+   ],
+   "shuffle": false
+  },
+  {
+   "prompt": {
+    "emoji": "🐘",
+    "sub": {
+     "ms": "paling besar",
+     "en": "biggest",
+     "zh": "最大"
+    }
+   },
+   "options": [
+    {
+     "text": "6"
+    },
+    {
+     "text": "7"
+    },
+    {
+     "text": "4"
+    }
+   ],
+   "answer": 1,
+   "instruction": {
+    "ms": "Tekan nombor paling besar!",
+    "en": "Tap the biggest number!",
+    "zh": "点出最大的数字!"
+   },
+   "optionSay": [
+    "6",
+    "7",
+    "4"
+   ],
+   "shuffle": false
+  },
+  {
+   "prompt": {
+    "emoji": "🐘",
+    "sub": {
+     "ms": "paling besar",
+     "en": "biggest",
+     "zh": "最大"
+    }
+   },
+   "options": [
+    {
+     "text": "1"
+    },
+    {
+     "text": "4"
+    },
+    {
+     "text": "2"
+    }
+   ],
+   "answer": 1,
+   "instruction": {
+    "ms": "Tekan nombor paling besar!",
+    "en": "Tap the biggest number!",
+    "zh": "点出最大的数字!"
+   },
+   "optionSay": [
+    "1",
+    "4",
+    "2"
+   ],
+   "shuffle": false
+  },
+  {
+   "prompt": {
+    "emoji": "🐘",
+    "sub": {
+     "ms": "paling besar",
+     "en": "biggest",
+     "zh": "最大"
+    }
+   },
+   "options": [
+    {
+     "text": "8"
+    },
+    {
+     "text": "79"
+    },
+    {
+     "text": "6"
+    }
+   ],
+   "answer": 1,
+   "instruction": {
+    "ms": "Tekan nombor paling besar!",
+    "en": "Tap the biggest number!",
+    "zh": "点出最大的数字!"
+   },
+   "optionSay": [
+    "8",
+    "79",
+    "6"
+   ],
+   "shuffle": false
+  },
+  {
+   "prompt": {
+    "emoji": "🐭",
+    "sub": {
+     "ms": "paling kecil",
+     "en": "smallest",
+     "zh": "最小"
+    }
+   },
+   "options": [
+    {
+     "text": "33"
+    },
+    {
+     "text": "16"
+    },
+    {
+     "text": "93"
+    }
+   ],
+   "answer": 1,
+   "instruction": {
+    "ms": "Tekan nombor paling kecil!",
+    "en": "Tap the smallest number!",
+    "zh": "点出最小的数字!"
+   },
+   "optionSay": [
+    "33",
+    "16",
+    "93"
+   ],
+   "shuffle": false
+  },
+  {
+   "prompt": {
+    "emoji": "🐘",
+    "sub": {
+     "ms": "paling besar",
+     "en": "biggest",
+     "zh": "最大"
+    }
+   },
+   "options": [
+    {
+     "text": "64"
+    },
+    {
+     "text": "62"
+    },
+    {
+     "text": "18"
+    }
+   ],
+   "answer": 0,
+   "instruction": {
+    "ms": "Tekan nombor paling besar!",
+    "en": "Tap the biggest number!",
+    "zh": "点出最大的数字!"
+   },
+   "optionSay": [
+    "64",
+    "62",
+    "18"
+   ],
+   "shuffle": false
+  },
+  {
+   "prompt": {
+    "emoji": "🐘",
+    "sub": {
+     "ms": "paling besar",
+     "en": "biggest",
+     "zh": "最大"
+    }
+   },
+   "options": [
+    {
+     "text": "71"
+    },
+    {
+     "text": "6"
+    },
+    {
+     "text": "96"
+    }
+   ],
+   "answer": 2,
+   "instruction": {
+    "ms": "Tekan nombor paling besar!",
+    "en": "Tap the biggest number!",
+    "zh": "点出最大的数字!"
+   },
+   "optionSay": [
+    "71",
+    "6",
+    "96"
+   ],
+   "shuffle": false
+  },
+  {
+   "prompt": {
+    "emoji": "🐘",
+    "sub": {
+     "ms": "paling besar",
+     "en": "biggest",
+     "zh": "最大"
+    }
+   },
+   "options": [
+    {
+     "text": "88"
+    },
+    {
+     "text": "54"
+    },
+    {
+     "text": "49"
+    }
+   ],
+   "answer": 0,
+   "instruction": {
+    "ms": "Tekan nombor paling besar!",
+    "en": "Tap the biggest number!",
+    "zh": "点出最大的数字!"
+   },
+   "optionSay": [
+    "88",
+    "54",
+    "49"
+   ],
+   "shuffle": false
+  },
+  {
+   "prompt": {
+    "emoji": "🐘",
+    "sub": {
+     "ms": "paling besar",
+     "en": "biggest",
+     "zh": "最大"
+    }
+   },
+   "options": [
+    {
+     "text": "2"
+    },
+    {
+     "text": "29"
+    },
+    {
+     "text": "39"
+    }
+   ],
+   "answer": 2,
+   "instruction": {
+    "ms": "Tekan nombor paling besar!",
+    "en": "Tap the biggest number!",
+    "zh": "点出最大的数字!"
+   },
+   "optionSay": [
+    "2",
+    "29",
+    "39"
+   ],
+   "shuffle": false
+  },
+  {
+   "prompt": {
+    "emoji": "🐭",
+    "sub": {
+     "ms": "paling kecil",
+     "en": "smallest",
+     "zh": "最小"
+    }
+   },
+   "options": [
+    {
+     "text": "60"
+    },
+    {
+     "text": "12"
+    },
+    {
+     "text": "8"
+    }
+   ],
+   "answer": 2,
+   "instruction": {
+    "ms": "Tekan nombor paling kecil!",
+    "en": "Tap the smallest number!",
+    "zh": "点出最小的数字!"
+   },
+   "optionSay": [
+    "60",
+    "12",
+    "8"
+   ],
+   "shuffle": false
+  },
+  {
+   "prompt": {
+    "emoji": "🐭",
+    "sub": {
+     "ms": "paling kecil",
+     "en": "smallest",
+     "zh": "最小"
+    }
+   },
+   "options": [
+    {
+     "text": "24"
+    },
+    {
+     "text": "90"
+    },
+    {
+     "text": "57"
+    }
+   ],
+   "answer": 0,
+   "instruction": {
+    "ms": "Tekan nombor paling kecil!",
+    "en": "Tap the smallest number!",
+    "zh": "点出最小的数字!"
+   },
+   "optionSay": [
+    "24",
+    "90",
+    "57"
+   ],
+   "shuffle": false
+  },
+  {
+   "prompt": {
+    "emoji": "🐭",
+    "sub": {
+     "ms": "paling kecil",
+     "en": "smallest",
+     "zh": "最小"
+    }
+   },
+   "options": [
+    {
+     "text": "29"
+    },
+    {
+     "text": "79"
+    },
+    {
+     "text": "11"
+    }
+   ],
+   "answer": 2,
+   "instruction": {
+    "ms": "Tekan nombor paling kecil!",
+    "en": "Tap the smallest number!",
+    "zh": "点出最小的数字!"
+   },
+   "optionSay": [
+    "29",
+    "79",
+    "11"
+   ],
+   "shuffle": false
+  },
+  {
+   "prompt": {
+    "emoji": "🐭",
+    "sub": {
+     "ms": "paling kecil",
+     "en": "smallest",
+     "zh": "最小"
+    }
+   },
+   "options": [
+    {
+     "text": "60"
+    },
+    {
+     "text": "72"
+    },
+    {
+     "text": "55"
+    }
+   ],
+   "answer": 2,
+   "instruction": {
+    "ms": "Tekan nombor paling kecil!",
+    "en": "Tap the smallest number!",
+    "zh": "点出最小的数字!"
+   },
+   "optionSay": [
+    "60",
+    "72",
+    "55"
+   ],
+   "shuffle": false
+  },
+  {
+   "prompt": {
+    "emoji": "🐘",
+    "sub": {
+     "ms": "paling besar",
+     "en": "biggest",
+     "zh": "最大"
+    }
+   },
+   "options": [
+    {
+     "text": "24"
+    },
+    {
+     "text": "74"
+    },
+    {
+     "text": "27"
+    }
+   ],
+   "answer": 1,
+   "instruction": {
+    "ms": "Tekan nombor paling besar!",
+    "en": "Tap the biggest number!",
+    "zh": "点出最大的数字!"
+   },
+   "optionSay": [
+    "24",
+    "74",
+    "27"
+   ],
+   "shuffle": false
+  },
+  {
+   "prompt": {
+    "emoji": "🐘",
+    "sub": {
+     "ms": "paling besar",
+     "en": "biggest",
+     "zh": "最大"
+    }
+   },
+   "options": [
+    {
+     "text": "81"
+    },
+    {
+     "text": "58"
+    },
+    {
+     "text": "30"
+    }
+   ],
+   "answer": 0,
+   "instruction": {
+    "ms": "Tekan nombor paling besar!",
+    "en": "Tap the biggest number!",
+    "zh": "点出最大的数字!"
+   },
+   "optionSay": [
+    "81",
+    "58",
+    "30"
+   ],
+   "shuffle": false
+  },
+  {
+   "prompt": {
+    "emoji": "🐭",
+    "sub": {
+     "ms": "paling kecil",
+     "en": "smallest",
+     "zh": "最小"
+    }
+   },
+   "options": [
+    {
+     "text": "64"
+    },
+    {
+     "text": "54"
+    },
+    {
+     "text": "66"
+    }
+   ],
+   "answer": 1,
+   "instruction": {
+    "ms": "Tekan nombor paling kecil!",
+    "en": "Tap the smallest number!",
+    "zh": "点出最小的数字!"
+   },
+   "optionSay": [
+    "64",
+    "54",
+    "66"
+   ],
+   "shuffle": false
+  },
+  {
+   "prompt": {
+    "emoji": "🐭",
+    "sub": {
+     "ms": "paling kecil",
+     "en": "smallest",
+     "zh": "最小"
+    }
+   },
+   "options": [
+    {
+     "text": "92"
+    },
+    {
+     "text": "7"
+    },
+    {
+     "text": "3"
+    }
+   ],
+   "answer": 2,
+   "instruction": {
+    "ms": "Tekan nombor paling kecil!",
+    "en": "Tap the smallest number!",
+    "zh": "点出最小的数字!"
+   },
+   "optionSay": [
+    "92",
+    "7",
+    "3"
+   ],
+   "shuffle": false
+  },
+  {
+   "prompt": {
+    "emoji": "🐘",
+    "sub": {
+     "ms": "paling besar",
+     "en": "biggest",
+     "zh": "最大"
+    }
+   },
+   "options": [
+    {
+     "text": "3"
+    },
+    {
+     "text": "28"
+    },
+    {
+     "text": "65"
+    }
+   ],
+   "answer": 2,
+   "instruction": {
+    "ms": "Tekan nombor paling besar!",
+    "en": "Tap the biggest number!",
+    "zh": "点出最大的数字!"
+   },
+   "optionSay": [
+    "3",
+    "28",
+    "65"
+   ],
+   "shuffle": false
+  },
+  {
+   "prompt": {
+    "emoji": "🐘",
+    "sub": {
+     "ms": "paling besar",
+     "en": "biggest",
+     "zh": "最大"
+    }
+   },
+   "options": [
+    {
+     "text": "81"
+    },
+    {
+     "text": "91"
+    },
+    {
+     "text": "88"
+    }
+   ],
+   "answer": 1,
+   "instruction": {
+    "ms": "Tekan nombor paling besar!",
+    "en": "Tap the biggest number!",
+    "zh": "点出最大的数字!"
+   },
+   "optionSay": [
+    "81",
+    "91",
+    "88"
+   ],
+   "shuffle": false
+  }
+ ]
+}

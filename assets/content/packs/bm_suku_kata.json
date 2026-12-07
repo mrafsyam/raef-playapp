@@ -1,0 +1,653 @@
+{
+ "id": "bm_suku_kata",
+ "template": "build_word",
+ "lang": "ms",
+ "rounds": 6,
+ "title": {
+  "ms": "Suku Kata",
+  "en": "Syllables (BM)",
+  "zh": "马来语音节"
+ },
+ "icon": "🧩",
+ "sticker": "🦌",
+ "instruction": {
+  "ms": "Lengkapkan perkataan ikut gambar!",
+  "en": "Finish the Malay word for the picture!",
+  "zh": "看图完成马来语单词!"
+ },
+ "items": [
+  {
+   "visual": {
+    "emoji": "🦌"
+   },
+   "parts": [
+    "Ru",
+    "sa"
+   ],
+   "given": [
+    0
+   ],
+   "extra": [
+    "lo",
+    "ro"
+   ],
+   "say": "Rusa"
+  },
+  {
+   "visual": {
+    "emoji": "🚚"
+   },
+   "parts": [
+    "Lo",
+    "ri"
+   ],
+   "given": [
+    0
+   ],
+   "extra": [
+    "da",
+    "gi"
+   ],
+   "say": "Lori"
+  },
+  {
+   "visual": {
+    "emoji": "👕"
+   },
+   "parts": [
+    "Ba",
+    "ju"
+   ],
+   "given": [
+    0
+   ],
+   "extra": [
+    "ti",
+    "na"
+   ],
+   "say": "Baju"
+  },
+  {
+   "visual": {
+    "emoji": "🧀"
+   },
+   "parts": [
+    "Ke",
+    "ju"
+   ],
+   "given": [
+    0
+   ],
+   "extra": [
+    "ro",
+    "lan"
+   ],
+   "say": "Keju"
+  },
+  {
+   "visual": {
+    "emoji": "🦷"
+   },
+   "parts": [
+    "Gi",
+    "gi"
+   ],
+   "given": [
+    0
+   ],
+   "extra": [
+    "yung",
+    "i"
+   ],
+   "say": "Gigi"
+  },
+  {
+   "visual": {
+    "emoji": "⚽"
+   },
+   "parts": [
+    "Bo",
+    "la"
+   ],
+   "given": [
+    0
+   ],
+   "extra": [
+    "i",
+    "na"
+   ],
+   "say": "Bola"
+  },
+  {
+   "visual": {
+    "emoji": "📖"
+   },
+   "parts": [
+    "Bu",
+    "ku"
+   ],
+   "given": [
+    0
+   ],
+   "extra": [
+    "pi",
+    "bu"
+   ],
+   "say": "Buku"
+  },
+  {
+   "visual": {
+    "emoji": "🐴"
+   },
+   "parts": [
+    "Ku",
+    "da"
+   ],
+   "given": [
+    0
+   ],
+   "extra": [
+    "bu",
+    "a"
+   ],
+   "say": "Kuda"
+  },
+  {
+   "visual": {
+    "emoji": "🧢"
+   },
+   "parts": [
+    "To",
+    "pi"
+   ],
+   "given": [
+    0
+   ],
+   "extra": [
+    "pa",
+    "bin"
+   ],
+   "say": "Topi"
+  },
+  {
+   "visual": {
+    "emoji": "🍞"
+   },
+   "parts": [
+    "Ro",
+    "ti"
+   ],
+   "given": [
+    0
+   ],
+   "extra": [
+    "bu",
+    "la"
+   ],
+   "say": "Roti"
+  },
+  {
+   "visual": {
+    "emoji": "🥛"
+   },
+   "parts": [
+    "Su",
+    "su"
+   ],
+   "given": [
+    0
+   ],
+   "extra": [
+    "pi",
+    "nga"
+   ],
+   "say": "Susu"
+  },
+  {
+   "visual": {
+    "emoji": "🦶"
+   },
+   "parts": [
+    "Ka",
+    "ki"
+   ],
+   "given": [
+    0
+   ],
+   "extra": [
+    "to",
+    "te"
+   ],
+   "say": "Kaki"
+  },
+  {
+   "visual": {
+    "emoji": "👁️"
+   },
+   "parts": [
+    "Ma",
+    "ta"
+   ],
+   "given": [
+    0
+   ],
+   "extra": [
+    "nga",
+    "ka"
+   ],
+   "say": "Mata"
+  },
+  {
+   "visual": {
+    "emoji": "🌸"
+   },
+   "parts": [
+    "Bu",
+    "nga"
+   ],
+   "given": [
+    0
+   ],
+   "extra": [
+    "le",
+    "sut"
+   ],
+   "say": "Bunga"
+  },
+  {
+   "visual": {
+    "emoji": "🍌"
+   },
+   "parts": [
+    "Pi",
+    "sang"
+   ],
+   "given": [
+    0
+   ],
+   "extra": [
+    "pal",
+    "bah"
+   ],
+   "say": "Pisang"
+  },
+  {
+   "visual": {
+    "emoji": "🚗"
+   },
+   "parts": [
+    "Ke",
+    "re",
+    "ta"
+   ],
+   "given": [
+    0,
+    1
+   ],
+   "extra": [
+    "bah",
+    "a"
+   ],
+   "say": "Kereta"
+  },
+  {
+   "visual": {
+    "emoji": "🏠"
+   },
+   "parts": [
+    "Ru",
+    "mah"
+   ],
+   "given": [
+    0
+   ],
+   "extra": [
+    "e",
+    "pa"
+   ],
+   "say": "Rumah"
+  },
+  {
+   "visual": {
+    "emoji": "🐟"
+   },
+   "parts": [
+    "I",
+    "kan"
+   ],
+   "given": [
+    0
+   ],
+   "extra": [
+    "sa",
+    "pi"
+   ],
+   "say": "Ikan"
+  },
+  {
+   "visual": {
+    "emoji": "🐔"
+   },
+   "parts": [
+    "A",
+    "yam"
+   ],
+   "given": [
+    0
+   ],
+   "extra": [
+    "ma",
+    "ka"
+   ],
+   "say": "Ayam"
+  },
+  {
+   "visual": {
+    "emoji": "🐱"
+   },
+   "parts": [
+    "Ku",
+    "cing"
+   ],
+   "given": [
+    0
+   ],
+   "extra": [
+    "nga",
+    "bu"
+   ],
+   "say": "Kucing"
+  },
+  {
+   "visual": {
+    "emoji": "💡"
+   },
+   "parts": [
+    "Lam",
+    "pu"
+   ],
+   "given": [
+    0
+   ],
+   "extra": [
+    "lo",
+    "to"
+   ],
+   "say": "Lampu"
+  },
+  {
+   "visual": {
+    "emoji": "☂️"
+   },
+   "parts": [
+    "Pa",
+    "yung"
+   ],
+   "given": [
+    0
+   ],
+   "extra": [
+    "le",
+    "e"
+   ],
+   "say": "Payung"
+  },
+  {
+   "visual": {
+    "emoji": "🌙"
+   },
+   "parts": [
+    "Bu",
+    "lan"
+   ],
+   "given": [
+    0
+   ],
+   "extra": [
+    "sang",
+    "lo"
+   ],
+   "say": "Bulan"
+  },
+  {
+   "visual": {
+    "emoji": "👟"
+   },
+   "parts": [
+    "Ka",
+    "sut"
+   ],
+   "given": [
+    0
+   ],
+   "extra": [
+    "ha",
+    "i"
+   ],
+   "say": "Kasut"
+  },
+  {
+   "visual": {
+    "emoji": "🍎"
+   },
+   "parts": [
+    "E",
+    "pal"
+   ],
+   "given": [
+    0
+   ],
+   "extra": [
+    "su",
+    "nas"
+   ],
+   "say": "Epal"
+  },
+  {
+   "visual": {
+    "emoji": "🐘"
+   },
+   "parts": [
+    "Ga",
+    "jah"
+   ],
+   "given": [
+    0
+   ],
+   "extra": [
+    "lar",
+    "ro"
+   ],
+   "say": "Gajah"
+  },
+  {
+   "visual": {
+    "emoji": "🦆"
+   },
+   "parts": [
+    "I",
+    "tik"
+   ],
+   "given": [
+    0
+   ],
+   "extra": [
+    "lar",
+    "e"
+   ],
+   "say": "Itik"
+  },
+  {
+   "visual": {
+    "emoji": "🔑"
+   },
+   "parts": [
+    "Kun",
+    "ci"
+   ],
+   "given": [
+    0
+   ],
+   "extra": [
+    "pal",
+    "lan"
+   ],
+   "say": "Kunci"
+  },
+  {
+   "visual": {
+    "emoji": "⭐"
+   },
+   "parts": [
+    "Bin",
+    "tang"
+   ],
+   "given": [
+    0
+   ],
+   "extra": [
+    "lar",
+    "ha"
+   ],
+   "say": "Bintang"
+  },
+  {
+   "visual": {
+    "emoji": "🚢"
+   },
+   "parts": [
+    "Ka",
+    "pal"
+   ],
+   "given": [
+    0
+   ],
+   "extra": [
+    "bu",
+    "ju"
+   ],
+   "say": "Kapal"
+  },
+  {
+   "visual": {
+    "emoji": "🥚"
+   },
+   "parts": [
+    "Te",
+    "lur"
+   ],
+   "given": [
+    0
+   ],
+   "extra": [
+    "sa",
+    "ka"
+   ],
+   "say": "Telur"
+  },
+  {
+   "visual": {
+    "emoji": "🐝"
+   },
+   "parts": [
+    "Le",
+    "bah"
+   ],
+   "given": [
+    0
+   ],
+   "extra": [
+    "ju",
+    "ru"
+   ],
+   "say": "Lebah"
+  },
+  {
+   "visual": {
+    "emoji": "🐍"
+   },
+   "parts": [
+    "U",
+    "lar"
+   ],
+   "given": [
+    0
+   ],
+   "extra": [
+    "bu",
+    "i"
+   ],
+   "say": "Ular"
+  },
+  {
+   "visual": {
+    "emoji": "🍍"
+   },
+   "parts": [
+    "Na",
+    "nas"
+   ],
+   "given": [
+    0
+   ],
+   "extra": [
+    "du",
+    "nga"
+   ],
+   "say": "Nanas"
+  },
+  {
+   "visual": {
+    "emoji": "✋"
+   },
+   "parts": [
+    "Ta",
+    "ngan"
+   ],
+   "given": [
+    0
+   ],
+   "extra": [
+    "mah",
+    "bo"
+   ],
+   "say": "Tangan"
+  },
+  {
+   "visual": {
+    "emoji": "🐯"
+   },
+   "parts": [
+    "Ha",
+    "ri",
+    "mau"
+   ],
+   "given": [
+    0,
+    1
+   ],
+   "extra": [
+    "pi",
+    "nas"
+   ],
+   "say": "Harimau"
+  },
+  {
+   "visual": {
+    "emoji": "🥄"
+   },
+   "parts": [
+    "Su",
+    "du"
+   ],
+   "given": [
+    0
+   ],
+   "extra": [
+    "kun",
+    "ta"
+   ],
+   "say": "Sudu"
+  }
+ ]
+}

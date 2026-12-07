@@ -1,0 +1,73 @@
+// Interface words in the three languages.
+const Map<String, Map<String, String>> _s = {
+  'tryAgain': {'ms': 'Cuba lagi!', 'en': 'Try again!', 'zh': '再试一次!'},
+  'next': {'ms': 'Seterusnya', 'en': 'Next', 'zh': '下一个'},
+  'start': {'ms': 'Jom mula!', 'en': "Let's go!", 'zh': '出发吧!'},
+  'locked': {
+    'ms': 'Kumpul {n} bintang lagi untuk buka tempat ini!',
+    'en': 'Collect {n} more stars to open this place!',
+    'zh': '再收集{n}颗星星就能打开这里!',
+  },
+  'newPlace': {'ms': 'Tempat baru dibuka!', 'en': 'New place unlocked!', 'zh': '新地方开放了!'},
+  'wellDone': {'ms': 'Syabas!', 'en': 'Well done!', 'zh': '做得好!'},
+  'playAgain': {'ms': 'Main lagi', 'en': 'Play again', 'zh': '再玩一次'},
+  'backpack': {'ms': 'Beg Ajaib Raef', 'en': "Raef's Magic Backpack", 'zh': 'Raef的魔法书包'},
+  'backpackHint': {
+    'ms': 'Dapatkan bintang untuk kumpul pelekat!',
+    'en': 'Earn stars to collect stickers!',
+    'zh': '获得星星来收集贴纸!',
+  },
+  'settings': {'ms': 'Tetapan Ibu Bapa', 'en': 'Parent Settings', 'zh': '家长设置'},
+  'holdToOpen': {'ms': 'Tekan dan tahan untuk buka', 'en': 'Press and hold to open', 'zh': '长按打开'},
+  'music': {'ms': 'Muzik latar', 'en': 'Background music', 'zh': '背景音乐'},
+  'sfx': {'ms': 'Bunyi', 'en': 'Sound effects', 'zh': '音效'},
+  'voice': {'ms': 'Suara (baca soalan)', 'en': 'Voice (reads questions)', 'zh': '语音(朗读题目)'},
+  'speechRate': {'ms': 'Kelajuan suara', 'en': 'Voice speed', 'zh': '语速'},
+  'unlockAll': {'ms': 'Buka semua tempat', 'en': 'Unlock all places', 'zh': '解锁所有地方'},
+  'reset': {'ms': 'Padam semua bintang', 'en': 'Reset all stars', 'zh': '清除所有星星'},
+  'resetConfirm': {
+    'ms': 'Padam semua bintang dan mula semula?',
+    'en': 'Delete all stars and start over?',
+    'zh': '清除所有星星并重新开始?',
+  },
+  'cancel': {'ms': 'Batal', 'en': 'Cancel', 'zh': '取消'},
+  'yes': {'ms': 'Ya', 'en': 'Yes', 'zh': '是'},
+  'language': {'ms': 'Bahasa', 'en': 'Language', 'zh': '语言'},
+  'progress': {'ms': 'Kemajuan', 'en': 'Progress', 'zh': '进度'},
+  'score': {'ms': 'Markah', 'en': 'Score', 'zh': '分数'},
+  'certificate': {'ms': 'SIJIL', 'en': 'CERTIFICATE', 'zh': '证书'},
+  'certText': {
+    'ms': 'Tahniah! Kamu sudah bersedia untuk Tahun 1!',
+    'en': 'Congratulations! You are ready for Year 1!',
+    'zh': '恭喜!你已经准备好上一年级了!',
+  },
+  'thatIs': {'ms': 'Itu {x}.', 'en': 'That is {x}.', 'zh': '那是{x}。'},
+  'intro1': {
+    'ms': 'Hai! Saya Raef. Ini beg dinosaur ajaib saya!',
+    'en': "Hi! I'm Raef. This is my magic dinosaur backpack!",
+    'zh': '你好!我是Raef。这是我的魔法恐龙书包!',
+  },
+  'intro2': {
+    'ms': 'Di dalam beg ini ada peta pengembaraan. Jom kita jelajah kampung, pulau dan seluruh dunia!',
+    'en': "Inside is an adventure map. Let's explore the village, the islands and the whole world!",
+    'zh': '书包里有一张冒险地图。我们一起去探索村庄、小岛和全世界吧!',
+  },
+  'intro3': {
+    'ms': 'Main permainan, kumpul bintang, dan buka tempat baru. Jom mula!',
+    'en': "Play games, collect stars and open new places. Let's go!",
+    'zh': '玩游戏、收集星星、打开新地方。出发吧!',
+  },
+  'mapHello': {'ms': 'Nak ke mana hari ini?', 'en': 'Where shall we go today?', 'zh': '今天我们去哪里?'},
+};
+
+const praise = {
+  'ms': ['Bagus!', 'Hebat!', 'Pandai!', 'Betul!', 'Syabas!'],
+  'en': ['Great!', 'Awesome!', 'Well done!', 'Correct!', 'Super!'],
+  'zh': ['真棒!', '对了!', '太好了!', '好厉害!'],
+};
+
+String tr(String key, String lang, {Map<String, String> args = const {}}) {
+  var v = _s[key]?[lang] ?? _s[key]?['en'] ?? key;
+  args.forEach((k, a) => v = v.replaceAll('{$k}', a));
+  return v;
+}

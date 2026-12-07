@@ -1,0 +1,164 @@
+import 'dart:async';
+import 'dart:math';
+
+import 'package:audioplayers/audioplayers.dart';
+import 'package:flutter/foundation.dart';
+import 'package:flutter_tts/flutter_tts.dart';
+
+import 'app_state.dart';
+import 'models.dart';
+
+enum Sfx { correct, wrong, tap, pop, win, star, unlock }
+
+/// Sound effects, background music and the spoken voice (text-to-speech).
+class Sound {
+  Sound._();
+  static final Sound I = Sound._();
+
+  AppState? _state;
+  AudioPlayer? _musicPlayer;
+  AudioPlayer get _music => _musicPlayer ??= AudioPlayer(playerId: 'music');
+  final Map<Sfx, AudioPlayer> _sfx = {};
+  FlutterTts? _ttsInst;
+  FlutterTts get _tts => _ttsInst ??= FlutterTts();
+  final Map<String, String?> _voiceLang = {};
+  int _speakToken = 0;
+  bool _musicStarted = false;
+  bool _paused = false;
+
+  static const _ttsCandidates = {
+    'ms': ['ms-MY', 'ms', 'id-ID', 'id'],
+    'en': ['en-US', 'en-GB', 'en-AU', 'en'],
+    'zh': ['zh-CN', 'cmn-CN', 'zh-TW', 'zh'],
+  };
+
+  Future<void> init(AppState state) async {
+    _state = state;
+    state.addListener(_onSettings);
+    try {
+      await AudioPlayer.global.setAudioContext(
+        AudioContextConfig(focus: AudioContextConfigFocus.mixWithOthers).build(),
+      );
+    } catch (_) {}
+    for (final s in Sfx.values) {
+      final p = AudioPlayer(playerId: 'sfx_${s.name}');
+      try {
+        await p.setReleaseMode(ReleaseMode.stop);
+        await p.setSource(AssetSource('sounds/${s.name}.wav'));
+      } catch (e) {
+        debugPrint('sfx load failed $s: $e');
+      }
+      _sfx[s] = p;
+    }
+    try {
+      await _music.setReleaseMode(ReleaseMode.loop);
+      await _music.setVolume(0.22);
+    } catch (_) {}
+    try {
+      await _tts.awaitSpeakCompletion(true);
+      await _tts.setPitch(1.1);
+      await _tts.setVolume(1.0);
+    } catch (_) {}
+  }
+
+  void _onSettings() {
+    final s = _state!;
+    if (s.music && !_paused) {
+      startMusic();
+    } else {
+      _musicPlayer?.pause();
+    }
+  }
+
+  Future<void> startMusic() async {
+    if (_state?.music != true || _paused) return;
+    try {
+      if (!_musicStarted) {
+        _musicStarted = true;
+        await _music.play(AssetSource('sounds/music.wav'), volume: 0.22);
+      } else {
+        await _music.resume();
+      }
+    } catch (e) {
+      _musicStarted = false;
+      debugPrint('music failed: $e');
+    }
+  }
+
+  void appPaused() {
+    _paused = true;
+    _musicPlayer?.pause();
+    stopSpeaking();
+  }
+
+  void appResumed() {
+    _paused = false;
+    startMusic();
+  }
+
+  Future<void> play(Sfx s) async {
+    if (_state?.sfx != true) return;
+    final p = _sfx[s];
+    if (p == null) return;
+    try {
+      await p.stop();
+      await p.resume();
+    } catch (e) {
+      try {
+        await p.play(AssetSource('sounds/${s.name}.wav'));
+      } catch (_) {}
+    }
+  }
+
+  Future<String?> _pickVoiceLang(String lang) async {
+    if (_voiceLang.containsKey(lang)) return _voiceLang[lang];
+    String? found;
+    for (final c in _ttsCandidates[lang] ?? [lang]) {
+      try {
+        final ok = await _tts.isLanguageAvailable(c);
+        if (ok == true || ok == 1) {
+          found = c;
+          break;
+        }
+      } catch (_) {}
+    }
+    found ??= (_ttsCandidates[lang] ?? [lang]).first;
+    _voiceLang[lang] = found;
+    return found;
+  }
+
+  Future<void> stopSpeaking() async {
+    _speakToken++;
+    if (_ttsInst == null) return;
+    try {
+      await _tts.stop();
+    } catch (_) {}
+  }
+
+  /// Speak a sequence of phrases. A new call interrupts the previous one.
+  Future<void> say(List<Speech?> parts) async {
+    final token = ++_speakToken;
+    if (_state?.voice != true) return;
+    try {
+      await _tts.stop();
+    } catch (_) {}
+    for (final p in parts) {
+      if (p == null || p.text.trim().isEmpty) continue;
+      if (token != _speakToken) return;
+      try {
+        final l = await _pickVoiceLang(p.lang);
+        if (l != null) await _tts.setLanguage(l);
+        await _tts.setSpeechRate(_state?.speechRate ?? 0.42);
+        if (token != _speakToken) return;
+        await _tts.speak(_clean(p.text));
+      } catch (e) {
+        debugPrint('tts failed: $e');
+      }
+    }
+  }
+
+  String _clean(String t) => t.replaceAll(RegExp(r'[_?]+'), ' ').replaceAll('=', ' ').trim();
+
+  final _rnd = Random();
+  T pickRandom<T>(List<T> l) => l[_rnd.nextInt(l.length)];
+}

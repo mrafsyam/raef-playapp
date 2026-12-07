@@ -1,0 +1,180 @@
+import 'dart:async';
+
+import 'package:flutter/material.dart';
+
+import '../core/app_state.dart';
+import '../core/audio.dart';
+import '../core/models.dart';
+import '../core/strings.dart';
+import '../core/theme.dart';
+import '../widgets/common.dart';
+import '../widgets/raef.dart';
+import 'game_screen.dart';
+
+class ResultScreen extends StatefulWidget {
+  const ResultScreen({super.key, required this.pack, required this.stars, required this.score, required this.total});
+  final Pack pack;
+  final int stars;
+  final int score;
+  final int total;
+  @override
+  State<ResultScreen> createState() => _ResultScreenState();
+}
+
+class _ResultScreenState extends State<ResultScreen> {
+  int shown = 0;
+  List<Stop> unlocked = [];
+  final List<Timer> _timers = [];
+
+  @override
+  void initState() {
+    super.initState();
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      final st = AppScope.read(context);
+      unlocked = st.recordStars(widget.pack.id, widget.stars);
+      Sound.I.play(Sfx.win);
+      final lang = st.lang;
+      final words = [Speech(tr('wellDone', lang), lang)];
+      if (widget.pack.template == 'test') words.add(Speech(tr('certText', lang), lang));
+      if (unlocked.isNotEmpty) {
+        words.add(Speech('${tr('newPlace', lang)} ${resolveText(unlocked.first.title, lang)}', lang));
+      }
+      Sound.I.say(words);
+      for (var i = 1; i <= widget.stars; i++) {
+        _timers.add(
+          Timer(Duration(milliseconds: 500 + i * 450), () {
+            if (!mounted) return;
+            setState(() => shown = i);
+            Sound.I.play(Sfx.star);
+          }),
+        );
+      }
+      if (unlocked.isNotEmpty) {
+        _timers.add(Timer(Duration(milliseconds: 900 + widget.stars * 450), () => Sound.I.play(Sfx.unlock)));
+      }
+      setState(() {});
+    });
+  }
+
+  @override
+  void dispose() {
+    for (final t in _timers) {
+      t.cancel();
+    }
+    super.dispose();
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final st = AppScope.of(context);
+    final sc = uiScale(context);
+    final lang = st.lang;
+    final isTest = widget.pack.template == 'test';
+    final starSize = 84 * sc;
+    return Scaffold(
+      body: SkyBackground(
+        child: SafeArea(
+          child: Stack(
+            children: [
+              Center(
+                child: SingleChildScrollView(
+                  padding: EdgeInsets.all(16 * sc),
+                  child: ConstrainedBox(
+                    constraints: BoxConstraints(maxWidth: 560 * sc),
+                    child: Column(
+                      mainAxisSize: MainAxisSize.min,
+                      children: [
+                        RaefFigure(height: 230 * sc, mood: RaefMood.happy, moodTick: shown),
+                        SizedBox(height: 12 * sc),
+                        Container(
+                          padding: EdgeInsets.all(20 * sc),
+                          decoration: BoxDecoration(
+                            color: isTest ? const Color(0xFFFFFBEA) : Colors.white,
+                            borderRadius: BorderRadius.circular(30 * sc),
+                            border: isTest ? Border.all(color: Palette.yellow, width: 6 * sc) : null,
+                            boxShadow: const [
+                              BoxShadow(color: Color(0x33000000), blurRadius: 10, offset: Offset(0, 5)),
+                            ],
+                          ),
+                          child: Column(
+                            children: [
+                              if (isTest)
+                                Text('🏅 ${tr('certificate', lang)} 🏅', style: txt(30 * sc, color: Palette.orange)),
+                              Text(
+                                isTest ? tr('certText', lang) : tr('wellDone', lang),
+                                textAlign: TextAlign.center,
+                                style: txt(isTest ? 24 * sc : 38 * sc),
+                              ),
+                              SizedBox(height: 10 * sc),
+                              Row(
+                                mainAxisSize: MainAxisSize.min,
+                                children: [
+                                  for (var i = 1; i <= 3; i++)
+                                    AnimatedScale(
+                                      scale: i <= shown ? 1 : 0.6,
+                                      duration: const Duration(milliseconds: 350),
+                                      curve: Curves.elasticOut,
+                                      child: Icon(
+                                        Icons.star_rounded,
+                                        size: starSize,
+                                        color: i <= shown ? Palette.yellow : Colors.black12,
+                                      ),
+                                    ),
+                                ],
+                              ),
+                              if (isTest)
+                                Text('${tr('score', lang)}: ${widget.score} / ${widget.total}', style: txt(26 * sc)),
+                              if (unlocked.isNotEmpty) ...[
+                                SizedBox(height: 10 * sc),
+                                Container(
+                                  padding: EdgeInsets.symmetric(horizontal: 14 * sc, vertical: 8 * sc),
+                                  decoration: BoxDecoration(
+                                    color: const Color(0xFFDFF7D8),
+                                    borderRadius: BorderRadius.circular(16),
+                                  ),
+                                  child: Text(
+                                    '${unlocked.first.icon}  ${tr('newPlace', lang)}\n${resolveText(unlocked.first.title, lang)}',
+                                    textAlign: TextAlign.center,
+                                    style: txt(22 * sc, color: const Color(0xFF2E7D32)),
+                                  ),
+                                ),
+                              ],
+                            ],
+                          ),
+                        ),
+                        SizedBox(height: 20 * sc),
+                        Row(
+                          mainAxisAlignment: MainAxisAlignment.center,
+                          children: [
+                            RoundButton(
+                              icon: Icons.replay_rounded,
+                              color: Palette.blue,
+                              iconColor: Colors.white,
+                              size: 80 * sc,
+                              onTap: () => Navigator.of(
+                                context,
+                              ).pushReplacement(MaterialPageRoute(builder: (_) => GameScreen(pack: widget.pack))),
+                            ),
+                            SizedBox(width: 30 * sc),
+                            RoundButton(
+                              icon: Icons.arrow_forward_rounded,
+                              color: Palette.green,
+                              iconColor: Colors.white,
+                              size: 96 * sc,
+                              onTap: () => Navigator.of(context).pop(),
+                            ),
+                          ],
+                        ),
+                      ],
+                    ),
+                  ),
+                ),
+              ),
+              const Positioned.fill(child: Confetti()),
+            ],
+          ),
+        ),
+      ),
+    );
+  }
+}

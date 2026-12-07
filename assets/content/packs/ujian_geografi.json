@@ -1,0 +1,35 @@
+{
+ "id": "ujian_geografi",
+ "template": "test",
+ "title": {
+  "ms": "Kuiz Pengembara",
+  "en": "Explorer Quiz",
+  "zh": "探险家小测验"
+ },
+ "icon": "🧭",
+ "sticker": "🧭",
+ "instruction": {
+  "ms": "Jawab soalan!",
+  "en": "Answer the questions!",
+  "zh": "回答问题!"
+ },
+ "sources": [
+  {
+   "pack": "my_state_flags",
+   "n": 3
+  },
+  {
+   "pack": "my_map",
+   "n": 2
+  },
+  {
+   "pack": "world_flags",
+   "n": 3
+  },
+  {
+   "pack": "world_map",
+   "n": 2
+  }
+ ],
+ "items": []
+}

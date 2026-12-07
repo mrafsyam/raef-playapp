@@ -1,0 +1,153 @@
+{
+ "version": 1,
+ "stops": [
+  {
+   "id": "kampung",
+   "icon": "🏡",
+   "color": "#4CAF50",
+   "unlockStars": 0,
+   "title": {
+    "ms": "Kampung Raef",
+    "en": "Raef's Village",
+    "zh": "Raef的村庄"
+   },
+   "story": {
+    "ms": "Nenek perlukan bantuan untuk label kedai runcit. Jom belajar huruf dan suku kata!",
+    "en": "Grandma needs help labelling her little shop. Let's learn letters and syllables!",
+    "zh": "奶奶的小店需要帮忙贴标签。我们来学字母和音节吧!"
+   },
+   "games": [
+    "bm_huruf",
+    "bm_suku_kata",
+    "bm_cantum",
+    "bm_huruf_awal",
+    "warna_bentuk"
+   ]
+  },
+  {
+   "id": "kota_nombor",
+   "icon": "🚌",
+   "color": "#FF9800",
+   "unlockStars": 3,
+   "title": {
+    "ms": "Kota Nombor",
+    "en": "Number Town",
+    "zh": "数字城"
+   },
+   "story": {
+    "ms": "Pemandu bas perlukan bantuan kira penumpang. Jom kira!",
+    "en": "The bus driver needs help counting passengers. Let's count!",
+    "zh": "巴士司机需要帮忙数乘客。我们来数一数!"
+   },
+   "games": [
+    "kira",
+    "besar_kecil",
+    "tambah_tolak"
+   ]
+  },
+  {
+   "id": "english_island",
+   "icon": "🏝️",
+   "color": "#03A9F4",
+   "unlockStars": 6,
+   "title": {
+    "ms": "Pulau English",
+    "en": "English Island",
+    "zh": "英语岛"
+   },
+   "story": {
+    "ms": "Haiwan di pulau ini cakap English! Jom belajar ABC.",
+    "en": "The animals on this island speak English! Let's learn our ABC.",
+    "zh": "岛上的动物说英语!我们来学ABC。"
+   },
+   "games": [
+    "en_alphabet",
+    "en_first_letter",
+    "en_spell",
+    "en_words"
+   ]
+  },
+  {
+   "id": "taman_panda",
+   "icon": "🐼",
+   "color": "#E53935",
+   "unlockStars": 10,
+   "title": {
+    "ms": "Taman Panda 华语",
+    "en": "Panda Park 华语",
+    "zh": "熊猫公园"
+   },
+   "story": {
+    "ms": "Kawan panda mahu ajar Raef bahasa Cina. Ni hao!",
+    "en": "A panda friend wants to teach Raef some Chinese. Ni hao!",
+    "zh": "熊猫朋友要教Raef说华语。你好!"
+   },
+   "games": [
+    "zh_hanzi",
+    "zh_numbers",
+    "zh_words"
+   ]
+  },
+  {
+   "id": "jelajah_malaysia",
+   "icon": "🚂",
+   "color": "#3F51B5",
+   "unlockStars": 14,
+   "title": {
+    "ms": "Jelajah Malaysia",
+    "en": "Explore Malaysia",
+    "zh": "游马来西亚"
+   },
+   "story": {
+    "ms": "Naik kereta api merentasi Malaysia! Kumpul setem bendera setiap negeri.",
+    "en": "Ride the train across Malaysia! Collect a flag stamp from every state.",
+    "zh": "坐火车游遍马来西亚!收集每个州的州旗印章。"
+   },
+   "games": [
+    "my_map",
+    "my_state_flags",
+    "my_flag_match"
+   ]
+  },
+  {
+   "id": "world_tour",
+   "icon": "✈️",
+   "color": "#9C27B0",
+   "unlockStars": 18,
+   "title": {
+    "ms": "Jelajah Dunia",
+    "en": "World Tour",
+    "zh": "环游世界"
+   },
+   "story": {
+    "ms": "Kapal terbang sedia! Jom terbang ke setiap benua dan kenal bendera dunia.",
+    "en": "The plane is ready! Let's fly to every continent and learn world flags.",
+    "zh": "飞机准备好了!我们飞到每个大洲,认识世界国旗。"
+   },
+   "games": [
+    "world_map",
+    "world_flags",
+    "ujian_geografi"
+   ]
+  },
+  {
+   "id": "hari_pertama",
+   "icon": "🏫",
+   "color": "#795548",
+   "unlockStars": 22,
+   "title": {
+    "ms": "Hari Pertama Tahun 1",
+    "en": "First Day of Year 1",
+    "zh": "一年级第一天"
+   },
+   "story": {
+    "ms": "Hari besar! Jawab ujian mini dan dapatkan sijil.",
+    "en": "The big day! Do the mini test and earn your certificate.",
+    "zh": "大日子!完成小测验,获得证书。"
+   },
+   "games": [
+    "ujian_mini"
+   ]
+  }
+ ]
+}

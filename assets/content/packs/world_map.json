@@ -1,0 +1,252 @@
+{
+ "id": "world_map",
+ "template": "map",
+ "rounds": 6,
+ "title": {
+  "ms": "Peta Dunia",
+  "en": "World Map",
+  "zh": "世界地图"
+ },
+ "icon": "🌍",
+ "sticker": "🌏",
+ "instruction": {
+  "ms": "Tekan benua {label}!",
+  "en": "Tap {label}!",
+  "zh": "点{label}!"
+ },
+ "map": "maps/world_continents.json",
+ "regions": {
+  "asia": {
+   "ms": "Asia",
+   "en": "Asia",
+   "zh": "亚洲"
+  },
+  "europe": {
+   "ms": "Eropah",
+   "en": "Europe",
+   "zh": "欧洲"
+  },
+  "africa": {
+   "ms": "Afrika",
+   "en": "Africa",
+   "zh": "非洲"
+  },
+  "north-america": {
+   "ms": "Amerika Utara",
+   "en": "North America",
+   "zh": "北美洲"
+  },
+  "south-america": {
+   "ms": "Amerika Selatan",
+   "en": "South America",
+   "zh": "南美洲"
+  },
+  "oceania": {
+   "ms": "Oceania",
+   "en": "Oceania",
+   "zh": "大洋洲"
+  }
+ },
+ "colors": {
+  "asia": "#FFB74D",
+  "europe": "#9FA8DA",
+  "africa": "#FFE082",
+  "north-america": "#A5D6A7",
+  "south-america": "#F48FB1",
+  "oceania": "#80DEEA"
+ },
+ "items": [
+  {
+   "target": "asia",
+   "label": {
+    "ms": "Asia",
+    "en": "Asia",
+    "zh": "亚洲"
+   },
+   "hint": {
+    "emoji": "🐼"
+   },
+   "say": {
+    "ms": "Asia",
+    "en": "Asia",
+    "zh": "亚洲"
+   }
+  },
+  {
+   "target": "asia",
+   "label": {
+    "ms": "Asia",
+    "en": "Asia",
+    "zh": "亚洲"
+   },
+   "hint": {
+    "emoji": "🐼"
+   },
+   "say": {
+    "ms": "Asia",
+    "en": "Asia",
+    "zh": "亚洲"
+   }
+  },
+  {
+   "target": "europe",
+   "label": {
+    "ms": "Eropah",
+    "en": "Europe",
+    "zh": "欧洲"
+   },
+   "hint": {
+    "emoji": "🏰"
+   },
+   "say": {
+    "ms": "Eropah",
+    "en": "Europe",
+    "zh": "欧洲"
+   }
+  },
+  {
+   "target": "europe",
+   "label": {
+    "ms": "Eropah",
+    "en": "Europe",
+    "zh": "欧洲"
+   },
+   "hint": {
+    "emoji": "🏰"
+   },
+   "say": {
+    "ms": "Eropah",
+    "en": "Europe",
+    "zh": "欧洲"
+   }
+  },
+  {
+   "target": "africa",
+   "label": {
+    "ms": "Afrika",
+    "en": "Africa",
+    "zh": "非洲"
+   },
+   "hint": {
+    "emoji": "🦒"
+   },
+   "say": {
+    "ms": "Afrika",
+    "en": "Africa",
+    "zh": "非洲"
+   }
+  },
+  {
+   "target": "africa",
+   "label": {
+    "ms": "Afrika",
+    "en": "Africa",
+    "zh": "非洲"
+   },
+   "hint": {
+    "emoji": "🦒"
+   },
+   "say": {
+    "ms": "Afrika",
+    "en": "Africa",
+    "zh": "非洲"
+   }
+  },
+  {
+   "target": "north-america",
+   "label": {
+    "ms": "Amerika Utara",
+    "en": "North America",
+    "zh": "北美洲"
+   },
+   "hint": {
+    "emoji": "🦅"
+   },
+   "say": {
+    "ms": "Amerika Utara",
+    "en": "North America",
+    "zh": "北美洲"
+   }
+  },
+  {
+   "target": "north-america",
+   "label": {
+    "ms": "Amerika Utara",
+    "en": "North America",
+    "zh": "北美洲"
+   },
+   "hint": {
+    "emoji": "🦅"
+   },
+   "say": {
+    "ms": "Amerika Utara",
+    "en": "North America",
+    "zh": "北美洲"
+   }
+  },
+  {
+   "target": "south-america",
+   "label": {
+    "ms": "Amerika Selatan",
+    "en": "South America",
+    "zh": "南美洲"
+   },
+   "hint": {
+    "emoji": "🦜"
+   },
+   "say": {
+    "ms": "Amerika Selatan",
+    "en": "South America",
+    "zh": "南美洲"
+   }
+  },
+  {
+   "target": "south-america",
+   "label": {
+    "ms": "Amerika Selatan",
+    "en": "South America",
+    "zh": "南美洲"
+   },
+   "hint": {
+    "emoji": "🦜"
+   },
+   "say": {
+    "ms": "Amerika Selatan",
+    "en": "South America",
+    "zh": "南美洲"
+   }
+  },
+  {
+   "target": "oceania",
+   "label": {
+    "ms": "Oceania",
+    "en": "Oceania",
+    "zh": "大洋洲"
+   },
+   "hint": {
+    "emoji": "🦘"
+   },
+   "say": {
+    "ms": "Oceania",
+    "en": "Oceania",
+    "zh": "大洋洲"
+   }
+  },
+  {
+   "target": "oceania",
+   "label": {
+    "ms": "Oceania",
+    "en": "Oceania",
+    "zh": "大洋洲"
+   },
+   "hint": {
+    "emoji": "🦘"
+   },
+   "say": {
+    "ms": "Oceania",
+    "en": "Oceania",
+    "zh": "大洋洲"
+   }
+  }
+ ]
+}

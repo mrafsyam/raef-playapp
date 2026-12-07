@@ -1,0 +1,664 @@
+{
+ "id": "en_words",
+ "template": "pick",
+ "lang": "en",
+ "rounds": 6,
+ "title": {
+  "ms": "Baca & Padan",
+  "en": "Read & Match",
+  "zh": "读一读"
+ },
+ "icon": "📖",
+ "sticker": "🐸",
+ "instruction": {
+  "ms": "Baca perkataan. Tekan gambar yang betul.",
+  "en": "Read the word. Tap the right picture.",
+  "zh": "读单词,点正确的图片。"
+ },
+ "items": [
+  {
+   "prompt": {
+    "text": "ball"
+   },
+   "options": [
+    {
+     "emoji": "⚽"
+    },
+    {
+     "emoji": "🎩"
+    },
+    {
+     "emoji": "🐐"
+    }
+   ],
+   "answer": 0,
+   "say": "ball",
+   "optionSay": [
+    "ball",
+    "hat",
+    "goat"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "car"
+   },
+   "options": [
+    {
+     "emoji": "⚽"
+    },
+    {
+     "emoji": "🚌"
+    },
+    {
+     "emoji": "🚗"
+    }
+   ],
+   "answer": 2,
+   "say": "car",
+   "optionSay": [
+    "ball",
+    "bus",
+    "car"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "cat"
+   },
+   "options": [
+    {
+     "emoji": "🥚"
+    },
+    {
+     "emoji": "🐱"
+    },
+    {
+     "emoji": "🧦"
+    }
+   ],
+   "answer": 1,
+   "say": "cat",
+   "optionSay": [
+    "egg",
+    "cat",
+    "sock"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "hat"
+   },
+   "options": [
+    {
+     "emoji": "🍓"
+    },
+    {
+     "emoji": "🎩"
+    },
+    {
+     "emoji": "🦁"
+    }
+   ],
+   "answer": 1,
+   "say": "hat",
+   "optionSay": [
+    "jam",
+    "hat",
+    "lion"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "cake"
+   },
+   "options": [
+    {
+     "emoji": "🎂"
+    },
+    {
+     "emoji": "🎩"
+    },
+    {
+     "emoji": "🚌"
+    }
+   ],
+   "answer": 0,
+   "say": "cake",
+   "optionSay": [
+    "cake",
+    "hat",
+    "bus"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "dog"
+   },
+   "options": [
+    {
+     "emoji": "🐱"
+    },
+    {
+     "emoji": "🚐"
+    },
+    {
+     "emoji": "🐶"
+    }
+   ],
+   "answer": 2,
+   "say": "dog",
+   "optionSay": [
+    "cat",
+    "van",
+    "dog"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "egg"
+   },
+   "options": [
+    {
+     "emoji": "🧦"
+    },
+    {
+     "emoji": "🐜"
+    },
+    {
+     "emoji": "🥚"
+    }
+   ],
+   "answer": 2,
+   "say": "egg",
+   "optionSay": [
+    "sock",
+    "ant",
+    "egg"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "fish"
+   },
+   "options": [
+    {
+     "emoji": "🐶"
+    },
+    {
+     "emoji": "🐟"
+    },
+    {
+     "emoji": "🐱"
+    }
+   ],
+   "answer": 1,
+   "say": "fish",
+   "optionSay": [
+    "dog",
+    "fish",
+    "cat"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "goat"
+   },
+   "options": [
+    {
+     "emoji": "🐐"
+    },
+    {
+     "emoji": "🥚"
+    },
+    {
+     "emoji": "🐱"
+    }
+   ],
+   "answer": 0,
+   "say": "goat",
+   "optionSay": [
+    "goat",
+    "egg",
+    "cat"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "jam"
+   },
+   "options": [
+    {
+     "emoji": "🐸"
+    },
+    {
+     "emoji": "🍓"
+    },
+    {
+     "emoji": "🎩"
+    }
+   ],
+   "answer": 1,
+   "say": "jam",
+   "optionSay": [
+    "frog",
+    "jam",
+    "hat"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "kite"
+   },
+   "options": [
+    {
+     "emoji": "🐜"
+    },
+    {
+     "emoji": "🌙"
+    },
+    {
+     "emoji": "🪁"
+    }
+   ],
+   "answer": 2,
+   "say": "kite",
+   "optionSay": [
+    "ant",
+    "moon",
+    "kite"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "lion"
+   },
+   "options": [
+    {
+     "emoji": "🛏️"
+    },
+    {
+     "emoji": "🦁"
+    },
+    {
+     "emoji": "🐶"
+    }
+   ],
+   "answer": 1,
+   "say": "lion",
+   "optionSay": [
+    "bed",
+    "lion",
+    "dog"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "moon"
+   },
+   "options": [
+    {
+     "emoji": "🦊"
+    },
+    {
+     "emoji": "🐸"
+    },
+    {
+     "emoji": "🌙"
+    }
+   ],
+   "answer": 2,
+   "say": "moon",
+   "optionSay": [
+    "fox",
+    "frog",
+    "moon"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "nest"
+   },
+   "options": [
+    {
+     "emoji": "🎂"
+    },
+    {
+     "emoji": "🐶"
+    },
+    {
+     "emoji": "🪺"
+    }
+   ],
+   "answer": 2,
+   "say": "nest",
+   "optionSay": [
+    "cake",
+    "dog",
+    "nest"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "pig"
+   },
+   "options": [
+    {
+     "emoji": "🐷"
+    },
+    {
+     "emoji": "🪁"
+    },
+    {
+     "emoji": "🐐"
+    }
+   ],
+   "answer": 0,
+   "say": "pig",
+   "optionSay": [
+    "pig",
+    "kite",
+    "goat"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "sun"
+   },
+   "options": [
+    {
+     "emoji": "🐜"
+    },
+    {
+     "emoji": "☀️"
+    },
+    {
+     "emoji": "🎂"
+    }
+   ],
+   "answer": 1,
+   "say": "sun",
+   "optionSay": [
+    "ant",
+    "sun",
+    "cake"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "van"
+   },
+   "options": [
+    {
+     "emoji": "🐸"
+    },
+    {
+     "emoji": "🚗"
+    },
+    {
+     "emoji": "🚐"
+    }
+   ],
+   "answer": 2,
+   "say": "van",
+   "optionSay": [
+    "frog",
+    "car",
+    "van"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "bus"
+   },
+   "options": [
+    {
+     "emoji": "🚌"
+    },
+    {
+     "emoji": "🛏️"
+    },
+    {
+     "emoji": "🦊"
+    }
+   ],
+   "answer": 0,
+   "say": "bus",
+   "optionSay": [
+    "bus",
+    "bed",
+    "fox"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "cup"
+   },
+   "options": [
+    {
+     "emoji": "🎂"
+    },
+    {
+     "emoji": "⚽"
+    },
+    {
+     "emoji": "🥤"
+    }
+   ],
+   "answer": 2,
+   "say": "cup",
+   "optionSay": [
+    "cake",
+    "ball",
+    "cup"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "bed"
+   },
+   "options": [
+    {
+     "emoji": "🎩"
+    },
+    {
+     "emoji": "🛏️"
+    },
+    {
+     "emoji": "🪺"
+    }
+   ],
+   "answer": 1,
+   "say": "bed",
+   "optionSay": [
+    "hat",
+    "bed",
+    "nest"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "fox"
+   },
+   "options": [
+    {
+     "emoji": "🥤"
+    },
+    {
+     "emoji": "🐜"
+    },
+    {
+     "emoji": "🦊"
+    }
+   ],
+   "answer": 2,
+   "say": "fox",
+   "optionSay": [
+    "cup",
+    "ant",
+    "fox"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "bee"
+   },
+   "options": [
+    {
+     "emoji": "🐝"
+    },
+    {
+     "emoji": "🚐"
+    },
+    {
+     "emoji": "🐟"
+    }
+   ],
+   "answer": 0,
+   "say": "bee",
+   "optionSay": [
+    "bee",
+    "van",
+    "fish"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "ant"
+   },
+   "options": [
+    {
+     "emoji": "🐷"
+    },
+    {
+     "emoji": "🐜"
+    },
+    {
+     "emoji": "🪁"
+    }
+   ],
+   "answer": 1,
+   "say": "ant",
+   "optionSay": [
+    "pig",
+    "ant",
+    "kite"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "duck"
+   },
+   "options": [
+    {
+     "emoji": "🦆"
+    },
+    {
+     "emoji": "🧦"
+    },
+    {
+     "emoji": "🐶"
+    }
+   ],
+   "answer": 0,
+   "say": "duck",
+   "optionSay": [
+    "duck",
+    "sock",
+    "dog"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "frog"
+   },
+   "options": [
+    {
+     "emoji": "🧦"
+    },
+    {
+     "emoji": "🐸"
+    },
+    {
+     "emoji": "🐄"
+    }
+   ],
+   "answer": 1,
+   "say": "frog",
+   "optionSay": [
+    "sock",
+    "frog",
+    "cow"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "book"
+   },
+   "options": [
+    {
+     "emoji": "📖"
+    },
+    {
+     "emoji": "🌙"
+    },
+    {
+     "emoji": "🐜"
+    }
+   ],
+   "answer": 0,
+   "say": "book",
+   "optionSay": [
+    "book",
+    "moon",
+    "ant"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "cow"
+   },
+   "options": [
+    {
+     "emoji": "🦊"
+    },
+    {
+     "emoji": "🐷"
+    },
+    {
+     "emoji": "🐄"
+    }
+   ],
+   "answer": 2,
+   "say": "cow",
+   "optionSay": [
+    "fox",
+    "pig",
+    "cow"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "sock"
+   },
+   "options": [
+    {
+     "emoji": "🚌"
+    },
+    {
+     "emoji": "🧦"
+    },
+    {
+     "emoji": "🥤"
+    }
+   ],
+   "answer": 1,
+   "say": "sock",
+   "optionSay": [
+    "bus",
+    "sock",
+    "cup"
+   ]
+  }
+ ]
+}

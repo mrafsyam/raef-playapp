@@ -1,0 +1,524 @@
+{
+ "id": "en_alphabet",
+ "template": "match",
+ "lang": "en",
+ "rounds": 4,
+ "title": {
+  "ms": "ABC Besar & Kecil",
+  "en": "Big & Small ABC",
+  "zh": "大小写字母"
+ },
+ "icon": "🔠",
+ "sticker": "🦜",
+ "instruction": {
+  "ms": "Padankan huruf besar dengan huruf kecil.",
+  "en": "Match the big letter with the small letter.",
+  "zh": "把大写字母和小写字母配对。"
+ },
+ "items": [
+  {
+   "pairs": [
+    [
+     {
+      "text": "L"
+     },
+     {
+      "text": "l"
+     }
+    ],
+    [
+     {
+      "text": "C"
+     },
+     {
+      "text": "c"
+     }
+    ],
+    [
+     {
+      "text": "T"
+     },
+     {
+      "text": "t"
+     }
+    ],
+    [
+     {
+      "text": "P"
+     },
+     {
+      "text": "p"
+     }
+    ]
+   ],
+   "say": [
+    "L",
+    "C",
+    "T",
+    "P"
+   ]
+  },
+  {
+   "pairs": [
+    [
+     {
+      "text": "X"
+     },
+     {
+      "text": "x"
+     }
+    ],
+    [
+     {
+      "text": "B"
+     },
+     {
+      "text": "b"
+     }
+    ],
+    [
+     {
+      "text": "G"
+     },
+     {
+      "text": "g"
+     }
+    ],
+    [
+     {
+      "text": "O"
+     },
+     {
+      "text": "o"
+     }
+    ]
+   ],
+   "say": [
+    "X",
+    "B",
+    "G",
+    "O"
+   ]
+  },
+  {
+   "pairs": [
+    [
+     {
+      "text": "U"
+     },
+     {
+      "text": "u"
+     }
+    ],
+    [
+     {
+      "text": "M"
+     },
+     {
+      "text": "m"
+     }
+    ],
+    [
+     {
+      "text": "J"
+     },
+     {
+      "text": "j"
+     }
+    ],
+    [
+     {
+      "text": "Z"
+     },
+     {
+      "text": "z"
+     }
+    ]
+   ],
+   "say": [
+    "U",
+    "M",
+    "J",
+    "Z"
+   ]
+  },
+  {
+   "pairs": [
+    [
+     {
+      "text": "P"
+     },
+     {
+      "text": "p"
+     }
+    ],
+    [
+     {
+      "text": "M"
+     },
+     {
+      "text": "m"
+     }
+    ],
+    [
+     {
+      "text": "J"
+     },
+     {
+      "text": "j"
+     }
+    ],
+    [
+     {
+      "text": "U"
+     },
+     {
+      "text": "u"
+     }
+    ]
+   ],
+   "say": [
+    "P",
+    "M",
+    "J",
+    "U"
+   ]
+  },
+  {
+   "pairs": [
+    [
+     {
+      "text": "U"
+     },
+     {
+      "text": "u"
+     }
+    ],
+    [
+     {
+      "text": "S"
+     },
+     {
+      "text": "s"
+     }
+    ],
+    [
+     {
+      "text": "P"
+     },
+     {
+      "text": "p"
+     }
+    ],
+    [
+     {
+      "text": "K"
+     },
+     {
+      "text": "k"
+     }
+    ]
+   ],
+   "say": [
+    "U",
+    "S",
+    "P",
+    "K"
+   ]
+  },
+  {
+   "pairs": [
+    [
+     {
+      "text": "L"
+     },
+     {
+      "text": "l"
+     }
+    ],
+    [
+     {
+      "text": "X"
+     },
+     {
+      "text": "x"
+     }
+    ],
+    [
+     {
+      "text": "J"
+     },
+     {
+      "text": "j"
+     }
+    ],
+    [
+     {
+      "text": "S"
+     },
+     {
+      "text": "s"
+     }
+    ]
+   ],
+   "say": [
+    "L",
+    "X",
+    "J",
+    "S"
+   ]
+  },
+  {
+   "pairs": [
+    [
+     {
+      "text": "D"
+     },
+     {
+      "text": "d"
+     }
+    ],
+    [
+     {
+      "text": "T"
+     },
+     {
+      "text": "t"
+     }
+    ],
+    [
+     {
+      "text": "S"
+     },
+     {
+      "text": "s"
+     }
+    ],
+    [
+     {
+      "text": "Q"
+     },
+     {
+      "text": "q"
+     }
+    ]
+   ],
+   "say": [
+    "D",
+    "T",
+    "S",
+    "Q"
+   ]
+  },
+  {
+   "pairs": [
+    [
+     {
+      "text": "C"
+     },
+     {
+      "text": "c"
+     }
+    ],
+    [
+     {
+      "text": "P"
+     },
+     {
+      "text": "p"
+     }
+    ],
+    [
+     {
+      "text": "O"
+     },
+     {
+      "text": "o"
+     }
+    ],
+    [
+     {
+      "text": "N"
+     },
+     {
+      "text": "n"
+     }
+    ]
+   ],
+   "say": [
+    "C",
+    "P",
+    "O",
+    "N"
+   ]
+  },
+  {
+   "pairs": [
+    [
+     {
+      "text": "A"
+     },
+     {
+      "text": "a"
+     }
+    ],
+    [
+     {
+      "text": "V"
+     },
+     {
+      "text": "v"
+     }
+    ],
+    [
+     {
+      "text": "H"
+     },
+     {
+      "text": "h"
+     }
+    ],
+    [
+     {
+      "text": "G"
+     },
+     {
+      "text": "g"
+     }
+    ]
+   ],
+   "say": [
+    "A",
+    "V",
+    "H",
+    "G"
+   ]
+  },
+  {
+   "pairs": [
+    [
+     {
+      "text": "G"
+     },
+     {
+      "text": "g"
+     }
+    ],
+    [
+     {
+      "text": "L"
+     },
+     {
+      "text": "l"
+     }
+    ],
+    [
+     {
+      "text": "R"
+     },
+     {
+      "text": "r"
+     }
+    ],
+    [
+     {
+      "text": "V"
+     },
+     {
+      "text": "v"
+     }
+    ]
+   ],
+   "say": [
+    "G",
+    "L",
+    "R",
+    "V"
+   ]
+  },
+  {
+   "pairs": [
+    [
+     {
+      "text": "W"
+     },
+     {
+      "text": "w"
+     }
+    ],
+    [
+     {
+      "text": "D"
+     },
+     {
+      "text": "d"
+     }
+    ],
+    [
+     {
+      "text": "U"
+     },
+     {
+      "text": "u"
+     }
+    ],
+    [
+     {
+      "text": "S"
+     },
+     {
+      "text": "s"
+     }
+    ]
+   ],
+   "say": [
+    "W",
+    "D",
+    "U",
+    "S"
+   ]
+  },
+  {
+   "pairs": [
+    [
+     {
+      "text": "B"
+     },
+     {
+      "text": "b"
+     }
+    ],
+    [
+     {
+      "text": "O"
+     },
+     {
+      "text": "o"
+     }
+    ],
+    [
+     {
+      "text": "S"
+     },
+     {
+      "text": "s"
+     }
+    ],
+    [
+     {
+      "text": "N"
+     },
+     {
+      "text": "n"
+     }
+    ]
+   ],
+   "say": [
+    "B",
+    "O",
+    "S",
+    "N"
+   ]
+  }
+ ]
+}
