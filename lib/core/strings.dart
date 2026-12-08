@@ -37,9 +37,9 @@ const Map<String, Map<String, String>> _s = {
   'score': {'ms': 'Markah', 'en': 'Score', 'zh': '分数'},
   'certificate': {'ms': 'SIJIL', 'en': 'CERTIFICATE', 'zh': '证书'},
   'certText': {
-    'ms': 'Tahniah! Kamu sudah bersedia untuk Tahun 1!',
-    'en': 'Congratulations! You are ready for Year 1!',
-    'zh': '恭喜!你已经准备好上一年级了!',
+    'ms': 'Tahniah! Kamu sudah bersedia untuk tahun pertama tadika!',
+    'en': 'Congratulations! You are ready for your first year of kindergarten!',
+    'zh': '恭喜!你已经准备好上幼儿园第一年了!',
   },
   'thatIs': {'ms': 'Itu {x}.', 'en': 'That is {x}.', 'zh': '那是{x}。'},
   'intro1': {

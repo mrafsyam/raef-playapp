@@ -132,18 +132,18 @@
   },
   {
    "id": "hari_pertama",
-   "icon": "🏫",
+   "icon": "🎒",
    "color": "#795548",
    "unlockStars": 22,
    "title": {
-    "ms": "Hari Pertama Tahun 1",
-    "en": "First Day of Year 1",
-    "zh": "一年级第一天"
+    "ms": "Tahun Pertama Tadika",
+    "en": "First Year Kindergarten",
+    "zh": "幼儿园第一年"
    },
    "story": {
-    "ms": "Hari besar! Jawab ujian mini dan dapatkan sijil.",
-    "en": "The big day! Do the mini test and earn your certificate.",
-    "zh": "大日子!完成小测验,获得证书。"
+    "ms": "Hari besar di tadika! Jawab ujian mini dan dapatkan sijil.",
+    "en": "A big day at kindergarten! Do the mini test and earn your certificate.",
+    "zh": "幼儿园的大日子!完成小测验,获得证书。"
    },
    "games": [
     "ujian_mini"

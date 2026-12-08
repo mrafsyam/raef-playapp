@@ -1,6 +1,6 @@
 # Raef's Adventure Backpack 🎒
 
-A Flutter learning-through-play app for 5-year-olds getting ready for Tahun 1.
+A Flutter learning-through-play app for 5-year-olds in their first year of kindergarten.
 It covers **Bahasa Melayu, English and basic Chinese (华语)**, numbers, colours and shapes,
 **Malaysia (states, state flags, map)** and **the world (continents, flags)**, with a mini test at the end.
 Runs on Android phones and tablets (portrait and landscape).
@@ -17,7 +17,7 @@ Finishing games earns stars (1–3 per game), and stars unlock the next place:
 | 🏮 Batu Pahat | Simple Hanzi, 一–十 numbers, Listen & Pick | 10 ⭐ |
 | 🌉 Muar | Map of Malaysia, State Flags, Match the Flags | 14 ⭐ |
 | 🚢 Melaka | World Map, World Flags, Explorer Quiz | 18 ⭐ |
-| 🏫 Hari Pertama Tahun 1 | Mini Test (10 mixed questions + certificate) | 22 ⭐ |
+| 🎒 First Year Kindergarten | Mini Test (10 mixed questions + certificate) | 22 ⭐ |
 
 Every sticker earned goes into Raef's backpack (sticker album).
 
