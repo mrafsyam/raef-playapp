@@ -16,19 +16,19 @@
  "sources": [
   {
    "pack": "my_state_flags",
-   "n": 6
+   "n": 3
   },
   {
    "pack": "my_map",
-   "n": 4
+   "n": 3
   },
   {
    "pack": "world_flags",
-   "n": 6
+   "n": 3
   },
   {
    "pack": "world_map",
-   "n": 4
+   "n": 3
   }
  ],
  "items": []

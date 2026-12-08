@@ -2,7 +2,7 @@
  "id": "en_find_letter",
  "template": "pick_many",
  "lang": "en",
- "rounds": 20,
+ "rounds": 12,
  "title": {
   "ms": "Cari Semua (English)",
   "en": "Find Them All",

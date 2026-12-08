@@ -65,7 +65,7 @@ for word, (parts, visual) in sorted(words.items()):
                        'extra': swaps[:2], 'say': word})
 random.shuffle(hilang)
 write_pack({
-    'id': 'bm_suku_hilang', 'template': 'build_word', 'lang': 'ms', 'rounds': 20,
+    'id': 'bm_suku_hilang', 'template': 'build_word', 'lang': 'ms', 'rounds': 12,
     'title': L('Suku Kata Hilang', 'Missing Syllable', '缺少的音节'), 'icon': '🔍', 'sticker': '🎩',
     'instruction': L('Suku kata mana yang hilang? Pilih yang betul!', 'Which Malay syllable is missing? Pick it!',
                      '缺了哪个音节?选一选!'),
@@ -152,14 +152,14 @@ def sentence_items(rows):
 
 
 write_pack({
-    'id': 'bm_ayat', 'template': 'pick', 'lang': 'ms', 'rounds': 20,
+    'id': 'bm_ayat', 'template': 'pick', 'lang': 'ms', 'rounds': 12,
     'title': L('Baca Ayat', 'Read a Sentence (BM)', '读马来语句子'), 'icon': '📜', 'sticker': '🐸',
     'instruction': L('Lihat gambar. Pilih ayat yang betul!', 'Look at the picture. Pick the right Malay sentence!',
                      '看图,选出正确的句子!'),
     'items': sentence_items(BM_SENT),
 })
 write_pack({
-    'id': 'en_sentence', 'template': 'pick', 'lang': 'en', 'rounds': 20,
+    'id': 'en_sentence', 'template': 'pick', 'lang': 'en', 'rounds': 12,
     'title': L('Baca Ayat (English)', 'Read the Sentence', '读英语句子'), 'icon': '📝', 'sticker': '🦊',
     'instruction': L('Lihat gambar. Pilih ayat English yang betul!', 'Look at the picture. Pick the right sentence!',
                      '看图,选出正确的英语句子!'),
@@ -222,14 +222,14 @@ def find_items(pics, n_items, upper_first):
 
 
 write_pack({
-    'id': 'en_find_letter', 'template': 'pick_many', 'lang': 'en', 'rounds': 20,
+    'id': 'en_find_letter', 'template': 'pick_many', 'lang': 'en', 'rounds': 12,
     'title': L('Cari Semua (English)', 'Find Them All', '全部找出来'), 'icon': '🔎', 'sticker': '🐱',
     'instruction': L('Tekan SEMUA gambar yang bermula dengan huruf {label}!', 'Tap ALL the pictures that begin with {label}!',
                      '点出所有以{label}开头的图片!'),
     'items': find_items(EN_PICS, 40, False),
 })
 write_pack({
-    'id': 'bm_cari_huruf', 'template': 'pick_many', 'lang': 'ms', 'rounds': 20,
+    'id': 'bm_cari_huruf', 'template': 'pick_many', 'lang': 'ms', 'rounds': 12,
     'title': L('Cari Semua', 'Find Them All (BM)', '全部找出来(马来语)'), 'icon': '🔦', 'sticker': '🐘',
     'instruction': L('Tekan SEMUA gambar yang bermula dengan huruf {label}!',
                      'Tap ALL the pictures whose Malay word begins with {label}!', '点出所有马来语以{label}开头的图片!'),
@@ -315,7 +315,7 @@ for _ in range(12):
                  'options': [{'text': f'RM{v}'} for v in opts], 'answer': 0,
                  'optionSay': [L(f'{v} ringgit', f'{v} ringgit', f'{v}令吉') for v in opts], 'optionAspect': 2.2})
 write_pack({
-    'id': 'duit', 'template': 'pick', 'rounds': 20,
+    'id': 'duit', 'template': 'pick', 'rounds': 12,
     'title': L('Duit', 'Money', '钱币'), 'icon': '💰', 'sticker': '🪙',
     'instruction': ask_sen,
     'items': duit,
@@ -327,9 +327,9 @@ write_pack({
     'title': L('Ujian Diagnostik', 'Diagnostic Test', '诊断测验'), 'icon': '📋', 'sticker': '🎓',
     'instruction': L('Bahasa Melayu, English dan Matematik. Jom cuba!', 'Malay, English and Maths. Give it a go!',
                      '马来语、英语和数学。试试看!'),
-    'sources': [{'pack': 'bm_suku_hilang', 'n': 3}, {'pack': 'bm_cantum', 'n': 2}, {'pack': 'bm_ayat', 'n': 3},
-                {'pack': 'en_sentence', 'n': 3}, {'pack': 'en_find_letter', 'n': 2}, {'pack': 'en_spell', 'n': 2},
-                {'pack': 'duit', 'n': 3}, {'pack': 'besar_kecil', 'n': 2}],
+    'sources': [{'pack': 'bm_suku_hilang', 'n': 2}, {'pack': 'bm_cantum', 'n': 1}, {'pack': 'bm_ayat', 'n': 2},
+                {'pack': 'en_sentence', 'n': 2}, {'pack': 'en_find_letter', 'n': 1}, {'pack': 'en_spell', 'n': 1},
+                {'pack': 'duit', 'n': 2}, {'pack': 'besar_kecil', 'n': 1}],
     'items': [],
 })
 

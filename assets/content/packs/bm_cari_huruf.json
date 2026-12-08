@@ -2,7 +2,7 @@
  "id": "bm_cari_huruf",
  "template": "pick_many",
  "lang": "ms",
- "rounds": 20,
+ "rounds": 12,
  "title": {
   "ms": "Cari Semua",
   "en": "Find Them All (BM)",

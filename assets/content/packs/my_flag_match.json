@@ -1,7 +1,7 @@
 {
  "id": "my_flag_match",
  "template": "match",
- "rounds": 20,
+ "rounds": 12,
  "title": {
   "ms": "Padan Bendera",
   "en": "Match the Flags",

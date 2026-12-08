@@ -9,22 +9,22 @@
  "icon": "📝",
  "sticker": "🏅",
  "instruction": {
-  "ms": "Jawab 20 soalan!",
-  "en": "Answer 20 questions!",
-  "zh": "回答20道题!"
+  "ms": "Jawab 12 soalan!",
+  "en": "Answer 12 questions!",
+  "zh": "回答12道题!"
  },
  "sources": [
   {
    "pack": "bm_eja",
-   "n": 4
-  },
-  {
-   "pack": "bm_cantum",
    "n": 2
   },
   {
+   "pack": "bm_cantum",
+   "n": 1
+  },
+  {
    "pack": "en_first_letter",
-   "n": 4
+   "n": 2
   },
   {
    "pack": "en_everyday",
@@ -32,7 +32,7 @@
   },
   {
    "pack": "besar_kecil",
-   "n": 4
+   "n": 2
   },
   {
    "pack": "tambah_tolak",
@@ -40,7 +40,7 @@
   },
   {
    "pack": "zh_hanzi",
-   "n": 2
+   "n": 1
   }
  ],
  "items": []
