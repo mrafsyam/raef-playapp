@@ -283,6 +283,7 @@ class VisualView extends StatelessWidget {
         ),
       );
     }
+    if (v.money != null) return MoneyView(v.money!, crossed: v.crossed);
     if (v.emoji != null && v.count != null) {
       final n = v.count!;
       final perRow = n <= 3 ? n : (n <= 4 ? 2 : (n <= 6 ? 3 : (n <= 8 ? 4 : 5)));
@@ -517,4 +518,116 @@ class LangSwitch extends StatelessWidget {
       ),
     );
   }
+}
+
+/// Coins and notes drawn as simple pictures (no real banknote artwork).
+/// Pieces: s10, s20, s50 (sen coins), RM1, RM5, RM10 (notes).
+class MoneyView extends StatelessWidget {
+  const MoneyView(this.pieces, {super.key, this.crossed = 0});
+  final List<String> pieces;
+  final int crossed;
+
+  @override
+  Widget build(BuildContext context) {
+    final n = pieces.length;
+    final notes = pieces.any((p) => p.startsWith('RM'));
+    final perRow = notes ? (n <= 3 ? n : (n <= 6 ? 3 : (n <= 8 ? 4 : 5))) : (n <= 4 ? n : 3);
+    final rows = (n / perRow).ceil();
+    return FittedBox(
+      child: Padding(
+        padding: const EdgeInsets.all(6),
+        child: Column(
+          mainAxisSize: MainAxisSize.min,
+          children: [
+            for (var r = 0; r < rows; r++)
+              Row(
+                mainAxisSize: MainAxisSize.min,
+                children: [
+                  for (var i = r * perRow; i < min(n, (r + 1) * perRow); i++)
+                    Padding(
+                      padding: const EdgeInsets.all(5),
+                      child: SizedBox(
+                        width: pieces[i].startsWith('RM') ? 150 : 96,
+                        height: pieces[i].startsWith('RM') ? 76 : 96,
+                        child: CustomPaint(painter: _MoneyPainter(pieces[i], i >= n - crossed)),
+                      ),
+                    ),
+                ],
+              ),
+          ],
+        ),
+      ),
+    );
+  }
+}
+
+class _MoneyPainter extends CustomPainter {
+  _MoneyPainter(this.kind, this.cross);
+  final String kind;
+  final bool cross;
+
+  static const _noteColors = {'RM1': Color(0xFF5C8FD6), 'RM5': Color(0xFF59B36B), 'RM10': Color(0xFFE0605A)};
+
+  void _label(Canvas c, Offset center, String text, double size, Color color) {
+    final tp = TextPainter(
+      text: TextSpan(
+        text: text,
+        style: txt(size, color: color),
+      ),
+      textDirection: TextDirection.ltr,
+    )..layout();
+    tp.paint(c, center - Offset(tp.width / 2, tp.height / 2));
+  }
+
+  @override
+  void paint(Canvas c, Size s) {
+    final r = Offset.zero & s;
+    if (kind.startsWith('RM')) {
+      final col = _noteColors[kind] ?? const Color(0xFF8D6E63);
+      final rr = RRect.fromRectAndRadius(r.deflate(2), const Radius.circular(10));
+      c.drawRRect(rr, Paint()..color = col);
+      c.drawRRect(
+        RRect.fromRectAndRadius(r.deflate(9), const Radius.circular(6)),
+        Paint()
+          ..color = Colors.white.withValues(alpha: 0.6)
+          ..style = PaintingStyle.stroke
+          ..strokeWidth = 3,
+      );
+      // Hibiscus-style dot pattern on the left, value on the right.
+      final fc = Offset(s.width * 0.25, s.height / 2);
+      for (var k = 0; k < 5; k++) {
+        final a = k * 2 * pi / 5;
+        c.drawCircle(fc + Offset(cos(a), sin(a)) * 9, 7, Paint()..color = Colors.white.withValues(alpha: 0.75));
+      }
+      c.drawCircle(fc, 5, Paint()..color = const Color(0xFFFFD54F));
+      _label(c, Offset(s.width * 0.64, s.height / 2), kind, s.height * 0.36, Colors.white);
+    } else {
+      final v = kind.substring(1);
+      final gold = v == '50';
+      final center = r.center;
+      final rad = s.shortestSide / 2 - 2;
+      c.drawCircle(center, rad, Paint()..color = gold ? const Color(0xFFE6B94C) : const Color(0xFFC9CED6));
+      c.drawCircle(
+        center,
+        rad * 0.84,
+        Paint()
+          ..color = gold ? const Color(0xFFB8892A) : const Color(0xFF8D96A3)
+          ..style = PaintingStyle.stroke
+          ..strokeWidth = 2.5,
+      );
+      _label(c, center - Offset(0, rad * 0.16), v, rad * 0.78, const Color(0xFF3B3B3B));
+      _label(c, center + Offset(0, rad * 0.45), 'sen', rad * 0.34, const Color(0xFF3B3B3B));
+    }
+    if (cross) {
+      final p = Paint()
+        ..color = const Color(0xFFD32F2F)
+        ..strokeWidth = s.shortestSide * 0.1
+        ..strokeCap = StrokeCap.round;
+      c.drawLine(r.topLeft + const Offset(6, 6), r.bottomRight - const Offset(6, 6), p);
+      c.drawLine(r.topRight + const Offset(-6, 6), r.bottomLeft + const Offset(6, -6), p);
+    }
+  }
+
+  @override
+  bool shouldRepaint(_MoneyPainter o) => o.kind != kind || o.cross != cross;
 }

@@ -1,0 +1,51 @@
+{
+ "id": "ujian_diagnostik",
+ "template": "test",
+ "title": {
+  "ms": "Ujian Diagnostik",
+  "en": "Diagnostic Test",
+  "zh": "诊断测验"
+ },
+ "icon": "📋",
+ "sticker": "🎓",
+ "instruction": {
+  "ms": "Bahasa Melayu, English dan Matematik. Jom cuba!",
+  "en": "Malay, English and Maths. Give it a go!",
+  "zh": "马来语、英语和数学。试试看!"
+ },
+ "sources": [
+  {
+   "pack": "bm_suku_hilang",
+   "n": 3
+  },
+  {
+   "pack": "bm_cantum",
+   "n": 2
+  },
+  {
+   "pack": "bm_ayat",
+   "n": 3
+  },
+  {
+   "pack": "en_sentence",
+   "n": 3
+  },
+  {
+   "pack": "en_find_letter",
+   "n": 2
+  },
+  {
+   "pack": "en_spell",
+   "n": 2
+  },
+  {
+   "pack": "duit",
+   "n": 3
+  },
+  {
+   "pack": "besar_kecil",
+   "n": 2
+  }
+ ],
+ "items": []
+}

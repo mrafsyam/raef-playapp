@@ -54,3 +54,19 @@ Map files come from `tools/maps.py` (GeoJSON → simplified polygons).
 {"id": "ujian_mini", "template": "test", "sources": [{"pack": "bm_suku_kata", "n": 2}, ...], "items": []}
 ```
 Stars: 3 for ≥90% right first time, 2 for ≥60%, else 1. Shows a certificate.
+
+## pick_many
+Tap ALL the right answers (e.g. every picture that begins with C).
+```json
+{"prompt": {"text": "Cc"}, "say": "C", "label": "C",
+ "options": [{"emoji": "🐱", "sub": "cat"}, {"emoji": "🚗", "sub": "car"}, {"emoji": "🐶", "sub": "dog"}],
+ "answers": [0, 1], "optionSay": ["cat", "car", "dog"]}
+```
+
+## Money visual
+Any visual can show coins/notes: `{"money": ["s50", "s20", "RM1", "RM5", "RM10"], "crossed": 2}`.
+`s10/s20/s50` are sen coins, `RM1/RM5/RM10` are notes, `crossed` crosses out the last N pieces.
+`optionAspect` (e.g. 4.2 for sentences) makes pick tiles wide.
+
+Worksheet-style packs (bm_suku_hilang, bm_ayat, bm_cari_huruf, en_sentence, en_find_letter, duit,
+ujian_diagnostik) come from `tools/gen_worksheet.py`; run it after `tools/gen_content.py`.

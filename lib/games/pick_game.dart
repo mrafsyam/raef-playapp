@@ -60,6 +60,7 @@ class _PickGameState extends State<PickGame> {
   Widget build(BuildContext context) {
     final sc = uiScale(context);
     final prompt = Visual.fromJson(ctx.item['prompt']);
+    final aspect = (ctx.item['optionAspect'] as num?)?.toDouble() ?? 1.0;
     return GameLayout(
       prompt: Bouncy(
         sound: false,
@@ -71,7 +72,8 @@ class _PickGameState extends State<PickGame> {
       ),
       answers: TileGrid(
         count: options.length,
-        aspect: (ctx.item['optionAspect'] as num?)?.toDouble() ?? (options.length > 4 ? 1.0 : 1.0),
+        aspect: aspect,
+        maxTile: aspect > 1.5 ? 560 : 260,
         builder: (context, idx, w) {
           final i = order[idx];
           final v = Visual.fromJson(options[i]);

@@ -21,7 +21,10 @@
     "bm_suku_kata",
     "bm_cantum",
     "bm_huruf_awal",
-    "warna_bentuk"
+    "warna_bentuk",
+    "bm_suku_hilang",
+    "bm_ayat",
+    "bm_cari_huruf"
    ]
   },
   {
@@ -42,7 +45,8 @@
    "games": [
     "kira",
     "besar_kecil",
-    "tambah_tolak"
+    "tambah_tolak",
+    "duit"
    ]
   },
   {
@@ -64,7 +68,9 @@
     "en_everyday",
     "en_first_letter",
     "en_spell",
-    "en_words"
+    "en_words",
+    "en_sentence",
+    "en_find_letter"
    ]
   },
   {
@@ -146,7 +152,8 @@
     "zh": "幼儿园的大日子!完成小测验,获得证书。"
    },
    "games": [
-    "ujian_mini"
+    "ujian_mini",
+    "ujian_diagnostik"
    ]
   }
  ]

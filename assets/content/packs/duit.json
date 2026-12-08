@@ -1,0 +1,2153 @@
+{
+ "id": "duit",
+ "template": "pick",
+ "rounds": 20,
+ "title": {
+  "ms": "Duit",
+  "en": "Money",
+  "zh": "钱币"
+ },
+ "icon": "💰",
+ "sticker": "🪙",
+ "instruction": {
+  "ms": "Berapa jumlah duit ini?",
+  "en": "How much money is this?",
+  "zh": "一共多少钱?"
+ },
+ "items": [
+  {
+   "prompt": {
+    "money": [
+     "s50",
+     "s50"
+    ]
+   },
+   "instruction": {
+    "ms": "Berapa jumlah duit ini?",
+    "en": "How much money is this?",
+    "zh": "一共多少钱?"
+   },
+   "options": [
+    {
+     "text": "RM1"
+    },
+    {
+     "text": "90 sen"
+    },
+    {
+     "text": "110 sen"
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    {
+     "ms": "1 ringgit",
+     "en": "1 ringgit",
+     "zh": "1令吉"
+    },
+    {
+     "ms": "90 sen",
+     "en": "90 sen",
+     "zh": "90仙"
+    },
+    {
+     "ms": "110 sen",
+     "en": "110 sen",
+     "zh": "110仙"
+    }
+   ],
+   "optionAspect": 2.2
+  },
+  {
+   "prompt": {
+    "money": [
+     "s50",
+     "s10"
+    ]
+   },
+   "instruction": {
+    "ms": "Berapa jumlah duit ini?",
+    "en": "How much money is this?",
+    "zh": "一共多少钱?"
+   },
+   "options": [
+    {
+     "text": "60 sen"
+    },
+    {
+     "text": "40 sen"
+    },
+    {
+     "text": "90 sen"
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    {
+     "ms": "60 sen",
+     "en": "60 sen",
+     "zh": "60仙"
+    },
+    {
+     "ms": "40 sen",
+     "en": "40 sen",
+     "zh": "40仙"
+    },
+    {
+     "ms": "90 sen",
+     "en": "90 sen",
+     "zh": "90仙"
+    }
+   ],
+   "optionAspect": 2.2
+  },
+  {
+   "prompt": {
+    "money": [
+     "s20",
+     "s20",
+     "s10",
+     "s10",
+     "s10"
+    ]
+   },
+   "instruction": {
+    "ms": "Berapa jumlah duit ini?",
+    "en": "How much money is this?",
+    "zh": "一共多少钱?"
+   },
+   "options": [
+    {
+     "text": "70 sen"
+    },
+    {
+     "text": "50 sen"
+    },
+    {
+     "text": "90 sen"
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    {
+     "ms": "70 sen",
+     "en": "70 sen",
+     "zh": "70仙"
+    },
+    {
+     "ms": "50 sen",
+     "en": "50 sen",
+     "zh": "50仙"
+    },
+    {
+     "ms": "90 sen",
+     "en": "90 sen",
+     "zh": "90仙"
+    }
+   ],
+   "optionAspect": 2.2
+  },
+  {
+   "prompt": {
+    "money": [
+     "s10",
+     "s10",
+     "s10"
+    ]
+   },
+   "instruction": {
+    "ms": "Berapa jumlah duit ini?",
+    "en": "How much money is this?",
+    "zh": "一共多少钱?"
+   },
+   "options": [
+    {
+     "text": "30 sen"
+    },
+    {
+     "text": "50 sen"
+    },
+    {
+     "text": "10 sen"
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    {
+     "ms": "30 sen",
+     "en": "30 sen",
+     "zh": "30仙"
+    },
+    {
+     "ms": "50 sen",
+     "en": "50 sen",
+     "zh": "50仙"
+    },
+    {
+     "ms": "10 sen",
+     "en": "10 sen",
+     "zh": "10仙"
+    }
+   ],
+   "optionAspect": 2.2
+  },
+  {
+   "prompt": {
+    "money": [
+     "s50",
+     "s10",
+     "s10"
+    ]
+   },
+   "instruction": {
+    "ms": "Berapa jumlah duit ini?",
+    "en": "How much money is this?",
+    "zh": "一共多少钱?"
+   },
+   "options": [
+    {
+     "text": "70 sen"
+    },
+    {
+     "text": "RM1"
+    },
+    {
+     "text": "80 sen"
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    {
+     "ms": "70 sen",
+     "en": "70 sen",
+     "zh": "70仙"
+    },
+    {
+     "ms": "1 ringgit",
+     "en": "1 ringgit",
+     "zh": "1令吉"
+    },
+    {
+     "ms": "80 sen",
+     "en": "80 sen",
+     "zh": "80仙"
+    }
+   ],
+   "optionAspect": 2.2
+  },
+  {
+   "prompt": {
+    "money": [
+     "s20",
+     "s10"
+    ]
+   },
+   "instruction": {
+    "ms": "Berapa jumlah duit ini?",
+    "en": "How much money is this?",
+    "zh": "一共多少钱?"
+   },
+   "options": [
+    {
+     "text": "30 sen"
+    },
+    {
+     "text": "10 sen"
+    },
+    {
+     "text": "20 sen"
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    {
+     "ms": "30 sen",
+     "en": "30 sen",
+     "zh": "30仙"
+    },
+    {
+     "ms": "10 sen",
+     "en": "10 sen",
+     "zh": "10仙"
+    },
+    {
+     "ms": "20 sen",
+     "en": "20 sen",
+     "zh": "20仙"
+    }
+   ],
+   "optionAspect": 2.2
+  },
+  {
+   "prompt": {
+    "money": [
+     "s50",
+     "s20",
+     "s20",
+     "s10"
+    ]
+   },
+   "instruction": {
+    "ms": "Berapa jumlah duit ini?",
+    "en": "How much money is this?",
+    "zh": "一共多少钱?"
+   },
+   "options": [
+    {
+     "text": "RM1"
+    },
+    {
+     "text": "80 sen"
+    },
+    {
+     "text": "120 sen"
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    {
+     "ms": "1 ringgit",
+     "en": "1 ringgit",
+     "zh": "1令吉"
+    },
+    {
+     "ms": "80 sen",
+     "en": "80 sen",
+     "zh": "80仙"
+    },
+    {
+     "ms": "120 sen",
+     "en": "120 sen",
+     "zh": "120仙"
+    }
+   ],
+   "optionAspect": 2.2
+  },
+  {
+   "prompt": {
+    "money": [
+     "s10",
+     "s10"
+    ]
+   },
+   "instruction": {
+    "ms": "Berapa jumlah duit ini?",
+    "en": "How much money is this?",
+    "zh": "一共多少钱?"
+   },
+   "options": [
+    {
+     "text": "20 sen"
+    },
+    {
+     "text": "10 sen"
+    },
+    {
+     "text": "50 sen"
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    {
+     "ms": "20 sen",
+     "en": "20 sen",
+     "zh": "20仙"
+    },
+    {
+     "ms": "10 sen",
+     "en": "10 sen",
+     "zh": "10仙"
+    },
+    {
+     "ms": "50 sen",
+     "en": "50 sen",
+     "zh": "50仙"
+    }
+   ],
+   "optionAspect": 2.2
+  },
+  {
+   "prompt": {
+    "money": [
+     "s50",
+     "s20",
+     "s20",
+     "s10"
+    ]
+   },
+   "instruction": {
+    "ms": "Berapa jumlah duit ini?",
+    "en": "How much money is this?",
+    "zh": "一共多少钱?"
+   },
+   "options": [
+    {
+     "text": "RM1"
+    },
+    {
+     "text": "110 sen"
+    },
+    {
+     "text": "90 sen"
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    {
+     "ms": "1 ringgit",
+     "en": "1 ringgit",
+     "zh": "1令吉"
+    },
+    {
+     "ms": "110 sen",
+     "en": "110 sen",
+     "zh": "110仙"
+    },
+    {
+     "ms": "90 sen",
+     "en": "90 sen",
+     "zh": "90仙"
+    }
+   ],
+   "optionAspect": 2.2
+  },
+  {
+   "prompt": {
+    "money": [
+     "s10",
+     "s10"
+    ]
+   },
+   "instruction": {
+    "ms": "Berapa jumlah duit ini?",
+    "en": "How much money is this?",
+    "zh": "一共多少钱?"
+   },
+   "options": [
+    {
+     "text": "20 sen"
+    },
+    {
+     "text": "40 sen"
+    },
+    {
+     "text": "10 sen"
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    {
+     "ms": "20 sen",
+     "en": "20 sen",
+     "zh": "20仙"
+    },
+    {
+     "ms": "40 sen",
+     "en": "40 sen",
+     "zh": "40仙"
+    },
+    {
+     "ms": "10 sen",
+     "en": "10 sen",
+     "zh": "10仙"
+    }
+   ],
+   "optionAspect": 2.2
+  },
+  {
+   "prompt": {
+    "money": [
+     "s10",
+     "s10"
+    ]
+   },
+   "instruction": {
+    "ms": "Berapa jumlah duit ini?",
+    "en": "How much money is this?",
+    "zh": "一共多少钱?"
+   },
+   "options": [
+    {
+     "text": "20 sen"
+    },
+    {
+     "text": "10 sen"
+    },
+    {
+     "text": "30 sen"
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    {
+     "ms": "20 sen",
+     "en": "20 sen",
+     "zh": "20仙"
+    },
+    {
+     "ms": "10 sen",
+     "en": "10 sen",
+     "zh": "10仙"
+    },
+    {
+     "ms": "30 sen",
+     "en": "30 sen",
+     "zh": "30仙"
+    }
+   ],
+   "optionAspect": 2.2
+  },
+  {
+   "prompt": {
+    "money": [
+     "s50",
+     "s20",
+     "s10"
+    ]
+   },
+   "instruction": {
+    "ms": "Berapa jumlah duit ini?",
+    "en": "How much money is this?",
+    "zh": "一共多少钱?"
+   },
+   "options": [
+    {
+     "text": "80 sen"
+    },
+    {
+     "text": "70 sen"
+    },
+    {
+     "text": "RM1"
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    {
+     "ms": "80 sen",
+     "en": "80 sen",
+     "zh": "80仙"
+    },
+    {
+     "ms": "70 sen",
+     "en": "70 sen",
+     "zh": "70仙"
+    },
+    {
+     "ms": "1 ringgit",
+     "en": "1 ringgit",
+     "zh": "1令吉"
+    }
+   ],
+   "optionAspect": 2.2
+  },
+  {
+   "prompt": {
+    "money": [
+     "s50",
+     "s20",
+     "s10",
+     "s10",
+     "s10"
+    ]
+   },
+   "instruction": {
+    "ms": "Berapa jumlah duit ini?",
+    "en": "How much money is this?",
+    "zh": "一共多少钱?"
+   },
+   "options": [
+    {
+     "text": "RM1"
+    },
+    {
+     "text": "110 sen"
+    },
+    {
+     "text": "70 sen"
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    {
+     "ms": "1 ringgit",
+     "en": "1 ringgit",
+     "zh": "1令吉"
+    },
+    {
+     "ms": "110 sen",
+     "en": "110 sen",
+     "zh": "110仙"
+    },
+    {
+     "ms": "70 sen",
+     "en": "70 sen",
+     "zh": "70仙"
+    }
+   ],
+   "optionAspect": 2.2
+  },
+  {
+   "prompt": {
+    "money": [
+     "s20",
+     "s20",
+     "s20",
+     "s10",
+     "s10"
+    ]
+   },
+   "instruction": {
+    "ms": "Berapa jumlah duit ini?",
+    "en": "How much money is this?",
+    "zh": "一共多少钱?"
+   },
+   "options": [
+    {
+     "text": "80 sen"
+    },
+    {
+     "text": "60 sen"
+    },
+    {
+     "text": "90 sen"
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    {
+     "ms": "80 sen",
+     "en": "80 sen",
+     "zh": "80仙"
+    },
+    {
+     "ms": "60 sen",
+     "en": "60 sen",
+     "zh": "60仙"
+    },
+    {
+     "ms": "90 sen",
+     "en": "90 sen",
+     "zh": "90仙"
+    }
+   ],
+   "optionAspect": 2.2
+  },
+  {
+   "prompt": {
+    "text": "30 sen"
+   },
+   "say": {
+    "ms": "30 sen",
+    "en": "30 sen",
+    "zh": "30仙"
+   },
+   "instruction": {
+    "ms": "Pilih duit yang sama dengan {label}!",
+    "en": "Pick the coins that make {label}!",
+    "zh": "选出等于{label}的硬币!"
+   },
+   "label": "30 sen",
+   "options": [
+    {
+     "money": [
+      "s20",
+      "s10"
+     ]
+    },
+    {
+     "money": [
+      "s50",
+      "s50",
+      "s10",
+      "s10"
+     ]
+    },
+    {
+     "money": [
+      "s10",
+      "s10"
+     ]
+    }
+   ],
+   "answer": 0,
+   "optionAspect": 1.4
+  },
+  {
+   "prompt": {
+    "text": "40 sen"
+   },
+   "say": {
+    "ms": "40 sen",
+    "en": "40 sen",
+    "zh": "40仙"
+   },
+   "instruction": {
+    "ms": "Pilih duit yang sama dengan {label}!",
+    "en": "Pick the coins that make {label}!",
+    "zh": "选出等于{label}的硬币!"
+   },
+   "label": "40 sen",
+   "options": [
+    {
+     "money": [
+      "s20",
+      "s10",
+      "s10"
+     ]
+    },
+    {
+     "money": [
+      "s20",
+      "s10"
+     ]
+    },
+    {
+     "money": [
+      "s50",
+      "s10"
+     ]
+    }
+   ],
+   "answer": 0,
+   "optionAspect": 1.4
+  },
+  {
+   "prompt": {
+    "text": "50 sen"
+   },
+   "say": {
+    "ms": "50 sen",
+    "en": "50 sen",
+    "zh": "50仙"
+   },
+   "instruction": {
+    "ms": "Pilih duit yang sama dengan {label}!",
+    "en": "Pick the coins that make {label}!",
+    "zh": "选出等于{label}的硬币!"
+   },
+   "label": "50 sen",
+   "options": [
+    {
+     "money": [
+      "s20",
+      "s20",
+      "s10"
+     ]
+    },
+    {
+     "money": [
+      "s50",
+      "s20",
+      "s20",
+      "s10"
+     ]
+    },
+    {
+     "money": [
+      "s50",
+      "s50",
+      "s20"
+     ]
+    }
+   ],
+   "answer": 0,
+   "optionAspect": 1.4
+  },
+  {
+   "prompt": {
+    "text": "50 sen"
+   },
+   "say": {
+    "ms": "50 sen",
+    "en": "50 sen",
+    "zh": "50仙"
+   },
+   "instruction": {
+    "ms": "Pilih duit yang sama dengan {label}!",
+    "en": "Pick the coins that make {label}!",
+    "zh": "选出等于{label}的硬币!"
+   },
+   "label": "50 sen",
+   "options": [
+    {
+     "money": [
+      "s20",
+      "s20",
+      "s10"
+     ]
+    },
+    {
+     "money": [
+      "s50",
+      "s10"
+     ]
+    },
+    {
+     "money": [
+      "s10",
+      "s10"
+     ]
+    }
+   ],
+   "answer": 0,
+   "optionAspect": 1.4
+  },
+  {
+   "prompt": {
+    "text": "60 sen"
+   },
+   "say": {
+    "ms": "60 sen",
+    "en": "60 sen",
+    "zh": "60仙"
+   },
+   "instruction": {
+    "ms": "Pilih duit yang sama dengan {label}!",
+    "en": "Pick the coins that make {label}!",
+    "zh": "选出等于{label}的硬币!"
+   },
+   "label": "60 sen",
+   "options": [
+    {
+     "money": [
+      "s20",
+      "s10",
+      "s10",
+      "s10",
+      "s10"
+     ]
+    },
+    {
+     "money": [
+      "s50",
+      "s20"
+     ]
+    },
+    {
+     "money": [
+      "s50",
+      "s50",
+      "s10",
+      "s10"
+     ]
+    }
+   ],
+   "answer": 0,
+   "optionAspect": 1.4
+  },
+  {
+   "prompt": {
+    "text": "70 sen"
+   },
+   "say": {
+    "ms": "70 sen",
+    "en": "70 sen",
+    "zh": "70仙"
+   },
+   "instruction": {
+    "ms": "Pilih duit yang sama dengan {label}!",
+    "en": "Pick the coins that make {label}!",
+    "zh": "选出等于{label}的硬币!"
+   },
+   "label": "70 sen",
+   "options": [
+    {
+     "money": [
+      "s20",
+      "s20",
+      "s20",
+      "s10"
+     ]
+    },
+    {
+     "money": [
+      "s50",
+      "s20",
+      "s20",
+      "s20",
+      "s10"
+     ]
+    },
+    {
+     "money": [
+      "s20",
+      "s10"
+     ]
+    }
+   ],
+   "answer": 0,
+   "optionAspect": 1.4
+  },
+  {
+   "prompt": {
+    "text": "80 sen"
+   },
+   "say": {
+    "ms": "80 sen",
+    "en": "80 sen",
+    "zh": "80仙"
+   },
+   "instruction": {
+    "ms": "Pilih duit yang sama dengan {label}!",
+    "en": "Pick the coins that make {label}!",
+    "zh": "选出等于{label}的硬币!"
+   },
+   "label": "80 sen",
+   "options": [
+    {
+     "money": [
+      "s20",
+      "s20",
+      "s20",
+      "s10",
+      "s10"
+     ]
+    },
+    {
+     "money": [
+      "s20",
+      "s20"
+     ]
+    },
+    {
+     "money": [
+      "s50",
+      "s20",
+      "s10",
+      "s10"
+     ]
+    }
+   ],
+   "answer": 0,
+   "optionAspect": 1.4
+  },
+  {
+   "prompt": {
+    "text": "RM1"
+   },
+   "say": {
+    "ms": "1 ringgit",
+    "en": "1 ringgit",
+    "zh": "1令吉"
+   },
+   "instruction": {
+    "ms": "Pilih duit yang sama dengan {label}!",
+    "en": "Pick the coins that make {label}!",
+    "zh": "选出等于{label}的硬币!"
+   },
+   "label": "RM1",
+   "options": [
+    {
+     "money": [
+      "s50",
+      "s20",
+      "s20",
+      "s10"
+     ]
+    },
+    {
+     "money": [
+      "s50",
+      "s20",
+      "s20",
+      "s20"
+     ]
+    },
+    {
+     "money": [
+      "s10",
+      "s10"
+     ]
+    }
+   ],
+   "answer": 0,
+   "optionAspect": 1.4
+  },
+  {
+   "prompt": {
+    "text": "RM1"
+   },
+   "say": {
+    "ms": "1 ringgit",
+    "en": "1 ringgit",
+    "zh": "1令吉"
+   },
+   "instruction": {
+    "ms": "Pilih duit yang sama dengan {label}!",
+    "en": "Pick the coins that make {label}!",
+    "zh": "选出等于{label}的硬币!"
+   },
+   "label": "RM1",
+   "options": [
+    {
+     "money": [
+      "s50",
+      "s50"
+     ]
+    },
+    {
+     "money": [
+      "s10",
+      "s10",
+      "s10",
+      "s10",
+      "s10"
+     ]
+    },
+    {
+     "money": [
+      "s50",
+      "s20",
+      "s20",
+      "s10",
+      "s10"
+     ]
+    }
+   ],
+   "answer": 0,
+   "optionAspect": 1.4
+  },
+  {
+   "prompt": {
+    "text": "90 sen"
+   },
+   "say": {
+    "ms": "90 sen",
+    "en": "90 sen",
+    "zh": "90仙"
+   },
+   "instruction": {
+    "ms": "Pilih duit yang sama dengan {label}!",
+    "en": "Pick the coins that make {label}!",
+    "zh": "选出等于{label}的硬币!"
+   },
+   "label": "90 sen",
+   "options": [
+    {
+     "money": [
+      "s50",
+      "s20",
+      "s20"
+     ]
+    },
+    {
+     "money": [
+      "s50",
+      "s20"
+     ]
+    },
+    {
+     "money": [
+      "s20",
+      "s20",
+      "s20",
+      "s20"
+     ]
+    }
+   ],
+   "answer": 0,
+   "optionAspect": 1.4
+  },
+  {
+   "prompt": {
+    "money": [
+     "RM1"
+    ]
+   },
+   "instruction": {
+    "ms": "Berapa jumlah duit ini?",
+    "en": "How much money is this?",
+    "zh": "一共多少钱?"
+   },
+   "options": [
+    {
+     "text": "RM1"
+    },
+    {
+     "text": "RM3"
+    },
+    {
+     "text": "RM4"
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    {
+     "ms": "1 ringgit",
+     "en": "1 ringgit",
+     "zh": "1令吉"
+    },
+    {
+     "ms": "3 ringgit",
+     "en": "3 ringgit",
+     "zh": "3令吉"
+    },
+    {
+     "ms": "4 ringgit",
+     "en": "4 ringgit",
+     "zh": "4令吉"
+    }
+   ],
+   "optionAspect": 2.2
+  },
+  {
+   "prompt": {
+    "money": [
+     "RM5",
+     "RM1",
+     "RM1",
+     "RM1",
+     "RM1"
+    ]
+   },
+   "instruction": {
+    "ms": "Berapa jumlah duit ini?",
+    "en": "How much money is this?",
+    "zh": "一共多少钱?"
+   },
+   "options": [
+    {
+     "text": "RM9"
+    },
+    {
+     "text": "RM7"
+    },
+    {
+     "text": "RM12"
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    {
+     "ms": "9 ringgit",
+     "en": "9 ringgit",
+     "zh": "9令吉"
+    },
+    {
+     "ms": "7 ringgit",
+     "en": "7 ringgit",
+     "zh": "7令吉"
+    },
+    {
+     "ms": "12 ringgit",
+     "en": "12 ringgit",
+     "zh": "12令吉"
+    }
+   ],
+   "optionAspect": 2.2
+  },
+  {
+   "prompt": {
+    "money": [
+     "RM5",
+     "RM1"
+    ]
+   },
+   "instruction": {
+    "ms": "Berapa jumlah duit ini?",
+    "en": "How much money is this?",
+    "zh": "一共多少钱?"
+   },
+   "options": [
+    {
+     "text": "RM6"
+    },
+    {
+     "text": "RM7"
+    },
+    {
+     "text": "RM9"
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    {
+     "ms": "6 ringgit",
+     "en": "6 ringgit",
+     "zh": "6令吉"
+    },
+    {
+     "ms": "7 ringgit",
+     "en": "7 ringgit",
+     "zh": "7令吉"
+    },
+    {
+     "ms": "9 ringgit",
+     "en": "9 ringgit",
+     "zh": "9令吉"
+    }
+   ],
+   "optionAspect": 2.2
+  },
+  {
+   "prompt": {
+    "money": [
+     "RM5",
+     "RM1",
+     "RM1",
+     "RM1"
+    ]
+   },
+   "instruction": {
+    "ms": "Berapa jumlah duit ini?",
+    "en": "How much money is this?",
+    "zh": "一共多少钱?"
+   },
+   "options": [
+    {
+     "text": "RM8"
+    },
+    {
+     "text": "RM5"
+    },
+    {
+     "text": "RM6"
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    {
+     "ms": "8 ringgit",
+     "en": "8 ringgit",
+     "zh": "8令吉"
+    },
+    {
+     "ms": "5 ringgit",
+     "en": "5 ringgit",
+     "zh": "5令吉"
+    },
+    {
+     "ms": "6 ringgit",
+     "en": "6 ringgit",
+     "zh": "6令吉"
+    }
+   ],
+   "optionAspect": 2.2
+  },
+  {
+   "prompt": {
+    "money": [
+     "RM10",
+     "RM5",
+     "RM1",
+     "RM1"
+    ]
+   },
+   "instruction": {
+    "ms": "Berapa jumlah duit ini?",
+    "en": "How much money is this?",
+    "zh": "一共多少钱?"
+   },
+   "options": [
+    {
+     "text": "RM17"
+    },
+    {
+     "text": "RM19"
+    },
+    {
+     "text": "RM15"
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    {
+     "ms": "17 ringgit",
+     "en": "17 ringgit",
+     "zh": "17令吉"
+    },
+    {
+     "ms": "19 ringgit",
+     "en": "19 ringgit",
+     "zh": "19令吉"
+    },
+    {
+     "ms": "15 ringgit",
+     "en": "15 ringgit",
+     "zh": "15令吉"
+    }
+   ],
+   "optionAspect": 2.2
+  },
+  {
+   "prompt": {
+    "money": [
+     "RM1"
+    ]
+   },
+   "instruction": {
+    "ms": "Berapa jumlah duit ini?",
+    "en": "How much money is this?",
+    "zh": "一共多少钱?"
+   },
+   "options": [
+    {
+     "text": "RM1"
+    },
+    {
+     "text": "RM4"
+    },
+    {
+     "text": "RM2"
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    {
+     "ms": "1 ringgit",
+     "en": "1 ringgit",
+     "zh": "1令吉"
+    },
+    {
+     "ms": "4 ringgit",
+     "en": "4 ringgit",
+     "zh": "4令吉"
+    },
+    {
+     "ms": "2 ringgit",
+     "en": "2 ringgit",
+     "zh": "2令吉"
+    }
+   ],
+   "optionAspect": 2.2
+  },
+  {
+   "prompt": {
+    "money": [
+     "RM10",
+     "RM1",
+     "RM1",
+     "RM1",
+     "RM1"
+    ]
+   },
+   "instruction": {
+    "ms": "Berapa jumlah duit ini?",
+    "en": "How much money is this?",
+    "zh": "一共多少钱?"
+   },
+   "options": [
+    {
+     "text": "RM14"
+    },
+    {
+     "text": "RM12"
+    },
+    {
+     "text": "RM11"
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    {
+     "ms": "14 ringgit",
+     "en": "14 ringgit",
+     "zh": "14令吉"
+    },
+    {
+     "ms": "12 ringgit",
+     "en": "12 ringgit",
+     "zh": "12令吉"
+    },
+    {
+     "ms": "11 ringgit",
+     "en": "11 ringgit",
+     "zh": "11令吉"
+    }
+   ],
+   "optionAspect": 2.2
+  },
+  {
+   "prompt": {
+    "money": [
+     "RM1",
+     "RM1"
+    ]
+   },
+   "instruction": {
+    "ms": "Berapa jumlah duit ini?",
+    "en": "How much money is this?",
+    "zh": "一共多少钱?"
+   },
+   "options": [
+    {
+     "text": "RM2"
+    },
+    {
+     "text": "RM5"
+    },
+    {
+     "text": "RM1"
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    {
+     "ms": "2 ringgit",
+     "en": "2 ringgit",
+     "zh": "2令吉"
+    },
+    {
+     "ms": "5 ringgit",
+     "en": "5 ringgit",
+     "zh": "5令吉"
+    },
+    {
+     "ms": "1 ringgit",
+     "en": "1 ringgit",
+     "zh": "1令吉"
+    }
+   ],
+   "optionAspect": 2.2
+  },
+  {
+   "prompt": {
+    "money": [
+     "RM5",
+     "RM1",
+     "RM1",
+     "RM1",
+     "RM1"
+    ]
+   },
+   "instruction": {
+    "ms": "Berapa jumlah duit ini?",
+    "en": "How much money is this?",
+    "zh": "一共多少钱?"
+   },
+   "options": [
+    {
+     "text": "RM9"
+    },
+    {
+     "text": "RM7"
+    },
+    {
+     "text": "RM11"
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    {
+     "ms": "9 ringgit",
+     "en": "9 ringgit",
+     "zh": "9令吉"
+    },
+    {
+     "ms": "7 ringgit",
+     "en": "7 ringgit",
+     "zh": "7令吉"
+    },
+    {
+     "ms": "11 ringgit",
+     "en": "11 ringgit",
+     "zh": "11令吉"
+    }
+   ],
+   "optionAspect": 2.2
+  },
+  {
+   "prompt": {
+    "money": [
+     "RM5",
+     "RM1",
+     "RM1",
+     "RM1"
+    ]
+   },
+   "instruction": {
+    "ms": "Berapa jumlah duit ini?",
+    "en": "How much money is this?",
+    "zh": "一共多少钱?"
+   },
+   "options": [
+    {
+     "text": "RM8"
+    },
+    {
+     "text": "RM10"
+    },
+    {
+     "text": "RM6"
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    {
+     "ms": "8 ringgit",
+     "en": "8 ringgit",
+     "zh": "8令吉"
+    },
+    {
+     "ms": "10 ringgit",
+     "en": "10 ringgit",
+     "zh": "10令吉"
+    },
+    {
+     "ms": "6 ringgit",
+     "en": "6 ringgit",
+     "zh": "6令吉"
+    }
+   ],
+   "optionAspect": 2.2
+  },
+  {
+   "prompt": {
+    "money": [
+     "RM1",
+     "RM1",
+     "RM1",
+     "RM1"
+    ],
+    "crossed": 1,
+    "sub": "RM4 − RM1 = ?"
+   },
+   "say": {
+    "ms": "4 ringgit tolak 1 ringgit",
+    "en": "4 ringgit minus 1 ringgit",
+    "zh": "4令吉减1令吉"
+   },
+   "instruction": {
+    "ms": "Raef belanja duit yang dipangkah. Berapa baki?",
+    "en": "Raef spent the crossed-out notes. How much is left?",
+    "zh": "Raef花掉了打叉的钱。还剩多少?"
+   },
+   "options": [
+    {
+     "text": "RM3"
+    },
+    {
+     "text": "RM0"
+    },
+    {
+     "text": "RM6"
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    {
+     "ms": "3 ringgit",
+     "en": "3 ringgit",
+     "zh": "3令吉"
+    },
+    {
+     "ms": "0 ringgit",
+     "en": "0 ringgit",
+     "zh": "0令吉"
+    },
+    {
+     "ms": "6 ringgit",
+     "en": "6 ringgit",
+     "zh": "6令吉"
+    }
+   ],
+   "optionAspect": 2.2
+  },
+  {
+   "prompt": {
+    "money": [
+     "RM1",
+     "RM1",
+     "RM1",
+     "RM1",
+     "RM1"
+    ],
+    "crossed": 2,
+    "sub": "RM5 − RM2 = ?"
+   },
+   "say": {
+    "ms": "5 ringgit tolak 2 ringgit",
+    "en": "5 ringgit minus 2 ringgit",
+    "zh": "5令吉减2令吉"
+   },
+   "instruction": {
+    "ms": "Raef belanja duit yang dipangkah. Berapa baki?",
+    "en": "Raef spent the crossed-out notes. How much is left?",
+    "zh": "Raef花掉了打叉的钱。还剩多少?"
+   },
+   "options": [
+    {
+     "text": "RM3"
+    },
+    {
+     "text": "RM0"
+    },
+    {
+     "text": "RM1"
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    {
+     "ms": "3 ringgit",
+     "en": "3 ringgit",
+     "zh": "3令吉"
+    },
+    {
+     "ms": "0 ringgit",
+     "en": "0 ringgit",
+     "zh": "0令吉"
+    },
+    {
+     "ms": "1 ringgit",
+     "en": "1 ringgit",
+     "zh": "1令吉"
+    }
+   ],
+   "optionAspect": 2.2
+  },
+  {
+   "prompt": {
+    "money": [
+     "RM1",
+     "RM1",
+     "RM1",
+     "RM1",
+     "RM1",
+     "RM1"
+    ],
+    "crossed": 3,
+    "sub": "RM6 − RM3 = ?"
+   },
+   "say": {
+    "ms": "6 ringgit tolak 3 ringgit",
+    "en": "6 ringgit minus 3 ringgit",
+    "zh": "6令吉减3令吉"
+   },
+   "instruction": {
+    "ms": "Raef belanja duit yang dipangkah. Berapa baki?",
+    "en": "Raef spent the crossed-out notes. How much is left?",
+    "zh": "Raef花掉了打叉的钱。还剩多少?"
+   },
+   "options": [
+    {
+     "text": "RM3"
+    },
+    {
+     "text": "RM6"
+    },
+    {
+     "text": "RM1"
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    {
+     "ms": "3 ringgit",
+     "en": "3 ringgit",
+     "zh": "3令吉"
+    },
+    {
+     "ms": "6 ringgit",
+     "en": "6 ringgit",
+     "zh": "6令吉"
+    },
+    {
+     "ms": "1 ringgit",
+     "en": "1 ringgit",
+     "zh": "1令吉"
+    }
+   ],
+   "optionAspect": 2.2
+  },
+  {
+   "prompt": {
+    "money": [
+     "RM1",
+     "RM1",
+     "RM1",
+     "RM1",
+     "RM1"
+    ],
+    "crossed": 4,
+    "sub": "RM5 − RM4 = ?"
+   },
+   "say": {
+    "ms": "5 ringgit tolak 4 ringgit",
+    "en": "5 ringgit minus 4 ringgit",
+    "zh": "5令吉减4令吉"
+   },
+   "instruction": {
+    "ms": "Raef belanja duit yang dipangkah. Berapa baki?",
+    "en": "Raef spent the crossed-out notes. How much is left?",
+    "zh": "Raef花掉了打叉的钱。还剩多少?"
+   },
+   "options": [
+    {
+     "text": "RM1"
+    },
+    {
+     "text": "RM3"
+    },
+    {
+     "text": "RM2"
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    {
+     "ms": "1 ringgit",
+     "en": "1 ringgit",
+     "zh": "1令吉"
+    },
+    {
+     "ms": "3 ringgit",
+     "en": "3 ringgit",
+     "zh": "3令吉"
+    },
+    {
+     "ms": "2 ringgit",
+     "en": "2 ringgit",
+     "zh": "2令吉"
+    }
+   ],
+   "optionAspect": 2.2
+  },
+  {
+   "prompt": {
+    "money": [
+     "RM1",
+     "RM1",
+     "RM1",
+     "RM1",
+     "RM1",
+     "RM1",
+     "RM1"
+    ],
+    "crossed": 1,
+    "sub": "RM7 − RM1 = ?"
+   },
+   "say": {
+    "ms": "7 ringgit tolak 1 ringgit",
+    "en": "7 ringgit minus 1 ringgit",
+    "zh": "7令吉减1令吉"
+   },
+   "instruction": {
+    "ms": "Raef belanja duit yang dipangkah. Berapa baki?",
+    "en": "Raef spent the crossed-out notes. How much is left?",
+    "zh": "Raef花掉了打叉的钱。还剩多少?"
+   },
+   "options": [
+    {
+     "text": "RM6"
+    },
+    {
+     "text": "RM4"
+    },
+    {
+     "text": "RM9"
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    {
+     "ms": "6 ringgit",
+     "en": "6 ringgit",
+     "zh": "6令吉"
+    },
+    {
+     "ms": "4 ringgit",
+     "en": "4 ringgit",
+     "zh": "4令吉"
+    },
+    {
+     "ms": "9 ringgit",
+     "en": "9 ringgit",
+     "zh": "9令吉"
+    }
+   ],
+   "optionAspect": 2.2
+  },
+  {
+   "prompt": {
+    "money": [
+     "RM1",
+     "RM1",
+     "RM1",
+     "RM1",
+     "RM1",
+     "RM1",
+     "RM1",
+     "RM1"
+    ],
+    "crossed": 5,
+    "sub": "RM8 − RM5 = ?"
+   },
+   "say": {
+    "ms": "8 ringgit tolak 5 ringgit",
+    "en": "8 ringgit minus 5 ringgit",
+    "zh": "8令吉减5令吉"
+   },
+   "instruction": {
+    "ms": "Raef belanja duit yang dipangkah. Berapa baki?",
+    "en": "Raef spent the crossed-out notes. How much is left?",
+    "zh": "Raef花掉了打叉的钱。还剩多少?"
+   },
+   "options": [
+    {
+     "text": "RM3"
+    },
+    {
+     "text": "RM5"
+    },
+    {
+     "text": "RM0"
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    {
+     "ms": "3 ringgit",
+     "en": "3 ringgit",
+     "zh": "3令吉"
+    },
+    {
+     "ms": "5 ringgit",
+     "en": "5 ringgit",
+     "zh": "5令吉"
+    },
+    {
+     "ms": "0 ringgit",
+     "en": "0 ringgit",
+     "zh": "0令吉"
+    }
+   ],
+   "optionAspect": 2.2
+  },
+  {
+   "prompt": {
+    "money": [
+     "RM1",
+     "RM1",
+     "RM1",
+     "RM1",
+     "RM1",
+     "RM1",
+     "RM1",
+     "RM1",
+     "RM1"
+    ],
+    "crossed": 8,
+    "sub": "RM9 − RM8 = ?"
+   },
+   "say": {
+    "ms": "9 ringgit tolak 8 ringgit",
+    "en": "9 ringgit minus 8 ringgit",
+    "zh": "9令吉减8令吉"
+   },
+   "instruction": {
+    "ms": "Raef belanja duit yang dipangkah. Berapa baki?",
+    "en": "Raef spent the crossed-out notes. How much is left?",
+    "zh": "Raef花掉了打叉的钱。还剩多少?"
+   },
+   "options": [
+    {
+     "text": "RM1"
+    },
+    {
+     "text": "RM4"
+    },
+    {
+     "text": "RM2"
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    {
+     "ms": "1 ringgit",
+     "en": "1 ringgit",
+     "zh": "1令吉"
+    },
+    {
+     "ms": "4 ringgit",
+     "en": "4 ringgit",
+     "zh": "4令吉"
+    },
+    {
+     "ms": "2 ringgit",
+     "en": "2 ringgit",
+     "zh": "2令吉"
+    }
+   ],
+   "optionAspect": 2.2
+  },
+  {
+   "prompt": {
+    "money": [
+     "RM1",
+     "RM1",
+     "RM1",
+     "RM1",
+     "RM1",
+     "RM1",
+     "RM1",
+     "RM1"
+    ],
+    "crossed": 6,
+    "sub": "RM8 − RM6 = ?"
+   },
+   "say": {
+    "ms": "8 ringgit tolak 6 ringgit",
+    "en": "8 ringgit minus 6 ringgit",
+    "zh": "8令吉减6令吉"
+   },
+   "instruction": {
+    "ms": "Raef belanja duit yang dipangkah. Berapa baki?",
+    "en": "Raef spent the crossed-out notes. How much is left?",
+    "zh": "Raef花掉了打叉的钱。还剩多少?"
+   },
+   "options": [
+    {
+     "text": "RM2"
+    },
+    {
+     "text": "RM3"
+    },
+    {
+     "text": "RM4"
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    {
+     "ms": "2 ringgit",
+     "en": "2 ringgit",
+     "zh": "2令吉"
+    },
+    {
+     "ms": "3 ringgit",
+     "en": "3 ringgit",
+     "zh": "3令吉"
+    },
+    {
+     "ms": "4 ringgit",
+     "en": "4 ringgit",
+     "zh": "4令吉"
+    }
+   ],
+   "optionAspect": 2.2
+  },
+  {
+   "prompt": {
+    "money": [
+     "RM1",
+     "RM1",
+     "RM1",
+     "RM1",
+     "RM1",
+     "RM1",
+     "RM1",
+     "RM1",
+     "RM1",
+     "RM1"
+    ],
+    "crossed": 4,
+    "sub": "RM10 − RM4 = ?"
+   },
+   "say": {
+    "ms": "10 ringgit tolak 4 ringgit",
+    "en": "10 ringgit minus 4 ringgit",
+    "zh": "10令吉减4令吉"
+   },
+   "instruction": {
+    "ms": "Raef belanja duit yang dipangkah. Berapa baki?",
+    "en": "Raef spent the crossed-out notes. How much is left?",
+    "zh": "Raef花掉了打叉的钱。还剩多少?"
+   },
+   "options": [
+    {
+     "text": "RM6"
+    },
+    {
+     "text": "RM9"
+    },
+    {
+     "text": "RM8"
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    {
+     "ms": "6 ringgit",
+     "en": "6 ringgit",
+     "zh": "6令吉"
+    },
+    {
+     "ms": "9 ringgit",
+     "en": "9 ringgit",
+     "zh": "9令吉"
+    },
+    {
+     "ms": "8 ringgit",
+     "en": "8 ringgit",
+     "zh": "8令吉"
+    }
+   ],
+   "optionAspect": 2.2
+  },
+  {
+   "prompt": {
+    "money": [
+     "RM1",
+     "RM1",
+     "RM1",
+     "RM1",
+     "RM1",
+     "RM1",
+     "RM1"
+    ],
+    "crossed": 6,
+    "sub": "RM7 − RM6 = ?"
+   },
+   "say": {
+    "ms": "7 ringgit tolak 6 ringgit",
+    "en": "7 ringgit minus 6 ringgit",
+    "zh": "7令吉减6令吉"
+   },
+   "instruction": {
+    "ms": "Raef belanja duit yang dipangkah. Berapa baki?",
+    "en": "Raef spent the crossed-out notes. How much is left?",
+    "zh": "Raef花掉了打叉的钱。还剩多少?"
+   },
+   "options": [
+    {
+     "text": "RM1"
+    },
+    {
+     "text": "RM2"
+    },
+    {
+     "text": "RM0"
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    {
+     "ms": "1 ringgit",
+     "en": "1 ringgit",
+     "zh": "1令吉"
+    },
+    {
+     "ms": "2 ringgit",
+     "en": "2 ringgit",
+     "zh": "2令吉"
+    },
+    {
+     "ms": "0 ringgit",
+     "en": "0 ringgit",
+     "zh": "0令吉"
+    }
+   ],
+   "optionAspect": 2.2
+  },
+  {
+   "prompt": {
+    "money": [
+     "RM1",
+     "RM1",
+     "RM1",
+     "RM1",
+     "RM1"
+    ],
+    "crossed": 2,
+    "sub": "RM5 − RM2 = ?"
+   },
+   "say": {
+    "ms": "5 ringgit tolak 2 ringgit",
+    "en": "5 ringgit minus 2 ringgit",
+    "zh": "5令吉减2令吉"
+   },
+   "instruction": {
+    "ms": "Raef belanja duit yang dipangkah. Berapa baki?",
+    "en": "Raef spent the crossed-out notes. How much is left?",
+    "zh": "Raef花掉了打叉的钱。还剩多少?"
+   },
+   "options": [
+    {
+     "text": "RM3"
+    },
+    {
+     "text": "RM2"
+    },
+    {
+     "text": "RM0"
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    {
+     "ms": "3 ringgit",
+     "en": "3 ringgit",
+     "zh": "3令吉"
+    },
+    {
+     "ms": "2 ringgit",
+     "en": "2 ringgit",
+     "zh": "2令吉"
+    },
+    {
+     "ms": "0 ringgit",
+     "en": "0 ringgit",
+     "zh": "0令吉"
+    }
+   ],
+   "optionAspect": 2.2
+  },
+  {
+   "prompt": {
+    "money": [
+     "RM1",
+     "RM1",
+     "RM1",
+     "RM1",
+     "RM1",
+     "RM1",
+     "RM1"
+    ],
+    "crossed": 5,
+    "sub": "RM7 − RM5 = ?"
+   },
+   "say": {
+    "ms": "7 ringgit tolak 5 ringgit",
+    "en": "7 ringgit minus 5 ringgit",
+    "zh": "7令吉减5令吉"
+   },
+   "instruction": {
+    "ms": "Raef belanja duit yang dipangkah. Berapa baki?",
+    "en": "Raef spent the crossed-out notes. How much is left?",
+    "zh": "Raef花掉了打叉的钱。还剩多少?"
+   },
+   "options": [
+    {
+     "text": "RM2"
+    },
+    {
+     "text": "RM0"
+    },
+    {
+     "text": "RM3"
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    {
+     "ms": "2 ringgit",
+     "en": "2 ringgit",
+     "zh": "2令吉"
+    },
+    {
+     "ms": "0 ringgit",
+     "en": "0 ringgit",
+     "zh": "0令吉"
+    },
+    {
+     "ms": "3 ringgit",
+     "en": "3 ringgit",
+     "zh": "3令吉"
+    }
+   ],
+   "optionAspect": 2.2
+  }
+ ]
+}

@@ -41,6 +41,8 @@ class Visual {
   final int? count; // repeat emoji N times
   final dynamic sub; // small caption under the visual
   final bool listen; // shows a big speaker button instead of content
+  final List<String>? money; // coins/notes: s10 s20 s50 (sen), RM1 RM5 RM10
+  final int crossed; // how many of the money pieces (from the end) are crossed out
 
   const Visual({
     this.text,
@@ -52,6 +54,8 @@ class Visual {
     this.count,
     this.sub,
     this.listen = false,
+    this.money,
+    this.crossed = 0,
   });
 
   factory Visual.fromJson(dynamic j) {
@@ -68,11 +72,14 @@ class Visual {
       count: (m['count'] as num?)?.toInt(),
       sub: m['sub'],
       listen: m['listen'] == true,
+      money: (m['money'] as List?)?.map((e) => e.toString()).toList(),
+      crossed: (m['crossed'] as num?)?.toInt() ?? 0,
     );
   }
 
   /// Identity used to compare tiles / options.
-  String key(String lang) => '${resolveText(text, lang)}|$emoji|$image|$svg|$color|$shape|$count';
+  String key(String lang) =>
+      '${resolveText(text, lang)}|$emoji|$image|$svg|$color|$shape|$count|${money?.join(',')}|$crossed';
 }
 
 class Pack {
