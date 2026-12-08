@@ -1,0 +1,60 @@
+{
+ "id": "ujian_akhir",
+ "template": "test",
+ "title": {
+  "ms": "Ujian Akhir",
+  "en": "Final Test",
+  "zh": "期末测验"
+ },
+ "icon": "🏆",
+ "sticker": "🏆",
+ "instruction": {
+  "ms": "Jawab 12 soalan!",
+  "en": "Answer 12 questions!",
+  "zh": "回答12道题!"
+ },
+ "sources": [
+  {
+   "pack": "bm_eja",
+   "n": 2
+  },
+  {
+   "pack": "bm_suku_tertutup",
+   "n": 1
+  },
+  {
+   "pack": "en_phrase",
+   "n": 1
+  },
+  {
+   "pack": "en_story_2",
+   "n": 2
+  },
+  {
+   "pack": "kira_12",
+   "n": 1
+  },
+  {
+   "pack": "jam",
+   "n": 1
+  },
+  {
+   "pack": "tambah_20",
+   "n": 1
+  },
+  {
+   "pack": "jawi_suku",
+   "n": 1
+  },
+  {
+   "pack": "zh_animals",
+   "n": 1
+  },
+  {
+   "pack": "my_state_flags",
+   "n": 1
+  }
+ ],
+ "items": [],
+ "rounds": 12
+}

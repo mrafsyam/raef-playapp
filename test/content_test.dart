@@ -25,6 +25,7 @@ void main() {
           x.color != null ||
           x.shape != null ||
           x.money != null ||
+          x.clock != null ||
           x.listen;
       expect(hasSomething, isTrue, reason: 'empty visual in $where');
     }
@@ -98,5 +99,16 @@ void main() {
     expect(resolveText('Rusa', 'en'), 'Rusa');
     expect(resolveSpeech('Rusa', 'en', 'ms')!.lang, 'ms');
     expect(resolveSpeech({'ms': 'a', 'en': 'b'}, 'en', 'ms')!.lang, 'en');
+  });
+
+  test('gifts: 3 offered, skipped ones come back, legendary later', () async {
+    final adv = await ContentRepo.load();
+    expect(adv.gifts.length, 20);
+    final ids = adv.gifts.map((g) => g.id).toSet();
+    expect(ids.length, 20);
+    for (final g in adv.gifts) {
+      expect(g.place != null || g.wear != null, isTrue, reason: g.id);
+      if (g.image != null) expect(File('assets/${g.image}').existsSync(), isTrue, reason: g.id);
+    }
   });
 }

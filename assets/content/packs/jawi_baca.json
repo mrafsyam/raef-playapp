@@ -1,0 +1,1216 @@
+{
+ "id": "jawi_baca",
+ "template": "pick",
+ "lang": "ms",
+ "title": {
+  "ms": "Cari Tulisan Jawi",
+  "en": "Find the Jawi",
+  "zh": "找爪夷文"
+ },
+ "icon": "🔍",
+ "sticker": "🐟",
+ "instruction": {
+  "ms": "Lihat gambar. Pilih tulisan Jawi yang betul!",
+  "en": "Look at the picture. Pick the right Jawi word!",
+  "zh": "看图,选正确的爪夷文!"
+ },
+ "items": [
+  {
+   "prompt": {
+    "emoji": "🧢",
+    "sub": "topi"
+   },
+   "options": [
+    {
+     "text": "توڤي"
+    },
+    {
+     "text": "تالي"
+    },
+    {
+     "text": "رومه"
+    }
+   ],
+   "answer": 0,
+   "say": "topi",
+   "sayAfter": "topi",
+   "optionSay": [
+    "topi",
+    "",
+    ""
+   ],
+   "optionAspect": 2.0
+  },
+  {
+   "prompt": {
+    "emoji": "🦷",
+    "sub": "gigi"
+   },
+   "options": [
+    {
+     "text": "ݢيݢي"
+    },
+    {
+     "text": "لادا"
+    },
+    {
+     "text": "ساتو"
+    }
+   ],
+   "answer": 0,
+   "say": "gigi",
+   "sayAfter": "gigi",
+   "optionSay": [
+    "gigi",
+    "",
+    ""
+   ],
+   "optionAspect": 2.0
+  },
+  {
+   "prompt": {
+    "emoji": "🌶️",
+    "sub": "lada"
+   },
+   "options": [
+    {
+     "text": "لادا"
+    },
+    {
+     "text": "بوڠا"
+    },
+    {
+     "text": "بينتڠ"
+    }
+   ],
+   "answer": 0,
+   "say": "lada",
+   "sayAfter": "lada",
+   "optionSay": [
+    "lada",
+    "",
+    ""
+   ],
+   "optionAspect": 2.0
+  },
+  {
+   "prompt": {
+    "emoji": "🪨",
+    "sub": "batu"
+   },
+   "options": [
+    {
+     "text": "باتو"
+    },
+    {
+     "text": "بولا"
+    },
+    {
+     "text": "كودا"
+    }
+   ],
+   "answer": 0,
+   "say": "batu",
+   "sayAfter": "batu",
+   "optionSay": [
+    "batu",
+    "",
+    ""
+   ],
+   "optionAspect": 2.0
+  },
+  {
+   "prompt": {
+    "emoji": "🎲",
+    "sub": "dadu"
+   },
+   "options": [
+    {
+     "text": "دادو"
+    },
+    {
+     "text": "ايم"
+    },
+    {
+     "text": "كاڤل"
+    }
+   ],
+   "answer": 0,
+   "say": "dadu",
+   "sayAfter": "dadu",
+   "optionSay": [
+    "dadu",
+    "",
+    ""
+   ],
+   "optionAspect": 2.0
+  },
+  {
+   "prompt": {
+    "emoji": "🎃",
+    "sub": "labu"
+   },
+   "options": [
+    {
+     "text": "لابو"
+    },
+    {
+     "text": "جاري"
+    },
+    {
+     "text": "باجو"
+    }
+   ],
+   "answer": 0,
+   "say": "labu",
+   "sayAfter": "labu",
+   "optionSay": [
+    "labu",
+    "",
+    ""
+   ],
+   "optionAspect": 2.0
+  },
+  {
+   "prompt": {
+    "emoji": "⚽",
+    "sub": "bola"
+   },
+   "options": [
+    {
+     "text": "بولا"
+    },
+    {
+     "text": "بولن"
+    },
+    {
+     "text": "روسا"
+    }
+   ],
+   "answer": 0,
+   "say": "bola",
+   "sayAfter": "bola",
+   "optionSay": [
+    "bola",
+    "",
+    ""
+   ],
+   "optionAspect": 2.0
+  },
+  {
+   "prompt": {
+    "emoji": "🍞",
+    "sub": "roti"
+   },
+   "options": [
+    {
+     "text": "روتي"
+    },
+    {
+     "text": "كوڤي"
+    },
+    {
+     "text": "رودا"
+    }
+   ],
+   "answer": 0,
+   "say": "roti",
+   "sayAfter": "roti",
+   "optionSay": [
+    "roti",
+    "",
+    ""
+   ],
+   "optionAspect": 2.0
+  },
+  {
+   "prompt": {
+    "emoji": "🐴",
+    "sub": "kuda"
+   },
+   "options": [
+    {
+     "text": "كودا"
+    },
+    {
+     "text": "ايكن"
+    },
+    {
+     "text": "بوڠا"
+    }
+   ],
+   "answer": 0,
+   "say": "kuda",
+   "sayAfter": "kuda",
+   "optionSay": [
+    "kuda",
+    "",
+    ""
+   ],
+   "optionAspect": 2.0
+  },
+  {
+   "prompt": {
+    "emoji": "👕",
+    "sub": "baju"
+   },
+   "options": [
+    {
+     "text": "باجو"
+    },
+    {
+     "text": "كايو"
+    },
+    {
+     "text": "ساتو"
+    }
+   ],
+   "answer": 0,
+   "say": "baju",
+   "sayAfter": "baju",
+   "optionSay": [
+    "baju",
+    "",
+    ""
+   ],
+   "optionAspect": 2.0
+  },
+  {
+   "prompt": {
+    "emoji": "📖",
+    "sub": "buku"
+   },
+   "options": [
+    {
+     "text": "بوكو"
+    },
+    {
+     "text": "مادو"
+    },
+    {
+     "text": "بوڠا"
+    }
+   ],
+   "answer": 0,
+   "say": "buku",
+   "sayAfter": "buku",
+   "optionSay": [
+    "buku",
+    "",
+    ""
+   ],
+   "optionAspect": 2.0
+  },
+  {
+   "prompt": {
+    "emoji": "🥛",
+    "sub": "susu"
+   },
+   "options": [
+    {
+     "text": "سوسو"
+    },
+    {
+     "text": "كوچيڠ"
+    },
+    {
+     "text": "لوري"
+    }
+   ],
+   "answer": 0,
+   "say": "susu",
+   "sayAfter": "susu",
+   "optionSay": [
+    "susu",
+    "",
+    ""
+   ],
+   "optionAspect": 2.0
+  },
+  {
+   "prompt": {
+    "emoji": "🥄",
+    "sub": "sudu"
+   },
+   "options": [
+    {
+     "text": "سودو"
+    },
+    {
+     "text": "توڤي"
+    },
+    {
+     "text": "ارنب"
+    }
+   ],
+   "answer": 0,
+   "say": "sudu",
+   "sayAfter": "sudu",
+   "optionSay": [
+    "sudu",
+    "",
+    ""
+   ],
+   "optionAspect": 2.0
+  },
+  {
+   "prompt": {
+    "emoji": "🚚",
+    "sub": "lori"
+   },
+   "options": [
+    {
+     "text": "لوري"
+    },
+    {
+     "text": "بولن"
+    },
+    {
+     "text": "جاري"
+    }
+   ],
+   "answer": 0,
+   "say": "lori",
+   "sayAfter": "lori",
+   "optionSay": [
+    "lori",
+    "",
+    ""
+   ],
+   "optionAspect": 2.0
+  },
+  {
+   "prompt": {
+    "emoji": "🦶",
+    "sub": "kaki"
+   },
+   "options": [
+    {
+     "text": "كاكي"
+    },
+    {
+     "text": "ناسي"
+    },
+    {
+     "text": "سايڠ"
+    }
+   ],
+   "answer": 0,
+   "say": "kaki",
+   "sayAfter": "kaki",
+   "optionSay": [
+    "kaki",
+    "",
+    ""
+   ],
+   "optionAspect": 2.0
+  },
+  {
+   "prompt": {
+    "emoji": "🪢",
+    "sub": "tali"
+   },
+   "options": [
+    {
+     "text": "تالي"
+    },
+    {
+     "text": "كايو"
+    },
+    {
+     "text": "بوڠا"
+    }
+   ],
+   "answer": 0,
+   "say": "tali",
+   "sayAfter": "tali",
+   "optionSay": [
+    "tali",
+    "",
+    ""
+   ],
+   "optionAspect": 2.0
+  },
+  {
+   "prompt": {
+    "emoji": "🪵",
+    "sub": "kayu"
+   },
+   "options": [
+    {
+     "text": "كايو"
+    },
+    {
+     "text": "سودو"
+    },
+    {
+     "text": "ارنب"
+    }
+   ],
+   "answer": 0,
+   "say": "kayu",
+   "sayAfter": "kayu",
+   "optionSay": [
+    "kayu",
+    "",
+    ""
+   ],
+   "optionAspect": 2.0
+  },
+  {
+   "prompt": {
+    "emoji": "🧑‍🏫",
+    "sub": "guru"
+   },
+   "options": [
+    {
+     "text": "ݢورو"
+    },
+    {
+     "text": "سايڠ"
+    },
+    {
+     "text": "لوري"
+    }
+   ],
+   "answer": 0,
+   "say": "guru",
+   "sayAfter": "guru",
+   "optionSay": [
+    "guru",
+    "",
+    ""
+   ],
+   "optionAspect": 2.0
+  },
+  {
+   "prompt": {
+    "emoji": "🦌",
+    "sub": "rusa"
+   },
+   "options": [
+    {
+     "text": "روسا"
+    },
+    {
+     "text": "ڤادي"
+    },
+    {
+     "text": "كايو"
+    }
+   ],
+   "answer": 0,
+   "say": "rusa",
+   "sayAfter": "rusa",
+   "optionSay": [
+    "rusa",
+    "",
+    ""
+   ],
+   "optionAspect": 2.0
+  },
+  {
+   "prompt": {
+    "emoji": "🍚",
+    "sub": "nasi"
+   },
+   "options": [
+    {
+     "text": "ناسي"
+    },
+    {
+     "text": "ايم"
+    },
+    {
+     "text": "كايو"
+    }
+   ],
+   "answer": 0,
+   "say": "nasi",
+   "sayAfter": "nasi",
+   "optionSay": [
+    "nasi",
+    "",
+    ""
+   ],
+   "optionAspect": 2.0
+  },
+  {
+   "prompt": {
+    "emoji": "🌾",
+    "sub": "padi"
+   },
+   "options": [
+    {
+     "text": "ڤادي"
+    },
+    {
+     "text": "تالي"
+    },
+    {
+     "text": "ݢيݢي"
+    }
+   ],
+   "answer": 0,
+   "say": "padi",
+   "sayAfter": "padi",
+   "optionSay": [
+    "padi",
+    "",
+    ""
+   ],
+   "optionAspect": 2.0
+  },
+  {
+   "prompt": {
+    "emoji": "☕",
+    "sub": "kopi"
+   },
+   "options": [
+    {
+     "text": "كوڤي"
+    },
+    {
+     "text": "جاري"
+    },
+    {
+     "text": "دورين"
+    }
+   ],
+   "answer": 0,
+   "say": "kopi",
+   "sayAfter": "kopi",
+   "optionSay": [
+    "kopi",
+    "",
+    ""
+   ],
+   "optionAspect": 2.0
+  },
+  {
+   "prompt": {
+    "emoji": "🪶",
+    "sub": "bulu"
+   },
+   "options": [
+    {
+     "text": "بولو"
+    },
+    {
+     "text": "ݢيݢي"
+    },
+    {
+     "text": "جاري"
+    }
+   ],
+   "answer": 0,
+   "say": "bulu",
+   "sayAfter": "bulu",
+   "optionSay": [
+    "bulu",
+    "",
+    ""
+   ],
+   "optionAspect": 2.0
+  },
+  {
+   "prompt": {
+    "emoji": "👶",
+    "sub": "bayi"
+   },
+   "options": [
+    {
+     "text": "بايي"
+    },
+    {
+     "text": "لوري"
+    },
+    {
+     "text": "جاري"
+    }
+   ],
+   "answer": 0,
+   "say": "bayi",
+   "sayAfter": "bayi",
+   "optionSay": [
+    "bayi",
+    "",
+    ""
+   ],
+   "optionAspect": 2.0
+  },
+  {
+   "prompt": {
+    "emoji": "🛞",
+    "sub": "roda"
+   },
+   "options": [
+    {
+     "text": "رودا"
+    },
+    {
+     "text": "روتي"
+    },
+    {
+     "text": "ڤادي"
+    }
+   ],
+   "answer": 0,
+   "say": "roda",
+   "sayAfter": "roda",
+   "optionSay": [
+    "roda",
+    "",
+    ""
+   ],
+   "optionAspect": 2.0
+  },
+  {
+   "prompt": {
+    "emoji": "1️⃣",
+    "sub": "satu"
+   },
+   "options": [
+    {
+     "text": "ساتو"
+    },
+    {
+     "text": "ايم"
+    },
+    {
+     "text": "بينتڠ"
+    }
+   ],
+   "answer": 0,
+   "say": "satu",
+   "sayAfter": "satu",
+   "optionSay": [
+    "satu",
+    "",
+    ""
+   ],
+   "optionAspect": 2.0
+  },
+  {
+   "prompt": {
+    "emoji": "🧀",
+    "sub": "keju"
+   },
+   "options": [
+    {
+     "text": "كيجو"
+    },
+    {
+     "text": "كودا"
+    },
+    {
+     "text": "كاڤل"
+    }
+   ],
+   "answer": 0,
+   "say": "keju",
+   "sayAfter": "keju",
+   "optionSay": [
+    "keju",
+    "",
+    ""
+   ],
+   "optionAspect": 2.0
+  },
+  {
+   "prompt": {
+    "emoji": "🍯",
+    "sub": "madu"
+   },
+   "options": [
+    {
+     "text": "مادو"
+    },
+    {
+     "text": "جم"
+    },
+    {
+     "text": "رودا"
+    }
+   ],
+   "answer": 0,
+   "say": "madu",
+   "sayAfter": "madu",
+   "optionSay": [
+    "madu",
+    "",
+    ""
+   ],
+   "optionAspect": 2.0
+  },
+  {
+   "prompt": {
+    "emoji": "🌸",
+    "sub": "bunga"
+   },
+   "options": [
+    {
+     "text": "بوڠا"
+    },
+    {
+     "text": "كودا"
+    },
+    {
+     "text": "رودا"
+    }
+   ],
+   "answer": 0,
+   "say": "bunga",
+   "sayAfter": "bunga",
+   "optionSay": [
+    "bunga",
+    "",
+    ""
+   ],
+   "optionAspect": 2.0
+  },
+  {
+   "prompt": {
+    "emoji": "🥅",
+    "sub": "jala"
+   },
+   "options": [
+    {
+     "text": "جالا"
+    },
+    {
+     "text": "ايكن"
+    },
+    {
+     "text": "كاڤل"
+    }
+   ],
+   "answer": 0,
+   "say": "jala",
+   "sayAfter": "jala",
+   "optionSay": [
+    "jala",
+    "",
+    ""
+   ],
+   "optionAspect": 2.0
+  },
+  {
+   "prompt": {
+    "emoji": "☝️",
+    "sub": "jari"
+   },
+   "options": [
+    {
+     "text": "جاري"
+    },
+    {
+     "text": "سوسو"
+    },
+    {
+     "text": "بوتول"
+    }
+   ],
+   "answer": 0,
+   "say": "jari",
+   "sayAfter": "jari",
+   "optionSay": [
+    "jari",
+    "",
+    ""
+   ],
+   "optionAspect": 2.0
+  },
+  {
+   "prompt": {
+    "emoji": "🐰",
+    "sub": "arnab"
+   },
+   "options": [
+    {
+     "text": "ارنب"
+    },
+    {
+     "text": "رومه"
+    },
+    {
+     "text": "لادا"
+    }
+   ],
+   "answer": 0,
+   "say": "arnab",
+   "sayAfter": "arnab",
+   "optionSay": [
+    "arnab",
+    "",
+    ""
+   ],
+   "optionAspect": 2.0
+  },
+  {
+   "prompt": {
+    "emoji": "🌙",
+    "sub": "bulan"
+   },
+   "options": [
+    {
+     "text": "بولن"
+    },
+    {
+     "text": "لوري"
+    },
+    {
+     "text": "روسا"
+    }
+   ],
+   "answer": 0,
+   "say": "bulan",
+   "sayAfter": "bulan",
+   "optionSay": [
+    "bulan",
+    "",
+    ""
+   ],
+   "optionAspect": 2.0
+  },
+  {
+   "prompt": {
+    "emoji": "🍼",
+    "sub": "botol"
+   },
+   "options": [
+    {
+     "text": "بوتول"
+    },
+    {
+     "text": "رومه"
+    },
+    {
+     "text": "چاون"
+    }
+   ],
+   "answer": 0,
+   "say": "botol",
+   "sayAfter": "botol",
+   "optionSay": [
+    "botol",
+    "",
+    ""
+   ],
+   "optionAspect": 2.0
+  },
+  {
+   "prompt": {
+    "emoji": "❤️",
+    "sub": "sayang"
+   },
+   "options": [
+    {
+     "text": "سايڠ"
+    },
+    {
+     "text": "كيجو"
+    },
+    {
+     "text": "بولا"
+    }
+   ],
+   "answer": 0,
+   "say": "sayang",
+   "sayAfter": "sayang",
+   "optionSay": [
+    "sayang",
+    "",
+    ""
+   ],
+   "optionAspect": 2.0
+  },
+  {
+   "prompt": {
+    "emoji": "☕",
+    "sub": "cawan"
+   },
+   "options": [
+    {
+     "text": "چاون"
+    },
+    {
+     "text": "كيجو"
+    },
+    {
+     "text": "رومه"
+    }
+   ],
+   "answer": 0,
+   "say": "cawan",
+   "sayAfter": "cawan",
+   "optionSay": [
+    "cawan",
+    "",
+    ""
+   ],
+   "optionAspect": 2.0
+  },
+  {
+   "prompt": {
+    "emoji": "👸",
+    "sub": "ratu"
+   },
+   "options": [
+    {
+     "text": "راتو"
+    },
+    {
+     "text": "ايكن"
+    },
+    {
+     "text": "لادا"
+    }
+   ],
+   "answer": 0,
+   "say": "ratu",
+   "sayAfter": "ratu",
+   "optionSay": [
+    "ratu",
+    "",
+    ""
+   ],
+   "optionAspect": 2.0
+  },
+  {
+   "prompt": {
+    "emoji": "🌰",
+    "sub": "durian"
+   },
+   "options": [
+    {
+     "text": "دورين"
+    },
+    {
+     "text": "بوتول"
+    },
+    {
+     "text": "روسا"
+    }
+   ],
+   "answer": 0,
+   "say": "durian",
+   "sayAfter": "durian",
+   "optionSay": [
+    "durian",
+    "",
+    ""
+   ],
+   "optionAspect": 2.0
+  },
+  {
+   "prompt": {
+    "emoji": "🐟",
+    "sub": "ikan"
+   },
+   "options": [
+    {
+     "text": "ايكن"
+    },
+    {
+     "text": "دادو"
+    },
+    {
+     "text": "بولا"
+    }
+   ],
+   "answer": 0,
+   "say": "ikan",
+   "sayAfter": "ikan",
+   "optionSay": [
+    "ikan",
+    "",
+    ""
+   ],
+   "optionAspect": 2.0
+  },
+  {
+   "prompt": {
+    "emoji": "🏠",
+    "sub": "rumah"
+   },
+   "options": [
+    {
+     "text": "رومه"
+    },
+    {
+     "text": "جالا"
+    },
+    {
+     "text": "ݢيݢي"
+    }
+   ],
+   "answer": 0,
+   "say": "rumah",
+   "sayAfter": "rumah",
+   "optionSay": [
+    "rumah",
+    "",
+    ""
+   ],
+   "optionAspect": 2.0
+  },
+  {
+   "prompt": {
+    "emoji": "🚢",
+    "sub": "kapal"
+   },
+   "options": [
+    {
+     "text": "كاڤل"
+    },
+    {
+     "text": "بايي"
+    },
+    {
+     "text": "سايڠ"
+    }
+   ],
+   "answer": 0,
+   "say": "kapal",
+   "sayAfter": "kapal",
+   "optionSay": [
+    "kapal",
+    "",
+    ""
+   ],
+   "optionAspect": 2.0
+  },
+  {
+   "prompt": {
+    "emoji": "⭐",
+    "sub": "bintang"
+   },
+   "options": [
+    {
+     "text": "بينتڠ"
+    },
+    {
+     "text": "لادا"
+    },
+    {
+     "text": "مادو"
+    }
+   ],
+   "answer": 0,
+   "say": "bintang",
+   "sayAfter": "bintang",
+   "optionSay": [
+    "bintang",
+    "",
+    ""
+   ],
+   "optionAspect": 2.0
+  },
+  {
+   "prompt": {
+    "emoji": "🐱",
+    "sub": "kucing"
+   },
+   "options": [
+    {
+     "text": "كوچيڠ"
+    },
+    {
+     "text": "مادو"
+    },
+    {
+     "text": "كيجو"
+    }
+   ],
+   "answer": 0,
+   "say": "kucing",
+   "sayAfter": "kucing",
+   "optionSay": [
+    "kucing",
+    "",
+    ""
+   ],
+   "optionAspect": 2.0
+  },
+  {
+   "prompt": {
+    "emoji": "🐔",
+    "sub": "ayam"
+   },
+   "options": [
+    {
+     "text": "ايم"
+    },
+    {
+     "text": "روتي"
+    },
+    {
+     "text": "كاڤل"
+    }
+   ],
+   "answer": 0,
+   "say": "ayam",
+   "sayAfter": "ayam",
+   "optionSay": [
+    "ayam",
+    "",
+    ""
+   ],
+   "optionAspect": 2.0
+  },
+  {
+   "prompt": {
+    "emoji": "🚌",
+    "sub": "bas"
+   },
+   "options": [
+    {
+     "text": "بس"
+    },
+    {
+     "text": "كاكي"
+    },
+    {
+     "text": "كيجو"
+    }
+   ],
+   "answer": 0,
+   "say": "bas",
+   "sayAfter": "bas",
+   "optionSay": [
+    "bas",
+    "",
+    ""
+   ],
+   "optionAspect": 2.0
+  },
+  {
+   "prompt": {
+    "emoji": "⏰",
+    "sub": "jam"
+   },
+   "options": [
+    {
+     "text": "جم"
+    },
+    {
+     "text": "روتي"
+    },
+    {
+     "text": "بولن"
+    }
+   ],
+   "answer": 0,
+   "say": "jam",
+   "sayAfter": "jam",
+   "optionSay": [
+    "jam",
+    "",
+    ""
+   ],
+   "optionAspect": 2.0
+  }
+ ],
+ "rounds": 12
+}

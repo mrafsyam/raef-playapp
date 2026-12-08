@@ -1,0 +1,529 @@
+{
+ "id": "pola",
+ "template": "pick",
+ "title": {
+  "ms": "Pola",
+  "en": "Patterns",
+  "zh": "规律"
+ },
+ "icon": "🔁",
+ "sticker": "🟣",
+ "instruction": {
+  "ms": "Apa yang seterusnya?",
+  "en": "What comes next?",
+  "zh": "下一个是什么?"
+ },
+ "items": [
+  {
+   "prompt": {
+    "text": "🟣 🟣 🐱 🟣 🟣 🐱 🟣 ❓"
+   },
+   "options": [
+    {
+     "emoji": "🟣"
+    },
+    {
+     "emoji": "🔺"
+    },
+    {
+     "emoji": "🟡"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "prompt": {
+    "text": "🍎 🟡 🍎 🟡 🍎 ❓"
+   },
+   "options": [
+    {
+     "emoji": "🟡"
+    },
+    {
+     "emoji": "⭐"
+    },
+    {
+     "emoji": "🐱"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "prompt": {
+    "text": "🟢 🔵 🔵 🟢 🔵 🔵 🟢 ❓"
+   },
+   "options": [
+    {
+     "emoji": "🔵"
+    },
+    {
+     "emoji": "❤️"
+    },
+    {
+     "emoji": "🐱"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "prompt": {
+    "text": "🟢 🐶 🔵 🟢 🐶 🔵 🟢 ❓"
+   },
+   "options": [
+    {
+     "emoji": "🐶"
+    },
+    {
+     "emoji": "❤️"
+    },
+    {
+     "emoji": "⭐"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "prompt": {
+    "text": "🟢 🟢 🔵 🟢 🟢 🔵 🟢 ❓"
+   },
+   "options": [
+    {
+     "emoji": "🟢"
+    },
+    {
+     "emoji": "🍌"
+    },
+    {
+     "emoji": "🔺"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "prompt": {
+    "text": "🐶 🟢 🟢 🐶 🟢 🟢 🐶 ❓"
+   },
+   "options": [
+    {
+     "emoji": "🟢"
+    },
+    {
+     "emoji": "🍌"
+    },
+    {
+     "emoji": "🐱"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "prompt": {
+    "text": "🟡 🟡 🍌 🟡 🟡 🍌 🟡 ❓"
+   },
+   "options": [
+    {
+     "emoji": "🟡"
+    },
+    {
+     "emoji": "⭐"
+    },
+    {
+     "emoji": "🍌"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "prompt": {
+    "text": "🐱 🍌 🍌 🐱 🍌 🍌 🐱 ❓"
+   },
+   "options": [
+    {
+     "emoji": "🍌"
+    },
+    {
+     "emoji": "🐱"
+    },
+    {
+     "emoji": "🟢"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "prompt": {
+    "text": "🟣 🔺 🔺 🟣 🔺 🔺 🟣 ❓"
+   },
+   "options": [
+    {
+     "emoji": "🔺"
+    },
+    {
+     "emoji": "🍌"
+    },
+    {
+     "emoji": "🐱"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "prompt": {
+    "text": "🐶 🔴 🐶 🔴 🐶 ❓"
+   },
+   "options": [
+    {
+     "emoji": "🔴"
+    },
+    {
+     "emoji": "🟡"
+    },
+    {
+     "emoji": "🐶"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "prompt": {
+    "text": "❤️ 🍌 🍌 ❤️ 🍌 🍌 ❤️ ❓"
+   },
+   "options": [
+    {
+     "emoji": "🍌"
+    },
+    {
+     "emoji": "🟡"
+    },
+    {
+     "emoji": "🍎"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "prompt": {
+    "text": "🔺 🟣 🟣 🔺 🟣 🟣 🔺 ❓"
+   },
+   "options": [
+    {
+     "emoji": "🟣"
+    },
+    {
+     "emoji": "❤️"
+    },
+    {
+     "emoji": "🐱"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "prompt": {
+    "text": "🔴 🔴 ❤️ 🔴 🔴 ❤️ 🔴 ❓"
+   },
+   "options": [
+    {
+     "emoji": "🔴"
+    },
+    {
+     "emoji": "🍌"
+    },
+    {
+     "emoji": "🐱"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "prompt": {
+    "text": "🟢 🔵 🟢 🔵 🟢 ❓"
+   },
+   "options": [
+    {
+     "emoji": "🔵"
+    },
+    {
+     "emoji": "🍎"
+    },
+    {
+     "emoji": "🐱"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "prompt": {
+    "text": "🐱 🟣 🟣 🐱 🟣 🟣 🐱 ❓"
+   },
+   "options": [
+    {
+     "emoji": "🟣"
+    },
+    {
+     "emoji": "🟢"
+    },
+    {
+     "emoji": "🔴"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "prompt": {
+    "text": "🟢 🔵 🔵 🟢 🔵 🔵 🟢 ❓"
+   },
+   "options": [
+    {
+     "emoji": "🔵"
+    },
+    {
+     "emoji": "🐱"
+    },
+    {
+     "emoji": "❤️"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "prompt": {
+    "text": "🔵 🔴 🔺 🔵 🔴 🔺 🔵 ❓"
+   },
+   "options": [
+    {
+     "emoji": "🔴"
+    },
+    {
+     "emoji": "🟣"
+    },
+    {
+     "emoji": "🍌"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "prompt": {
+    "text": "⭐ ⭐ 🟢 ⭐ ⭐ 🟢 ⭐ ❓"
+   },
+   "options": [
+    {
+     "emoji": "⭐"
+    },
+    {
+     "emoji": "🍌"
+    },
+    {
+     "emoji": "🐱"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "prompt": {
+    "text": "🔵 ⭐ 🔵 ⭐ 🔵 ❓"
+   },
+   "options": [
+    {
+     "emoji": "⭐"
+    },
+    {
+     "emoji": "🍎"
+    },
+    {
+     "emoji": "🔺"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "prompt": {
+    "text": "🍌 ❤️ 🍌 ❤️ 🍌 ❓"
+   },
+   "options": [
+    {
+     "emoji": "❤️"
+    },
+    {
+     "emoji": "🐱"
+    },
+    {
+     "emoji": "🔴"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "prompt": {
+    "text": "🟣 🟢 🟢 🟣 🟢 🟢 🟣 ❓"
+   },
+   "options": [
+    {
+     "emoji": "🟢"
+    },
+    {
+     "emoji": "🟡"
+    },
+    {
+     "emoji": "🔴"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "prompt": {
+    "text": "🔴 🟢 🟡 🔴 🟢 🟡 🔴 ❓"
+   },
+   "options": [
+    {
+     "emoji": "🟢"
+    },
+    {
+     "emoji": "🟡"
+    },
+    {
+     "emoji": "🔺"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "prompt": {
+    "text": "🔵 🐶 🟣 🔵 🐶 🟣 🔵 ❓"
+   },
+   "options": [
+    {
+     "emoji": "🐶"
+    },
+    {
+     "emoji": "🟣"
+    },
+    {
+     "emoji": "🍌"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "prompt": {
+    "text": "🟢 🍌 🍌 🟢 🍌 🍌 🟢 ❓"
+   },
+   "options": [
+    {
+     "emoji": "🍌"
+    },
+    {
+     "emoji": "🔺"
+    },
+    {
+     "emoji": "🔴"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "prompt": {
+    "text": "🔺 🟡 🟡 🔺 🟡 🟡 🔺 ❓"
+   },
+   "options": [
+    {
+     "emoji": "🟡"
+    },
+    {
+     "emoji": "❤️"
+    },
+    {
+     "emoji": "🐶"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "prompt": {
+    "text": "🐱 🔺 🔺 🐱 🔺 🔺 🐱 ❓"
+   },
+   "options": [
+    {
+     "emoji": "🔺"
+    },
+    {
+     "emoji": "⭐"
+    },
+    {
+     "emoji": "🔴"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "prompt": {
+    "text": "🟡 🟡 🐱 🟡 🟡 🐱 🟡 ❓"
+   },
+   "options": [
+    {
+     "emoji": "🟡"
+    },
+    {
+     "emoji": "🔵"
+    },
+    {
+     "emoji": "🟣"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "prompt": {
+    "text": "🔴 🔴 🐱 🔴 🔴 🐱 🔴 ❓"
+   },
+   "options": [
+    {
+     "emoji": "🔴"
+    },
+    {
+     "emoji": "🐶"
+    },
+    {
+     "emoji": "🍎"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "prompt": {
+    "text": "🍎 🟡 🍎 🟡 🍎 ❓"
+   },
+   "options": [
+    {
+     "emoji": "🟡"
+    },
+    {
+     "emoji": "🔺"
+    },
+    {
+     "emoji": "🍌"
+    }
+   ],
+   "answer": 0
+  },
+  {
+   "prompt": {
+    "text": "🍌 🔺 🔺 🍌 🔺 🔺 🍌 ❓"
+   },
+   "options": [
+    {
+     "emoji": "🔺"
+    },
+    {
+     "emoji": "🐶"
+    },
+    {
+     "emoji": "🍎"
+    }
+   ],
+   "answer": 0
+  }
+ ],
+ "rounds": 12
+}

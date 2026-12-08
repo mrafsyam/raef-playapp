@@ -1,0 +1,48 @@
+{
+ "id": "ujian_en",
+ "template": "test",
+ "title": {
+  "ms": "Ujian English",
+  "en": "English Test",
+  "zh": "英语测验"
+ },
+ "icon": "📘",
+ "sticker": "🥇",
+ "instruction": {
+  "ms": "Jawab 12 soalan!",
+  "en": "Answer 12 questions!",
+  "zh": "回答12道题!"
+ },
+ "sources": [
+  {
+   "pack": "en_cvc_match",
+   "n": 1
+  },
+  {
+   "pack": "en_vowel",
+   "n": 2
+  },
+  {
+   "pack": "en_phrase",
+   "n": 2
+  },
+  {
+   "pack": "en_sentence",
+   "n": 2
+  },
+  {
+   "pack": "en_story",
+   "n": 2
+  },
+  {
+   "pack": "en_spell_2",
+   "n": 2
+  },
+  {
+   "pack": "en_opposites",
+   "n": 1
+  }
+ ],
+ "items": [],
+ "rounds": 12
+}

@@ -1,0 +1,609 @@
+{
+ "id": "en_vowel",
+ "template": "build_word",
+ "lang": "en",
+ "title": {
+  "ms": "Huruf Vokal (English)",
+  "en": "Missing Vowel",
+  "zh": "缺少的元音"
+ },
+ "icon": "🔤",
+ "sticker": "🕸️",
+ "instruction": {
+  "ms": "Lihat gambar. Pilih huruf yang hilang!",
+  "en": "Look at the picture. Find the missing letter!",
+  "zh": "看图,找出缺少的字母!"
+ },
+ "items": [
+  {
+   "visual": {
+    "emoji": "🕸️"
+   },
+   "parts": [
+    "w",
+    "e",
+    "b"
+   ],
+   "given": [
+    0,
+    2
+   ],
+   "extra": [
+    "i",
+    "u"
+   ],
+   "say": "web"
+  },
+  {
+   "visual": {
+    "emoji": "🐀"
+   },
+   "parts": [
+    "r",
+    "a",
+    "t"
+   ],
+   "given": [
+    0,
+    2
+   ],
+   "extra": [
+    "i",
+    "e"
+   ],
+   "say": "rat"
+  },
+  {
+   "visual": {
+    "image": "images/pics/jug.png"
+   },
+   "parts": [
+    "j",
+    "u",
+    "g"
+   ],
+   "given": [
+    0,
+    2
+   ],
+   "extra": [
+    "i",
+    "e"
+   ],
+   "say": "jug"
+  },
+  {
+   "visual": {
+    "emoji": "🥜"
+   },
+   "parts": [
+    "n",
+    "u",
+    "t"
+   ],
+   "given": [
+    0,
+    2
+   ],
+   "extra": [
+    "e",
+    "a"
+   ],
+   "say": "nut"
+  },
+  {
+   "visual": {
+    "emoji": "🍲"
+   },
+   "parts": [
+    "p",
+    "o",
+    "t"
+   ],
+   "given": [
+    0,
+    2
+   ],
+   "extra": [
+    "i",
+    "a"
+   ],
+   "say": "pot"
+  },
+  {
+   "visual": {
+    "image": "images/pics/wig.png"
+   },
+   "parts": [
+    "w",
+    "i",
+    "g"
+   ],
+   "given": [
+    0,
+    2
+   ],
+   "extra": [
+    "a",
+    "e"
+   ],
+   "say": "wig"
+  },
+  {
+   "visual": {
+    "emoji": "🐶"
+   },
+   "parts": [
+    "d",
+    "o",
+    "g"
+   ],
+   "given": [
+    0,
+    2
+   ],
+   "extra": [
+    "e",
+    "a"
+   ],
+   "say": "dog"
+  },
+  {
+   "visual": {
+    "emoji": "🐷"
+   },
+   "parts": [
+    "p",
+    "i",
+    "g"
+   ],
+   "given": [
+    0,
+    2
+   ],
+   "extra": [
+    "a",
+    "u"
+   ],
+   "say": "pig"
+  },
+  {
+   "visual": {
+    "emoji": "🦊"
+   },
+   "parts": [
+    "f",
+    "o",
+    "x"
+   ],
+   "given": [
+    0,
+    2
+   ],
+   "extra": [
+    "e",
+    "u"
+   ],
+   "say": "fox"
+  },
+  {
+   "visual": {
+    "emoji": "☕"
+   },
+   "parts": [
+    "c",
+    "u",
+    "p"
+   ],
+   "given": [
+    0,
+    2
+   ],
+   "extra": [
+    "a",
+    "o"
+   ],
+   "say": "cup"
+  },
+  {
+   "visual": {
+    "emoji": "🥅"
+   },
+   "parts": [
+    "n",
+    "e",
+    "t"
+   ],
+   "given": [
+    0,
+    2
+   ],
+   "extra": [
+    "u",
+    "a"
+   ],
+   "say": "net"
+  },
+  {
+   "visual": {
+    "emoji": "🚐"
+   },
+   "parts": [
+    "v",
+    "a",
+    "n"
+   ],
+   "given": [
+    0,
+    2
+   ],
+   "extra": [
+    "e",
+    "o"
+   ],
+   "say": "van"
+  },
+  {
+   "visual": {
+    "emoji": "🐱"
+   },
+   "parts": [
+    "c",
+    "a",
+    "t"
+   ],
+   "given": [
+    0,
+    2
+   ],
+   "extra": [
+    "i",
+    "u"
+   ],
+   "say": "cat"
+  },
+  {
+   "visual": {
+    "emoji": "👒"
+   },
+   "parts": [
+    "h",
+    "a",
+    "t"
+   ],
+   "given": [
+    0,
+    2
+   ],
+   "extra": [
+    "u",
+    "i"
+   ],
+   "say": "hat"
+  },
+  {
+   "visual": {
+    "emoji": "🦇"
+   },
+   "parts": [
+    "b",
+    "a",
+    "t"
+   ],
+   "given": [
+    0,
+    2
+   ],
+   "extra": [
+    "i",
+    "u"
+   ],
+   "say": "bat"
+  },
+  {
+   "visual": {
+    "emoji": "🚌"
+   },
+   "parts": [
+    "b",
+    "u",
+    "s"
+   ],
+   "given": [
+    0,
+    2
+   ],
+   "extra": [
+    "i",
+    "e"
+   ],
+   "say": "bus"
+  },
+  {
+   "visual": {
+    "emoji": "☀️"
+   },
+   "parts": [
+    "s",
+    "u",
+    "n"
+   ],
+   "given": [
+    0,
+    2
+   ],
+   "extra": [
+    "o",
+    "a"
+   ],
+   "say": "sun"
+  },
+  {
+   "visual": {
+    "emoji": "🛏️"
+   },
+   "parts": [
+    "b",
+    "e",
+    "d"
+   ],
+   "given": [
+    0,
+    2
+   ],
+   "extra": [
+    "o",
+    "a"
+   ],
+   "say": "bed"
+  },
+  {
+   "visual": {
+    "emoji": "🖊️"
+   },
+   "parts": [
+    "p",
+    "e",
+    "n"
+   ],
+   "given": [
+    0,
+    2
+   ],
+   "extra": [
+    "o",
+    "i"
+   ],
+   "say": "pen"
+  },
+  {
+   "visual": {
+    "emoji": "📦"
+   },
+   "parts": [
+    "b",
+    "o",
+    "x"
+   ],
+   "given": [
+    0,
+    2
+   ],
+   "extra": [
+    "u",
+    "a"
+   ],
+   "say": "box"
+  },
+  {
+   "visual": {
+    "emoji": "👜"
+   },
+   "parts": [
+    "b",
+    "a",
+    "g"
+   ],
+   "given": [
+    0,
+    2
+   ],
+   "extra": [
+    "u",
+    "o"
+   ],
+   "say": "bag"
+  },
+  {
+   "visual": {
+    "emoji": "🐔"
+   },
+   "parts": [
+    "h",
+    "e",
+    "n"
+   ],
+   "given": [
+    0,
+    2
+   ],
+   "extra": [
+    "o",
+    "i"
+   ],
+   "say": "hen"
+  },
+  {
+   "visual": {
+    "emoji": "🐛"
+   },
+   "parts": [
+    "b",
+    "u",
+    "g"
+   ],
+   "given": [
+    0,
+    2
+   ],
+   "extra": [
+    "i",
+    "o"
+   ],
+   "say": "bug"
+  },
+  {
+   "visual": {
+    "emoji": "🗺️"
+   },
+   "parts": [
+    "m",
+    "a",
+    "p"
+   ],
+   "given": [
+    0,
+    2
+   ],
+   "extra": [
+    "u",
+    "o"
+   ],
+   "say": "map"
+  },
+  {
+   "visual": {
+    "emoji": "🧢"
+   },
+   "parts": [
+    "c",
+    "a",
+    "p"
+   ],
+   "given": [
+    0,
+    2
+   ],
+   "extra": [
+    "i",
+    "e"
+   ],
+   "say": "cap"
+  },
+  {
+   "visual": {
+    "emoji": "🦵"
+   },
+   "parts": [
+    "l",
+    "e",
+    "g"
+   ],
+   "given": [
+    0,
+    2
+   ],
+   "extra": [
+    "u",
+    "i"
+   ],
+   "say": "leg"
+  },
+  {
+   "visual": {
+    "emoji": "🪵"
+   },
+   "parts": [
+    "l",
+    "o",
+    "g"
+   ],
+   "given": [
+    0,
+    2
+   ],
+   "extra": [
+    "u",
+    "a"
+   ],
+   "say": "log"
+  },
+  {
+   "visual": {
+    "emoji": "🗑️"
+   },
+   "parts": [
+    "b",
+    "i",
+    "n"
+   ],
+   "given": [
+    0,
+    2
+   ],
+   "extra": [
+    "u",
+    "a"
+   ],
+   "say": "bin"
+  },
+  {
+   "visual": {
+    "emoji": "🛁"
+   },
+   "parts": [
+    "t",
+    "u",
+    "b"
+   ],
+   "given": [
+    0,
+    2
+   ],
+   "extra": [
+    "o",
+    "e"
+   ],
+   "say": "tub"
+  },
+  {
+   "visual": {
+    "emoji": "🧒"
+   },
+   "parts": [
+    "k",
+    "i",
+    "d"
+   ],
+   "given": [
+    0,
+    2
+   ],
+   "extra": [
+    "e",
+    "o"
+   ],
+   "say": "kid"
+  },
+  {
+   "visual": {
+    "emoji": "🍳"
+   },
+   "parts": [
+    "p",
+    "a",
+    "n"
+   ],
+   "given": [
+    0,
+    2
+   ],
+   "extra": [
+    "e",
+    "i"
+   ],
+   "say": "pan"
+  }
+ ],
+ "rounds": 12
+}

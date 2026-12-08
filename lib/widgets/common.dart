@@ -284,6 +284,15 @@ class VisualView extends StatelessWidget {
       );
     }
     if (v.money != null) return MoneyView(v.money!, crossed: v.crossed);
+    if (v.clock != null) {
+      return AspectRatio(
+        aspectRatio: 1,
+        child: Padding(
+          padding: const EdgeInsets.all(6),
+          child: CustomPaint(painter: ClockPainter(v.clock!)),
+        ),
+      );
+    }
     if (v.emoji != null && v.count != null) {
       final n = v.count!;
       final perRow = n <= 3 ? n : (n <= 4 ? 2 : (n <= 6 ? 3 : (n <= 8 ? 4 : 5)));
@@ -630,4 +639,51 @@ class _MoneyPainter extends CustomPainter {
 
   @override
   bool shouldRepaint(_MoneyPainter o) => o.kind != kind || o.cross != cross;
+}
+
+/// Analogue clock face showing [hour] o'clock.
+class ClockPainter extends CustomPainter {
+  ClockPainter(this.hour);
+  final int hour;
+
+  @override
+  void paint(Canvas c, Size s) {
+    final ctr = s.center(Offset.zero);
+    final r = s.shortestSide / 2 - 3;
+    c.drawCircle(ctr, r, Paint()..color = Colors.white);
+    c.drawCircle(
+      ctr,
+      r,
+      Paint()
+        ..color = const Color(0xFF3B2A1A)
+        ..style = PaintingStyle.stroke
+        ..strokeWidth = r * 0.06,
+    );
+    for (var h = 1; h <= 12; h++) {
+      final a = h * pi / 6 - pi / 2;
+      final tp = TextPainter(
+        text: TextSpan(text: '$h', style: txt(r * 0.2)),
+        textDirection: TextDirection.ltr,
+      )..layout();
+      tp.paint(c, ctr + Offset(cos(a), sin(a)) * r * 0.78 - Offset(tp.width / 2, tp.height / 2));
+    }
+    final hand = Paint()
+      ..color = const Color(0xFF3B2A1A)
+      ..strokeCap = StrokeCap.round;
+    // minute hand at 12
+    c.drawLine(ctr, ctr + Offset(0, -r * 0.62), hand..strokeWidth = r * 0.05);
+    // hour hand
+    final a = (hour % 12) * pi / 6 - pi / 2;
+    c.drawLine(
+      ctr,
+      ctr + Offset(cos(a), sin(a)) * r * 0.42,
+      hand
+        ..color = Palette.red
+        ..strokeWidth = r * 0.08,
+    );
+    c.drawCircle(ctr, r * 0.06, Paint()..color = const Color(0xFF3B2A1A));
+  }
+
+  @override
+  bool shouldRepaint(ClockPainter o) => o.hour != hour;
 }

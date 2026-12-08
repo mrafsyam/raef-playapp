@@ -1,0 +1,383 @@
+{
+ "id": "bm_eja_3",
+ "template": "build_word",
+ "lang": "ms",
+ "title": {
+  "ms": "Eja Makanan",
+  "en": "Spell Food (BM)",
+  "zh": "拼食物(马来语)"
+ },
+ "icon": "🍱",
+ "sticker": "🍉",
+ "instruction": {
+  "ms": "Eja ikut suku kata! Tekan dari mula.",
+  "en": "Spell the Malay word, syllable by syllable!",
+  "zh": "按音节拼马来语单词!"
+ },
+ "items": [
+  {
+   "visual": {
+    "emoji": "🍍"
+   },
+   "parts": [
+    "NA",
+    "NAS"
+   ],
+   "given": [],
+   "extra": [
+    "CANG",
+    "SA"
+   ],
+   "say": "nanas"
+  },
+  {
+   "visual": {
+    "emoji": "🍉"
+   },
+   "parts": [
+    "TEM",
+    "BI",
+    "KAI"
+   ],
+   "given": [],
+   "extra": [
+    "DA",
+    "YUR"
+   ],
+   "say": "tembikai"
+  },
+  {
+   "visual": {
+    "emoji": "🍇"
+   },
+   "parts": [
+    "ANG",
+    "GUR"
+   ],
+   "given": [],
+   "extra": [
+    "MAU",
+    "WANG"
+   ],
+   "say": "anggur"
+  },
+  {
+   "visual": {
+    "emoji": "🍋"
+   },
+   "parts": [
+    "LI",
+    "MAU"
+   ],
+   "given": [],
+   "extra": [
+    "WANG",
+    "DA"
+   ],
+   "say": "limau"
+  },
+  {
+   "visual": {
+    "emoji": "🌽"
+   },
+   "parts": [
+    "JA",
+    "GUNG"
+   ],
+   "given": [],
+   "extra": [
+    "KAI",
+    "JU"
+   ],
+   "say": "jagung"
+  },
+  {
+   "visual": {
+    "emoji": "🥔"
+   },
+   "parts": [
+    "KEN",
+    "TANG"
+   ],
+   "given": [],
+   "extra": [
+    "LUR",
+    "NA"
+   ],
+   "say": "kentang"
+  },
+  {
+   "visual": {
+    "emoji": "🥕"
+   },
+   "parts": [
+    "LO",
+    "BAK"
+   ],
+   "given": [],
+   "extra": [
+    "I",
+    "NAS"
+   ],
+   "say": "lobak"
+  },
+  {
+   "visual": {
+    "emoji": "🌶️"
+   },
+   "parts": [
+    "CI",
+    "LI"
+   ],
+   "given": [],
+   "extra": [
+    "GUR",
+    "BIS"
+   ],
+   "say": "cili"
+  },
+  {
+   "visual": {
+    "emoji": "🍫"
+   },
+   "parts": [
+    "COK",
+    "LAT"
+   ],
+   "given": [],
+   "extra": [
+    "KUT",
+    "CANG"
+   ],
+   "say": "coklat"
+  },
+  {
+   "visual": {
+    "emoji": "🍯"
+   },
+   "parts": [
+    "MA",
+    "DU"
+   ],
+   "given": [],
+   "extra": [
+    "CANG",
+    "PAL"
+   ],
+   "say": "madu"
+  },
+  {
+   "visual": {
+    "emoji": "🍌"
+   },
+   "parts": [
+    "PI",
+    "SANG"
+   ],
+   "given": [],
+   "extra": [
+    "YUR",
+    "SA"
+   ],
+   "say": "pisang"
+  },
+  {
+   "visual": {
+    "emoji": "🍎"
+   },
+   "parts": [
+    "E",
+    "PAL"
+   ],
+   "given": [],
+   "extra": [
+    "SANG",
+    "I"
+   ],
+   "say": "epal"
+  },
+  {
+   "visual": {
+    "emoji": "🥚"
+   },
+   "parts": [
+    "TE",
+    "LUR"
+   ],
+   "given": [],
+   "extra": [
+    "A",
+    "LA"
+   ],
+   "say": "telur"
+  },
+  {
+   "visual": {
+    "emoji": "🧀"
+   },
+   "parts": [
+    "KE",
+    "JU"
+   ],
+   "given": [],
+   "extra": [
+    "LAT",
+    "DU"
+   ],
+   "say": "keju"
+  },
+  {
+   "visual": {
+    "emoji": "🍗"
+   },
+   "parts": [
+    "A",
+    "YAM"
+   ],
+   "given": [],
+   "extra": [
+    "BAK",
+    "CI"
+   ],
+   "say": "ayam"
+  },
+  {
+   "visual": {
+    "emoji": "🐟"
+   },
+   "parts": [
+    "I",
+    "KAN"
+   ],
+   "given": [],
+   "extra": [
+    "YUR",
+    "E"
+   ],
+   "say": "ikan"
+  },
+  {
+   "visual": {
+    "emoji": "🥬"
+   },
+   "parts": [
+    "SA",
+    "YUR"
+   ],
+   "given": [],
+   "extra": [
+    "LUR",
+    "ANG"
+   ],
+   "say": "sayur"
+  },
+  {
+   "visual": {
+    "emoji": "🥥"
+   },
+   "parts": [
+    "KE",
+    "LA",
+    "PA"
+   ],
+   "given": [],
+   "extra": [
+    "BAK",
+    "AIS"
+   ],
+   "say": "kelapa"
+  },
+  {
+   "visual": {
+    "emoji": "🍄"
+   },
+   "parts": [
+    "CEN",
+    "DA",
+    "WAN"
+   ],
+   "given": [],
+   "extra": [
+    "CANG",
+    "JU"
+   ],
+   "say": "cendawan"
+  },
+  {
+   "visual": {
+    "emoji": "🧅"
+   },
+   "parts": [
+    "BA",
+    "WANG"
+   ],
+   "given": [],
+   "extra": [
+    "LAT",
+    "MANG"
+   ],
+   "say": "bawang"
+  },
+  {
+   "visual": {
+    "emoji": "🥭"
+   },
+   "parts": [
+    "MANG",
+    "GA"
+   ],
+   "given": [],
+   "extra": [
+    "KEN",
+    "BA"
+   ],
+   "say": "mangga"
+  },
+  {
+   "visual": {
+    "emoji": "🍦"
+   },
+   "parts": [
+    "AIS",
+    "KRIM"
+   ],
+   "given": [],
+   "extra": [
+    "KA",
+    "I"
+   ],
+   "say": "aiskrim"
+  },
+  {
+   "visual": {
+    "emoji": "🍪"
+   },
+   "parts": [
+    "BIS",
+    "KUT"
+   ],
+   "given": [],
+   "extra": [
+    "BAK",
+    "SANG"
+   ],
+   "say": "biskut"
+  },
+  {
+   "visual": {
+    "emoji": "🥜"
+   },
+   "parts": [
+    "KA",
+    "CANG"
+   ],
+   "given": [],
+   "extra": [
+    "BI",
+    "CEN"
+   ],
+   "say": "kacang"
+  }
+ ],
+ "rounds": 12
+}

@@ -1,0 +1,1189 @@
+{
+ "id": "tambah_20",
+ "template": "pick",
+ "title": {
+  "ms": "Tambah hingga 20",
+  "en": "Add to 20",
+  "zh": "20以内加法"
+ },
+ "icon": "➕",
+ "sticker": "🧮",
+ "instruction": {
+  "ms": "Berapa jawapannya?",
+  "en": "What's the answer?",
+  "zh": "答案是多少?"
+ },
+ "items": [
+  {
+   "prompt": {
+    "text": "6 + 2 = ?"
+   },
+   "options": [
+    {
+     "text": "8"
+    },
+    {
+     "text": "5"
+    },
+    {
+     "text": "6"
+    }
+   ],
+   "answer": 0,
+   "say": {
+    "ms": "6 tambah 2",
+    "en": "6 plus 2",
+    "zh": "6加2"
+   },
+   "optionSay": [
+    {
+     "ms": "lapan",
+     "en": "8",
+     "zh": "8"
+    },
+    {
+     "ms": "lima",
+     "en": "5",
+     "zh": "5"
+    },
+    {
+     "ms": "enam",
+     "en": "6",
+     "zh": "6"
+    }
+   ]
+  },
+  {
+   "prompt": {
+    "text": "6 + 1 = ?"
+   },
+   "options": [
+    {
+     "text": "7"
+    },
+    {
+     "text": "6"
+    },
+    {
+     "text": "4"
+    }
+   ],
+   "answer": 0,
+   "say": {
+    "ms": "6 tambah 1",
+    "en": "6 plus 1",
+    "zh": "6加1"
+   },
+   "optionSay": [
+    {
+     "ms": "tujuh",
+     "en": "7",
+     "zh": "7"
+    },
+    {
+     "ms": "enam",
+     "en": "6",
+     "zh": "6"
+    },
+    {
+     "ms": "empat",
+     "en": "4",
+     "zh": "4"
+    }
+   ]
+  },
+  {
+   "prompt": {
+    "text": "10 + 4 = ?"
+   },
+   "options": [
+    {
+     "text": "14"
+    },
+    {
+     "text": "11"
+    },
+    {
+     "text": "13"
+    }
+   ],
+   "answer": 0,
+   "say": {
+    "ms": "10 tambah 4",
+    "en": "10 plus 4",
+    "zh": "10加4"
+   },
+   "optionSay": [
+    {
+     "ms": "empat belas",
+     "en": "14",
+     "zh": "14"
+    },
+    {
+     "ms": "sebelas",
+     "en": "11",
+     "zh": "11"
+    },
+    {
+     "ms": "tiga belas",
+     "en": "13",
+     "zh": "13"
+    }
+   ]
+  },
+  {
+   "prompt": {
+    "text": "8 + 4 = ?"
+   },
+   "options": [
+    {
+     "text": "12"
+    },
+    {
+     "text": "10"
+    },
+    {
+     "text": "15"
+    }
+   ],
+   "answer": 0,
+   "say": {
+    "ms": "8 tambah 4",
+    "en": "8 plus 4",
+    "zh": "8加4"
+   },
+   "optionSay": [
+    {
+     "ms": "dua belas",
+     "en": "12",
+     "zh": "12"
+    },
+    {
+     "ms": "sepuluh",
+     "en": "10",
+     "zh": "10"
+    },
+    {
+     "ms": "lima belas",
+     "en": "15",
+     "zh": "15"
+    }
+   ]
+  },
+  {
+   "prompt": {
+    "text": "6 + 5 = ?"
+   },
+   "options": [
+    {
+     "text": "11"
+    },
+    {
+     "text": "9"
+    },
+    {
+     "text": "12"
+    }
+   ],
+   "answer": 0,
+   "say": {
+    "ms": "6 tambah 5",
+    "en": "6 plus 5",
+    "zh": "6加5"
+   },
+   "optionSay": [
+    {
+     "ms": "sebelas",
+     "en": "11",
+     "zh": "11"
+    },
+    {
+     "ms": "sembilan",
+     "en": "9",
+     "zh": "9"
+    },
+    {
+     "ms": "dua belas",
+     "en": "12",
+     "zh": "12"
+    }
+   ]
+  },
+  {
+   "prompt": {
+    "text": "6 + 1 = ?"
+   },
+   "options": [
+    {
+     "text": "7"
+    },
+    {
+     "text": "6"
+    },
+    {
+     "text": "5"
+    }
+   ],
+   "answer": 0,
+   "say": {
+    "ms": "6 tambah 1",
+    "en": "6 plus 1",
+    "zh": "6加1"
+   },
+   "optionSay": [
+    {
+     "ms": "tujuh",
+     "en": "7",
+     "zh": "7"
+    },
+    {
+     "ms": "enam",
+     "en": "6",
+     "zh": "6"
+    },
+    {
+     "ms": "lima",
+     "en": "5",
+     "zh": "5"
+    }
+   ]
+  },
+  {
+   "prompt": {
+    "text": "4 + 8 = ?"
+   },
+   "options": [
+    {
+     "text": "12"
+    },
+    {
+     "text": "10"
+    },
+    {
+     "text": "15"
+    }
+   ],
+   "answer": 0,
+   "say": {
+    "ms": "4 tambah 8",
+    "en": "4 plus 8",
+    "zh": "4加8"
+   },
+   "optionSay": [
+    {
+     "ms": "dua belas",
+     "en": "12",
+     "zh": "12"
+    },
+    {
+     "ms": "sepuluh",
+     "en": "10",
+     "zh": "10"
+    },
+    {
+     "ms": "lima belas",
+     "en": "15",
+     "zh": "15"
+    }
+   ]
+  },
+  {
+   "prompt": {
+    "text": "10 + 4 = ?"
+   },
+   "options": [
+    {
+     "text": "14"
+    },
+    {
+     "text": "13"
+    },
+    {
+     "text": "11"
+    }
+   ],
+   "answer": 0,
+   "say": {
+    "ms": "10 tambah 4",
+    "en": "10 plus 4",
+    "zh": "10加4"
+   },
+   "optionSay": [
+    {
+     "ms": "empat belas",
+     "en": "14",
+     "zh": "14"
+    },
+    {
+     "ms": "tiga belas",
+     "en": "13",
+     "zh": "13"
+    },
+    {
+     "ms": "sebelas",
+     "en": "11",
+     "zh": "11"
+    }
+   ]
+  },
+  {
+   "prompt": {
+    "text": "11 + 5 = ?"
+   },
+   "options": [
+    {
+     "text": "16"
+    },
+    {
+     "text": "13"
+    },
+    {
+     "text": "15"
+    }
+   ],
+   "answer": 0,
+   "say": {
+    "ms": "11 tambah 5",
+    "en": "11 plus 5",
+    "zh": "11加5"
+   },
+   "optionSay": [
+    {
+     "ms": "enam belas",
+     "en": "16",
+     "zh": "16"
+    },
+    {
+     "ms": "tiga belas",
+     "en": "13",
+     "zh": "13"
+    },
+    {
+     "ms": "lima belas",
+     "en": "15",
+     "zh": "15"
+    }
+   ]
+  },
+  {
+   "prompt": {
+    "text": "3 + 1 = ?"
+   },
+   "options": [
+    {
+     "text": "4"
+    },
+    {
+     "text": "3"
+    },
+    {
+     "text": "5"
+    }
+   ],
+   "answer": 0,
+   "say": {
+    "ms": "3 tambah 1",
+    "en": "3 plus 1",
+    "zh": "3加1"
+   },
+   "optionSay": [
+    {
+     "ms": "empat",
+     "en": "4",
+     "zh": "4"
+    },
+    {
+     "ms": "tiga",
+     "en": "3",
+     "zh": "3"
+    },
+    {
+     "ms": "lima",
+     "en": "5",
+     "zh": "5"
+    }
+   ]
+  },
+  {
+   "prompt": {
+    "text": "8 + 1 = ?"
+   },
+   "options": [
+    {
+     "text": "9"
+    },
+    {
+     "text": "6"
+    },
+    {
+     "text": "7"
+    }
+   ],
+   "answer": 0,
+   "say": {
+    "ms": "8 tambah 1",
+    "en": "8 plus 1",
+    "zh": "8加1"
+   },
+   "optionSay": [
+    {
+     "ms": "sembilan",
+     "en": "9",
+     "zh": "9"
+    },
+    {
+     "ms": "enam",
+     "en": "6",
+     "zh": "6"
+    },
+    {
+     "ms": "tujuh",
+     "en": "7",
+     "zh": "7"
+    }
+   ]
+  },
+  {
+   "prompt": {
+    "text": "12 + 2 = ?"
+   },
+   "options": [
+    {
+     "text": "14"
+    },
+    {
+     "text": "11"
+    },
+    {
+     "text": "16"
+    }
+   ],
+   "answer": 0,
+   "say": {
+    "ms": "12 tambah 2",
+    "en": "12 plus 2",
+    "zh": "12加2"
+   },
+   "optionSay": [
+    {
+     "ms": "empat belas",
+     "en": "14",
+     "zh": "14"
+    },
+    {
+     "ms": "sebelas",
+     "en": "11",
+     "zh": "11"
+    },
+    {
+     "ms": "enam belas",
+     "en": "16",
+     "zh": "16"
+    }
+   ]
+  },
+  {
+   "prompt": {
+    "text": "7 + 5 = ?"
+   },
+   "options": [
+    {
+     "text": "12"
+    },
+    {
+     "text": "11"
+    },
+    {
+     "text": "13"
+    }
+   ],
+   "answer": 0,
+   "say": {
+    "ms": "7 tambah 5",
+    "en": "7 plus 5",
+    "zh": "7加5"
+   },
+   "optionSay": [
+    {
+     "ms": "dua belas",
+     "en": "12",
+     "zh": "12"
+    },
+    {
+     "ms": "sebelas",
+     "en": "11",
+     "zh": "11"
+    },
+    {
+     "ms": "tiga belas",
+     "en": "13",
+     "zh": "13"
+    }
+   ]
+  },
+  {
+   "prompt": {
+    "text": "2 + 8 = ?"
+   },
+   "options": [
+    {
+     "text": "10"
+    },
+    {
+     "text": "8"
+    },
+    {
+     "text": "7"
+    }
+   ],
+   "answer": 0,
+   "say": {
+    "ms": "2 tambah 8",
+    "en": "2 plus 8",
+    "zh": "2加8"
+   },
+   "optionSay": [
+    {
+     "ms": "sepuluh",
+     "en": "10",
+     "zh": "10"
+    },
+    {
+     "ms": "lapan",
+     "en": "8",
+     "zh": "8"
+    },
+    {
+     "ms": "tujuh",
+     "en": "7",
+     "zh": "7"
+    }
+   ]
+  },
+  {
+   "prompt": {
+    "text": "5 + 4 = ?"
+   },
+   "options": [
+    {
+     "text": "9"
+    },
+    {
+     "text": "11"
+    },
+    {
+     "text": "10"
+    }
+   ],
+   "answer": 0,
+   "say": {
+    "ms": "5 tambah 4",
+    "en": "5 plus 4",
+    "zh": "5加4"
+   },
+   "optionSay": [
+    {
+     "ms": "sembilan",
+     "en": "9",
+     "zh": "9"
+    },
+    {
+     "ms": "sebelas",
+     "en": "11",
+     "zh": "11"
+    },
+    {
+     "ms": "sepuluh",
+     "en": "10",
+     "zh": "10"
+    }
+   ]
+  },
+  {
+   "prompt": {
+    "text": "10 + 6 = ?"
+   },
+   "options": [
+    {
+     "text": "16"
+    },
+    {
+     "text": "19"
+    },
+    {
+     "text": "15"
+    }
+   ],
+   "answer": 0,
+   "say": {
+    "ms": "10 tambah 6",
+    "en": "10 plus 6",
+    "zh": "10加6"
+   },
+   "optionSay": [
+    {
+     "ms": "enam belas",
+     "en": "16",
+     "zh": "16"
+    },
+    {
+     "ms": "sembilan belas",
+     "en": "19",
+     "zh": "19"
+    },
+    {
+     "ms": "lima belas",
+     "en": "15",
+     "zh": "15"
+    }
+   ]
+  },
+  {
+   "prompt": {
+    "text": "10 + 1 = ?"
+   },
+   "options": [
+    {
+     "text": "11"
+    },
+    {
+     "text": "12"
+    },
+    {
+     "text": "14"
+    }
+   ],
+   "answer": 0,
+   "say": {
+    "ms": "10 tambah 1",
+    "en": "10 plus 1",
+    "zh": "10加1"
+   },
+   "optionSay": [
+    {
+     "ms": "sebelas",
+     "en": "11",
+     "zh": "11"
+    },
+    {
+     "ms": "dua belas",
+     "en": "12",
+     "zh": "12"
+    },
+    {
+     "ms": "empat belas",
+     "en": "14",
+     "zh": "14"
+    }
+   ]
+  },
+  {
+   "prompt": {
+    "text": "12 + 6 = ?"
+   },
+   "options": [
+    {
+     "text": "18"
+    },
+    {
+     "text": "19"
+    },
+    {
+     "text": "16"
+    }
+   ],
+   "answer": 0,
+   "say": {
+    "ms": "12 tambah 6",
+    "en": "12 plus 6",
+    "zh": "12加6"
+   },
+   "optionSay": [
+    {
+     "ms": "lapan belas",
+     "en": "18",
+     "zh": "18"
+    },
+    {
+     "ms": "sembilan belas",
+     "en": "19",
+     "zh": "19"
+    },
+    {
+     "ms": "enam belas",
+     "en": "16",
+     "zh": "16"
+    }
+   ]
+  },
+  {
+   "prompt": {
+    "text": "12 + 5 = ?"
+   },
+   "options": [
+    {
+     "text": "17"
+    },
+    {
+     "text": "18"
+    },
+    {
+     "text": "15"
+    }
+   ],
+   "answer": 0,
+   "say": {
+    "ms": "12 tambah 5",
+    "en": "12 plus 5",
+    "zh": "12加5"
+   },
+   "optionSay": [
+    {
+     "ms": "tujuh belas",
+     "en": "17",
+     "zh": "17"
+    },
+    {
+     "ms": "lapan belas",
+     "en": "18",
+     "zh": "18"
+    },
+    {
+     "ms": "lima belas",
+     "en": "15",
+     "zh": "15"
+    }
+   ]
+  },
+  {
+   "prompt": {
+    "text": "12 + 3 = ?"
+   },
+   "options": [
+    {
+     "text": "15"
+    },
+    {
+     "text": "18"
+    },
+    {
+     "text": "16"
+    }
+   ],
+   "answer": 0,
+   "say": {
+    "ms": "12 tambah 3",
+    "en": "12 plus 3",
+    "zh": "12加3"
+   },
+   "optionSay": [
+    {
+     "ms": "lima belas",
+     "en": "15",
+     "zh": "15"
+    },
+    {
+     "ms": "lapan belas",
+     "en": "18",
+     "zh": "18"
+    },
+    {
+     "ms": "enam belas",
+     "en": "16",
+     "zh": "16"
+    }
+   ]
+  },
+  {
+   "prompt": {
+    "text": "7 + 4 = ?"
+   },
+   "options": [
+    {
+     "text": "11"
+    },
+    {
+     "text": "10"
+    },
+    {
+     "text": "9"
+    }
+   ],
+   "answer": 0,
+   "say": {
+    "ms": "7 tambah 4",
+    "en": "7 plus 4",
+    "zh": "7加4"
+   },
+   "optionSay": [
+    {
+     "ms": "sebelas",
+     "en": "11",
+     "zh": "11"
+    },
+    {
+     "ms": "sepuluh",
+     "en": "10",
+     "zh": "10"
+    },
+    {
+     "ms": "sembilan",
+     "en": "9",
+     "zh": "9"
+    }
+   ]
+  },
+  {
+   "prompt": {
+    "text": "6 + 4 = ?"
+   },
+   "options": [
+    {
+     "text": "10"
+    },
+    {
+     "text": "9"
+    },
+    {
+     "text": "11"
+    }
+   ],
+   "answer": 0,
+   "say": {
+    "ms": "6 tambah 4",
+    "en": "6 plus 4",
+    "zh": "6加4"
+   },
+   "optionSay": [
+    {
+     "ms": "sepuluh",
+     "en": "10",
+     "zh": "10"
+    },
+    {
+     "ms": "sembilan",
+     "en": "9",
+     "zh": "9"
+    },
+    {
+     "ms": "sebelas",
+     "en": "11",
+     "zh": "11"
+    }
+   ]
+  },
+  {
+   "prompt": {
+    "text": "2 + 2 = ?"
+   },
+   "options": [
+    {
+     "text": "4"
+    },
+    {
+     "text": "5"
+    },
+    {
+     "text": "2"
+    }
+   ],
+   "answer": 0,
+   "say": {
+    "ms": "2 tambah 2",
+    "en": "2 plus 2",
+    "zh": "2加2"
+   },
+   "optionSay": [
+    {
+     "ms": "empat",
+     "en": "4",
+     "zh": "4"
+    },
+    {
+     "ms": "lima",
+     "en": "5",
+     "zh": "5"
+    },
+    {
+     "ms": "dua",
+     "en": "2",
+     "zh": "2"
+    }
+   ]
+  },
+  {
+   "prompt": {
+    "text": "5 + 5 = ?"
+   },
+   "options": [
+    {
+     "text": "10"
+    },
+    {
+     "text": "12"
+    },
+    {
+     "text": "13"
+    }
+   ],
+   "answer": 0,
+   "say": {
+    "ms": "5 tambah 5",
+    "en": "5 plus 5",
+    "zh": "5加5"
+   },
+   "optionSay": [
+    {
+     "ms": "sepuluh",
+     "en": "10",
+     "zh": "10"
+    },
+    {
+     "ms": "dua belas",
+     "en": "12",
+     "zh": "12"
+    },
+    {
+     "ms": "tiga belas",
+     "en": "13",
+     "zh": "13"
+    }
+   ]
+  },
+  {
+   "prompt": {
+    "text": "11 + 7 = ?"
+   },
+   "options": [
+    {
+     "text": "18"
+    },
+    {
+     "text": "15"
+    },
+    {
+     "text": "21"
+    }
+   ],
+   "answer": 0,
+   "say": {
+    "ms": "11 tambah 7",
+    "en": "11 plus 7",
+    "zh": "11加7"
+   },
+   "optionSay": [
+    {
+     "ms": "lapan belas",
+     "en": "18",
+     "zh": "18"
+    },
+    {
+     "ms": "lima belas",
+     "en": "15",
+     "zh": "15"
+    },
+    {
+     "ms": "21",
+     "en": "21",
+     "zh": "21"
+    }
+   ]
+  },
+  {
+   "prompt": {
+    "text": "2 + 6 = ?"
+   },
+   "options": [
+    {
+     "text": "8"
+    },
+    {
+     "text": "11"
+    },
+    {
+     "text": "7"
+    }
+   ],
+   "answer": 0,
+   "say": {
+    "ms": "2 tambah 6",
+    "en": "2 plus 6",
+    "zh": "2加6"
+   },
+   "optionSay": [
+    {
+     "ms": "lapan",
+     "en": "8",
+     "zh": "8"
+    },
+    {
+     "ms": "sebelas",
+     "en": "11",
+     "zh": "11"
+    },
+    {
+     "ms": "tujuh",
+     "en": "7",
+     "zh": "7"
+    }
+   ]
+  },
+  {
+   "prompt": {
+    "text": "12 + 7 = ?"
+   },
+   "options": [
+    {
+     "text": "19"
+    },
+    {
+     "text": "17"
+    },
+    {
+     "text": "22"
+    }
+   ],
+   "answer": 0,
+   "say": {
+    "ms": "12 tambah 7",
+    "en": "12 plus 7",
+    "zh": "12加7"
+   },
+   "optionSay": [
+    {
+     "ms": "sembilan belas",
+     "en": "19",
+     "zh": "19"
+    },
+    {
+     "ms": "tujuh belas",
+     "en": "17",
+     "zh": "17"
+    },
+    {
+     "ms": "22",
+     "en": "22",
+     "zh": "22"
+    }
+   ]
+  },
+  {
+   "prompt": {
+    "text": "6 + 7 = ?"
+   },
+   "options": [
+    {
+     "text": "13"
+    },
+    {
+     "text": "16"
+    },
+    {
+     "text": "11"
+    }
+   ],
+   "answer": 0,
+   "say": {
+    "ms": "6 tambah 7",
+    "en": "6 plus 7",
+    "zh": "6加7"
+   },
+   "optionSay": [
+    {
+     "ms": "tiga belas",
+     "en": "13",
+     "zh": "13"
+    },
+    {
+     "ms": "enam belas",
+     "en": "16",
+     "zh": "16"
+    },
+    {
+     "ms": "sebelas",
+     "en": "11",
+     "zh": "11"
+    }
+   ]
+  },
+  {
+   "prompt": {
+    "text": "3 + 2 = ?"
+   },
+   "options": [
+    {
+     "text": "5"
+    },
+    {
+     "text": "3"
+    },
+    {
+     "text": "7"
+    }
+   ],
+   "answer": 0,
+   "say": {
+    "ms": "3 tambah 2",
+    "en": "3 plus 2",
+    "zh": "3加2"
+   },
+   "optionSay": [
+    {
+     "ms": "lima",
+     "en": "5",
+     "zh": "5"
+    },
+    {
+     "ms": "tiga",
+     "en": "3",
+     "zh": "3"
+    },
+    {
+     "ms": "tujuh",
+     "en": "7",
+     "zh": "7"
+    }
+   ]
+  },
+  {
+   "prompt": {
+    "text": "7 + 5 = ?"
+   },
+   "options": [
+    {
+     "text": "12"
+    },
+    {
+     "text": "14"
+    },
+    {
+     "text": "9"
+    }
+   ],
+   "answer": 0,
+   "say": {
+    "ms": "7 tambah 5",
+    "en": "7 plus 5",
+    "zh": "7加5"
+   },
+   "optionSay": [
+    {
+     "ms": "dua belas",
+     "en": "12",
+     "zh": "12"
+    },
+    {
+     "ms": "empat belas",
+     "en": "14",
+     "zh": "14"
+    },
+    {
+     "ms": "sembilan",
+     "en": "9",
+     "zh": "9"
+    }
+   ]
+  }
+ ],
+ "rounds": 12
+}

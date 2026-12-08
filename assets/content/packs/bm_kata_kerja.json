@@ -1,0 +1,382 @@
+{
+ "id": "bm_kata_kerja",
+ "template": "build_word",
+ "lang": "ms",
+ "title": {
+  "ms": "Eja Kata Kerja",
+  "en": "Spell Actions (BM)",
+  "zh": "拼动作(马来语)"
+ },
+ "icon": "🏃",
+ "sticker": "🤸",
+ "instruction": {
+  "ms": "Eja ikut suku kata! Tekan dari mula.",
+  "en": "Spell the Malay word, syllable by syllable!",
+  "zh": "按音节拼马来语单词!"
+ },
+ "items": [
+  {
+   "visual": {
+    "emoji": "🍽️"
+   },
+   "parts": [
+    "MA",
+    "KAN"
+   ],
+   "given": [],
+   "extra": [
+    "TI",
+    "ME"
+   ],
+   "say": "makan"
+  },
+  {
+   "visual": {
+    "emoji": "🥤"
+   },
+   "parts": [
+    "MI",
+    "NUM"
+   ],
+   "given": [],
+   "extra": [
+    "JAT",
+    "LIS"
+   ],
+   "say": "minum"
+  },
+  {
+   "visual": {
+    "emoji": "😴"
+   },
+   "parts": [
+    "TI",
+    "DUR"
+   ],
+   "given": [],
+   "extra": [
+    "MA",
+    "NYI"
+   ],
+   "say": "tidur"
+  },
+  {
+   "visual": {
+    "emoji": "🛁"
+   },
+   "parts": [
+    "MAN",
+    "DI"
+   ],
+   "given": [],
+   "extra": [
+    "SAK",
+    "SUH"
+   ],
+   "say": "mandi"
+  },
+  {
+   "visual": {
+    "emoji": "🏃"
+   },
+   "parts": [
+    "LA",
+    "RI"
+   ],
+   "given": [],
+   "extra": [
+    "UP",
+    "NYI"
+   ],
+   "say": "lari"
+  },
+  {
+   "visual": {
+    "emoji": "🦘"
+   },
+   "parts": [
+    "LOM",
+    "PAT"
+   ],
+   "given": [],
+   "extra": [
+    "DUR",
+    "SAK"
+   ],
+   "say": "lompat"
+  },
+  {
+   "visual": {
+    "emoji": "📖"
+   },
+   "parts": [
+    "BA",
+    "CA"
+   ],
+   "given": [],
+   "extra": [
+    "TI",
+    "TEN"
+   ],
+   "say": "baca"
+  },
+  {
+   "visual": {
+    "emoji": "✍️"
+   },
+   "parts": [
+    "TU",
+    "LIS"
+   ],
+   "given": [],
+   "extra": [
+    "SUH",
+    "TER"
+   ],
+   "say": "tulis"
+  },
+  {
+   "visual": {
+    "emoji": "🎤"
+   },
+   "parts": [
+    "NYA",
+    "NYI"
+   ],
+   "given": [],
+   "extra": [
+    "LIS",
+    "NA"
+   ],
+   "say": "nyanyi"
+  },
+  {
+   "visual": {
+    "emoji": "🍳"
+   },
+   "parts": [
+    "MA",
+    "SAK"
+   ],
+   "given": [],
+   "extra": [
+    "DUK",
+    "NYI"
+   ],
+   "say": "masak"
+  },
+  {
+   "visual": {
+    "emoji": "🪑"
+   },
+   "parts": [
+    "DU",
+    "DUK"
+   ],
+   "given": [],
+   "extra": [
+    "KAN",
+    "SAK"
+   ],
+   "say": "duduk"
+  },
+  {
+   "visual": {
+    "emoji": "😊"
+   },
+   "parts": [
+    "SE",
+    "NYUM"
+   ],
+   "given": [],
+   "extra": [
+    "KE",
+    "PAT"
+   ],
+   "say": "senyum"
+  },
+  {
+   "visual": {
+    "emoji": "🎨"
+   },
+   "parts": [
+    "LU",
+    "KIS"
+   ],
+   "given": [],
+   "extra": [
+    "SAK",
+    "PAN"
+   ],
+   "say": "lukis"
+  },
+  {
+   "visual": {
+    "emoji": "🚗"
+   },
+   "parts": [
+    "PAN",
+    "DU"
+   ],
+   "given": [],
+   "extra": [
+    "LUK",
+    "SUH"
+   ],
+   "say": "pandu"
+  },
+  {
+   "visual": {
+    "emoji": "🧗"
+   },
+   "parts": [
+    "PAN",
+    "JAT"
+   ],
+   "given": [],
+   "extra": [
+    "ME",
+    "KA"
+   ],
+   "say": "panjat"
+  },
+  {
+   "visual": {
+    "emoji": "⚽"
+   },
+   "parts": [
+    "TEN",
+    "DANG"
+   ],
+   "given": [],
+   "extra": [
+    "TA",
+    "PAT"
+   ],
+   "say": "tendang"
+  },
+  {
+   "visual": {
+    "emoji": "🤗"
+   },
+   "parts": [
+    "PE",
+    "LUK"
+   ],
+   "given": [],
+   "extra": [
+    "ME",
+    "KAN"
+   ],
+   "say": "peluk"
+  },
+  {
+   "visual": {
+    "emoji": "🧼"
+   },
+   "parts": [
+    "BA",
+    "SUH"
+   ],
+   "given": [],
+   "extra": [
+    "KA",
+    "LUK"
+   ],
+   "say": "basuh"
+  },
+  {
+   "visual": {
+    "emoji": "🪥"
+   },
+   "parts": [
+    "GO",
+    "SOK"
+   ],
+   "given": [],
+   "extra": [
+    "NA",
+    "WA"
+   ],
+   "say": "gosok"
+  },
+  {
+   "visual": {
+    "emoji": "🎈"
+   },
+   "parts": [
+    "TI",
+    "UP"
+   ],
+   "given": [],
+   "extra": [
+    "MAN",
+    "CA"
+   ],
+   "say": "tiup"
+  },
+  {
+   "visual": {
+    "emoji": "🚲"
+   },
+   "parts": [
+    "KA",
+    "YUH"
+   ],
+   "given": [],
+   "extra": [
+    "RI",
+    "MA"
+   ],
+   "say": "kayuh"
+  },
+  {
+   "visual": {
+    "emoji": "✈️"
+   },
+   "parts": [
+    "TER",
+    "BANG"
+   ],
+   "given": [],
+   "extra": [
+    "SUH",
+    "CA"
+   ],
+   "say": "terbang"
+  },
+  {
+   "visual": {
+    "emoji": "💃"
+   },
+   "parts": [
+    "ME",
+    "NA",
+    "RI"
+   ],
+   "given": [],
+   "extra": [
+    "SAK",
+    "KE"
+   ],
+   "say": "menari"
+  },
+  {
+   "visual": {
+    "emoji": "😂"
+   },
+   "parts": [
+    "KE",
+    "TA",
+    "WA"
+   ],
+   "given": [],
+   "extra": [
+    "DU",
+    "TI"
+   ],
+   "say": "ketawa"
+  }
+ ],
+ "rounds": 12
+}

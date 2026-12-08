@@ -1,0 +1,48 @@
+{
+ "id": "ujian_matematik",
+ "template": "test",
+ "title": {
+  "ms": "Ujian Matematik",
+  "en": "Maths Test",
+  "zh": "数学测验"
+ },
+ "icon": "📐",
+ "sticker": "🧮",
+ "instruction": {
+  "ms": "Jawab 12 soalan!",
+  "en": "Answer 12 questions!",
+  "zh": "回答12道题!"
+ },
+ "sources": [
+  {
+   "pack": "kira_12",
+   "n": 2
+  },
+  {
+   "pack": "nombor_perkataan",
+   "n": 2
+  },
+  {
+   "pack": "tambah_20",
+   "n": 2
+  },
+  {
+   "pack": "tolak_10",
+   "n": 2
+  },
+  {
+   "pack": "jam",
+   "n": 2
+  },
+  {
+   "pack": "duit",
+   "n": 1
+  },
+  {
+   "pack": "pola",
+   "n": 1
+  }
+ ],
+ "items": [],
+ "rounds": 12
+}

@@ -1,0 +1,48 @@
+{
+ "id": "ujian_bm",
+ "template": "test",
+ "title": {
+  "ms": "Ujian Bahasa Melayu",
+  "en": "Malay Test",
+  "zh": "马来语测验"
+ },
+ "icon": "📕",
+ "sticker": "🏅",
+ "instruction": {
+  "ms": "Jawab 12 soalan!",
+  "en": "Answer 12 questions!",
+  "zh": "回答12道题!"
+ },
+ "sources": [
+  {
+   "pack": "bm_suku_awal",
+   "n": 2
+  },
+  {
+   "pack": "bm_suku_tertutup",
+   "n": 2
+  },
+  {
+   "pack": "bm_eja",
+   "n": 2
+  },
+  {
+   "pack": "bm_ayat_betul",
+   "n": 2
+  },
+  {
+   "pack": "benda_hidup",
+   "n": 1
+  },
+  {
+   "pack": "deria",
+   "n": 1
+  },
+  {
+   "pack": "bm_lawan",
+   "n": 2
+  }
+ ],
+ "items": [],
+ "rounds": 12
+}

@@ -9,27 +9,40 @@
  "icon": "🧭",
  "sticker": "🧭",
  "instruction": {
-  "ms": "Jawab soalan!",
-  "en": "Answer the questions!",
-  "zh": "回答问题!"
+  "ms": "Jawab 12 soalan!",
+  "en": "Answer 12 questions!",
+  "zh": "回答12道题!"
  },
  "sources": [
   {
    "pack": "my_state_flags",
-   "n": 3
+   "n": 2
   },
   {
    "pack": "my_map",
-   "n": 3
+   "n": 2
   },
   {
    "pack": "world_flags",
-   "n": 3
+   "n": 2
   },
   {
    "pack": "world_map",
-   "n": 3
+   "n": 2
+  },
+  {
+   "pack": "sea_map",
+   "n": 2
+  },
+  {
+   "pack": "sea_flags",
+   "n": 1
+  },
+  {
+   "pack": "sea_quiz",
+   "n": 1
   }
  ],
- "items": []
+ "items": [],
+ "rounds": 12
 }

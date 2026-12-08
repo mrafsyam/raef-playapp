@@ -1,0 +1,653 @@
+{
+ "id": "planets_quiz",
+ "template": "pick",
+ "title": {
+  "ms": "Kuiz Sistem Suria",
+  "en": "Solar System Quiz",
+  "zh": "太阳系小测验"
+ },
+ "icon": "🔭",
+ "sticker": "🚀",
+ "instruction": {
+  "ms": "Jawab kuiz angkasa!",
+  "en": "Answer the space quiz!",
+  "zh": "回答太空问题!"
+ },
+ "items": [
+  {
+   "prompt": {
+    "emoji": "🔭"
+   },
+   "options": [
+    {
+     "image": "images/pics/planet_jupiter.png",
+     "sub": {
+      "ms": "Musytari",
+      "en": "Jupiter",
+      "zh": "木星"
+     }
+    },
+    {
+     "image": "images/pics/planet_mars.png",
+     "sub": {
+      "ms": "Marikh",
+      "en": "Mars",
+      "zh": "火星"
+     }
+    },
+    {
+     "image": "images/pics/planet_mercury.png",
+     "sub": {
+      "ms": "Utarid",
+      "en": "Mercury",
+      "zh": "水星"
+     }
+    }
+   ],
+   "answer": 0,
+   "instruction": {
+    "ms": "Planet manakah paling besar?",
+    "en": "Which is the largest planet?",
+    "zh": "哪颗行星最大?"
+   },
+   "say": {
+    "ms": "Planet manakah paling besar?",
+    "en": "Which is the largest planet?",
+    "zh": "哪颗行星最大?"
+   },
+   "optionSay": [
+    {
+     "ms": "Musytari",
+     "en": "Jupiter",
+     "zh": "木星"
+    },
+    {
+     "ms": "Marikh",
+     "en": "Mars",
+     "zh": "火星"
+    },
+    {
+     "ms": "Utarid",
+     "en": "Mercury",
+     "zh": "水星"
+    }
+   ]
+  },
+  {
+   "prompt": {
+    "emoji": "🔭"
+   },
+   "options": [
+    {
+     "image": "images/pics/planet_saturn.png",
+     "sub": {
+      "ms": "Zuhal",
+      "en": "Saturn",
+      "zh": "土星"
+     }
+    },
+    {
+     "image": "images/pics/planet_earth.png",
+     "sub": {
+      "ms": "Bumi",
+      "en": "Earth",
+      "zh": "地球"
+     }
+    },
+    {
+     "image": "images/pics/planet_venus.png",
+     "sub": {
+      "ms": "Zuhrah",
+      "en": "Venus",
+      "zh": "金星"
+     }
+    }
+   ],
+   "answer": 0,
+   "instruction": {
+    "ms": "Planet manakah ada gelang yang cantik?",
+    "en": "Which planet has beautiful rings?",
+    "zh": "哪颗行星有美丽的光环?"
+   },
+   "say": {
+    "ms": "Planet manakah ada gelang yang cantik?",
+    "en": "Which planet has beautiful rings?",
+    "zh": "哪颗行星有美丽的光环?"
+   },
+   "optionSay": [
+    {
+     "ms": "Zuhal",
+     "en": "Saturn",
+     "zh": "土星"
+    },
+    {
+     "ms": "Bumi",
+     "en": "Earth",
+     "zh": "地球"
+    },
+    {
+     "ms": "Zuhrah",
+     "en": "Venus",
+     "zh": "金星"
+    }
+   ]
+  },
+  {
+   "prompt": {
+    "emoji": "🔭"
+   },
+   "options": [
+    {
+     "image": "images/pics/planet_mercury.png",
+     "sub": {
+      "ms": "Utarid",
+      "en": "Mercury",
+      "zh": "水星"
+     }
+    },
+    {
+     "image": "images/pics/planet_neptune.png",
+     "sub": {
+      "ms": "Neptun",
+      "en": "Neptune",
+      "zh": "海王星"
+     }
+    },
+    {
+     "image": "images/pics/planet_jupiter.png",
+     "sub": {
+      "ms": "Musytari",
+      "en": "Jupiter",
+      "zh": "木星"
+     }
+    }
+   ],
+   "answer": 0,
+   "instruction": {
+    "ms": "Planet manakah paling dekat dengan Matahari?",
+    "en": "Which planet is closest to the Sun?",
+    "zh": "哪颗行星离太阳最近?"
+   },
+   "say": {
+    "ms": "Planet manakah paling dekat dengan Matahari?",
+    "en": "Which planet is closest to the Sun?",
+    "zh": "哪颗行星离太阳最近?"
+   },
+   "optionSay": [
+    {
+     "ms": "Utarid",
+     "en": "Mercury",
+     "zh": "水星"
+    },
+    {
+     "ms": "Neptun",
+     "en": "Neptune",
+     "zh": "海王星"
+    },
+    {
+     "ms": "Musytari",
+     "en": "Jupiter",
+     "zh": "木星"
+    }
+   ]
+  },
+  {
+   "prompt": {
+    "emoji": "🔭"
+   },
+   "options": [
+    {
+     "image": "images/pics/planet_earth.png",
+     "sub": {
+      "ms": "Bumi",
+      "en": "Earth",
+      "zh": "地球"
+     }
+    },
+    {
+     "image": "images/pics/planet_mars.png",
+     "sub": {
+      "ms": "Marikh",
+      "en": "Mars",
+      "zh": "火星"
+     }
+    },
+    {
+     "image": "images/pics/planet_saturn.png",
+     "sub": {
+      "ms": "Zuhal",
+      "en": "Saturn",
+      "zh": "土星"
+     }
+    }
+   ],
+   "answer": 0,
+   "instruction": {
+    "ms": "Kita tinggal di planet mana?",
+    "en": "Which planet do we live on?",
+    "zh": "我们住在哪颗行星上?"
+   },
+   "say": {
+    "ms": "Kita tinggal di planet mana?",
+    "en": "Which planet do we live on?",
+    "zh": "我们住在哪颗行星上?"
+   },
+   "optionSay": [
+    {
+     "ms": "Bumi",
+     "en": "Earth",
+     "zh": "地球"
+    },
+    {
+     "ms": "Marikh",
+     "en": "Mars",
+     "zh": "火星"
+    },
+    {
+     "ms": "Zuhal",
+     "en": "Saturn",
+     "zh": "土星"
+    }
+   ]
+  },
+  {
+   "prompt": {
+    "emoji": "🔭"
+   },
+   "options": [
+    {
+     "image": "images/pics/planet_mars.png",
+     "sub": {
+      "ms": "Marikh",
+      "en": "Mars",
+      "zh": "火星"
+     }
+    },
+    {
+     "image": "images/pics/planet_uranus.png",
+     "sub": {
+      "ms": "Uranus",
+      "en": "Uranus",
+      "zh": "天王星"
+     }
+    },
+    {
+     "image": "images/pics/planet_earth.png",
+     "sub": {
+      "ms": "Bumi",
+      "en": "Earth",
+      "zh": "地球"
+     }
+    }
+   ],
+   "answer": 0,
+   "instruction": {
+    "ms": "Planet manakah dipanggil planet merah?",
+    "en": "Which is the red planet?",
+    "zh": "哪颗是红色星球?"
+   },
+   "say": {
+    "ms": "Planet manakah dipanggil planet merah?",
+    "en": "Which is the red planet?",
+    "zh": "哪颗是红色星球?"
+   },
+   "optionSay": [
+    {
+     "ms": "Marikh",
+     "en": "Mars",
+     "zh": "火星"
+    },
+    {
+     "ms": "Uranus",
+     "en": "Uranus",
+     "zh": "天王星"
+    },
+    {
+     "ms": "Bumi",
+     "en": "Earth",
+     "zh": "地球"
+    }
+   ]
+  },
+  {
+   "prompt": {
+    "emoji": "🔭"
+   },
+   "options": [
+    {
+     "image": "images/pics/planet_neptune.png",
+     "sub": {
+      "ms": "Neptun",
+      "en": "Neptune",
+      "zh": "海王星"
+     }
+    },
+    {
+     "image": "images/pics/planet_mercury.png",
+     "sub": {
+      "ms": "Utarid",
+      "en": "Mercury",
+      "zh": "水星"
+     }
+    },
+    {
+     "image": "images/pics/planet_venus.png",
+     "sub": {
+      "ms": "Zuhrah",
+      "en": "Venus",
+      "zh": "金星"
+     }
+    }
+   ],
+   "answer": 0,
+   "instruction": {
+    "ms": "Planet manakah paling jauh dari Matahari?",
+    "en": "Which planet is farthest from the Sun?",
+    "zh": "哪颗行星离太阳最远?"
+   },
+   "say": {
+    "ms": "Planet manakah paling jauh dari Matahari?",
+    "en": "Which planet is farthest from the Sun?",
+    "zh": "哪颗行星离太阳最远?"
+   },
+   "optionSay": [
+    {
+     "ms": "Neptun",
+     "en": "Neptune",
+     "zh": "海王星"
+    },
+    {
+     "ms": "Utarid",
+     "en": "Mercury",
+     "zh": "水星"
+    },
+    {
+     "ms": "Zuhrah",
+     "en": "Venus",
+     "zh": "金星"
+    }
+   ]
+  },
+  {
+   "prompt": {
+    "emoji": "🔭"
+   },
+   "options": [
+    {
+     "image": "images/pics/planet_sun.png",
+     "sub": {
+      "ms": "Matahari",
+      "en": "Sun",
+      "zh": "太阳"
+     }
+    },
+    {
+     "image": "images/pics/planet_earth.png",
+     "sub": {
+      "ms": "Bumi",
+      "en": "Earth",
+      "zh": "地球"
+     }
+    },
+    {
+     "image": "images/pics/planet_jupiter.png",
+     "sub": {
+      "ms": "Musytari",
+      "en": "Jupiter",
+      "zh": "木星"
+     }
+    }
+   ],
+   "answer": 0,
+   "instruction": {
+    "ms": "Yang mana bintang yang memberi kita cahaya?",
+    "en": "Which star gives us light?",
+    "zh": "哪颗恒星给我们光?"
+   },
+   "say": {
+    "ms": "Yang mana bintang yang memberi kita cahaya?",
+    "en": "Which star gives us light?",
+    "zh": "哪颗恒星给我们光?"
+   },
+   "optionSay": [
+    {
+     "ms": "Matahari",
+     "en": "Sun",
+     "zh": "太阳"
+    },
+    {
+     "ms": "Bumi",
+     "en": "Earth",
+     "zh": "地球"
+    },
+    {
+     "ms": "Musytari",
+     "en": "Jupiter",
+     "zh": "木星"
+    }
+   ]
+  },
+  {
+   "prompt": {
+    "emoji": "🔭"
+   },
+   "options": [
+    {
+     "image": "images/pics/planet_venus.png",
+     "sub": {
+      "ms": "Zuhrah",
+      "en": "Venus",
+      "zh": "金星"
+     }
+    },
+    {
+     "image": "images/pics/planet_neptune.png",
+     "sub": {
+      "ms": "Neptun",
+      "en": "Neptune",
+      "zh": "海王星"
+     }
+    },
+    {
+     "image": "images/pics/planet_uranus.png",
+     "sub": {
+      "ms": "Uranus",
+      "en": "Uranus",
+      "zh": "天王星"
+     }
+    }
+   ],
+   "answer": 0,
+   "instruction": {
+    "ms": "Planet manakah paling panas?",
+    "en": "Which planet is the hottest?",
+    "zh": "哪颗行星最热?"
+   },
+   "say": {
+    "ms": "Planet manakah paling panas?",
+    "en": "Which planet is the hottest?",
+    "zh": "哪颗行星最热?"
+   },
+   "optionSay": [
+    {
+     "ms": "Zuhrah",
+     "en": "Venus",
+     "zh": "金星"
+    },
+    {
+     "ms": "Neptun",
+     "en": "Neptune",
+     "zh": "海王星"
+    },
+    {
+     "ms": "Uranus",
+     "en": "Uranus",
+     "zh": "天王星"
+    }
+   ]
+  },
+  {
+   "prompt": {
+    "emoji": "🔭"
+   },
+   "options": [
+    {
+     "image": "images/pics/planet_earth.png",
+     "sub": {
+      "ms": "Bumi",
+      "en": "Earth",
+      "zh": "地球"
+     }
+    },
+    {
+     "image": "images/pics/planet_mars.png",
+     "sub": {
+      "ms": "Marikh",
+      "en": "Mars",
+      "zh": "火星"
+     }
+    },
+    {
+     "image": "images/pics/planet_jupiter.png",
+     "sub": {
+      "ms": "Musytari",
+      "en": "Jupiter",
+      "zh": "木星"
+     }
+    }
+   ],
+   "answer": 0,
+   "instruction": {
+    "ms": "Planet biru dan hijau yang ada air?",
+    "en": "Which planet is blue and green, with water?",
+    "zh": "哪颗行星是蓝绿色、有水?"
+   },
+   "say": {
+    "ms": "Planet biru dan hijau yang ada air?",
+    "en": "Which planet is blue and green, with water?",
+    "zh": "哪颗行星是蓝绿色、有水?"
+   },
+   "optionSay": [
+    {
+     "ms": "Bumi",
+     "en": "Earth",
+     "zh": "地球"
+    },
+    {
+     "ms": "Marikh",
+     "en": "Mars",
+     "zh": "火星"
+    },
+    {
+     "ms": "Musytari",
+     "en": "Jupiter",
+     "zh": "木星"
+    }
+   ]
+  },
+  {
+   "prompt": {
+    "emoji": "🔭"
+   },
+   "options": [
+    {
+     "image": "images/pics/planet_earth.png",
+     "sub": {
+      "ms": "Bumi",
+      "en": "Earth",
+      "zh": "地球"
+     }
+    },
+    {
+     "image": "images/pics/planet_saturn.png",
+     "sub": {
+      "ms": "Zuhal",
+      "en": "Saturn",
+      "zh": "土星"
+     }
+    },
+    {
+     "image": "images/pics/planet_mercury.png",
+     "sub": {
+      "ms": "Utarid",
+      "en": "Mercury",
+      "zh": "水星"
+     }
+    }
+   ],
+   "answer": 0,
+   "instruction": {
+    "ms": "Bulan mengelilingi planet mana?",
+    "en": "The Moon goes around which planet?",
+    "zh": "月亮绕着哪颗行星转?"
+   },
+   "say": {
+    "ms": "Bulan mengelilingi planet mana?",
+    "en": "The Moon goes around which planet?",
+    "zh": "月亮绕着哪颗行星转?"
+   },
+   "optionSay": [
+    {
+     "ms": "Bumi",
+     "en": "Earth",
+     "zh": "地球"
+    },
+    {
+     "ms": "Zuhal",
+     "en": "Saturn",
+     "zh": "土星"
+    },
+    {
+     "ms": "Utarid",
+     "en": "Mercury",
+     "zh": "水星"
+    }
+   ]
+  },
+  {
+   "prompt": {
+    "emoji": "🪐☀️🌍"
+   },
+   "options": [
+    {
+     "text": "8"
+    },
+    {
+     "text": "9"
+    },
+    {
+     "text": "6"
+    }
+   ],
+   "answer": 0,
+   "instruction": {
+    "ms": "Ada berapa planet dalam Sistem Suria?",
+    "en": "How many planets are in the Solar System?",
+    "zh": "太阳系有几颗行星?"
+   },
+   "say": {
+    "ms": "Ada berapa planet dalam Sistem Suria?",
+    "en": "How many planets are in the Solar System?",
+    "zh": "太阳系有几颗行星?"
+   },
+   "optionSay": [
+    {
+     "ms": "lapan",
+     "en": "eight",
+     "zh": "八"
+    },
+    {
+     "ms": "sembilan",
+     "en": "nine",
+     "zh": "九"
+    },
+    {
+     "ms": "enam",
+     "en": "six",
+     "zh": "六"
+    }
+   ]
+  }
+ ],
+ "rounds": 12
+}

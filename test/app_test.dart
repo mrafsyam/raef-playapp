@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:raef_playapp/core/app_state.dart';
 import 'package:raef_playapp/core/content_repo.dart';
+import 'package:raef_playapp/screens/gift_screens.dart';
 import 'package:raef_playapp/screens/adventure_screen.dart';
 import 'package:raef_playapp/screens/game_screen.dart';
 import 'package:raef_playapp/screens/intro_screen.dart';
@@ -42,11 +43,14 @@ void main() {
       await t.pumpWidget(_wrap(s, const IntroScreen()));
       await t.pump(const Duration(milliseconds: 500));
       expect(t.takeException(), isNull);
+      s.gifts = s.adventure.gifts.take(12).map((g) => g.id).toList();
       for (final w in [
         ResultScreen(pack: s.adventure.packs['ujian_mini']!, stars: 3, score: 9, total: 10),
         ResultScreen(pack: s.adventure.packs['kira']!, stars: 2, score: 5, total: 6),
         const BackpackScreen(),
         const SettingsScreen(),
+        const CollectionScreen(),
+        const GiftPickScreen(),
       ]) {
         await t.pumpWidget(_wrap(s, w));
         await t.pump(const Duration(seconds: 3));

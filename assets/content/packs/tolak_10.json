@@ -1,0 +1,979 @@
+{
+ "id": "tolak_10",
+ "template": "pick",
+ "title": {
+  "ms": "Tolak",
+  "en": "Take Away",
+  "zh": "减法"
+ },
+ "icon": "➖",
+ "sticker": "🍓",
+ "instruction": {
+  "ms": "Berapa yang tinggal?",
+  "en": "How many are left?",
+  "zh": "还剩几个?"
+ },
+ "items": [
+  {
+   "prompt": {
+    "text": "🧁🧁🧁🧁🧁🧁",
+    "sub": "6 − 2 = ?"
+   },
+   "options": [
+    {
+     "text": "4"
+    },
+    {
+     "text": "7"
+    },
+    {
+     "text": "1"
+    }
+   ],
+   "answer": 0,
+   "say": {
+    "ms": "6 tolak 2",
+    "en": "6 minus 2",
+    "zh": "6减2"
+   },
+   "optionSay": [
+    {
+     "ms": "empat",
+     "en": "4",
+     "zh": "4"
+    },
+    {
+     "ms": "tujuh",
+     "en": "7",
+     "zh": "7"
+    },
+    {
+     "ms": "satu",
+     "en": "1",
+     "zh": "1"
+    }
+   ]
+  },
+  {
+   "prompt": {
+    "text": "🍇🍇🍇🍇🍇🍇",
+    "sub": "6 − 5 = ?"
+   },
+   "options": [
+    {
+     "text": "1"
+    },
+    {
+     "text": "2"
+    },
+    {
+     "text": "3"
+    }
+   ],
+   "answer": 0,
+   "say": {
+    "ms": "6 tolak 5",
+    "en": "6 minus 5",
+    "zh": "6减5"
+   },
+   "optionSay": [
+    {
+     "ms": "satu",
+     "en": "1",
+     "zh": "1"
+    },
+    {
+     "ms": "dua",
+     "en": "2",
+     "zh": "2"
+    },
+    {
+     "ms": "tiga",
+     "en": "3",
+     "zh": "3"
+    }
+   ]
+  },
+  {
+   "prompt": {
+    "text": "🍓🍓🍓",
+    "sub": "3 − 1 = ?"
+   },
+   "options": [
+    {
+     "text": "2"
+    },
+    {
+     "text": "3"
+    },
+    {
+     "text": "0"
+    }
+   ],
+   "answer": 0,
+   "say": {
+    "ms": "3 tolak 1",
+    "en": "3 minus 1",
+    "zh": "3减1"
+   },
+   "optionSay": [
+    {
+     "ms": "dua",
+     "en": "2",
+     "zh": "2"
+    },
+    {
+     "ms": "tiga",
+     "en": "3",
+     "zh": "3"
+    },
+    {
+     "ms": "kosong",
+     "en": "0",
+     "zh": "0"
+    }
+   ]
+  },
+  {
+   "prompt": {
+    "text": "🍊🍊🍊",
+    "sub": "3 − 2 = ?"
+   },
+   "options": [
+    {
+     "text": "1"
+    },
+    {
+     "text": "2"
+    },
+    {
+     "text": "0"
+    }
+   ],
+   "answer": 0,
+   "say": {
+    "ms": "3 tolak 2",
+    "en": "3 minus 2",
+    "zh": "3减2"
+   },
+   "optionSay": [
+    {
+     "ms": "satu",
+     "en": "1",
+     "zh": "1"
+    },
+    {
+     "ms": "dua",
+     "en": "2",
+     "zh": "2"
+    },
+    {
+     "ms": "kosong",
+     "en": "0",
+     "zh": "0"
+    }
+   ]
+  },
+  {
+   "prompt": {
+    "text": "🍎🍎🍎",
+    "sub": "3 − 2 = ?"
+   },
+   "options": [
+    {
+     "text": "1"
+    },
+    {
+     "text": "3"
+    },
+    {
+     "text": "4"
+    }
+   ],
+   "answer": 0,
+   "say": {
+    "ms": "3 tolak 2",
+    "en": "3 minus 2",
+    "zh": "3减2"
+   },
+   "optionSay": [
+    {
+     "ms": "satu",
+     "en": "1",
+     "zh": "1"
+    },
+    {
+     "ms": "tiga",
+     "en": "3",
+     "zh": "3"
+    },
+    {
+     "ms": "empat",
+     "en": "4",
+     "zh": "4"
+    }
+   ]
+  },
+  {
+   "prompt": {
+    "text": "🍇🍇🍇🍇🍇🍇🍇🍇🍇🍇",
+    "sub": "10 − 6 = ?"
+   },
+   "options": [
+    {
+     "text": "4"
+    },
+    {
+     "text": "7"
+    },
+    {
+     "text": "2"
+    }
+   ],
+   "answer": 0,
+   "say": {
+    "ms": "10 tolak 6",
+    "en": "10 minus 6",
+    "zh": "10减6"
+   },
+   "optionSay": [
+    {
+     "ms": "empat",
+     "en": "4",
+     "zh": "4"
+    },
+    {
+     "ms": "tujuh",
+     "en": "7",
+     "zh": "7"
+    },
+    {
+     "ms": "dua",
+     "en": "2",
+     "zh": "2"
+    }
+   ]
+  },
+  {
+   "prompt": {
+    "text": "🍇🍇🍇🍇🍇🍇🍇🍇🍇",
+    "sub": "9 − 3 = ?"
+   },
+   "options": [
+    {
+     "text": "6"
+    },
+    {
+     "text": "7"
+    },
+    {
+     "text": "4"
+    }
+   ],
+   "answer": 0,
+   "say": {
+    "ms": "9 tolak 3",
+    "en": "9 minus 3",
+    "zh": "9减3"
+   },
+   "optionSay": [
+    {
+     "ms": "enam",
+     "en": "6",
+     "zh": "6"
+    },
+    {
+     "ms": "tujuh",
+     "en": "7",
+     "zh": "7"
+    },
+    {
+     "ms": "empat",
+     "en": "4",
+     "zh": "4"
+    }
+   ]
+  },
+  {
+   "prompt": {
+    "text": "🧁🧁🧁🧁🧁🧁🧁🧁🧁",
+    "sub": "9 − 3 = ?"
+   },
+   "options": [
+    {
+     "text": "6"
+    },
+    {
+     "text": "8"
+    },
+    {
+     "text": "3"
+    }
+   ],
+   "answer": 0,
+   "say": {
+    "ms": "9 tolak 3",
+    "en": "9 minus 3",
+    "zh": "9减3"
+   },
+   "optionSay": [
+    {
+     "ms": "enam",
+     "en": "6",
+     "zh": "6"
+    },
+    {
+     "ms": "lapan",
+     "en": "8",
+     "zh": "8"
+    },
+    {
+     "ms": "tiga",
+     "en": "3",
+     "zh": "3"
+    }
+   ]
+  },
+  {
+   "prompt": {
+    "text": "🍊🍊🍊🍊🍊🍊🍊",
+    "sub": "7 − 5 = ?"
+   },
+   "options": [
+    {
+     "text": "2"
+    },
+    {
+     "text": "0"
+    },
+    {
+     "text": "1"
+    }
+   ],
+   "answer": 0,
+   "say": {
+    "ms": "7 tolak 5",
+    "en": "7 minus 5",
+    "zh": "7减5"
+   },
+   "optionSay": [
+    {
+     "ms": "dua",
+     "en": "2",
+     "zh": "2"
+    },
+    {
+     "ms": "kosong",
+     "en": "0",
+     "zh": "0"
+    },
+    {
+     "ms": "satu",
+     "en": "1",
+     "zh": "1"
+    }
+   ]
+  },
+  {
+   "prompt": {
+    "text": "🍎🍎🍎🍎🍎🍎",
+    "sub": "6 − 2 = ?"
+   },
+   "options": [
+    {
+     "text": "4"
+    },
+    {
+     "text": "1"
+    },
+    {
+     "text": "3"
+    }
+   ],
+   "answer": 0,
+   "say": {
+    "ms": "6 tolak 2",
+    "en": "6 minus 2",
+    "zh": "6减2"
+   },
+   "optionSay": [
+    {
+     "ms": "empat",
+     "en": "4",
+     "zh": "4"
+    },
+    {
+     "ms": "satu",
+     "en": "1",
+     "zh": "1"
+    },
+    {
+     "ms": "tiga",
+     "en": "3",
+     "zh": "3"
+    }
+   ]
+  },
+  {
+   "prompt": {
+    "text": "🍊🍊🍊🍊🍊🍊🍊🍊🍊🍊",
+    "sub": "10 − 3 = ?"
+   },
+   "options": [
+    {
+     "text": "7"
+    },
+    {
+     "text": "6"
+    },
+    {
+     "text": "5"
+    }
+   ],
+   "answer": 0,
+   "say": {
+    "ms": "10 tolak 3",
+    "en": "10 minus 3",
+    "zh": "10减3"
+   },
+   "optionSay": [
+    {
+     "ms": "tujuh",
+     "en": "7",
+     "zh": "7"
+    },
+    {
+     "ms": "enam",
+     "en": "6",
+     "zh": "6"
+    },
+    {
+     "ms": "lima",
+     "en": "5",
+     "zh": "5"
+    }
+   ]
+  },
+  {
+   "prompt": {
+    "text": "🧁🧁🧁🧁",
+    "sub": "4 − 2 = ?"
+   },
+   "options": [
+    {
+     "text": "2"
+    },
+    {
+     "text": "3"
+    },
+    {
+     "text": "0"
+    }
+   ],
+   "answer": 0,
+   "say": {
+    "ms": "4 tolak 2",
+    "en": "4 minus 2",
+    "zh": "4减2"
+   },
+   "optionSay": [
+    {
+     "ms": "dua",
+     "en": "2",
+     "zh": "2"
+    },
+    {
+     "ms": "tiga",
+     "en": "3",
+     "zh": "3"
+    },
+    {
+     "ms": "kosong",
+     "en": "0",
+     "zh": "0"
+    }
+   ]
+  },
+  {
+   "prompt": {
+    "text": "🍎🍎🍎🍎🍎🍎",
+    "sub": "6 − 2 = ?"
+   },
+   "options": [
+    {
+     "text": "4"
+    },
+    {
+     "text": "6"
+    },
+    {
+     "text": "7"
+    }
+   ],
+   "answer": 0,
+   "say": {
+    "ms": "6 tolak 2",
+    "en": "6 minus 2",
+    "zh": "6减2"
+   },
+   "optionSay": [
+    {
+     "ms": "empat",
+     "en": "4",
+     "zh": "4"
+    },
+    {
+     "ms": "enam",
+     "en": "6",
+     "zh": "6"
+    },
+    {
+     "ms": "tujuh",
+     "en": "7",
+     "zh": "7"
+    }
+   ]
+  },
+  {
+   "prompt": {
+    "text": "🍊🍊🍊🍊🍊🍊🍊🍊🍊🍊",
+    "sub": "10 − 9 = ?"
+   },
+   "options": [
+    {
+     "text": "1"
+    },
+    {
+     "text": "0"
+    },
+    {
+     "text": "2"
+    }
+   ],
+   "answer": 0,
+   "say": {
+    "ms": "10 tolak 9",
+    "en": "10 minus 9",
+    "zh": "10减9"
+   },
+   "optionSay": [
+    {
+     "ms": "satu",
+     "en": "1",
+     "zh": "1"
+    },
+    {
+     "ms": "kosong",
+     "en": "0",
+     "zh": "0"
+    },
+    {
+     "ms": "dua",
+     "en": "2",
+     "zh": "2"
+    }
+   ]
+  },
+  {
+   "prompt": {
+    "text": "🍎🍎🍎🍎🍎🍎🍎🍎🍎",
+    "sub": "9 − 3 = ?"
+   },
+   "options": [
+    {
+     "text": "6"
+    },
+    {
+     "text": "8"
+    },
+    {
+     "text": "4"
+    }
+   ],
+   "answer": 0,
+   "say": {
+    "ms": "9 tolak 3",
+    "en": "9 minus 3",
+    "zh": "9减3"
+   },
+   "optionSay": [
+    {
+     "ms": "enam",
+     "en": "6",
+     "zh": "6"
+    },
+    {
+     "ms": "lapan",
+     "en": "8",
+     "zh": "8"
+    },
+    {
+     "ms": "empat",
+     "en": "4",
+     "zh": "4"
+    }
+   ]
+  },
+  {
+   "prompt": {
+    "text": "🍎🍎🍎🍎",
+    "sub": "4 − 2 = ?"
+   },
+   "options": [
+    {
+     "text": "2"
+    },
+    {
+     "text": "1"
+    },
+    {
+     "text": "3"
+    }
+   ],
+   "answer": 0,
+   "say": {
+    "ms": "4 tolak 2",
+    "en": "4 minus 2",
+    "zh": "4减2"
+   },
+   "optionSay": [
+    {
+     "ms": "dua",
+     "en": "2",
+     "zh": "2"
+    },
+    {
+     "ms": "satu",
+     "en": "1",
+     "zh": "1"
+    },
+    {
+     "ms": "tiga",
+     "en": "3",
+     "zh": "3"
+    }
+   ]
+  },
+  {
+   "prompt": {
+    "text": "🍎🍎🍎🍎🍎",
+    "sub": "5 − 4 = ?"
+   },
+   "options": [
+    {
+     "text": "1"
+    },
+    {
+     "text": "3"
+    },
+    {
+     "text": "4"
+    }
+   ],
+   "answer": 0,
+   "say": {
+    "ms": "5 tolak 4",
+    "en": "5 minus 4",
+    "zh": "5减4"
+   },
+   "optionSay": [
+    {
+     "ms": "satu",
+     "en": "1",
+     "zh": "1"
+    },
+    {
+     "ms": "tiga",
+     "en": "3",
+     "zh": "3"
+    },
+    {
+     "ms": "empat",
+     "en": "4",
+     "zh": "4"
+    }
+   ]
+  },
+  {
+   "prompt": {
+    "text": "🍇🍇🍇",
+    "sub": "3 − 1 = ?"
+   },
+   "options": [
+    {
+     "text": "2"
+    },
+    {
+     "text": "1"
+    },
+    {
+     "text": "0"
+    }
+   ],
+   "answer": 0,
+   "say": {
+    "ms": "3 tolak 1",
+    "en": "3 minus 1",
+    "zh": "3减1"
+   },
+   "optionSay": [
+    {
+     "ms": "dua",
+     "en": "2",
+     "zh": "2"
+    },
+    {
+     "ms": "satu",
+     "en": "1",
+     "zh": "1"
+    },
+    {
+     "ms": "kosong",
+     "en": "0",
+     "zh": "0"
+    }
+   ]
+  },
+  {
+   "prompt": {
+    "text": "🧁🧁🧁🧁🧁🧁🧁🧁",
+    "sub": "8 − 6 = ?"
+   },
+   "options": [
+    {
+     "text": "2"
+    },
+    {
+     "text": "5"
+    },
+    {
+     "text": "0"
+    }
+   ],
+   "answer": 0,
+   "say": {
+    "ms": "8 tolak 6",
+    "en": "8 minus 6",
+    "zh": "8减6"
+   },
+   "optionSay": [
+    {
+     "ms": "dua",
+     "en": "2",
+     "zh": "2"
+    },
+    {
+     "ms": "lima",
+     "en": "5",
+     "zh": "5"
+    },
+    {
+     "ms": "kosong",
+     "en": "0",
+     "zh": "0"
+    }
+   ]
+  },
+  {
+   "prompt": {
+    "text": "🍊🍊🍊🍊🍊🍊🍊🍊🍊🍊",
+    "sub": "10 − 2 = ?"
+   },
+   "options": [
+    {
+     "text": "8"
+    },
+    {
+     "text": "5"
+    },
+    {
+     "text": "9"
+    }
+   ],
+   "answer": 0,
+   "say": {
+    "ms": "10 tolak 2",
+    "en": "10 minus 2",
+    "zh": "10减2"
+   },
+   "optionSay": [
+    {
+     "ms": "lapan",
+     "en": "8",
+     "zh": "8"
+    },
+    {
+     "ms": "lima",
+     "en": "5",
+     "zh": "5"
+    },
+    {
+     "ms": "sembilan",
+     "en": "9",
+     "zh": "9"
+    }
+   ]
+  },
+  {
+   "prompt": {
+    "text": "🍇🍇🍇🍇🍇🍇🍇🍇🍇🍇",
+    "sub": "10 − 2 = ?"
+   },
+   "options": [
+    {
+     "text": "8"
+    },
+    {
+     "text": "7"
+    },
+    {
+     "text": "6"
+    }
+   ],
+   "answer": 0,
+   "say": {
+    "ms": "10 tolak 2",
+    "en": "10 minus 2",
+    "zh": "10减2"
+   },
+   "optionSay": [
+    {
+     "ms": "lapan",
+     "en": "8",
+     "zh": "8"
+    },
+    {
+     "ms": "tujuh",
+     "en": "7",
+     "zh": "7"
+    },
+    {
+     "ms": "enam",
+     "en": "6",
+     "zh": "6"
+    }
+   ]
+  },
+  {
+   "prompt": {
+    "text": "🍎🍎🍎🍎",
+    "sub": "4 − 3 = ?"
+   },
+   "options": [
+    {
+     "text": "1"
+    },
+    {
+     "text": "4"
+    },
+    {
+     "text": "2"
+    }
+   ],
+   "answer": 0,
+   "say": {
+    "ms": "4 tolak 3",
+    "en": "4 minus 3",
+    "zh": "4减3"
+   },
+   "optionSay": [
+    {
+     "ms": "satu",
+     "en": "1",
+     "zh": "1"
+    },
+    {
+     "ms": "empat",
+     "en": "4",
+     "zh": "4"
+    },
+    {
+     "ms": "dua",
+     "en": "2",
+     "zh": "2"
+    }
+   ]
+  },
+  {
+   "prompt": {
+    "text": "🧁🧁🧁🧁🧁🧁🧁🧁",
+    "sub": "8 − 7 = ?"
+   },
+   "options": [
+    {
+     "text": "1"
+    },
+    {
+     "text": "2"
+    },
+    {
+     "text": "4"
+    }
+   ],
+   "answer": 0,
+   "say": {
+    "ms": "8 tolak 7",
+    "en": "8 minus 7",
+    "zh": "8减7"
+   },
+   "optionSay": [
+    {
+     "ms": "satu",
+     "en": "1",
+     "zh": "1"
+    },
+    {
+     "ms": "dua",
+     "en": "2",
+     "zh": "2"
+    },
+    {
+     "ms": "empat",
+     "en": "4",
+     "zh": "4"
+    }
+   ]
+  },
+  {
+   "prompt": {
+    "text": "🍊🍊🍊🍊🍊🍊",
+    "sub": "6 − 5 = ?"
+   },
+   "options": [
+    {
+     "text": "1"
+    },
+    {
+     "text": "2"
+    },
+    {
+     "text": "4"
+    }
+   ],
+   "answer": 0,
+   "say": {
+    "ms": "6 tolak 5",
+    "en": "6 minus 5",
+    "zh": "6减5"
+   },
+   "optionSay": [
+    {
+     "ms": "satu",
+     "en": "1",
+     "zh": "1"
+    },
+    {
+     "ms": "dua",
+     "en": "2",
+     "zh": "2"
+    },
+    {
+     "ms": "empat",
+     "en": "4",
+     "zh": "4"
+    }
+   ]
+  }
+ ],
+ "rounds": 12
+}

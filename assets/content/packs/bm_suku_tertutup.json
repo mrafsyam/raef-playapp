@@ -1,0 +1,530 @@
+{
+ "id": "bm_suku_tertutup",
+ "template": "build_word",
+ "lang": "ms",
+ "title": {
+  "ms": "Suku Kata Tertutup",
+  "en": "Closed Syllables",
+  "zh": "闭音节"
+ },
+ "icon": "🧱",
+ "sticker": "🌽",
+ "instruction": {
+  "ms": "Pilih suku kata untuk lengkapkan perkataan!",
+  "en": "Pick the syllable to finish the Malay word!",
+  "zh": "选音节,完成单词!"
+ },
+ "items": [
+  {
+   "visual": {
+    "emoji": "🚢"
+   },
+   "parts": [
+    "ka",
+    "pal"
+   ],
+   "given": [
+    0
+   ],
+   "extra": [
+    "tang",
+    "dang"
+   ],
+   "say": "kapal"
+  },
+  {
+   "visual": {
+    "emoji": "🌽"
+   },
+   "parts": [
+    "ja",
+    "gung"
+   ],
+   "given": [
+    0
+   ],
+   "extra": [
+    "ngan",
+    "cin"
+   ],
+   "say": "jagung"
+  },
+  {
+   "visual": {
+    "emoji": "🌙"
+   },
+   "parts": [
+    "bu",
+    "lan"
+   ],
+   "given": [
+    0
+   ],
+   "extra": [
+    "sut",
+    "tong"
+   ],
+   "say": "bulan"
+  },
+  {
+   "visual": {
+    "emoji": "⭐"
+   },
+   "parts": [
+    "bin",
+    "tang"
+   ],
+   "given": [
+    0
+   ],
+   "extra": [
+    "tong",
+    "kan"
+   ],
+   "say": "bintang"
+  },
+  {
+   "visual": {
+    "emoji": "✋"
+   },
+   "parts": [
+    "ta",
+    "ngan"
+   ],
+   "given": [
+    0
+   ],
+   "extra": [
+    "yung",
+    "cing"
+   ],
+   "say": "tangan"
+  },
+  {
+   "visual": {
+    "emoji": "🐐"
+   },
+   "parts": [
+    "kam",
+    "bing"
+   ],
+   "given": [
+    0
+   ],
+   "extra": [
+    "cing",
+    "mah"
+   ],
+   "say": "kambing"
+  },
+  {
+   "visual": {
+    "emoji": "🐸"
+   },
+   "parts": [
+    "ka",
+    "tak"
+   ],
+   "given": [
+    0
+   ],
+   "extra": [
+    "rung",
+    "kan"
+   ],
+   "say": "katak"
+  },
+  {
+   "visual": {
+    "emoji": "☂️"
+   },
+   "parts": [
+    "pa",
+    "yung"
+   ],
+   "given": [
+    0
+   ],
+   "extra": [
+    "dang",
+    "jah"
+   ],
+   "say": "payung"
+  },
+  {
+   "visual": {
+    "emoji": "🐱"
+   },
+   "parts": [
+    "ku",
+    "cing"
+   ],
+   "given": [
+    0
+   ],
+   "extra": [
+    "lur",
+    "yung"
+   ],
+   "say": "kucing"
+  },
+  {
+   "visual": {
+    "emoji": "👟"
+   },
+   "parts": [
+    "ka",
+    "sut"
+   ],
+   "given": [
+    0
+   ],
+   "extra": [
+    "rung",
+    "dang"
+   ],
+   "say": "kasut"
+  },
+  {
+   "visual": {
+    "emoji": "🏠"
+   },
+   "parts": [
+    "ru",
+    "mah"
+   ],
+   "given": [
+    0
+   ],
+   "extra": [
+    "sel",
+    "lur"
+   ],
+   "say": "rumah"
+  },
+  {
+   "visual": {
+    "emoji": "🐘"
+   },
+   "parts": [
+    "ga",
+    "jah"
+   ],
+   "given": [
+    0
+   ],
+   "extra": [
+    "kan",
+    "tak"
+   ],
+   "say": "gajah"
+  },
+  {
+   "visual": {
+    "emoji": "🐝"
+   },
+   "parts": [
+    "le",
+    "bah"
+   ],
+   "given": [
+    0
+   ],
+   "extra": [
+    "kul",
+    "tong"
+   ],
+   "say": "lebah"
+  },
+  {
+   "visual": {
+    "emoji": "🧺"
+   },
+   "parts": [
+    "ba",
+    "kul"
+   ],
+   "given": [
+    0
+   ],
+   "extra": [
+    "jah",
+    "dang"
+   ],
+   "say": "bakul"
+  },
+  {
+   "visual": {
+    "emoji": "🍼"
+   },
+   "parts": [
+    "bo",
+    "tol"
+   ],
+   "given": [
+    0
+   ],
+   "extra": [
+    "tong",
+    "but"
+   ],
+   "say": "botol"
+  },
+  {
+   "visual": {
+    "emoji": "📦"
+   },
+   "parts": [
+    "ko",
+    "tak"
+   ],
+   "given": [
+    0
+   ],
+   "extra": [
+    "but",
+    "gung"
+   ],
+   "say": "kotak"
+  },
+  {
+   "visual": {
+    "emoji": "🥚"
+   },
+   "parts": [
+    "te",
+    "lur"
+   ],
+   "given": [
+    0
+   ],
+   "extra": [
+    "jah",
+    "mut"
+   ],
+   "say": "telur"
+  },
+  {
+   "visual": {
+    "emoji": "🍌"
+   },
+   "parts": [
+    "pi",
+    "sang"
+   ],
+   "given": [
+    0
+   ],
+   "extra": [
+    "bun",
+    "bah"
+   ],
+   "say": "pisang"
+  },
+  {
+   "visual": {
+    "emoji": "✏️"
+   },
+   "parts": [
+    "pen",
+    "sel"
+   ],
+   "given": [
+    0
+   ],
+   "extra": [
+    "mut",
+    "bing"
+   ],
+   "say": "pensel"
+  },
+  {
+   "visual": {
+    "emoji": "💇"
+   },
+   "parts": [
+    "ram",
+    "but"
+   ],
+   "given": [
+    0
+   ],
+   "extra": [
+    "tar",
+    "tang"
+   ],
+   "say": "rambut"
+  },
+  {
+   "visual": {
+    "emoji": "🐦"
+   },
+   "parts": [
+    "bu",
+    "rung"
+   ],
+   "given": [
+    0
+   ],
+   "extra": [
+    "cin",
+    "bah"
+   ],
+   "say": "burung"
+  },
+  {
+   "visual": {
+    "emoji": "🐟"
+   },
+   "parts": [
+    "i",
+    "kan"
+   ],
+   "given": [
+    0
+   ],
+   "extra": [
+    "mah",
+    "tak"
+   ],
+   "say": "ikan"
+  },
+  {
+   "visual": {
+    "emoji": "🧼"
+   },
+   "parts": [
+    "sa",
+    "bun"
+   ],
+   "given": [
+    0
+   ],
+   "extra": [
+    "sang",
+    "gung"
+   ],
+   "say": "sabun"
+  },
+  {
+   "visual": {
+    "emoji": "💍"
+   },
+   "parts": [
+    "cin",
+    "cin"
+   ],
+   "given": [
+    0
+   ],
+   "extra": [
+    "kul",
+    "sang"
+   ],
+   "say": "cincin"
+  },
+  {
+   "visual": {
+    "emoji": "🎸"
+   },
+   "parts": [
+    "gi",
+    "tar"
+   ],
+   "given": [
+    0
+   ],
+   "extra": [
+    "yung",
+    "jah"
+   ],
+   "say": "gitar"
+  },
+  {
+   "visual": {
+    "emoji": "🦀"
+   },
+   "parts": [
+    "ke",
+    "tam"
+   ],
+   "given": [
+    0
+   ],
+   "extra": [
+    "rum",
+    "lur"
+   ],
+   "say": "ketam"
+  },
+  {
+   "visual": {
+    "emoji": "🦐"
+   },
+   "parts": [
+    "u",
+    "dang"
+   ],
+   "given": [
+    0
+   ],
+   "extra": [
+    "but",
+    "sut"
+   ],
+   "say": "udang"
+  },
+  {
+   "visual": {
+    "emoji": "🦑"
+   },
+   "parts": [
+    "so",
+    "tong"
+   ],
+   "given": [
+    0
+   ],
+   "extra": [
+    "bun",
+    "rum"
+   ],
+   "say": "sotong"
+  },
+  {
+   "visual": {
+    "emoji": "🐜"
+   },
+   "parts": [
+    "se",
+    "mut"
+   ],
+   "given": [
+    0
+   ],
+   "extra": [
+    "mah",
+    "jah"
+   ],
+   "say": "semut"
+  },
+  {
+   "visual": {
+    "emoji": "🪡"
+   },
+   "parts": [
+    "ja",
+    "rum"
+   ],
+   "given": [
+    0
+   ],
+   "extra": [
+    "bun",
+    "tong"
+   ],
+   "say": "jarum"
+  }
+ ],
+ "rounds": 12
+}

@@ -1,0 +1,919 @@
+{
+ "id": "sea_quiz",
+ "template": "pick",
+ "title": {
+  "ms": "Kuiz Asia Tenggara",
+  "en": "Southeast Asia Quiz",
+  "zh": "东南亚小测验"
+ },
+ "icon": "🌏",
+ "sticker": "🏙️",
+ "instruction": {
+  "ms": "Jawab kuiz!",
+  "en": "Answer the quiz!",
+  "zh": "回答问题!"
+ },
+ "items": [
+  {
+   "prompt": {
+    "emoji": "🏙️"
+   },
+   "options": [
+    {
+     "svg": "flags/world/my.svg",
+     "sub": {
+      "ms": "Malaysia",
+      "en": "Malaysia",
+      "zh": "马来西亚"
+     }
+    },
+    {
+     "svg": "flags/world/th.svg",
+     "sub": {
+      "ms": "Thailand",
+      "en": "Thailand",
+      "zh": "泰国"
+     }
+    },
+    {
+     "svg": "flags/world/vn.svg",
+     "sub": {
+      "ms": "Vietnam",
+      "en": "Vietnam",
+      "zh": "越南"
+     }
+    }
+   ],
+   "answer": 0,
+   "instruction": {
+    "ms": "Menara Berkembar Petronas ada di negara mana?",
+    "en": "Where are the Petronas Twin Towers?",
+    "zh": "双峰塔在哪个国家?"
+   },
+   "say": {
+    "ms": "Menara Berkembar Petronas ada di negara mana?",
+    "en": "Where are the Petronas Twin Towers?",
+    "zh": "双峰塔在哪个国家?"
+   },
+   "optionSay": [
+    {
+     "ms": "Malaysia",
+     "en": "Malaysia",
+     "zh": "马来西亚"
+    },
+    {
+     "ms": "Thailand",
+     "en": "Thailand",
+     "zh": "泰国"
+    },
+    {
+     "ms": "Vietnam",
+     "en": "Vietnam",
+     "zh": "越南"
+    }
+   ],
+   "optionAspect": 1.0
+  },
+  {
+   "prompt": {
+    "emoji": "🦁"
+   },
+   "options": [
+    {
+     "svg": "flags/world/sg.svg",
+     "sub": {
+      "ms": "Singapura",
+      "en": "Singapore",
+      "zh": "新加坡"
+     }
+    },
+    {
+     "svg": "flags/world/my.svg",
+     "sub": {
+      "ms": "Malaysia",
+      "en": "Malaysia",
+      "zh": "马来西亚"
+     }
+    },
+    {
+     "svg": "flags/world/la.svg",
+     "sub": {
+      "ms": "Laos",
+      "en": "Laos",
+      "zh": "老挝"
+     }
+    }
+   ],
+   "answer": 0,
+   "instruction": {
+    "ms": "Merlion ada di negara mana?",
+    "en": "Where is the Merlion?",
+    "zh": "鱼尾狮在哪个国家?"
+   },
+   "say": {
+    "ms": "Merlion ada di negara mana?",
+    "en": "Where is the Merlion?",
+    "zh": "鱼尾狮在哪个国家?"
+   },
+   "optionSay": [
+    {
+     "ms": "Singapura",
+     "en": "Singapore",
+     "zh": "新加坡"
+    },
+    {
+     "ms": "Malaysia",
+     "en": "Malaysia",
+     "zh": "马来西亚"
+    },
+    {
+     "ms": "Laos",
+     "en": "Laos",
+     "zh": "老挝"
+    }
+   ],
+   "optionAspect": 1.0
+  },
+  {
+   "prompt": {
+    "emoji": "🛕"
+   },
+   "options": [
+    {
+     "svg": "flags/world/kh.svg",
+     "sub": {
+      "ms": "Kemboja",
+      "en": "Cambodia",
+      "zh": "柬埔寨"
+     }
+    },
+    {
+     "svg": "flags/world/my.svg",
+     "sub": {
+      "ms": "Malaysia",
+      "en": "Malaysia",
+      "zh": "马来西亚"
+     }
+    },
+    {
+     "svg": "flags/world/ph.svg",
+     "sub": {
+      "ms": "Filipina",
+      "en": "Philippines",
+      "zh": "菲律宾"
+     }
+    }
+   ],
+   "answer": 0,
+   "instruction": {
+    "ms": "Angkor Wat ada di negara mana?",
+    "en": "Where is Angkor Wat?",
+    "zh": "吴哥窟在哪个国家?"
+   },
+   "say": {
+    "ms": "Angkor Wat ada di negara mana?",
+    "en": "Where is Angkor Wat?",
+    "zh": "吴哥窟在哪个国家?"
+   },
+   "optionSay": [
+    {
+     "ms": "Kemboja",
+     "en": "Cambodia",
+     "zh": "柬埔寨"
+    },
+    {
+     "ms": "Malaysia",
+     "en": "Malaysia",
+     "zh": "马来西亚"
+    },
+    {
+     "ms": "Filipina",
+     "en": "Philippines",
+     "zh": "菲律宾"
+    }
+   ],
+   "optionAspect": 1.0
+  },
+  {
+   "prompt": {
+    "emoji": "🍜"
+   },
+   "options": [
+    {
+     "svg": "flags/world/vn.svg",
+     "sub": {
+      "ms": "Vietnam",
+      "en": "Vietnam",
+      "zh": "越南"
+     }
+    },
+    {
+     "svg": "flags/world/id.svg",
+     "sub": {
+      "ms": "Indonesia",
+      "en": "Indonesia",
+      "zh": "印度尼西亚"
+     }
+    },
+    {
+     "svg": "flags/world/bn.svg",
+     "sub": {
+      "ms": "Brunei",
+      "en": "Brunei",
+      "zh": "文莱"
+     }
+    }
+   ],
+   "answer": 0,
+   "instruction": {
+    "ms": "Pho datang dari negara mana?",
+    "en": "Which country is pho from?",
+    "zh": "越南河粉来自哪个国家?"
+   },
+   "say": {
+    "ms": "Pho datang dari negara mana?",
+    "en": "Which country is pho from?",
+    "zh": "越南河粉来自哪个国家?"
+   },
+   "optionSay": [
+    {
+     "ms": "Vietnam",
+     "en": "Vietnam",
+     "zh": "越南"
+    },
+    {
+     "ms": "Indonesia",
+     "en": "Indonesia",
+     "zh": "印度尼西亚"
+    },
+    {
+     "ms": "Brunei",
+     "en": "Brunei",
+     "zh": "文莱"
+    }
+   ],
+   "optionAspect": 1.0
+  },
+  {
+   "prompt": {
+    "emoji": "🌉"
+   },
+   "options": [
+    {
+     "svg": "flags/world/sg.svg",
+     "sub": {
+      "ms": "Singapura",
+      "en": "Singapore",
+      "zh": "新加坡"
+     }
+    },
+    {
+     "svg": "flags/world/th.svg",
+     "sub": {
+      "ms": "Thailand",
+      "en": "Thailand",
+      "zh": "泰国"
+     }
+    },
+    {
+     "svg": "flags/world/kh.svg",
+     "sub": {
+      "ms": "Kemboja",
+      "en": "Cambodia",
+      "zh": "柬埔寨"
+     }
+    }
+   ],
+   "answer": 0,
+   "instruction": {
+    "ms": "Raef dari Johor. Negara jiran di seberang tambak?",
+    "en": "Raef lives in Johor. Which country is across the bridge?",
+    "zh": "Raef住在柔佛。过了长堤是哪个国家?"
+   },
+   "say": {
+    "ms": "Raef dari Johor. Negara jiran di seberang tambak?",
+    "en": "Raef lives in Johor. Which country is across the bridge?",
+    "zh": "Raef住在柔佛。过了长堤是哪个国家?"
+   },
+   "optionSay": [
+    {
+     "ms": "Singapura",
+     "en": "Singapore",
+     "zh": "新加坡"
+    },
+    {
+     "ms": "Thailand",
+     "en": "Thailand",
+     "zh": "泰国"
+    },
+    {
+     "ms": "Kemboja",
+     "en": "Cambodia",
+     "zh": "柬埔寨"
+    }
+   ],
+   "optionAspect": 1.0
+  },
+  {
+   "prompt": {
+    "emoji": "🕌"
+   },
+   "options": [
+    {
+     "svg": "flags/world/bn.svg",
+     "sub": {
+      "ms": "Brunei",
+      "en": "Brunei",
+      "zh": "文莱"
+     }
+    },
+    {
+     "svg": "flags/world/la.svg",
+     "sub": {
+      "ms": "Laos",
+      "en": "Laos",
+      "zh": "老挝"
+     }
+    },
+    {
+     "svg": "flags/world/vn.svg",
+     "sub": {
+      "ms": "Vietnam",
+      "en": "Vietnam",
+      "zh": "越南"
+     }
+    }
+   ],
+   "answer": 0,
+   "instruction": {
+    "ms": "Masjid Omar Ali Saifuddien ada di negara mana?",
+    "en": "Where is the Omar Ali Saifuddien Mosque?",
+    "zh": "奥玛阿里清真寺在哪个国家?"
+   },
+   "say": {
+    "ms": "Masjid Omar Ali Saifuddien ada di negara mana?",
+    "en": "Where is the Omar Ali Saifuddien Mosque?",
+    "zh": "奥玛阿里清真寺在哪个国家?"
+   },
+   "optionSay": [
+    {
+     "ms": "Brunei",
+     "en": "Brunei",
+     "zh": "文莱"
+    },
+    {
+     "ms": "Laos",
+     "en": "Laos",
+     "zh": "老挝"
+    },
+    {
+     "ms": "Vietnam",
+     "en": "Vietnam",
+     "zh": "越南"
+    }
+   ],
+   "optionAspect": 1.0
+  },
+  {
+   "prompt": {
+    "emoji": "🏯"
+   },
+   "options": [
+    {
+     "svg": "flags/world/mm.svg",
+     "sub": {
+      "ms": "Myanmar",
+      "en": "Myanmar",
+      "zh": "缅甸"
+     }
+    },
+    {
+     "svg": "flags/world/my.svg",
+     "sub": {
+      "ms": "Malaysia",
+      "en": "Malaysia",
+      "zh": "马来西亚"
+     }
+    },
+    {
+     "svg": "flags/world/ph.svg",
+     "sub": {
+      "ms": "Filipina",
+      "en": "Philippines",
+      "zh": "菲律宾"
+     }
+    }
+   ],
+   "answer": 0,
+   "instruction": {
+    "ms": "Pagoda Shwedagon ada di negara mana?",
+    "en": "Where is the Shwedagon Pagoda?",
+    "zh": "仰光大金塔在哪个国家?"
+   },
+   "say": {
+    "ms": "Pagoda Shwedagon ada di negara mana?",
+    "en": "Where is the Shwedagon Pagoda?",
+    "zh": "仰光大金塔在哪个国家?"
+   },
+   "optionSay": [
+    {
+     "ms": "Myanmar",
+     "en": "Myanmar",
+     "zh": "缅甸"
+    },
+    {
+     "ms": "Malaysia",
+     "en": "Malaysia",
+     "zh": "马来西亚"
+    },
+    {
+     "ms": "Filipina",
+     "en": "Philippines",
+     "zh": "菲律宾"
+    }
+   ],
+   "optionAspect": 1.0
+  },
+  {
+   "prompt": {
+    "emoji": "🏝️"
+   },
+   "options": [
+    {
+     "svg": "flags/world/id.svg",
+     "sub": {
+      "ms": "Indonesia",
+      "en": "Indonesia",
+      "zh": "印度尼西亚"
+     }
+    },
+    {
+     "svg": "flags/world/la.svg",
+     "sub": {
+      "ms": "Laos",
+      "en": "Laos",
+      "zh": "老挝"
+     }
+    },
+    {
+     "svg": "flags/world/sg.svg",
+     "sub": {
+      "ms": "Singapura",
+      "en": "Singapore",
+      "zh": "新加坡"
+     }
+    }
+   ],
+   "answer": 0,
+   "instruction": {
+    "ms": "Negara mana paling banyak pulau?",
+    "en": "Which country has the most islands?",
+    "zh": "哪个国家的岛屿最多?"
+   },
+   "say": {
+    "ms": "Negara mana paling banyak pulau?",
+    "en": "Which country has the most islands?",
+    "zh": "哪个国家的岛屿最多?"
+   },
+   "optionSay": [
+    {
+     "ms": "Indonesia",
+     "en": "Indonesia",
+     "zh": "印度尼西亚"
+    },
+    {
+     "ms": "Laos",
+     "en": "Laos",
+     "zh": "老挝"
+    },
+    {
+     "ms": "Singapura",
+     "en": "Singapore",
+     "zh": "新加坡"
+    }
+   ],
+   "optionAspect": 1.0
+  },
+  {
+   "prompt": {
+    "emoji": "🏙️"
+   },
+   "options": [
+    {
+     "svg": "flags/world/my.svg",
+     "sub": {
+      "ms": "Malaysia",
+      "en": "Malaysia",
+      "zh": "马来西亚"
+     }
+    },
+    {
+     "svg": "flags/world/sg.svg",
+     "sub": {
+      "ms": "Singapura",
+      "en": "Singapore",
+      "zh": "新加坡"
+     }
+    },
+    {
+     "svg": "flags/world/bn.svg",
+     "sub": {
+      "ms": "Brunei",
+      "en": "Brunei",
+      "zh": "文莱"
+     }
+    }
+   ],
+   "answer": 0,
+   "instruction": {
+    "ms": "Kuala Lumpur ialah ibu negara…",
+    "en": "Kuala Lumpur is the capital of…",
+    "zh": "吉隆坡是哪个国家的首都?"
+   },
+   "say": {
+    "ms": "Kuala Lumpur ialah ibu negara…",
+    "en": "Kuala Lumpur is the capital of…",
+    "zh": "吉隆坡是哪个国家的首都?"
+   },
+   "optionSay": [
+    {
+     "ms": "Malaysia",
+     "en": "Malaysia",
+     "zh": "马来西亚"
+    },
+    {
+     "ms": "Singapura",
+     "en": "Singapore",
+     "zh": "新加坡"
+    },
+    {
+     "ms": "Brunei",
+     "en": "Brunei",
+     "zh": "文莱"
+    }
+   ],
+   "optionAspect": 1.0
+  },
+  {
+   "prompt": {
+    "emoji": "🛺"
+   },
+   "options": [
+    {
+     "svg": "flags/world/th.svg",
+     "sub": {
+      "ms": "Thailand",
+      "en": "Thailand",
+      "zh": "泰国"
+     }
+    },
+    {
+     "svg": "flags/world/vn.svg",
+     "sub": {
+      "ms": "Vietnam",
+      "en": "Vietnam",
+      "zh": "越南"
+     }
+    },
+    {
+     "svg": "flags/world/la.svg",
+     "sub": {
+      "ms": "Laos",
+      "en": "Laos",
+      "zh": "老挝"
+     }
+    }
+   ],
+   "answer": 0,
+   "instruction": {
+    "ms": "Bangkok ialah ibu negara…",
+    "en": "Bangkok is the capital of…",
+    "zh": "曼谷是哪个国家的首都?"
+   },
+   "say": {
+    "ms": "Bangkok ialah ibu negara…",
+    "en": "Bangkok is the capital of…",
+    "zh": "曼谷是哪个国家的首都?"
+   },
+   "optionSay": [
+    {
+     "ms": "Thailand",
+     "en": "Thailand",
+     "zh": "泰国"
+    },
+    {
+     "ms": "Vietnam",
+     "en": "Vietnam",
+     "zh": "越南"
+    },
+    {
+     "ms": "Laos",
+     "en": "Laos",
+     "zh": "老挝"
+    }
+   ],
+   "optionAspect": 1.0
+  },
+  {
+   "prompt": {
+    "emoji": "🌋"
+   },
+   "options": [
+    {
+     "svg": "flags/world/id.svg",
+     "sub": {
+      "ms": "Indonesia",
+      "en": "Indonesia",
+      "zh": "印度尼西亚"
+     }
+    },
+    {
+     "svg": "flags/world/ph.svg",
+     "sub": {
+      "ms": "Filipina",
+      "en": "Philippines",
+      "zh": "菲律宾"
+     }
+    },
+    {
+     "svg": "flags/world/my.svg",
+     "sub": {
+      "ms": "Malaysia",
+      "en": "Malaysia",
+      "zh": "马来西亚"
+     }
+    }
+   ],
+   "answer": 0,
+   "instruction": {
+    "ms": "Jakarta ialah ibu negara…",
+    "en": "Jakarta is the capital of…",
+    "zh": "雅加达是哪个国家的首都?"
+   },
+   "say": {
+    "ms": "Jakarta ialah ibu negara…",
+    "en": "Jakarta is the capital of…",
+    "zh": "雅加达是哪个国家的首都?"
+   },
+   "optionSay": [
+    {
+     "ms": "Indonesia",
+     "en": "Indonesia",
+     "zh": "印度尼西亚"
+    },
+    {
+     "ms": "Filipina",
+     "en": "Philippines",
+     "zh": "菲律宾"
+    },
+    {
+     "ms": "Malaysia",
+     "en": "Malaysia",
+     "zh": "马来西亚"
+    }
+   ],
+   "optionAspect": 1.0
+  },
+  {
+   "prompt": {
+    "emoji": "⛪"
+   },
+   "options": [
+    {
+     "svg": "flags/world/ph.svg",
+     "sub": {
+      "ms": "Filipina",
+      "en": "Philippines",
+      "zh": "菲律宾"
+     }
+    },
+    {
+     "svg": "flags/world/id.svg",
+     "sub": {
+      "ms": "Indonesia",
+      "en": "Indonesia",
+      "zh": "印度尼西亚"
+     }
+    },
+    {
+     "svg": "flags/world/mm.svg",
+     "sub": {
+      "ms": "Myanmar",
+      "en": "Myanmar",
+      "zh": "缅甸"
+     }
+    }
+   ],
+   "answer": 0,
+   "instruction": {
+    "ms": "Manila ialah ibu negara…",
+    "en": "Manila is the capital of…",
+    "zh": "马尼拉是哪个国家的首都?"
+   },
+   "say": {
+    "ms": "Manila ialah ibu negara…",
+    "en": "Manila is the capital of…",
+    "zh": "马尼拉是哪个国家的首都?"
+   },
+   "optionSay": [
+    {
+     "ms": "Filipina",
+     "en": "Philippines",
+     "zh": "菲律宾"
+    },
+    {
+     "ms": "Indonesia",
+     "en": "Indonesia",
+     "zh": "印度尼西亚"
+    },
+    {
+     "ms": "Myanmar",
+     "en": "Myanmar",
+     "zh": "缅甸"
+    }
+   ],
+   "optionAspect": 1.0
+  },
+  {
+   "prompt": {
+    "emoji": "🔍"
+   },
+   "options": [
+    {
+     "svg": "flags/world/sg.svg",
+     "sub": {
+      "ms": "Singapura",
+      "en": "Singapore",
+      "zh": "新加坡"
+     }
+    },
+    {
+     "svg": "flags/world/id.svg",
+     "sub": {
+      "ms": "Indonesia",
+      "en": "Indonesia",
+      "zh": "印度尼西亚"
+     }
+    },
+    {
+     "svg": "flags/world/th.svg",
+     "sub": {
+      "ms": "Thailand",
+      "en": "Thailand",
+      "zh": "泰国"
+     }
+    }
+   ],
+   "answer": 0,
+   "instruction": {
+    "ms": "Negara mana paling kecil?",
+    "en": "Which country is the smallest?",
+    "zh": "哪个国家最小?"
+   },
+   "say": {
+    "ms": "Negara mana paling kecil?",
+    "en": "Which country is the smallest?",
+    "zh": "哪个国家最小?"
+   },
+   "optionSay": [
+    {
+     "ms": "Singapura",
+     "en": "Singapore",
+     "zh": "新加坡"
+    },
+    {
+     "ms": "Indonesia",
+     "en": "Indonesia",
+     "zh": "印度尼西亚"
+    },
+    {
+     "ms": "Thailand",
+     "en": "Thailand",
+     "zh": "泰国"
+    }
+   ],
+   "optionAspect": 1.0
+  },
+  {
+   "prompt": {
+    "emoji": "〰️"
+   },
+   "options": [
+    {
+     "svg": "flags/world/vn.svg",
+     "sub": {
+      "ms": "Vietnam",
+      "en": "Vietnam",
+      "zh": "越南"
+     }
+    },
+    {
+     "svg": "flags/world/sg.svg",
+     "sub": {
+      "ms": "Singapura",
+      "en": "Singapore",
+      "zh": "新加坡"
+     }
+    },
+    {
+     "svg": "flags/world/bn.svg",
+     "sub": {
+      "ms": "Brunei",
+      "en": "Brunei",
+      "zh": "文莱"
+     }
+    }
+   ],
+   "answer": 0,
+   "instruction": {
+    "ms": "Negara mana bentuknya panjang seperti huruf S?",
+    "en": "Which country is long, shaped like the letter S?",
+    "zh": "哪个国家长得像字母S?"
+   },
+   "say": {
+    "ms": "Negara mana bentuknya panjang seperti huruf S?",
+    "en": "Which country is long, shaped like the letter S?",
+    "zh": "哪个国家长得像字母S?"
+   },
+   "optionSay": [
+    {
+     "ms": "Vietnam",
+     "en": "Vietnam",
+     "zh": "越南"
+    },
+    {
+     "ms": "Singapura",
+     "en": "Singapore",
+     "zh": "新加坡"
+    },
+    {
+     "ms": "Brunei",
+     "en": "Brunei",
+     "zh": "文莱"
+    }
+   ],
+   "optionAspect": 1.0
+  },
+  {
+   "prompt": {
+    "emoji": "🏔️"
+   },
+   "options": [
+    {
+     "svg": "flags/world/la.svg",
+     "sub": {
+      "ms": "Laos",
+      "en": "Laos",
+      "zh": "老挝"
+     }
+    },
+    {
+     "svg": "flags/world/my.svg",
+     "sub": {
+      "ms": "Malaysia",
+      "en": "Malaysia",
+      "zh": "马来西亚"
+     }
+    },
+    {
+     "svg": "flags/world/ph.svg",
+     "sub": {
+      "ms": "Filipina",
+      "en": "Philippines",
+      "zh": "菲律宾"
+     }
+    }
+   ],
+   "answer": 0,
+   "instruction": {
+    "ms": "Negara mana tiada laut?",
+    "en": "Which country has no sea?",
+    "zh": "哪个国家没有海?"
+   },
+   "say": {
+    "ms": "Negara mana tiada laut?",
+    "en": "Which country has no sea?",
+    "zh": "哪个国家没有海?"
+   },
+   "optionSay": [
+    {
+     "ms": "Laos",
+     "en": "Laos",
+     "zh": "老挝"
+    },
+    {
+     "ms": "Malaysia",
+     "en": "Malaysia",
+     "zh": "马来西亚"
+    },
+    {
+     "ms": "Filipina",
+     "en": "Philippines",
+     "zh": "菲律宾"
+    }
+   ],
+   "optionAspect": 1.0
+  }
+ ],
+ "rounds": 12
+}

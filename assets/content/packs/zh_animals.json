@@ -1,0 +1,868 @@
+{
+ "id": "zh_animals",
+ "template": "pick",
+ "lang": "zh",
+ "title": {
+  "ms": "Haiwan (Cina)",
+  "en": "Animals (Chinese)",
+  "zh": "动物"
+ },
+ "icon": "🐼",
+ "sticker": "🐼",
+ "instruction": {
+  "ms": "Lihat gambar. Pilih perkataan Cina!",
+  "en": "Look at the picture. Pick the Chinese word!",
+  "zh": "看图,选出正确的字!"
+ },
+ "items": [
+  {
+   "prompt": {
+    "emoji": "🐱"
+   },
+   "options": [
+    {
+     "text": "猫",
+     "sub": "māo"
+    },
+    {
+     "text": "牛",
+     "sub": "niú"
+    },
+    {
+     "text": "兔子",
+     "sub": "tù zi"
+    }
+   ],
+   "answer": 0,
+   "say": "猫",
+   "sayAfter": "猫",
+   "optionSay": [
+    "猫",
+    "牛",
+    "兔子"
+   ],
+   "optionAspect": 1.3
+  },
+  {
+   "prompt": {
+    "emoji": "🐶"
+   },
+   "options": [
+    {
+     "text": "狗",
+     "sub": "gǒu"
+    },
+    {
+     "text": "老虎",
+     "sub": "lǎo hǔ"
+    },
+    {
+     "text": "猪",
+     "sub": "zhū"
+    }
+   ],
+   "answer": 0,
+   "say": "狗",
+   "sayAfter": "狗",
+   "optionSay": [
+    "狗",
+    "老虎",
+    "猪"
+   ],
+   "optionAspect": 1.3
+  },
+  {
+   "prompt": {
+    "emoji": "🐟"
+   },
+   "options": [
+    {
+     "text": "鱼",
+     "sub": "yú"
+    },
+    {
+     "text": "牛",
+     "sub": "niú"
+    },
+    {
+     "text": "熊猫",
+     "sub": "xióng māo"
+    }
+   ],
+   "answer": 0,
+   "say": "鱼",
+   "sayAfter": "鱼",
+   "optionSay": [
+    "鱼",
+    "牛",
+    "熊猫"
+   ],
+   "optionAspect": 1.3
+  },
+  {
+   "prompt": {
+    "emoji": "🐦"
+   },
+   "options": [
+    {
+     "text": "鸟",
+     "sub": "niǎo"
+    },
+    {
+     "text": "大象",
+     "sub": "dà xiàng"
+    },
+    {
+     "text": "鱼",
+     "sub": "yú"
+    }
+   ],
+   "answer": 0,
+   "say": "鸟",
+   "sayAfter": "鸟",
+   "optionSay": [
+    "鸟",
+    "大象",
+    "鱼"
+   ],
+   "optionAspect": 1.3
+  },
+  {
+   "prompt": {
+    "emoji": "🐄"
+   },
+   "options": [
+    {
+     "text": "牛",
+     "sub": "niú"
+    },
+    {
+     "text": "鱼",
+     "sub": "yú"
+    },
+    {
+     "text": "鸭",
+     "sub": "yā"
+    }
+   ],
+   "answer": 0,
+   "say": "牛",
+   "sayAfter": "牛",
+   "optionSay": [
+    "牛",
+    "鱼",
+    "鸭"
+   ],
+   "optionAspect": 1.3
+  },
+  {
+   "prompt": {
+    "emoji": "🐴"
+   },
+   "options": [
+    {
+     "text": "马",
+     "sub": "mǎ"
+    },
+    {
+     "text": "羊",
+     "sub": "yáng"
+    },
+    {
+     "text": "老虎",
+     "sub": "lǎo hǔ"
+    }
+   ],
+   "answer": 0,
+   "say": "马",
+   "sayAfter": "马",
+   "optionSay": [
+    "马",
+    "羊",
+    "老虎"
+   ],
+   "optionAspect": 1.3
+  },
+  {
+   "prompt": {
+    "emoji": "🐷"
+   },
+   "options": [
+    {
+     "text": "猪",
+     "sub": "zhū"
+    },
+    {
+     "text": "鸭",
+     "sub": "yā"
+    },
+    {
+     "text": "兔子",
+     "sub": "tù zi"
+    }
+   ],
+   "answer": 0,
+   "say": "猪",
+   "sayAfter": "猪",
+   "optionSay": [
+    "猪",
+    "鸭",
+    "兔子"
+   ],
+   "optionAspect": 1.3
+  },
+  {
+   "prompt": {
+    "emoji": "🐑"
+   },
+   "options": [
+    {
+     "text": "羊",
+     "sub": "yáng"
+    },
+    {
+     "text": "牛",
+     "sub": "niú"
+    },
+    {
+     "text": "蛇",
+     "sub": "shé"
+    }
+   ],
+   "answer": 0,
+   "say": "羊",
+   "sayAfter": "羊",
+   "optionSay": [
+    "羊",
+    "牛",
+    "蛇"
+   ],
+   "optionAspect": 1.3
+  },
+  {
+   "prompt": {
+    "emoji": "🐔"
+   },
+   "options": [
+    {
+     "text": "鸡",
+     "sub": "jī"
+    },
+    {
+     "text": "鸭",
+     "sub": "yā"
+    },
+    {
+     "text": "猫",
+     "sub": "māo"
+    }
+   ],
+   "answer": 0,
+   "say": "鸡",
+   "sayAfter": "鸡",
+   "optionSay": [
+    "鸡",
+    "鸭",
+    "猫"
+   ],
+   "optionAspect": 1.3
+  },
+  {
+   "prompt": {
+    "emoji": "🦆"
+   },
+   "options": [
+    {
+     "text": "鸭",
+     "sub": "yā"
+    },
+    {
+     "text": "马",
+     "sub": "mǎ"
+    },
+    {
+     "text": "猪",
+     "sub": "zhū"
+    }
+   ],
+   "answer": 0,
+   "say": "鸭",
+   "sayAfter": "鸭",
+   "optionSay": [
+    "鸭",
+    "马",
+    "猪"
+   ],
+   "optionAspect": 1.3
+  },
+  {
+   "prompt": {
+    "emoji": "🐘"
+   },
+   "options": [
+    {
+     "text": "大象",
+     "sub": "dà xiàng"
+    },
+    {
+     "text": "牛",
+     "sub": "niú"
+    },
+    {
+     "text": "熊猫",
+     "sub": "xióng māo"
+    }
+   ],
+   "answer": 0,
+   "say": "大象",
+   "sayAfter": "大象",
+   "optionSay": [
+    "大象",
+    "牛",
+    "熊猫"
+   ],
+   "optionAspect": 1.3
+  },
+  {
+   "prompt": {
+    "emoji": "🐯"
+   },
+   "options": [
+    {
+     "text": "老虎",
+     "sub": "lǎo hǔ"
+    },
+    {
+     "text": "鸟",
+     "sub": "niǎo"
+    },
+    {
+     "text": "鸡",
+     "sub": "jī"
+    }
+   ],
+   "answer": 0,
+   "say": "老虎",
+   "sayAfter": "老虎",
+   "optionSay": [
+    "老虎",
+    "鸟",
+    "鸡"
+   ],
+   "optionAspect": 1.3
+  },
+  {
+   "prompt": {
+    "emoji": "🐒"
+   },
+   "options": [
+    {
+     "text": "猴子",
+     "sub": "hóu zi"
+    },
+    {
+     "text": "马",
+     "sub": "mǎ"
+    },
+    {
+     "text": "羊",
+     "sub": "yáng"
+    }
+   ],
+   "answer": 0,
+   "say": "猴子",
+   "sayAfter": "猴子",
+   "optionSay": [
+    "猴子",
+    "马",
+    "羊"
+   ],
+   "optionAspect": 1.3
+  },
+  {
+   "prompt": {
+    "emoji": "🐰"
+   },
+   "options": [
+    {
+     "text": "兔子",
+     "sub": "tù zi"
+    },
+    {
+     "text": "鸡",
+     "sub": "jī"
+    },
+    {
+     "text": "老虎",
+     "sub": "lǎo hǔ"
+    }
+   ],
+   "answer": 0,
+   "say": "兔子",
+   "sayAfter": "兔子",
+   "optionSay": [
+    "兔子",
+    "鸡",
+    "老虎"
+   ],
+   "optionAspect": 1.3
+  },
+  {
+   "prompt": {
+    "emoji": "🐼"
+   },
+   "options": [
+    {
+     "text": "熊猫",
+     "sub": "xióng māo"
+    },
+    {
+     "text": "牛",
+     "sub": "niú"
+    },
+    {
+     "text": "狗",
+     "sub": "gǒu"
+    }
+   ],
+   "answer": 0,
+   "say": "熊猫",
+   "sayAfter": "熊猫",
+   "optionSay": [
+    "熊猫",
+    "牛",
+    "狗"
+   ],
+   "optionAspect": 1.3
+  },
+  {
+   "prompt": {
+    "emoji": "🐍"
+   },
+   "options": [
+    {
+     "text": "蛇",
+     "sub": "shé"
+    },
+    {
+     "text": "猴子",
+     "sub": "hóu zi"
+    },
+    {
+     "text": "牛",
+     "sub": "niú"
+    }
+   ],
+   "answer": 0,
+   "say": "蛇",
+   "sayAfter": "蛇",
+   "optionSay": [
+    "蛇",
+    "猴子",
+    "牛"
+   ],
+   "optionAspect": 1.3
+  },
+  {
+   "prompt": {
+    "listen": true,
+    "sub": "māo"
+   },
+   "options": [
+    {
+     "emoji": "🐱"
+    },
+    {
+     "emoji": "🐷"
+    },
+    {
+     "emoji": "🐴"
+    }
+   ],
+   "answer": 0,
+   "say": "猫",
+   "sayAfter": "猫",
+   "optionSay": [
+    "猫",
+    "猪",
+    "马"
+   ]
+  },
+  {
+   "prompt": {
+    "listen": true,
+    "sub": "gǒu"
+   },
+   "options": [
+    {
+     "emoji": "🐶"
+    },
+    {
+     "emoji": "🐔"
+    },
+    {
+     "emoji": "🐱"
+    }
+   ],
+   "answer": 0,
+   "say": "狗",
+   "sayAfter": "狗",
+   "optionSay": [
+    "狗",
+    "鸡",
+    "猫"
+   ]
+  },
+  {
+   "prompt": {
+    "listen": true,
+    "sub": "yú"
+   },
+   "options": [
+    {
+     "emoji": "🐟"
+    },
+    {
+     "emoji": "🐒"
+    },
+    {
+     "emoji": "🐱"
+    }
+   ],
+   "answer": 0,
+   "say": "鱼",
+   "sayAfter": "鱼",
+   "optionSay": [
+    "鱼",
+    "猴子",
+    "猫"
+   ]
+  },
+  {
+   "prompt": {
+    "listen": true,
+    "sub": "niǎo"
+   },
+   "options": [
+    {
+     "emoji": "🐦"
+    },
+    {
+     "emoji": "🐰"
+    },
+    {
+     "emoji": "🐍"
+    }
+   ],
+   "answer": 0,
+   "say": "鸟",
+   "sayAfter": "鸟",
+   "optionSay": [
+    "鸟",
+    "兔子",
+    "蛇"
+   ]
+  },
+  {
+   "prompt": {
+    "listen": true,
+    "sub": "niú"
+   },
+   "options": [
+    {
+     "emoji": "🐄"
+    },
+    {
+     "emoji": "🐱"
+    },
+    {
+     "emoji": "🐯"
+    }
+   ],
+   "answer": 0,
+   "say": "牛",
+   "sayAfter": "牛",
+   "optionSay": [
+    "牛",
+    "猫",
+    "老虎"
+   ]
+  },
+  {
+   "prompt": {
+    "listen": true,
+    "sub": "mǎ"
+   },
+   "options": [
+    {
+     "emoji": "🐴"
+    },
+    {
+     "emoji": "🐯"
+    },
+    {
+     "emoji": "🐷"
+    }
+   ],
+   "answer": 0,
+   "say": "马",
+   "sayAfter": "马",
+   "optionSay": [
+    "马",
+    "老虎",
+    "猪"
+   ]
+  },
+  {
+   "prompt": {
+    "listen": true,
+    "sub": "zhū"
+   },
+   "options": [
+    {
+     "emoji": "🐷"
+    },
+    {
+     "emoji": "🐶"
+    },
+    {
+     "emoji": "🐔"
+    }
+   ],
+   "answer": 0,
+   "say": "猪",
+   "sayAfter": "猪",
+   "optionSay": [
+    "猪",
+    "狗",
+    "鸡"
+   ]
+  },
+  {
+   "prompt": {
+    "listen": true,
+    "sub": "yáng"
+   },
+   "options": [
+    {
+     "emoji": "🐑"
+    },
+    {
+     "emoji": "🐶"
+    },
+    {
+     "emoji": "🐯"
+    }
+   ],
+   "answer": 0,
+   "say": "羊",
+   "sayAfter": "羊",
+   "optionSay": [
+    "羊",
+    "狗",
+    "老虎"
+   ]
+  },
+  {
+   "prompt": {
+    "listen": true,
+    "sub": "jī"
+   },
+   "options": [
+    {
+     "emoji": "🐔"
+    },
+    {
+     "emoji": "🐑"
+    },
+    {
+     "emoji": "🐟"
+    }
+   ],
+   "answer": 0,
+   "say": "鸡",
+   "sayAfter": "鸡",
+   "optionSay": [
+    "鸡",
+    "羊",
+    "鱼"
+   ]
+  },
+  {
+   "prompt": {
+    "listen": true,
+    "sub": "yā"
+   },
+   "options": [
+    {
+     "emoji": "🦆"
+    },
+    {
+     "emoji": "🐷"
+    },
+    {
+     "emoji": "🐰"
+    }
+   ],
+   "answer": 0,
+   "say": "鸭",
+   "sayAfter": "鸭",
+   "optionSay": [
+    "鸭",
+    "猪",
+    "兔子"
+   ]
+  },
+  {
+   "prompt": {
+    "listen": true,
+    "sub": "dà xiàng"
+   },
+   "options": [
+    {
+     "emoji": "🐘"
+    },
+    {
+     "emoji": "🐔"
+    },
+    {
+     "emoji": "🐼"
+    }
+   ],
+   "answer": 0,
+   "say": "大象",
+   "sayAfter": "大象",
+   "optionSay": [
+    "大象",
+    "鸡",
+    "熊猫"
+   ]
+  },
+  {
+   "prompt": {
+    "listen": true,
+    "sub": "lǎo hǔ"
+   },
+   "options": [
+    {
+     "emoji": "🐯"
+    },
+    {
+     "emoji": "🐄"
+    },
+    {
+     "emoji": "🦆"
+    }
+   ],
+   "answer": 0,
+   "say": "老虎",
+   "sayAfter": "老虎",
+   "optionSay": [
+    "老虎",
+    "牛",
+    "鸭"
+   ]
+  },
+  {
+   "prompt": {
+    "listen": true,
+    "sub": "hóu zi"
+   },
+   "options": [
+    {
+     "emoji": "🐒"
+    },
+    {
+     "emoji": "🐟"
+    },
+    {
+     "emoji": "🐔"
+    }
+   ],
+   "answer": 0,
+   "say": "猴子",
+   "sayAfter": "猴子",
+   "optionSay": [
+    "猴子",
+    "鱼",
+    "鸡"
+   ]
+  },
+  {
+   "prompt": {
+    "listen": true,
+    "sub": "tù zi"
+   },
+   "options": [
+    {
+     "emoji": "🐰"
+    },
+    {
+     "emoji": "🐔"
+    },
+    {
+     "emoji": "🦆"
+    }
+   ],
+   "answer": 0,
+   "say": "兔子",
+   "sayAfter": "兔子",
+   "optionSay": [
+    "兔子",
+    "鸡",
+    "鸭"
+   ]
+  },
+  {
+   "prompt": {
+    "listen": true,
+    "sub": "xióng māo"
+   },
+   "options": [
+    {
+     "emoji": "🐼"
+    },
+    {
+     "emoji": "🐑"
+    },
+    {
+     "emoji": "🦆"
+    }
+   ],
+   "answer": 0,
+   "say": "熊猫",
+   "sayAfter": "熊猫",
+   "optionSay": [
+    "熊猫",
+    "羊",
+    "鸭"
+   ]
+  },
+  {
+   "prompt": {
+    "listen": true,
+    "sub": "shé"
+   },
+   "options": [
+    {
+     "emoji": "🐍"
+    },
+    {
+     "emoji": "🦆"
+    },
+    {
+     "emoji": "🐔"
+    }
+   ],
+   "answer": 0,
+   "say": "蛇",
+   "sayAfter": "蛇",
+   "optionSay": [
+    "蛇",
+    "鸭",
+    "鸡"
+   ]
+  }
+ ],
+ "rounds": 12
+}

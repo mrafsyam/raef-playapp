@@ -1,0 +1,44 @@
+{
+ "id": "ujian_cina",
+ "template": "test",
+ "title": {
+  "ms": "Ujian Bahasa Cina",
+  "en": "Chinese Test",
+  "zh": "华语测验"
+ },
+ "icon": "📙",
+ "sticker": "🐼",
+ "instruction": {
+  "ms": "Jawab 12 soalan!",
+  "en": "Answer 12 questions!",
+  "zh": "回答12道题!"
+ },
+ "sources": [
+  {
+   "pack": "zh_hanzi",
+   "n": 2
+  },
+  {
+   "pack": "zh_words",
+   "n": 2
+  },
+  {
+   "pack": "zh_animals",
+   "n": 2
+  },
+  {
+   "pack": "zh_colours",
+   "n": 2
+  },
+  {
+   "pack": "zh_food",
+   "n": 2
+  },
+  {
+   "pack": "zh_family",
+   "n": 2
+  }
+ ],
+ "items": [],
+ "rounds": 12
+}

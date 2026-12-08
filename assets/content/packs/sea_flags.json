@@ -1,0 +1,1185 @@
+{
+ "id": "sea_flags",
+ "template": "pick",
+ "title": {
+  "ms": "Bendera Asia Tenggara",
+  "en": "Southeast Asia Flags",
+  "zh": "东南亚国旗"
+ },
+ "icon": "🎌",
+ "sticker": "🇲🇾",
+ "instruction": {
+  "ms": "Kenal bendera jiran kita!",
+  "en": "Get to know our neighbours’ flags!",
+  "zh": "认识邻国的国旗!"
+ },
+ "items": [
+  {
+   "prompt": {
+    "text": {
+     "ms": "Malaysia",
+     "en": "Malaysia",
+     "zh": "马来西亚"
+    }
+   },
+   "options": [
+    {
+     "svg": "flags/world/my.svg"
+    },
+    {
+     "svg": "flags/world/tl.svg"
+    },
+    {
+     "svg": "flags/world/ph.svg"
+    }
+   ],
+   "answer": 0,
+   "label": {
+    "ms": "Malaysia",
+    "en": "Malaysia",
+    "zh": "马来西亚"
+   },
+   "say": {
+    "ms": "Malaysia",
+    "en": "Malaysia",
+    "zh": "马来西亚"
+   },
+   "optionSay": [
+    {
+     "ms": "Malaysia",
+     "en": "Malaysia",
+     "zh": "马来西亚"
+    },
+    {
+     "ms": "Timor-Leste",
+     "en": "Timor-Leste",
+     "zh": "东帝汶"
+    },
+    {
+     "ms": "Filipina",
+     "en": "Philippines",
+     "zh": "菲律宾"
+    }
+   ],
+   "optionAspect": 1.2,
+   "instruction": {
+    "ms": "Bendera {label} yang mana?",
+    "en": "Which is the flag of {label}?",
+    "zh": "哪一面是{label}的国旗?"
+   }
+  },
+  {
+   "prompt": {
+    "svg": "flags/world/my.svg"
+   },
+   "options": [
+    {
+     "text": {
+      "ms": "Malaysia",
+      "en": "Malaysia",
+      "zh": "马来西亚"
+     }
+    },
+    {
+     "text": {
+      "ms": "Vietnam",
+      "en": "Vietnam",
+      "zh": "越南"
+     }
+    },
+    {
+     "text": {
+      "ms": "Filipina",
+      "en": "Philippines",
+      "zh": "菲律宾"
+     }
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    {
+     "ms": "Malaysia",
+     "en": "Malaysia",
+     "zh": "马来西亚"
+    },
+    {
+     "ms": "Vietnam",
+     "en": "Vietnam",
+     "zh": "越南"
+    },
+    {
+     "ms": "Filipina",
+     "en": "Philippines",
+     "zh": "菲律宾"
+    }
+   ],
+   "optionAspect": 2.6,
+   "instruction": {
+    "ms": "Bendera negara mana?",
+    "en": "Whose flag is this?",
+    "zh": "这是哪个国家的国旗?"
+   }
+  },
+  {
+   "prompt": {
+    "text": {
+     "ms": "Indonesia",
+     "en": "Indonesia",
+     "zh": "印度尼西亚"
+    }
+   },
+   "options": [
+    {
+     "svg": "flags/world/id.svg"
+    },
+    {
+     "svg": "flags/world/tl.svg"
+    },
+    {
+     "svg": "flags/world/ph.svg"
+    }
+   ],
+   "answer": 0,
+   "label": {
+    "ms": "Indonesia",
+    "en": "Indonesia",
+    "zh": "印度尼西亚"
+   },
+   "say": {
+    "ms": "Indonesia",
+    "en": "Indonesia",
+    "zh": "印度尼西亚"
+   },
+   "optionSay": [
+    {
+     "ms": "Indonesia",
+     "en": "Indonesia",
+     "zh": "印度尼西亚"
+    },
+    {
+     "ms": "Timor-Leste",
+     "en": "Timor-Leste",
+     "zh": "东帝汶"
+    },
+    {
+     "ms": "Filipina",
+     "en": "Philippines",
+     "zh": "菲律宾"
+    }
+   ],
+   "optionAspect": 1.2,
+   "instruction": {
+    "ms": "Bendera {label} yang mana?",
+    "en": "Which is the flag of {label}?",
+    "zh": "哪一面是{label}的国旗?"
+   }
+  },
+  {
+   "prompt": {
+    "svg": "flags/world/id.svg"
+   },
+   "options": [
+    {
+     "text": {
+      "ms": "Indonesia",
+      "en": "Indonesia",
+      "zh": "印度尼西亚"
+     }
+    },
+    {
+     "text": {
+      "ms": "Malaysia",
+      "en": "Malaysia",
+      "zh": "马来西亚"
+     }
+    },
+    {
+     "text": {
+      "ms": "Timor-Leste",
+      "en": "Timor-Leste",
+      "zh": "东帝汶"
+     }
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    {
+     "ms": "Indonesia",
+     "en": "Indonesia",
+     "zh": "印度尼西亚"
+    },
+    {
+     "ms": "Malaysia",
+     "en": "Malaysia",
+     "zh": "马来西亚"
+    },
+    {
+     "ms": "Timor-Leste",
+     "en": "Timor-Leste",
+     "zh": "东帝汶"
+    }
+   ],
+   "optionAspect": 2.6,
+   "instruction": {
+    "ms": "Bendera negara mana?",
+    "en": "Whose flag is this?",
+    "zh": "这是哪个国家的国旗?"
+   }
+  },
+  {
+   "prompt": {
+    "text": {
+     "ms": "Thailand",
+     "en": "Thailand",
+     "zh": "泰国"
+    }
+   },
+   "options": [
+    {
+     "svg": "flags/world/th.svg"
+    },
+    {
+     "svg": "flags/world/la.svg"
+    },
+    {
+     "svg": "flags/world/id.svg"
+    }
+   ],
+   "answer": 0,
+   "label": {
+    "ms": "Thailand",
+    "en": "Thailand",
+    "zh": "泰国"
+   },
+   "say": {
+    "ms": "Thailand",
+    "en": "Thailand",
+    "zh": "泰国"
+   },
+   "optionSay": [
+    {
+     "ms": "Thailand",
+     "en": "Thailand",
+     "zh": "泰国"
+    },
+    {
+     "ms": "Laos",
+     "en": "Laos",
+     "zh": "老挝"
+    },
+    {
+     "ms": "Indonesia",
+     "en": "Indonesia",
+     "zh": "印度尼西亚"
+    }
+   ],
+   "optionAspect": 1.2,
+   "instruction": {
+    "ms": "Bendera {label} yang mana?",
+    "en": "Which is the flag of {label}?",
+    "zh": "哪一面是{label}的国旗?"
+   }
+  },
+  {
+   "prompt": {
+    "svg": "flags/world/th.svg"
+   },
+   "options": [
+    {
+     "text": {
+      "ms": "Thailand",
+      "en": "Thailand",
+      "zh": "泰国"
+     }
+    },
+    {
+     "text": {
+      "ms": "Vietnam",
+      "en": "Vietnam",
+      "zh": "越南"
+     }
+    },
+    {
+     "text": {
+      "ms": "Singapura",
+      "en": "Singapore",
+      "zh": "新加坡"
+     }
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    {
+     "ms": "Thailand",
+     "en": "Thailand",
+     "zh": "泰国"
+    },
+    {
+     "ms": "Vietnam",
+     "en": "Vietnam",
+     "zh": "越南"
+    },
+    {
+     "ms": "Singapura",
+     "en": "Singapore",
+     "zh": "新加坡"
+    }
+   ],
+   "optionAspect": 2.6,
+   "instruction": {
+    "ms": "Bendera negara mana?",
+    "en": "Whose flag is this?",
+    "zh": "这是哪个国家的国旗?"
+   }
+  },
+  {
+   "prompt": {
+    "text": {
+     "ms": "Singapura",
+     "en": "Singapore",
+     "zh": "新加坡"
+    }
+   },
+   "options": [
+    {
+     "svg": "flags/world/sg.svg"
+    },
+    {
+     "svg": "flags/world/kh.svg"
+    },
+    {
+     "svg": "flags/world/ph.svg"
+    }
+   ],
+   "answer": 0,
+   "label": {
+    "ms": "Singapura",
+    "en": "Singapore",
+    "zh": "新加坡"
+   },
+   "say": {
+    "ms": "Singapura",
+    "en": "Singapore",
+    "zh": "新加坡"
+   },
+   "optionSay": [
+    {
+     "ms": "Singapura",
+     "en": "Singapore",
+     "zh": "新加坡"
+    },
+    {
+     "ms": "Kemboja",
+     "en": "Cambodia",
+     "zh": "柬埔寨"
+    },
+    {
+     "ms": "Filipina",
+     "en": "Philippines",
+     "zh": "菲律宾"
+    }
+   ],
+   "optionAspect": 1.2,
+   "instruction": {
+    "ms": "Bendera {label} yang mana?",
+    "en": "Which is the flag of {label}?",
+    "zh": "哪一面是{label}的国旗?"
+   }
+  },
+  {
+   "prompt": {
+    "svg": "flags/world/sg.svg"
+   },
+   "options": [
+    {
+     "text": {
+      "ms": "Singapura",
+      "en": "Singapore",
+      "zh": "新加坡"
+     }
+    },
+    {
+     "text": {
+      "ms": "Indonesia",
+      "en": "Indonesia",
+      "zh": "印度尼西亚"
+     }
+    },
+    {
+     "text": {
+      "ms": "Brunei",
+      "en": "Brunei",
+      "zh": "文莱"
+     }
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    {
+     "ms": "Singapura",
+     "en": "Singapore",
+     "zh": "新加坡"
+    },
+    {
+     "ms": "Indonesia",
+     "en": "Indonesia",
+     "zh": "印度尼西亚"
+    },
+    {
+     "ms": "Brunei",
+     "en": "Brunei",
+     "zh": "文莱"
+    }
+   ],
+   "optionAspect": 2.6,
+   "instruction": {
+    "ms": "Bendera negara mana?",
+    "en": "Whose flag is this?",
+    "zh": "这是哪个国家的国旗?"
+   }
+  },
+  {
+   "prompt": {
+    "text": {
+     "ms": "Filipina",
+     "en": "Philippines",
+     "zh": "菲律宾"
+    }
+   },
+   "options": [
+    {
+     "svg": "flags/world/ph.svg"
+    },
+    {
+     "svg": "flags/world/la.svg"
+    },
+    {
+     "svg": "flags/world/kh.svg"
+    }
+   ],
+   "answer": 0,
+   "label": {
+    "ms": "Filipina",
+    "en": "Philippines",
+    "zh": "菲律宾"
+   },
+   "say": {
+    "ms": "Filipina",
+    "en": "Philippines",
+    "zh": "菲律宾"
+   },
+   "optionSay": [
+    {
+     "ms": "Filipina",
+     "en": "Philippines",
+     "zh": "菲律宾"
+    },
+    {
+     "ms": "Laos",
+     "en": "Laos",
+     "zh": "老挝"
+    },
+    {
+     "ms": "Kemboja",
+     "en": "Cambodia",
+     "zh": "柬埔寨"
+    }
+   ],
+   "optionAspect": 1.2,
+   "instruction": {
+    "ms": "Bendera {label} yang mana?",
+    "en": "Which is the flag of {label}?",
+    "zh": "哪一面是{label}的国旗?"
+   }
+  },
+  {
+   "prompt": {
+    "svg": "flags/world/ph.svg"
+   },
+   "options": [
+    {
+     "text": {
+      "ms": "Filipina",
+      "en": "Philippines",
+      "zh": "菲律宾"
+     }
+    },
+    {
+     "text": {
+      "ms": "Brunei",
+      "en": "Brunei",
+      "zh": "文莱"
+     }
+    },
+    {
+     "text": {
+      "ms": "Laos",
+      "en": "Laos",
+      "zh": "老挝"
+     }
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    {
+     "ms": "Filipina",
+     "en": "Philippines",
+     "zh": "菲律宾"
+    },
+    {
+     "ms": "Brunei",
+     "en": "Brunei",
+     "zh": "文莱"
+    },
+    {
+     "ms": "Laos",
+     "en": "Laos",
+     "zh": "老挝"
+    }
+   ],
+   "optionAspect": 2.6,
+   "instruction": {
+    "ms": "Bendera negara mana?",
+    "en": "Whose flag is this?",
+    "zh": "这是哪个国家的国旗?"
+   }
+  },
+  {
+   "prompt": {
+    "text": {
+     "ms": "Vietnam",
+     "en": "Vietnam",
+     "zh": "越南"
+    }
+   },
+   "options": [
+    {
+     "svg": "flags/world/vn.svg"
+    },
+    {
+     "svg": "flags/world/mm.svg"
+    },
+    {
+     "svg": "flags/world/bn.svg"
+    }
+   ],
+   "answer": 0,
+   "label": {
+    "ms": "Vietnam",
+    "en": "Vietnam",
+    "zh": "越南"
+   },
+   "say": {
+    "ms": "Vietnam",
+    "en": "Vietnam",
+    "zh": "越南"
+   },
+   "optionSay": [
+    {
+     "ms": "Vietnam",
+     "en": "Vietnam",
+     "zh": "越南"
+    },
+    {
+     "ms": "Myanmar",
+     "en": "Myanmar",
+     "zh": "缅甸"
+    },
+    {
+     "ms": "Brunei",
+     "en": "Brunei",
+     "zh": "文莱"
+    }
+   ],
+   "optionAspect": 1.2,
+   "instruction": {
+    "ms": "Bendera {label} yang mana?",
+    "en": "Which is the flag of {label}?",
+    "zh": "哪一面是{label}的国旗?"
+   }
+  },
+  {
+   "prompt": {
+    "svg": "flags/world/vn.svg"
+   },
+   "options": [
+    {
+     "text": {
+      "ms": "Vietnam",
+      "en": "Vietnam",
+      "zh": "越南"
+     }
+    },
+    {
+     "text": {
+      "ms": "Myanmar",
+      "en": "Myanmar",
+      "zh": "缅甸"
+     }
+    },
+    {
+     "text": {
+      "ms": "Brunei",
+      "en": "Brunei",
+      "zh": "文莱"
+     }
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    {
+     "ms": "Vietnam",
+     "en": "Vietnam",
+     "zh": "越南"
+    },
+    {
+     "ms": "Myanmar",
+     "en": "Myanmar",
+     "zh": "缅甸"
+    },
+    {
+     "ms": "Brunei",
+     "en": "Brunei",
+     "zh": "文莱"
+    }
+   ],
+   "optionAspect": 2.6,
+   "instruction": {
+    "ms": "Bendera negara mana?",
+    "en": "Whose flag is this?",
+    "zh": "这是哪个国家的国旗?"
+   }
+  },
+  {
+   "prompt": {
+    "text": {
+     "ms": "Kemboja",
+     "en": "Cambodia",
+     "zh": "柬埔寨"
+    }
+   },
+   "options": [
+    {
+     "svg": "flags/world/kh.svg"
+    },
+    {
+     "svg": "flags/world/my.svg"
+    },
+    {
+     "svg": "flags/world/vn.svg"
+    }
+   ],
+   "answer": 0,
+   "label": {
+    "ms": "Kemboja",
+    "en": "Cambodia",
+    "zh": "柬埔寨"
+   },
+   "say": {
+    "ms": "Kemboja",
+    "en": "Cambodia",
+    "zh": "柬埔寨"
+   },
+   "optionSay": [
+    {
+     "ms": "Kemboja",
+     "en": "Cambodia",
+     "zh": "柬埔寨"
+    },
+    {
+     "ms": "Malaysia",
+     "en": "Malaysia",
+     "zh": "马来西亚"
+    },
+    {
+     "ms": "Vietnam",
+     "en": "Vietnam",
+     "zh": "越南"
+    }
+   ],
+   "optionAspect": 1.2,
+   "instruction": {
+    "ms": "Bendera {label} yang mana?",
+    "en": "Which is the flag of {label}?",
+    "zh": "哪一面是{label}的国旗?"
+   }
+  },
+  {
+   "prompt": {
+    "svg": "flags/world/kh.svg"
+   },
+   "options": [
+    {
+     "text": {
+      "ms": "Kemboja",
+      "en": "Cambodia",
+      "zh": "柬埔寨"
+     }
+    },
+    {
+     "text": {
+      "ms": "Thailand",
+      "en": "Thailand",
+      "zh": "泰国"
+     }
+    },
+    {
+     "text": {
+      "ms": "Timor-Leste",
+      "en": "Timor-Leste",
+      "zh": "东帝汶"
+     }
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    {
+     "ms": "Kemboja",
+     "en": "Cambodia",
+     "zh": "柬埔寨"
+    },
+    {
+     "ms": "Thailand",
+     "en": "Thailand",
+     "zh": "泰国"
+    },
+    {
+     "ms": "Timor-Leste",
+     "en": "Timor-Leste",
+     "zh": "东帝汶"
+    }
+   ],
+   "optionAspect": 2.6,
+   "instruction": {
+    "ms": "Bendera negara mana?",
+    "en": "Whose flag is this?",
+    "zh": "这是哪个国家的国旗?"
+   }
+  },
+  {
+   "prompt": {
+    "text": {
+     "ms": "Laos",
+     "en": "Laos",
+     "zh": "老挝"
+    }
+   },
+   "options": [
+    {
+     "svg": "flags/world/la.svg"
+    },
+    {
+     "svg": "flags/world/ph.svg"
+    },
+    {
+     "svg": "flags/world/bn.svg"
+    }
+   ],
+   "answer": 0,
+   "label": {
+    "ms": "Laos",
+    "en": "Laos",
+    "zh": "老挝"
+   },
+   "say": {
+    "ms": "Laos",
+    "en": "Laos",
+    "zh": "老挝"
+   },
+   "optionSay": [
+    {
+     "ms": "Laos",
+     "en": "Laos",
+     "zh": "老挝"
+    },
+    {
+     "ms": "Filipina",
+     "en": "Philippines",
+     "zh": "菲律宾"
+    },
+    {
+     "ms": "Brunei",
+     "en": "Brunei",
+     "zh": "文莱"
+    }
+   ],
+   "optionAspect": 1.2,
+   "instruction": {
+    "ms": "Bendera {label} yang mana?",
+    "en": "Which is the flag of {label}?",
+    "zh": "哪一面是{label}的国旗?"
+   }
+  },
+  {
+   "prompt": {
+    "svg": "flags/world/la.svg"
+   },
+   "options": [
+    {
+     "text": {
+      "ms": "Laos",
+      "en": "Laos",
+      "zh": "老挝"
+     }
+    },
+    {
+     "text": {
+      "ms": "Vietnam",
+      "en": "Vietnam",
+      "zh": "越南"
+     }
+    },
+    {
+     "text": {
+      "ms": "Thailand",
+      "en": "Thailand",
+      "zh": "泰国"
+     }
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    {
+     "ms": "Laos",
+     "en": "Laos",
+     "zh": "老挝"
+    },
+    {
+     "ms": "Vietnam",
+     "en": "Vietnam",
+     "zh": "越南"
+    },
+    {
+     "ms": "Thailand",
+     "en": "Thailand",
+     "zh": "泰国"
+    }
+   ],
+   "optionAspect": 2.6,
+   "instruction": {
+    "ms": "Bendera negara mana?",
+    "en": "Whose flag is this?",
+    "zh": "这是哪个国家的国旗?"
+   }
+  },
+  {
+   "prompt": {
+    "text": {
+     "ms": "Myanmar",
+     "en": "Myanmar",
+     "zh": "缅甸"
+    }
+   },
+   "options": [
+    {
+     "svg": "flags/world/mm.svg"
+    },
+    {
+     "svg": "flags/world/th.svg"
+    },
+    {
+     "svg": "flags/world/vn.svg"
+    }
+   ],
+   "answer": 0,
+   "label": {
+    "ms": "Myanmar",
+    "en": "Myanmar",
+    "zh": "缅甸"
+   },
+   "say": {
+    "ms": "Myanmar",
+    "en": "Myanmar",
+    "zh": "缅甸"
+   },
+   "optionSay": [
+    {
+     "ms": "Myanmar",
+     "en": "Myanmar",
+     "zh": "缅甸"
+    },
+    {
+     "ms": "Thailand",
+     "en": "Thailand",
+     "zh": "泰国"
+    },
+    {
+     "ms": "Vietnam",
+     "en": "Vietnam",
+     "zh": "越南"
+    }
+   ],
+   "optionAspect": 1.2,
+   "instruction": {
+    "ms": "Bendera {label} yang mana?",
+    "en": "Which is the flag of {label}?",
+    "zh": "哪一面是{label}的国旗?"
+   }
+  },
+  {
+   "prompt": {
+    "svg": "flags/world/mm.svg"
+   },
+   "options": [
+    {
+     "text": {
+      "ms": "Myanmar",
+      "en": "Myanmar",
+      "zh": "缅甸"
+     }
+    },
+    {
+     "text": {
+      "ms": "Laos",
+      "en": "Laos",
+      "zh": "老挝"
+     }
+    },
+    {
+     "text": {
+      "ms": "Brunei",
+      "en": "Brunei",
+      "zh": "文莱"
+     }
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    {
+     "ms": "Myanmar",
+     "en": "Myanmar",
+     "zh": "缅甸"
+    },
+    {
+     "ms": "Laos",
+     "en": "Laos",
+     "zh": "老挝"
+    },
+    {
+     "ms": "Brunei",
+     "en": "Brunei",
+     "zh": "文莱"
+    }
+   ],
+   "optionAspect": 2.6,
+   "instruction": {
+    "ms": "Bendera negara mana?",
+    "en": "Whose flag is this?",
+    "zh": "这是哪个国家的国旗?"
+   }
+  },
+  {
+   "prompt": {
+    "text": {
+     "ms": "Brunei",
+     "en": "Brunei",
+     "zh": "文莱"
+    }
+   },
+   "options": [
+    {
+     "svg": "flags/world/bn.svg"
+    },
+    {
+     "svg": "flags/world/la.svg"
+    },
+    {
+     "svg": "flags/world/mm.svg"
+    }
+   ],
+   "answer": 0,
+   "label": {
+    "ms": "Brunei",
+    "en": "Brunei",
+    "zh": "文莱"
+   },
+   "say": {
+    "ms": "Brunei",
+    "en": "Brunei",
+    "zh": "文莱"
+   },
+   "optionSay": [
+    {
+     "ms": "Brunei",
+     "en": "Brunei",
+     "zh": "文莱"
+    },
+    {
+     "ms": "Laos",
+     "en": "Laos",
+     "zh": "老挝"
+    },
+    {
+     "ms": "Myanmar",
+     "en": "Myanmar",
+     "zh": "缅甸"
+    }
+   ],
+   "optionAspect": 1.2,
+   "instruction": {
+    "ms": "Bendera {label} yang mana?",
+    "en": "Which is the flag of {label}?",
+    "zh": "哪一面是{label}的国旗?"
+   }
+  },
+  {
+   "prompt": {
+    "svg": "flags/world/bn.svg"
+   },
+   "options": [
+    {
+     "text": {
+      "ms": "Brunei",
+      "en": "Brunei",
+      "zh": "文莱"
+     }
+    },
+    {
+     "text": {
+      "ms": "Laos",
+      "en": "Laos",
+      "zh": "老挝"
+     }
+    },
+    {
+     "text": {
+      "ms": "Vietnam",
+      "en": "Vietnam",
+      "zh": "越南"
+     }
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    {
+     "ms": "Brunei",
+     "en": "Brunei",
+     "zh": "文莱"
+    },
+    {
+     "ms": "Laos",
+     "en": "Laos",
+     "zh": "老挝"
+    },
+    {
+     "ms": "Vietnam",
+     "en": "Vietnam",
+     "zh": "越南"
+    }
+   ],
+   "optionAspect": 2.6,
+   "instruction": {
+    "ms": "Bendera negara mana?",
+    "en": "Whose flag is this?",
+    "zh": "这是哪个国家的国旗?"
+   }
+  },
+  {
+   "prompt": {
+    "text": {
+     "ms": "Timor-Leste",
+     "en": "Timor-Leste",
+     "zh": "东帝汶"
+    }
+   },
+   "options": [
+    {
+     "svg": "flags/world/tl.svg"
+    },
+    {
+     "svg": "flags/world/vn.svg"
+    },
+    {
+     "svg": "flags/world/id.svg"
+    }
+   ],
+   "answer": 0,
+   "label": {
+    "ms": "Timor-Leste",
+    "en": "Timor-Leste",
+    "zh": "东帝汶"
+   },
+   "say": {
+    "ms": "Timor-Leste",
+    "en": "Timor-Leste",
+    "zh": "东帝汶"
+   },
+   "optionSay": [
+    {
+     "ms": "Timor-Leste",
+     "en": "Timor-Leste",
+     "zh": "东帝汶"
+    },
+    {
+     "ms": "Vietnam",
+     "en": "Vietnam",
+     "zh": "越南"
+    },
+    {
+     "ms": "Indonesia",
+     "en": "Indonesia",
+     "zh": "印度尼西亚"
+    }
+   ],
+   "optionAspect": 1.2,
+   "instruction": {
+    "ms": "Bendera {label} yang mana?",
+    "en": "Which is the flag of {label}?",
+    "zh": "哪一面是{label}的国旗?"
+   }
+  },
+  {
+   "prompt": {
+    "svg": "flags/world/tl.svg"
+   },
+   "options": [
+    {
+     "text": {
+      "ms": "Timor-Leste",
+      "en": "Timor-Leste",
+      "zh": "东帝汶"
+     }
+    },
+    {
+     "text": {
+      "ms": "Filipina",
+      "en": "Philippines",
+      "zh": "菲律宾"
+     }
+    },
+    {
+     "text": {
+      "ms": "Indonesia",
+      "en": "Indonesia",
+      "zh": "印度尼西亚"
+     }
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    {
+     "ms": "Timor-Leste",
+     "en": "Timor-Leste",
+     "zh": "东帝汶"
+    },
+    {
+     "ms": "Filipina",
+     "en": "Philippines",
+     "zh": "菲律宾"
+    },
+    {
+     "ms": "Indonesia",
+     "en": "Indonesia",
+     "zh": "印度尼西亚"
+    }
+   ],
+   "optionAspect": 2.6,
+   "instruction": {
+    "ms": "Bendera negara mana?",
+    "en": "Whose flag is this?",
+    "zh": "这是哪个国家的国旗?"
+   }
+  }
+ ],
+ "rounds": 12
+}

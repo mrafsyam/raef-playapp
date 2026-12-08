@@ -42,6 +42,7 @@ class Visual {
   final dynamic sub; // small caption under the visual
   final bool listen; // shows a big speaker button instead of content
   final List<String>? money; // coins/notes: s10 s20 s50 (sen), RM1 RM5 RM10
+  final int? clock; // analogue clock showing this hour (1-12), minute hand at 12
   final int crossed; // how many of the money pieces (from the end) are crossed out
 
   const Visual({
@@ -55,6 +56,7 @@ class Visual {
     this.sub,
     this.listen = false,
     this.money,
+    this.clock,
     this.crossed = 0,
   });
 
@@ -74,12 +76,13 @@ class Visual {
       listen: m['listen'] == true,
       money: (m['money'] as List?)?.map((e) => e.toString()).toList(),
       crossed: (m['crossed'] as num?)?.toInt() ?? 0,
+      clock: (m['clock'] as num?)?.toInt(),
     );
   }
 
   /// Identity used to compare tiles / options.
   String key(String lang) =>
-      '${resolveText(text, lang)}|$emoji|$image|$svg|$color|$shape|$count|${money?.join(',')}|$crossed';
+      '${resolveText(text, lang)}|$emoji|$image|$svg|$color|$shape|$count|${money?.join(',')}|$crossed|$clock';
 }
 
 class Pack {
@@ -154,5 +157,33 @@ class Stop {
 class Adventure {
   final List<Stop> stops;
   final Map<String, Pack> packs;
-  Adventure(this.stops, this.packs);
+  final List<Gift> gifts;
+  Adventure(this.stops, this.packs, [this.gifts = const []]);
+}
+
+/// A collectible reward (assets/content/gifts.json).
+/// rank: common, rare, epic, legendary. from: first gift number it can be offered at.
+/// wear: where it sits on Raef (fractions of his picture); place: where it sits in the collection scene.
+class Gift {
+  final String id;
+  final String rank;
+  final int from;
+  final dynamic name;
+  final String? emoji;
+  final String? image;
+  final Map<String, dynamic>? wear;
+  final Map<String, dynamic>? place;
+
+  Gift.fromJson(Map<String, dynamic> j)
+    : id = j['id'] as String,
+      rank = (j['rank'] ?? 'common') as String,
+      from = (j['from'] as num?)?.toInt() ?? 1,
+      name = j['name'],
+      emoji = j['emoji'] as String?,
+      image = j['image'] as String?,
+      wear = (j['wear'] as Map?)?.cast<String, dynamic>(),
+      place = (j['place'] as Map?)?.cast<String, dynamic>();
+
+  static const ranks = ['common', 'rare', 'epic', 'legendary'];
+  int get rankIndex => ranks.indexOf(rank).clamp(0, 3);
 }

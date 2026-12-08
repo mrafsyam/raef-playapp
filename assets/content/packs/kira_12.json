@@ -1,0 +1,859 @@
+{
+ "id": "kira_12",
+ "template": "pick",
+ "title": {
+  "ms": "Bilang hingga 12",
+  "en": "Count to 12",
+  "zh": "数到12"
+ },
+ "icon": "🔢",
+ "sticker": "🐞",
+ "instruction": {
+  "ms": "Bilang. Ada berapa?",
+  "en": "Count them. How many?",
+  "zh": "数一数,有几个?"
+ },
+ "items": [
+  {
+   "prompt": {
+    "emoji": "🚗",
+    "count": 7
+   },
+   "options": [
+    {
+     "text": "7"
+    },
+    {
+     "text": "5"
+    },
+    {
+     "text": "6"
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    {
+     "ms": "tujuh",
+     "en": "seven",
+     "zh": "七"
+    },
+    {
+     "ms": "lima",
+     "en": "five",
+     "zh": "五"
+    },
+    {
+     "ms": "enam",
+     "en": "six",
+     "zh": "六"
+    }
+   ]
+  },
+  {
+   "prompt": {
+    "emoji": "🍎",
+    "count": 4
+   },
+   "options": [
+    {
+     "text": "4"
+    },
+    {
+     "text": "6"
+    },
+    {
+     "text": "5"
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    {
+     "ms": "empat",
+     "en": "four",
+     "zh": "四"
+    },
+    {
+     "ms": "enam",
+     "en": "six",
+     "zh": "六"
+    },
+    {
+     "ms": "lima",
+     "en": "five",
+     "zh": "五"
+    }
+   ]
+  },
+  {
+   "prompt": {
+    "emoji": "🐣",
+    "count": 9
+   },
+   "options": [
+    {
+     "text": "9"
+    },
+    {
+     "text": "6"
+    },
+    {
+     "text": "12"
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    {
+     "ms": "sembilan",
+     "en": "nine",
+     "zh": "九"
+    },
+    {
+     "ms": "enam",
+     "en": "six",
+     "zh": "六"
+    },
+    {
+     "ms": "dua belas",
+     "en": "twelve",
+     "zh": "十二"
+    }
+   ]
+  },
+  {
+   "prompt": {
+    "emoji": "🐟",
+    "count": 6
+   },
+   "options": [
+    {
+     "text": "6"
+    },
+    {
+     "text": "7"
+    },
+    {
+     "text": "5"
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    {
+     "ms": "enam",
+     "en": "six",
+     "zh": "六"
+    },
+    {
+     "ms": "tujuh",
+     "en": "seven",
+     "zh": "七"
+    },
+    {
+     "ms": "lima",
+     "en": "five",
+     "zh": "五"
+    }
+   ]
+  },
+  {
+   "prompt": {
+    "emoji": "🐟",
+    "count": 12
+   },
+   "options": [
+    {
+     "text": "12"
+    },
+    {
+     "text": "9"
+    },
+    {
+     "text": "11"
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    {
+     "ms": "dua belas",
+     "en": "twelve",
+     "zh": "十二"
+    },
+    {
+     "ms": "sembilan",
+     "en": "nine",
+     "zh": "九"
+    },
+    {
+     "ms": "sebelas",
+     "en": "eleven",
+     "zh": "十一"
+    }
+   ]
+  },
+  {
+   "prompt": {
+    "emoji": "🐟",
+    "count": 10
+   },
+   "options": [
+    {
+     "text": "10"
+    },
+    {
+     "text": "9"
+    },
+    {
+     "text": "12"
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    {
+     "ms": "sepuluh",
+     "en": "ten",
+     "zh": "十"
+    },
+    {
+     "ms": "sembilan",
+     "en": "nine",
+     "zh": "九"
+    },
+    {
+     "ms": "dua belas",
+     "en": "twelve",
+     "zh": "十二"
+    }
+   ]
+  },
+  {
+   "prompt": {
+    "emoji": "🍪",
+    "count": 1
+   },
+   "options": [
+    {
+     "text": "1"
+    },
+    {
+     "text": "3"
+    },
+    {
+     "text": "4"
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    {
+     "ms": "satu",
+     "en": "one",
+     "zh": "一"
+    },
+    {
+     "ms": "tiga",
+     "en": "three",
+     "zh": "三"
+    },
+    {
+     "ms": "empat",
+     "en": "four",
+     "zh": "四"
+    }
+   ]
+  },
+  {
+   "prompt": {
+    "emoji": "🚗",
+    "count": 2
+   },
+   "options": [
+    {
+     "text": "2"
+    },
+    {
+     "text": "5"
+    },
+    {
+     "text": "3"
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    {
+     "ms": "dua",
+     "en": "two",
+     "zh": "二"
+    },
+    {
+     "ms": "lima",
+     "en": "five",
+     "zh": "五"
+    },
+    {
+     "ms": "tiga",
+     "en": "three",
+     "zh": "三"
+    }
+   ]
+  },
+  {
+   "prompt": {
+    "emoji": "🐟",
+    "count": 3
+   },
+   "options": [
+    {
+     "text": "3"
+    },
+    {
+     "text": "6"
+    },
+    {
+     "text": "2"
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    {
+     "ms": "tiga",
+     "en": "three",
+     "zh": "三"
+    },
+    {
+     "ms": "enam",
+     "en": "six",
+     "zh": "六"
+    },
+    {
+     "ms": "dua",
+     "en": "two",
+     "zh": "二"
+    }
+   ]
+  },
+  {
+   "prompt": {
+    "emoji": "🎈",
+    "count": 4
+   },
+   "options": [
+    {
+     "text": "4"
+    },
+    {
+     "text": "1"
+    },
+    {
+     "text": "2"
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    {
+     "ms": "empat",
+     "en": "four",
+     "zh": "四"
+    },
+    {
+     "ms": "satu",
+     "en": "one",
+     "zh": "一"
+    },
+    {
+     "ms": "dua",
+     "en": "two",
+     "zh": "二"
+    }
+   ]
+  },
+  {
+   "prompt": {
+    "emoji": "🎈",
+    "count": 5
+   },
+   "options": [
+    {
+     "text": "5"
+    },
+    {
+     "text": "2"
+    },
+    {
+     "text": "4"
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    {
+     "ms": "lima",
+     "en": "five",
+     "zh": "五"
+    },
+    {
+     "ms": "dua",
+     "en": "two",
+     "zh": "二"
+    },
+    {
+     "ms": "empat",
+     "en": "four",
+     "zh": "四"
+    }
+   ]
+  },
+  {
+   "prompt": {
+    "emoji": "🌸",
+    "count": 6
+   },
+   "options": [
+    {
+     "text": "6"
+    },
+    {
+     "text": "5"
+    },
+    {
+     "text": "4"
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    {
+     "ms": "enam",
+     "en": "six",
+     "zh": "六"
+    },
+    {
+     "ms": "lima",
+     "en": "five",
+     "zh": "五"
+    },
+    {
+     "ms": "empat",
+     "en": "four",
+     "zh": "四"
+    }
+   ]
+  },
+  {
+   "prompt": {
+    "emoji": "🧁",
+    "count": 7
+   },
+   "options": [
+    {
+     "text": "7"
+    },
+    {
+     "text": "6"
+    },
+    {
+     "text": "10"
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    {
+     "ms": "tujuh",
+     "en": "seven",
+     "zh": "七"
+    },
+    {
+     "ms": "enam",
+     "en": "six",
+     "zh": "六"
+    },
+    {
+     "ms": "sepuluh",
+     "en": "ten",
+     "zh": "十"
+    }
+   ]
+  },
+  {
+   "prompt": {
+    "emoji": "🍎",
+    "count": 8
+   },
+   "options": [
+    {
+     "text": "8"
+    },
+    {
+     "text": "11"
+    },
+    {
+     "text": "6"
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    {
+     "ms": "lapan",
+     "en": "eight",
+     "zh": "八"
+    },
+    {
+     "ms": "sebelas",
+     "en": "eleven",
+     "zh": "十一"
+    },
+    {
+     "ms": "enam",
+     "en": "six",
+     "zh": "六"
+    }
+   ]
+  },
+  {
+   "prompt": {
+    "emoji": "🐟",
+    "count": 9
+   },
+   "options": [
+    {
+     "text": "9"
+    },
+    {
+     "text": "8"
+    },
+    {
+     "text": "6"
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    {
+     "ms": "sembilan",
+     "en": "nine",
+     "zh": "九"
+    },
+    {
+     "ms": "lapan",
+     "en": "eight",
+     "zh": "八"
+    },
+    {
+     "ms": "enam",
+     "en": "six",
+     "zh": "六"
+    }
+   ]
+  },
+  {
+   "prompt": {
+    "emoji": "🍬",
+    "count": 10
+   },
+   "options": [
+    {
+     "text": "10"
+    },
+    {
+     "text": "12"
+    },
+    {
+     "text": "8"
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    {
+     "ms": "sepuluh",
+     "en": "ten",
+     "zh": "十"
+    },
+    {
+     "ms": "dua belas",
+     "en": "twelve",
+     "zh": "十二"
+    },
+    {
+     "ms": "lapan",
+     "en": "eight",
+     "zh": "八"
+    }
+   ]
+  },
+  {
+   "prompt": {
+    "emoji": "🍪",
+    "count": 11
+   },
+   "options": [
+    {
+     "text": "11"
+    },
+    {
+     "text": "9"
+    },
+    {
+     "text": "8"
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    {
+     "ms": "sebelas",
+     "en": "eleven",
+     "zh": "十一"
+    },
+    {
+     "ms": "sembilan",
+     "en": "nine",
+     "zh": "九"
+    },
+    {
+     "ms": "lapan",
+     "en": "eight",
+     "zh": "八"
+    }
+   ]
+  },
+  {
+   "prompt": {
+    "emoji": "🍬",
+    "count": 12
+   },
+   "options": [
+    {
+     "text": "12"
+    },
+    {
+     "text": "10"
+    },
+    {
+     "text": "9"
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    {
+     "ms": "dua belas",
+     "en": "twelve",
+     "zh": "十二"
+    },
+    {
+     "ms": "sepuluh",
+     "en": "ten",
+     "zh": "十"
+    },
+    {
+     "ms": "sembilan",
+     "en": "nine",
+     "zh": "九"
+    }
+   ]
+  },
+  {
+   "prompt": {
+    "emoji": "🐟",
+    "count": 10
+   },
+   "options": [
+    {
+     "text": "10"
+    },
+    {
+     "text": "7"
+    },
+    {
+     "text": "8"
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    {
+     "ms": "sepuluh",
+     "en": "ten",
+     "zh": "十"
+    },
+    {
+     "ms": "tujuh",
+     "en": "seven",
+     "zh": "七"
+    },
+    {
+     "ms": "lapan",
+     "en": "eight",
+     "zh": "八"
+    }
+   ]
+  },
+  {
+   "prompt": {
+    "emoji": "🎈",
+    "count": 9
+   },
+   "options": [
+    {
+     "text": "9"
+    },
+    {
+     "text": "7"
+    },
+    {
+     "text": "10"
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    {
+     "ms": "sembilan",
+     "en": "nine",
+     "zh": "九"
+    },
+    {
+     "ms": "tujuh",
+     "en": "seven",
+     "zh": "七"
+    },
+    {
+     "ms": "sepuluh",
+     "en": "ten",
+     "zh": "十"
+    }
+   ]
+  },
+  {
+   "prompt": {
+    "emoji": "🍎",
+    "count": 6
+   },
+   "options": [
+    {
+     "text": "6"
+    },
+    {
+     "text": "7"
+    },
+    {
+     "text": "5"
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    {
+     "ms": "enam",
+     "en": "six",
+     "zh": "六"
+    },
+    {
+     "ms": "tujuh",
+     "en": "seven",
+     "zh": "七"
+    },
+    {
+     "ms": "lima",
+     "en": "five",
+     "zh": "五"
+    }
+   ]
+  },
+  {
+   "prompt": {
+    "emoji": "🦆",
+    "count": 12
+   },
+   "options": [
+    {
+     "text": "12"
+    },
+    {
+     "text": "11"
+    },
+    {
+     "text": "9"
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    {
+     "ms": "dua belas",
+     "en": "twelve",
+     "zh": "十二"
+    },
+    {
+     "ms": "sebelas",
+     "en": "eleven",
+     "zh": "十一"
+    },
+    {
+     "ms": "sembilan",
+     "en": "nine",
+     "zh": "九"
+    }
+   ]
+  },
+  {
+   "prompt": {
+    "emoji": "🌸",
+    "count": 8
+   },
+   "options": [
+    {
+     "text": "8"
+    },
+    {
+     "text": "7"
+    },
+    {
+     "text": "11"
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    {
+     "ms": "lapan",
+     "en": "eight",
+     "zh": "八"
+    },
+    {
+     "ms": "tujuh",
+     "en": "seven",
+     "zh": "七"
+    },
+    {
+     "ms": "sebelas",
+     "en": "eleven",
+     "zh": "十一"
+    }
+   ]
+  },
+  {
+   "prompt": {
+    "emoji": "🐣",
+    "count": 11
+   },
+   "options": [
+    {
+     "text": "11"
+    },
+    {
+     "text": "10"
+    },
+    {
+     "text": "8"
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    {
+     "ms": "sebelas",
+     "en": "eleven",
+     "zh": "十一"
+    },
+    {
+     "ms": "sepuluh",
+     "en": "ten",
+     "zh": "十"
+    },
+    {
+     "ms": "lapan",
+     "en": "eight",
+     "zh": "八"
+    }
+   ]
+  }
+ ],
+ "rounds": 12
+}

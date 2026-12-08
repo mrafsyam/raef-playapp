@@ -1,0 +1,438 @@
+{
+ "id": "bm_ayat_betul",
+ "template": "pick",
+ "lang": "ms",
+ "title": {
+  "ms": "Ayat Betul",
+  "en": "Right Sentence (BM)",
+  "zh": "正确的句子"
+ },
+ "icon": "🖍️",
+ "sticker": "🐈",
+ "instruction": {
+  "ms": "Lihat gambar. Pilih ayat yang betul!",
+  "en": "Look at the picture. Pick the right Malay sentence!",
+  "zh": "看图,选出正确的句子!"
+ },
+ "items": [
+  {
+   "prompt": {
+    "emoji": "👧🧼"
+   },
+   "options": [
+    {
+     "text": "Lina membasuh tangan."
+    },
+    {
+     "text": "Lina membasuh kasut."
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    "Lina membasuh tangan.",
+    "Lina membasuh kasut."
+   ],
+   "optionAspect": 4.2
+  },
+  {
+   "prompt": {
+    "emoji": "👦🚲"
+   },
+   "options": [
+    {
+     "text": "Amir menunggang basikal."
+    },
+    {
+     "text": "Amir menaiki bas."
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    "Amir menunggang basikal.",
+    "Amir menaiki bas."
+   ],
+   "optionAspect": 4.2
+  },
+  {
+   "prompt": {
+    "image": "images/pics/kucing_bawah_meja.png"
+   },
+   "options": [
+    {
+     "text": "Kucing di bawah meja."
+    },
+    {
+     "text": "Kucing di atas meja."
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    "Kucing di bawah meja.",
+    "Kucing di atas meja."
+   ],
+   "optionAspect": 4.2
+  },
+  {
+   "prompt": {
+    "emoji": "👴📰"
+   },
+   "options": [
+    {
+     "text": "Datuk membaca surat khabar."
+    },
+    {
+     "text": "Datuk menyiram pokok."
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    "Datuk membaca surat khabar.",
+    "Datuk menyiram pokok."
+   ],
+   "optionAspect": 4.2
+  },
+  {
+   "prompt": {
+    "emoji": "☔"
+   },
+   "options": [
+    {
+     "text": "Hujan turun."
+    },
+    {
+     "text": "Matahari bersinar."
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    "Hujan turun.",
+    "Matahari bersinar."
+   ],
+   "optionAspect": 4.2
+  },
+  {
+   "prompt": {
+    "image": "images/pics/kucing_atas_meja.png"
+   },
+   "options": [
+    {
+     "text": "Kucing di atas meja."
+    },
+    {
+     "text": "Kucing di bawah meja."
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    "Kucing di atas meja.",
+    "Kucing di bawah meja."
+   ],
+   "optionAspect": 4.2
+  },
+  {
+   "prompt": {
+    "emoji": "☀️"
+   },
+   "options": [
+    {
+     "text": "Matahari bersinar."
+    },
+    {
+     "text": "Hujan turun."
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    "Matahari bersinar.",
+    "Hujan turun."
+   ],
+   "optionAspect": 4.2
+  },
+  {
+   "prompt": {
+    "emoji": "👵🪴"
+   },
+   "options": [
+    {
+     "text": "Nenek menyiram pokok."
+    },
+    {
+     "text": "Nenek membaca surat khabar."
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    "Nenek menyiram pokok.",
+    "Nenek membaca surat khabar."
+   ],
+   "optionAspect": 4.2
+  },
+  {
+   "prompt": {
+    "emoji": "👩‍🍳"
+   },
+   "options": [
+    {
+     "text": "Ibu memasak di dapur."
+    },
+    {
+     "text": "Ibu tidur di dapur."
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    "Ibu memasak di dapur.",
+    "Ibu tidur di dapur."
+   ],
+   "optionAspect": 4.2
+  },
+  {
+   "prompt": {
+    "emoji": "👦⚽"
+   },
+   "options": [
+    {
+     "text": "Ali menendang bola."
+    },
+    {
+     "text": "Ali membaca buku."
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    "Ali menendang bola.",
+    "Ali membaca buku."
+   ],
+   "optionAspect": 4.2
+  },
+  {
+   "prompt": {
+    "emoji": "👧📖"
+   },
+   "options": [
+    {
+     "text": "Siti membaca buku."
+    },
+    {
+     "text": "Siti menendang bola."
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    "Siti membaca buku.",
+    "Siti menendang bola."
+   ],
+   "optionAspect": 4.2
+  },
+  {
+   "prompt": {
+    "emoji": "🐟"
+   },
+   "options": [
+    {
+     "text": "Ikan berenang di dalam air."
+    },
+    {
+     "text": "Ikan terbang di langit."
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    "Ikan berenang di dalam air.",
+    "Ikan terbang di langit."
+   ],
+   "optionAspect": 4.2
+  },
+  {
+   "prompt": {
+    "emoji": "🐦🌳"
+   },
+   "options": [
+    {
+     "text": "Burung di atas pokok."
+    },
+    {
+     "text": "Burung di dalam kotak."
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    "Burung di atas pokok.",
+    "Burung di dalam kotak."
+   ],
+   "optionAspect": 4.2
+  },
+  {
+   "prompt": {
+    "emoji": "👶😴"
+   },
+   "options": [
+    {
+     "text": "Adik sedang tidur."
+    },
+    {
+     "text": "Adik sedang berlari."
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    "Adik sedang tidur.",
+    "Adik sedang berlari."
+   ],
+   "optionAspect": 4.2
+  },
+  {
+   "prompt": {
+    "emoji": "👦🪥"
+   },
+   "options": [
+    {
+     "text": "Amir memberus gigi."
+    },
+    {
+     "text": "Amir menyikat rambut."
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    "Amir memberus gigi.",
+    "Amir menyikat rambut."
+   ],
+   "optionAspect": 4.2
+  },
+  {
+   "prompt": {
+    "emoji": "👨🚗"
+   },
+   "options": [
+    {
+     "text": "Ayah memandu kereta."
+    },
+    {
+     "text": "Ayah menaiki kapal."
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    "Ayah memandu kereta.",
+    "Ayah menaiki kapal."
+   ],
+   "optionAspect": 4.2
+  },
+  {
+   "prompt": {
+    "emoji": "🐄🌿"
+   },
+   "options": [
+    {
+     "text": "Lembu makan rumput."
+    },
+    {
+     "text": "Lembu makan nasi."
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    "Lembu makan rumput.",
+    "Lembu makan nasi."
+   ],
+   "optionAspect": 4.2
+  },
+  {
+   "prompt": {
+    "emoji": "👧🎨"
+   },
+   "options": [
+    {
+     "text": "Lina melukis gambar."
+    },
+    {
+     "text": "Lina menyanyi lagu."
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    "Lina melukis gambar.",
+    "Lina menyanyi lagu."
+   ],
+   "optionAspect": 4.2
+  },
+  {
+   "prompt": {
+    "emoji": "🐱🥛"
+   },
+   "options": [
+    {
+     "text": "Kucing minum susu."
+    },
+    {
+     "text": "Kucing makan rumput."
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    "Kucing minum susu.",
+    "Kucing makan rumput."
+   ],
+   "optionAspect": 4.2
+  },
+  {
+   "prompt": {
+    "emoji": "🌙⭐"
+   },
+   "options": [
+    {
+     "text": "Hari sudah malam."
+    },
+    {
+     "text": "Hari sudah pagi."
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    "Hari sudah malam.",
+    "Hari sudah pagi."
+   ],
+   "optionAspect": 4.2
+  },
+  {
+   "prompt": {
+    "emoji": "👧🎤"
+   },
+   "options": [
+    {
+     "text": "Siti menyanyi lagu."
+    },
+    {
+     "text": "Siti melukis gambar."
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    "Siti menyanyi lagu.",
+    "Siti melukis gambar."
+   ],
+   "optionAspect": 4.2
+  },
+  {
+   "prompt": {
+    "emoji": "👨‍🌾🐔"
+   },
+   "options": [
+    {
+     "text": "Pak Abu memberi ayam makan."
+    },
+    {
+     "text": "Pak Abu memandu lori."
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    "Pak Abu memberi ayam makan.",
+    "Pak Abu memandu lori."
+   ],
+   "optionAspect": 4.2
+  }
+ ],
+ "rounds": 12
+}

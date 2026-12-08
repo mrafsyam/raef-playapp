@@ -1,0 +1,1203 @@
+{
+ "id": "planets_match",
+ "template": "match",
+ "title": {
+  "ms": "Nama Planet",
+  "en": "Planet Names",
+  "zh": "行星名字"
+ },
+ "icon": "🪐",
+ "sticker": "🪐",
+ "instruction": {
+  "ms": "Padankan planet dengan namanya!",
+  "en": "Match each planet to its name!",
+  "zh": "把行星和名字连起来!"
+ },
+ "items": [
+  {
+   "pairs": [
+    [
+     {
+      "image": "images/pics/planet_mercury.png"
+     },
+     {
+      "text": {
+       "ms": "Utarid",
+       "en": "Mercury",
+       "zh": "水星"
+      }
+     }
+    ],
+    [
+     {
+      "image": "images/pics/planet_venus.png"
+     },
+     {
+      "text": {
+       "ms": "Zuhrah",
+       "en": "Venus",
+       "zh": "金星"
+      }
+     }
+    ],
+    [
+     {
+      "image": "images/pics/planet_earth.png"
+     },
+     {
+      "text": {
+       "ms": "Bumi",
+       "en": "Earth",
+       "zh": "地球"
+      }
+     }
+    ],
+    [
+     {
+      "image": "images/pics/planet_mars.png"
+     },
+     {
+      "text": {
+       "ms": "Marikh",
+       "en": "Mars",
+       "zh": "火星"
+      }
+     }
+    ]
+   ],
+   "say": [
+    {
+     "ms": "Utarid",
+     "en": "Mercury",
+     "zh": "水星"
+    },
+    {
+     "ms": "Zuhrah",
+     "en": "Venus",
+     "zh": "金星"
+    },
+    {
+     "ms": "Bumi",
+     "en": "Earth",
+     "zh": "地球"
+    },
+    {
+     "ms": "Marikh",
+     "en": "Mars",
+     "zh": "火星"
+    }
+   ]
+  },
+  {
+   "pairs": [
+    [
+     {
+      "image": "images/pics/planet_jupiter.png"
+     },
+     {
+      "text": {
+       "ms": "Musytari",
+       "en": "Jupiter",
+       "zh": "木星"
+      }
+     }
+    ],
+    [
+     {
+      "image": "images/pics/planet_saturn.png"
+     },
+     {
+      "text": {
+       "ms": "Zuhal",
+       "en": "Saturn",
+       "zh": "土星"
+      }
+     }
+    ],
+    [
+     {
+      "image": "images/pics/planet_uranus.png"
+     },
+     {
+      "text": {
+       "ms": "Uranus",
+       "en": "Uranus",
+       "zh": "天王星"
+      }
+     }
+    ],
+    [
+     {
+      "image": "images/pics/planet_neptune.png"
+     },
+     {
+      "text": {
+       "ms": "Neptun",
+       "en": "Neptune",
+       "zh": "海王星"
+      }
+     }
+    ]
+   ],
+   "say": [
+    {
+     "ms": "Musytari",
+     "en": "Jupiter",
+     "zh": "木星"
+    },
+    {
+     "ms": "Zuhal",
+     "en": "Saturn",
+     "zh": "土星"
+    },
+    {
+     "ms": "Uranus",
+     "en": "Uranus",
+     "zh": "天王星"
+    },
+    {
+     "ms": "Neptun",
+     "en": "Neptune",
+     "zh": "海王星"
+    }
+   ]
+  },
+  {
+   "pairs": [
+    [
+     {
+      "image": "images/pics/planet_mars.png"
+     },
+     {
+      "text": {
+       "ms": "Marikh",
+       "en": "Mars",
+       "zh": "火星"
+      }
+     }
+    ],
+    [
+     {
+      "image": "images/pics/planet_earth.png"
+     },
+     {
+      "text": {
+       "ms": "Bumi",
+       "en": "Earth",
+       "zh": "地球"
+      }
+     }
+    ],
+    [
+     {
+      "image": "images/pics/planet_mercury.png"
+     },
+     {
+      "text": {
+       "ms": "Utarid",
+       "en": "Mercury",
+       "zh": "水星"
+      }
+     }
+    ],
+    [
+     {
+      "image": "images/pics/planet_jupiter.png"
+     },
+     {
+      "text": {
+       "ms": "Musytari",
+       "en": "Jupiter",
+       "zh": "木星"
+      }
+     }
+    ]
+   ],
+   "say": [
+    {
+     "ms": "Marikh",
+     "en": "Mars",
+     "zh": "火星"
+    },
+    {
+     "ms": "Bumi",
+     "en": "Earth",
+     "zh": "地球"
+    },
+    {
+     "ms": "Utarid",
+     "en": "Mercury",
+     "zh": "水星"
+    },
+    {
+     "ms": "Musytari",
+     "en": "Jupiter",
+     "zh": "木星"
+    }
+   ]
+  },
+  {
+   "pairs": [
+    [
+     {
+      "image": "images/pics/planet_mercury.png"
+     },
+     {
+      "text": {
+       "ms": "Utarid",
+       "en": "Mercury",
+       "zh": "水星"
+      }
+     }
+    ],
+    [
+     {
+      "image": "images/pics/planet_earth.png"
+     },
+     {
+      "text": {
+       "ms": "Bumi",
+       "en": "Earth",
+       "zh": "地球"
+      }
+     }
+    ],
+    [
+     {
+      "image": "images/pics/planet_uranus.png"
+     },
+     {
+      "text": {
+       "ms": "Uranus",
+       "en": "Uranus",
+       "zh": "天王星"
+      }
+     }
+    ],
+    [
+     {
+      "image": "images/pics/planet_mars.png"
+     },
+     {
+      "text": {
+       "ms": "Marikh",
+       "en": "Mars",
+       "zh": "火星"
+      }
+     }
+    ]
+   ],
+   "say": [
+    {
+     "ms": "Utarid",
+     "en": "Mercury",
+     "zh": "水星"
+    },
+    {
+     "ms": "Bumi",
+     "en": "Earth",
+     "zh": "地球"
+    },
+    {
+     "ms": "Uranus",
+     "en": "Uranus",
+     "zh": "天王星"
+    },
+    {
+     "ms": "Marikh",
+     "en": "Mars",
+     "zh": "火星"
+    }
+   ]
+  },
+  {
+   "pairs": [
+    [
+     {
+      "image": "images/pics/planet_jupiter.png"
+     },
+     {
+      "text": {
+       "ms": "Musytari",
+       "en": "Jupiter",
+       "zh": "木星"
+      }
+     }
+    ],
+    [
+     {
+      "image": "images/pics/planet_mercury.png"
+     },
+     {
+      "text": {
+       "ms": "Utarid",
+       "en": "Mercury",
+       "zh": "水星"
+      }
+     }
+    ],
+    [
+     {
+      "image": "images/pics/planet_uranus.png"
+     },
+     {
+      "text": {
+       "ms": "Uranus",
+       "en": "Uranus",
+       "zh": "天王星"
+      }
+     }
+    ],
+    [
+     {
+      "image": "images/pics/planet_neptune.png"
+     },
+     {
+      "text": {
+       "ms": "Neptun",
+       "en": "Neptune",
+       "zh": "海王星"
+      }
+     }
+    ]
+   ],
+   "say": [
+    {
+     "ms": "Musytari",
+     "en": "Jupiter",
+     "zh": "木星"
+    },
+    {
+     "ms": "Utarid",
+     "en": "Mercury",
+     "zh": "水星"
+    },
+    {
+     "ms": "Uranus",
+     "en": "Uranus",
+     "zh": "天王星"
+    },
+    {
+     "ms": "Neptun",
+     "en": "Neptune",
+     "zh": "海王星"
+    }
+   ]
+  },
+  {
+   "pairs": [
+    [
+     {
+      "image": "images/pics/planet_mercury.png"
+     },
+     {
+      "text": {
+       "ms": "Utarid",
+       "en": "Mercury",
+       "zh": "水星"
+      }
+     }
+    ],
+    [
+     {
+      "image": "images/pics/planet_mars.png"
+     },
+     {
+      "text": {
+       "ms": "Marikh",
+       "en": "Mars",
+       "zh": "火星"
+      }
+     }
+    ],
+    [
+     {
+      "image": "images/pics/planet_earth.png"
+     },
+     {
+      "text": {
+       "ms": "Bumi",
+       "en": "Earth",
+       "zh": "地球"
+      }
+     }
+    ],
+    [
+     {
+      "image": "images/pics/planet_uranus.png"
+     },
+     {
+      "text": {
+       "ms": "Uranus",
+       "en": "Uranus",
+       "zh": "天王星"
+      }
+     }
+    ]
+   ],
+   "say": [
+    {
+     "ms": "Utarid",
+     "en": "Mercury",
+     "zh": "水星"
+    },
+    {
+     "ms": "Marikh",
+     "en": "Mars",
+     "zh": "火星"
+    },
+    {
+     "ms": "Bumi",
+     "en": "Earth",
+     "zh": "地球"
+    },
+    {
+     "ms": "Uranus",
+     "en": "Uranus",
+     "zh": "天王星"
+    }
+   ]
+  },
+  {
+   "pairs": [
+    [
+     {
+      "image": "images/pics/planet_venus.png"
+     },
+     {
+      "text": {
+       "ms": "Zuhrah",
+       "en": "Venus",
+       "zh": "金星"
+      }
+     }
+    ],
+    [
+     {
+      "image": "images/pics/planet_earth.png"
+     },
+     {
+      "text": {
+       "ms": "Bumi",
+       "en": "Earth",
+       "zh": "地球"
+      }
+     }
+    ],
+    [
+     {
+      "image": "images/pics/planet_uranus.png"
+     },
+     {
+      "text": {
+       "ms": "Uranus",
+       "en": "Uranus",
+       "zh": "天王星"
+      }
+     }
+    ],
+    [
+     {
+      "image": "images/pics/planet_mars.png"
+     },
+     {
+      "text": {
+       "ms": "Marikh",
+       "en": "Mars",
+       "zh": "火星"
+      }
+     }
+    ]
+   ],
+   "say": [
+    {
+     "ms": "Zuhrah",
+     "en": "Venus",
+     "zh": "金星"
+    },
+    {
+     "ms": "Bumi",
+     "en": "Earth",
+     "zh": "地球"
+    },
+    {
+     "ms": "Uranus",
+     "en": "Uranus",
+     "zh": "天王星"
+    },
+    {
+     "ms": "Marikh",
+     "en": "Mars",
+     "zh": "火星"
+    }
+   ]
+  },
+  {
+   "pairs": [
+    [
+     {
+      "image": "images/pics/planet_jupiter.png"
+     },
+     {
+      "text": {
+       "ms": "Musytari",
+       "en": "Jupiter",
+       "zh": "木星"
+      }
+     }
+    ],
+    [
+     {
+      "image": "images/pics/planet_mars.png"
+     },
+     {
+      "text": {
+       "ms": "Marikh",
+       "en": "Mars",
+       "zh": "火星"
+      }
+     }
+    ],
+    [
+     {
+      "image": "images/pics/planet_mercury.png"
+     },
+     {
+      "text": {
+       "ms": "Utarid",
+       "en": "Mercury",
+       "zh": "水星"
+      }
+     }
+    ],
+    [
+     {
+      "image": "images/pics/planet_venus.png"
+     },
+     {
+      "text": {
+       "ms": "Zuhrah",
+       "en": "Venus",
+       "zh": "金星"
+      }
+     }
+    ]
+   ],
+   "say": [
+    {
+     "ms": "Musytari",
+     "en": "Jupiter",
+     "zh": "木星"
+    },
+    {
+     "ms": "Marikh",
+     "en": "Mars",
+     "zh": "火星"
+    },
+    {
+     "ms": "Utarid",
+     "en": "Mercury",
+     "zh": "水星"
+    },
+    {
+     "ms": "Zuhrah",
+     "en": "Venus",
+     "zh": "金星"
+    }
+   ]
+  },
+  {
+   "pairs": [
+    [
+     {
+      "image": "images/pics/planet_mercury.png"
+     },
+     {
+      "text": {
+       "ms": "Utarid",
+       "en": "Mercury",
+       "zh": "水星"
+      }
+     }
+    ],
+    [
+     {
+      "image": "images/pics/planet_mars.png"
+     },
+     {
+      "text": {
+       "ms": "Marikh",
+       "en": "Mars",
+       "zh": "火星"
+      }
+     }
+    ],
+    [
+     {
+      "image": "images/pics/planet_neptune.png"
+     },
+     {
+      "text": {
+       "ms": "Neptun",
+       "en": "Neptune",
+       "zh": "海王星"
+      }
+     }
+    ],
+    [
+     {
+      "image": "images/pics/planet_earth.png"
+     },
+     {
+      "text": {
+       "ms": "Bumi",
+       "en": "Earth",
+       "zh": "地球"
+      }
+     }
+    ]
+   ],
+   "say": [
+    {
+     "ms": "Utarid",
+     "en": "Mercury",
+     "zh": "水星"
+    },
+    {
+     "ms": "Marikh",
+     "en": "Mars",
+     "zh": "火星"
+    },
+    {
+     "ms": "Neptun",
+     "en": "Neptune",
+     "zh": "海王星"
+    },
+    {
+     "ms": "Bumi",
+     "en": "Earth",
+     "zh": "地球"
+    }
+   ]
+  },
+  {
+   "pairs": [
+    [
+     {
+      "image": "images/pics/planet_saturn.png"
+     },
+     {
+      "text": {
+       "ms": "Zuhal",
+       "en": "Saturn",
+       "zh": "土星"
+      }
+     }
+    ],
+    [
+     {
+      "image": "images/pics/planet_mars.png"
+     },
+     {
+      "text": {
+       "ms": "Marikh",
+       "en": "Mars",
+       "zh": "火星"
+      }
+     }
+    ],
+    [
+     {
+      "image": "images/pics/planet_earth.png"
+     },
+     {
+      "text": {
+       "ms": "Bumi",
+       "en": "Earth",
+       "zh": "地球"
+      }
+     }
+    ],
+    [
+     {
+      "image": "images/pics/planet_jupiter.png"
+     },
+     {
+      "text": {
+       "ms": "Musytari",
+       "en": "Jupiter",
+       "zh": "木星"
+      }
+     }
+    ]
+   ],
+   "say": [
+    {
+     "ms": "Zuhal",
+     "en": "Saturn",
+     "zh": "土星"
+    },
+    {
+     "ms": "Marikh",
+     "en": "Mars",
+     "zh": "火星"
+    },
+    {
+     "ms": "Bumi",
+     "en": "Earth",
+     "zh": "地球"
+    },
+    {
+     "ms": "Musytari",
+     "en": "Jupiter",
+     "zh": "木星"
+    }
+   ]
+  },
+  {
+   "pairs": [
+    [
+     {
+      "image": "images/pics/planet_venus.png"
+     },
+     {
+      "text": {
+       "ms": "Zuhrah",
+       "en": "Venus",
+       "zh": "金星"
+      }
+     }
+    ],
+    [
+     {
+      "image": "images/pics/planet_mars.png"
+     },
+     {
+      "text": {
+       "ms": "Marikh",
+       "en": "Mars",
+       "zh": "火星"
+      }
+     }
+    ],
+    [
+     {
+      "image": "images/pics/planet_mercury.png"
+     },
+     {
+      "text": {
+       "ms": "Utarid",
+       "en": "Mercury",
+       "zh": "水星"
+      }
+     }
+    ],
+    [
+     {
+      "image": "images/pics/planet_saturn.png"
+     },
+     {
+      "text": {
+       "ms": "Zuhal",
+       "en": "Saturn",
+       "zh": "土星"
+      }
+     }
+    ]
+   ],
+   "say": [
+    {
+     "ms": "Zuhrah",
+     "en": "Venus",
+     "zh": "金星"
+    },
+    {
+     "ms": "Marikh",
+     "en": "Mars",
+     "zh": "火星"
+    },
+    {
+     "ms": "Utarid",
+     "en": "Mercury",
+     "zh": "水星"
+    },
+    {
+     "ms": "Zuhal",
+     "en": "Saturn",
+     "zh": "土星"
+    }
+   ]
+  },
+  {
+   "pairs": [
+    [
+     {
+      "image": "images/pics/planet_mars.png"
+     },
+     {
+      "text": {
+       "ms": "Marikh",
+       "en": "Mars",
+       "zh": "火星"
+      }
+     }
+    ],
+    [
+     {
+      "image": "images/pics/planet_saturn.png"
+     },
+     {
+      "text": {
+       "ms": "Zuhal",
+       "en": "Saturn",
+       "zh": "土星"
+      }
+     }
+    ],
+    [
+     {
+      "image": "images/pics/planet_venus.png"
+     },
+     {
+      "text": {
+       "ms": "Zuhrah",
+       "en": "Venus",
+       "zh": "金星"
+      }
+     }
+    ],
+    [
+     {
+      "image": "images/pics/planet_earth.png"
+     },
+     {
+      "text": {
+       "ms": "Bumi",
+       "en": "Earth",
+       "zh": "地球"
+      }
+     }
+    ]
+   ],
+   "say": [
+    {
+     "ms": "Marikh",
+     "en": "Mars",
+     "zh": "火星"
+    },
+    {
+     "ms": "Zuhal",
+     "en": "Saturn",
+     "zh": "土星"
+    },
+    {
+     "ms": "Zuhrah",
+     "en": "Venus",
+     "zh": "金星"
+    },
+    {
+     "ms": "Bumi",
+     "en": "Earth",
+     "zh": "地球"
+    }
+   ]
+  },
+  {
+   "pairs": [
+    [
+     {
+      "image": "images/pics/planet_earth.png"
+     },
+     {
+      "text": {
+       "ms": "Bumi",
+       "en": "Earth",
+       "zh": "地球"
+      }
+     }
+    ],
+    [
+     {
+      "image": "images/pics/planet_mars.png"
+     },
+     {
+      "text": {
+       "ms": "Marikh",
+       "en": "Mars",
+       "zh": "火星"
+      }
+     }
+    ],
+    [
+     {
+      "image": "images/pics/planet_venus.png"
+     },
+     {
+      "text": {
+       "ms": "Zuhrah",
+       "en": "Venus",
+       "zh": "金星"
+      }
+     }
+    ],
+    [
+     {
+      "image": "images/pics/planet_mercury.png"
+     },
+     {
+      "text": {
+       "ms": "Utarid",
+       "en": "Mercury",
+       "zh": "水星"
+      }
+     }
+    ]
+   ],
+   "say": [
+    {
+     "ms": "Bumi",
+     "en": "Earth",
+     "zh": "地球"
+    },
+    {
+     "ms": "Marikh",
+     "en": "Mars",
+     "zh": "火星"
+    },
+    {
+     "ms": "Zuhrah",
+     "en": "Venus",
+     "zh": "金星"
+    },
+    {
+     "ms": "Utarid",
+     "en": "Mercury",
+     "zh": "水星"
+    }
+   ]
+  },
+  {
+   "pairs": [
+    [
+     {
+      "image": "images/pics/planet_mars.png"
+     },
+     {
+      "text": {
+       "ms": "Marikh",
+       "en": "Mars",
+       "zh": "火星"
+      }
+     }
+    ],
+    [
+     {
+      "image": "images/pics/planet_uranus.png"
+     },
+     {
+      "text": {
+       "ms": "Uranus",
+       "en": "Uranus",
+       "zh": "天王星"
+      }
+     }
+    ],
+    [
+     {
+      "image": "images/pics/planet_neptune.png"
+     },
+     {
+      "text": {
+       "ms": "Neptun",
+       "en": "Neptune",
+       "zh": "海王星"
+      }
+     }
+    ],
+    [
+     {
+      "image": "images/pics/planet_earth.png"
+     },
+     {
+      "text": {
+       "ms": "Bumi",
+       "en": "Earth",
+       "zh": "地球"
+      }
+     }
+    ]
+   ],
+   "say": [
+    {
+     "ms": "Marikh",
+     "en": "Mars",
+     "zh": "火星"
+    },
+    {
+     "ms": "Uranus",
+     "en": "Uranus",
+     "zh": "天王星"
+    },
+    {
+     "ms": "Neptun",
+     "en": "Neptune",
+     "zh": "海王星"
+    },
+    {
+     "ms": "Bumi",
+     "en": "Earth",
+     "zh": "地球"
+    }
+   ]
+  },
+  {
+   "pairs": [
+    [
+     {
+      "image": "images/pics/planet_saturn.png"
+     },
+     {
+      "text": {
+       "ms": "Zuhal",
+       "en": "Saturn",
+       "zh": "土星"
+      }
+     }
+    ],
+    [
+     {
+      "image": "images/pics/planet_venus.png"
+     },
+     {
+      "text": {
+       "ms": "Zuhrah",
+       "en": "Venus",
+       "zh": "金星"
+      }
+     }
+    ],
+    [
+     {
+      "image": "images/pics/planet_mercury.png"
+     },
+     {
+      "text": {
+       "ms": "Utarid",
+       "en": "Mercury",
+       "zh": "水星"
+      }
+     }
+    ],
+    [
+     {
+      "image": "images/pics/planet_mars.png"
+     },
+     {
+      "text": {
+       "ms": "Marikh",
+       "en": "Mars",
+       "zh": "火星"
+      }
+     }
+    ]
+   ],
+   "say": [
+    {
+     "ms": "Zuhal",
+     "en": "Saturn",
+     "zh": "土星"
+    },
+    {
+     "ms": "Zuhrah",
+     "en": "Venus",
+     "zh": "金星"
+    },
+    {
+     "ms": "Utarid",
+     "en": "Mercury",
+     "zh": "水星"
+    },
+    {
+     "ms": "Marikh",
+     "en": "Mars",
+     "zh": "火星"
+    }
+   ]
+  },
+  {
+   "pairs": [
+    [
+     {
+      "image": "images/pics/planet_jupiter.png"
+     },
+     {
+      "text": {
+       "ms": "Musytari",
+       "en": "Jupiter",
+       "zh": "木星"
+      }
+     }
+    ],
+    [
+     {
+      "image": "images/pics/planet_saturn.png"
+     },
+     {
+      "text": {
+       "ms": "Zuhal",
+       "en": "Saturn",
+       "zh": "土星"
+      }
+     }
+    ],
+    [
+     {
+      "image": "images/pics/planet_uranus.png"
+     },
+     {
+      "text": {
+       "ms": "Uranus",
+       "en": "Uranus",
+       "zh": "天王星"
+      }
+     }
+    ],
+    [
+     {
+      "image": "images/pics/planet_mercury.png"
+     },
+     {
+      "text": {
+       "ms": "Utarid",
+       "en": "Mercury",
+       "zh": "水星"
+      }
+     }
+    ]
+   ],
+   "say": [
+    {
+     "ms": "Musytari",
+     "en": "Jupiter",
+     "zh": "木星"
+    },
+    {
+     "ms": "Zuhal",
+     "en": "Saturn",
+     "zh": "土星"
+    },
+    {
+     "ms": "Uranus",
+     "en": "Uranus",
+     "zh": "天王星"
+    },
+    {
+     "ms": "Utarid",
+     "en": "Mercury",
+     "zh": "水星"
+    }
+   ]
+  }
+ ],
+ "rounds": 12
+}

@@ -1,0 +1,542 @@
+{
+ "id": "zh_colours",
+ "template": "pick",
+ "lang": "zh",
+ "title": {
+  "ms": "Warna (Cina)",
+  "en": "Colours (Chinese)",
+  "zh": "颜色"
+ },
+ "icon": "🎨",
+ "sticker": "🌈",
+ "instruction": {
+  "ms": "Dengar. Tekan warna yang betul!",
+  "en": "Listen. Tap the right colour!",
+  "zh": "听一听,点出正确的颜色!"
+ },
+ "items": [
+  {
+   "prompt": {
+    "listen": true,
+    "sub": "hóng sè"
+   },
+   "options": [
+    {
+     "color": "#E53935"
+    },
+    {
+     "color": "#FB8C00"
+    },
+    {
+     "color": "#1E88E5"
+    }
+   ],
+   "answer": 0,
+   "say": "红色",
+   "sayAfter": "红色",
+   "optionSay": [
+    "红色",
+    "橙色",
+    "蓝色"
+   ]
+  },
+  {
+   "prompt": {
+    "listen": true,
+    "sub": "huáng sè"
+   },
+   "options": [
+    {
+     "color": "#FDD835"
+    },
+    {
+     "color": "#E53935"
+    },
+    {
+     "color": "#1E88E5"
+    }
+   ],
+   "answer": 0,
+   "say": "黄色",
+   "sayAfter": "黄色",
+   "optionSay": [
+    "黄色",
+    "红色",
+    "蓝色"
+   ]
+  },
+  {
+   "prompt": {
+    "listen": true,
+    "sub": "lán sè"
+   },
+   "options": [
+    {
+     "color": "#1E88E5"
+    },
+    {
+     "color": "#8E24AA"
+    },
+    {
+     "color": "#F48FB1"
+    }
+   ],
+   "answer": 0,
+   "say": "蓝色",
+   "sayAfter": "蓝色",
+   "optionSay": [
+    "蓝色",
+    "紫色",
+    "粉红色"
+   ]
+  },
+  {
+   "prompt": {
+    "listen": true,
+    "sub": "lǜ sè"
+   },
+   "options": [
+    {
+     "color": "#43A047"
+    },
+    {
+     "color": "#1E88E5"
+    },
+    {
+     "color": "#FFFFFF"
+    }
+   ],
+   "answer": 0,
+   "say": "绿色",
+   "sayAfter": "绿色",
+   "optionSay": [
+    "绿色",
+    "蓝色",
+    "白色"
+   ]
+  },
+  {
+   "prompt": {
+    "listen": true,
+    "sub": "hēi sè"
+   },
+   "options": [
+    {
+     "color": "#212121"
+    },
+    {
+     "color": "#FFFFFF"
+    },
+    {
+     "color": "#43A047"
+    }
+   ],
+   "answer": 0,
+   "say": "黑色",
+   "sayAfter": "黑色",
+   "optionSay": [
+    "黑色",
+    "白色",
+    "绿色"
+   ]
+  },
+  {
+   "prompt": {
+    "listen": true,
+    "sub": "bái sè"
+   },
+   "options": [
+    {
+     "color": "#FFFFFF"
+    },
+    {
+     "color": "#FB8C00"
+    },
+    {
+     "color": "#1E88E5"
+    }
+   ],
+   "answer": 0,
+   "say": "白色",
+   "sayAfter": "白色",
+   "optionSay": [
+    "白色",
+    "橙色",
+    "蓝色"
+   ]
+  },
+  {
+   "prompt": {
+    "listen": true,
+    "sub": "chéng sè"
+   },
+   "options": [
+    {
+     "color": "#FB8C00"
+    },
+    {
+     "color": "#8E24AA"
+    },
+    {
+     "color": "#F48FB1"
+    }
+   ],
+   "answer": 0,
+   "say": "橙色",
+   "sayAfter": "橙色",
+   "optionSay": [
+    "橙色",
+    "紫色",
+    "粉红色"
+   ]
+  },
+  {
+   "prompt": {
+    "listen": true,
+    "sub": "zǐ sè"
+   },
+   "options": [
+    {
+     "color": "#8E24AA"
+    },
+    {
+     "color": "#FB8C00"
+    },
+    {
+     "color": "#E53935"
+    }
+   ],
+   "answer": 0,
+   "say": "紫色",
+   "sayAfter": "紫色",
+   "optionSay": [
+    "紫色",
+    "橙色",
+    "红色"
+   ]
+  },
+  {
+   "prompt": {
+    "listen": true,
+    "sub": "fěn hóng sè"
+   },
+   "options": [
+    {
+     "color": "#F48FB1"
+    },
+    {
+     "color": "#43A047"
+    },
+    {
+     "color": "#1E88E5"
+    }
+   ],
+   "answer": 0,
+   "say": "粉红色",
+   "sayAfter": "粉红色",
+   "optionSay": [
+    "粉红色",
+    "绿色",
+    "蓝色"
+   ]
+  },
+  {
+   "prompt": {
+    "color": "#E53935"
+   },
+   "options": [
+    {
+     "text": "红色",
+     "sub": "hóng sè"
+    },
+    {
+     "text": "黑色",
+     "sub": "hēi sè"
+    },
+    {
+     "text": "绿色",
+     "sub": "lǜ sè"
+    }
+   ],
+   "answer": 0,
+   "say": "红色",
+   "sayAfter": "红色",
+   "optionSay": [
+    "红色",
+    "黑色",
+    "绿色"
+   ],
+   "instruction": {
+    "ms": "Warna apa ini?",
+    "en": "What colour is this?",
+    "zh": "这是什么颜色?"
+   },
+   "optionAspect": 1.3
+  },
+  {
+   "prompt": {
+    "color": "#FDD835"
+   },
+   "options": [
+    {
+     "text": "黄色",
+     "sub": "huáng sè"
+    },
+    {
+     "text": "粉红色",
+     "sub": "fěn hóng sè"
+    },
+    {
+     "text": "紫色",
+     "sub": "zǐ sè"
+    }
+   ],
+   "answer": 0,
+   "say": "黄色",
+   "sayAfter": "黄色",
+   "optionSay": [
+    "黄色",
+    "粉红色",
+    "紫色"
+   ],
+   "instruction": {
+    "ms": "Warna apa ini?",
+    "en": "What colour is this?",
+    "zh": "这是什么颜色?"
+   },
+   "optionAspect": 1.3
+  },
+  {
+   "prompt": {
+    "color": "#1E88E5"
+   },
+   "options": [
+    {
+     "text": "蓝色",
+     "sub": "lán sè"
+    },
+    {
+     "text": "白色",
+     "sub": "bái sè"
+    },
+    {
+     "text": "红色",
+     "sub": "hóng sè"
+    }
+   ],
+   "answer": 0,
+   "say": "蓝色",
+   "sayAfter": "蓝色",
+   "optionSay": [
+    "蓝色",
+    "白色",
+    "红色"
+   ],
+   "instruction": {
+    "ms": "Warna apa ini?",
+    "en": "What colour is this?",
+    "zh": "这是什么颜色?"
+   },
+   "optionAspect": 1.3
+  },
+  {
+   "prompt": {
+    "color": "#43A047"
+   },
+   "options": [
+    {
+     "text": "绿色",
+     "sub": "lǜ sè"
+    },
+    {
+     "text": "白色",
+     "sub": "bái sè"
+    },
+    {
+     "text": "黄色",
+     "sub": "huáng sè"
+    }
+   ],
+   "answer": 0,
+   "say": "绿色",
+   "sayAfter": "绿色",
+   "optionSay": [
+    "绿色",
+    "白色",
+    "黄色"
+   ],
+   "instruction": {
+    "ms": "Warna apa ini?",
+    "en": "What colour is this?",
+    "zh": "这是什么颜色?"
+   },
+   "optionAspect": 1.3
+  },
+  {
+   "prompt": {
+    "color": "#212121"
+   },
+   "options": [
+    {
+     "text": "黑色",
+     "sub": "hēi sè"
+    },
+    {
+     "text": "绿色",
+     "sub": "lǜ sè"
+    },
+    {
+     "text": "红色",
+     "sub": "hóng sè"
+    }
+   ],
+   "answer": 0,
+   "say": "黑色",
+   "sayAfter": "黑色",
+   "optionSay": [
+    "黑色",
+    "绿色",
+    "红色"
+   ],
+   "instruction": {
+    "ms": "Warna apa ini?",
+    "en": "What colour is this?",
+    "zh": "这是什么颜色?"
+   },
+   "optionAspect": 1.3
+  },
+  {
+   "prompt": {
+    "color": "#FFFFFF"
+   },
+   "options": [
+    {
+     "text": "白色",
+     "sub": "bái sè"
+    },
+    {
+     "text": "蓝色",
+     "sub": "lán sè"
+    },
+    {
+     "text": "黑色",
+     "sub": "hēi sè"
+    }
+   ],
+   "answer": 0,
+   "say": "白色",
+   "sayAfter": "白色",
+   "optionSay": [
+    "白色",
+    "蓝色",
+    "黑色"
+   ],
+   "instruction": {
+    "ms": "Warna apa ini?",
+    "en": "What colour is this?",
+    "zh": "这是什么颜色?"
+   },
+   "optionAspect": 1.3
+  },
+  {
+   "prompt": {
+    "color": "#FB8C00"
+   },
+   "options": [
+    {
+     "text": "橙色",
+     "sub": "chéng sè"
+    },
+    {
+     "text": "白色",
+     "sub": "bái sè"
+    },
+    {
+     "text": "粉红色",
+     "sub": "fěn hóng sè"
+    }
+   ],
+   "answer": 0,
+   "say": "橙色",
+   "sayAfter": "橙色",
+   "optionSay": [
+    "橙色",
+    "白色",
+    "粉红色"
+   ],
+   "instruction": {
+    "ms": "Warna apa ini?",
+    "en": "What colour is this?",
+    "zh": "这是什么颜色?"
+   },
+   "optionAspect": 1.3
+  },
+  {
+   "prompt": {
+    "color": "#8E24AA"
+   },
+   "options": [
+    {
+     "text": "紫色",
+     "sub": "zǐ sè"
+    },
+    {
+     "text": "橙色",
+     "sub": "chéng sè"
+    },
+    {
+     "text": "红色",
+     "sub": "hóng sè"
+    }
+   ],
+   "answer": 0,
+   "say": "紫色",
+   "sayAfter": "紫色",
+   "optionSay": [
+    "紫色",
+    "橙色",
+    "红色"
+   ],
+   "instruction": {
+    "ms": "Warna apa ini?",
+    "en": "What colour is this?",
+    "zh": "这是什么颜色?"
+   },
+   "optionAspect": 1.3
+  },
+  {
+   "prompt": {
+    "color": "#F48FB1"
+   },
+   "options": [
+    {
+     "text": "粉红色",
+     "sub": "fěn hóng sè"
+    },
+    {
+     "text": "黑色",
+     "sub": "hēi sè"
+    },
+    {
+     "text": "黄色",
+     "sub": "huáng sè"
+    }
+   ],
+   "answer": 0,
+   "say": "粉红色",
+   "sayAfter": "粉红色",
+   "optionSay": [
+    "粉红色",
+    "黑色",
+    "黄色"
+   ],
+   "instruction": {
+    "ms": "Warna apa ini?",
+    "en": "What colour is this?",
+    "zh": "这是什么颜色?"
+   },
+   "optionAspect": 1.3
+  }
+ ],
+ "rounds": 12
+}

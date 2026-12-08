@@ -1,0 +1,459 @@
+{
+ "id": "susun_nombor",
+ "template": "build_word",
+ "title": {
+  "ms": "Susun Nombor",
+  "en": "Order the Numbers",
+  "zh": "数字排序"
+ },
+ "icon": "📶",
+ "sticker": "📈",
+ "instruction": {
+  "ms": "Susun nombor!",
+  "en": "Put the numbers in order!",
+  "zh": "把数字排好!"
+ },
+ "items": [
+  {
+   "visual": {
+    "emoji": "📈"
+   },
+   "parts": [
+    "14",
+    "18",
+    "19"
+   ],
+   "given": [],
+   "extra": [],
+   "say": "14, 18, 19",
+   "instruction": {
+    "ms": "Susun dari kecil ke besar!",
+    "en": "Order from smallest to biggest!",
+    "zh": "从小到大排列!"
+   }
+  },
+  {
+   "visual": {
+    "emoji": "📈"
+   },
+   "parts": [
+    "2",
+    "7",
+    "10"
+   ],
+   "given": [],
+   "extra": [],
+   "say": "2, 7, 10",
+   "instruction": {
+    "ms": "Susun dari kecil ke besar!",
+    "en": "Order from smallest to biggest!",
+    "zh": "从小到大排列!"
+   }
+  },
+  {
+   "visual": {
+    "emoji": "📉"
+   },
+   "parts": [
+    "16",
+    "8",
+    "0"
+   ],
+   "given": [],
+   "extra": [],
+   "say": "16, 8, 0",
+   "instruction": {
+    "ms": "Susun dari besar ke kecil!",
+    "en": "Order from biggest to smallest!",
+    "zh": "从大到小排列!"
+   }
+  },
+  {
+   "visual": {
+    "emoji": "📈"
+   },
+   "parts": [
+    "2",
+    "16",
+    "18"
+   ],
+   "given": [],
+   "extra": [],
+   "say": "2, 16, 18",
+   "instruction": {
+    "ms": "Susun dari kecil ke besar!",
+    "en": "Order from smallest to biggest!",
+    "zh": "从小到大排列!"
+   }
+  },
+  {
+   "visual": {
+    "emoji": "📈"
+   },
+   "parts": [
+    "10",
+    "17",
+    "19"
+   ],
+   "given": [],
+   "extra": [],
+   "say": "10, 17, 19",
+   "instruction": {
+    "ms": "Susun dari kecil ke besar!",
+    "en": "Order from smallest to biggest!",
+    "zh": "从小到大排列!"
+   }
+  },
+  {
+   "visual": {
+    "emoji": "📉"
+   },
+   "parts": [
+    "17",
+    "13",
+    "3"
+   ],
+   "given": [],
+   "extra": [],
+   "say": "17, 13, 3",
+   "instruction": {
+    "ms": "Susun dari besar ke kecil!",
+    "en": "Order from biggest to smallest!",
+    "zh": "从大到小排列!"
+   }
+  },
+  {
+   "visual": {
+    "emoji": "📈"
+   },
+   "parts": [
+    "13",
+    "14",
+    "19"
+   ],
+   "given": [],
+   "extra": [],
+   "say": "13, 14, 19",
+   "instruction": {
+    "ms": "Susun dari kecil ke besar!",
+    "en": "Order from smallest to biggest!",
+    "zh": "从小到大排列!"
+   }
+  },
+  {
+   "visual": {
+    "emoji": "📈"
+   },
+   "parts": [
+    "10",
+    "15",
+    "16",
+    "20"
+   ],
+   "given": [],
+   "extra": [],
+   "say": "10, 15, 16, 20",
+   "instruction": {
+    "ms": "Susun dari kecil ke besar!",
+    "en": "Order from smallest to biggest!",
+    "zh": "从小到大排列!"
+   }
+  },
+  {
+   "visual": {
+    "emoji": "📉"
+   },
+   "parts": [
+    "12",
+    "11",
+    "6"
+   ],
+   "given": [],
+   "extra": [],
+   "say": "12, 11, 6",
+   "instruction": {
+    "ms": "Susun dari besar ke kecil!",
+    "en": "Order from biggest to smallest!",
+    "zh": "从大到小排列!"
+   }
+  },
+  {
+   "visual": {
+    "emoji": "📈"
+   },
+   "parts": [
+    "0",
+    "3",
+    "19"
+   ],
+   "given": [],
+   "extra": [],
+   "say": "0, 3, 19",
+   "instruction": {
+    "ms": "Susun dari kecil ke besar!",
+    "en": "Order from smallest to biggest!",
+    "zh": "从小到大排列!"
+   }
+  },
+  {
+   "visual": {
+    "emoji": "📈"
+   },
+   "parts": [
+    "8",
+    "11",
+    "13"
+   ],
+   "given": [],
+   "extra": [],
+   "say": "8, 11, 13",
+   "instruction": {
+    "ms": "Susun dari kecil ke besar!",
+    "en": "Order from smallest to biggest!",
+    "zh": "从小到大排列!"
+   }
+  },
+  {
+   "visual": {
+    "emoji": "📉"
+   },
+   "parts": [
+    "18",
+    "16",
+    "11",
+    "3"
+   ],
+   "given": [],
+   "extra": [],
+   "say": "18, 16, 11, 3",
+   "instruction": {
+    "ms": "Susun dari besar ke kecil!",
+    "en": "Order from biggest to smallest!",
+    "zh": "从大到小排列!"
+   }
+  },
+  {
+   "visual": {
+    "emoji": "📈"
+   },
+   "parts": [
+    "1",
+    "5",
+    "10",
+    "12"
+   ],
+   "given": [],
+   "extra": [],
+   "say": "1, 5, 10, 12",
+   "instruction": {
+    "ms": "Susun dari kecil ke besar!",
+    "en": "Order from smallest to biggest!",
+    "zh": "从小到大排列!"
+   }
+  },
+  {
+   "visual": {
+    "emoji": "📈"
+   },
+   "parts": [
+    "2",
+    "3",
+    "7",
+    "19"
+   ],
+   "given": [],
+   "extra": [],
+   "say": "2, 3, 7, 19",
+   "instruction": {
+    "ms": "Susun dari kecil ke besar!",
+    "en": "Order from smallest to biggest!",
+    "zh": "从小到大排列!"
+   }
+  },
+  {
+   "visual": {
+    "emoji": "📉"
+   },
+   "parts": [
+    "20",
+    "13",
+    "9",
+    "0"
+   ],
+   "given": [],
+   "extra": [],
+   "say": "20, 13, 9, 0",
+   "instruction": {
+    "ms": "Susun dari besar ke kecil!",
+    "en": "Order from biggest to smallest!",
+    "zh": "从大到小排列!"
+   }
+  },
+  {
+   "visual": {
+    "emoji": "📈"
+   },
+   "parts": [
+    "6",
+    "8",
+    "18"
+   ],
+   "given": [],
+   "extra": [],
+   "say": "6, 8, 18",
+   "instruction": {
+    "ms": "Susun dari kecil ke besar!",
+    "en": "Order from smallest to biggest!",
+    "zh": "从小到大排列!"
+   }
+  },
+  {
+   "visual": {
+    "emoji": "📈"
+   },
+   "parts": [
+    "1",
+    "5",
+    "6",
+    "7"
+   ],
+   "given": [],
+   "extra": [],
+   "say": "1, 5, 6, 7",
+   "instruction": {
+    "ms": "Susun dari kecil ke besar!",
+    "en": "Order from smallest to biggest!",
+    "zh": "从小到大排列!"
+   }
+  },
+  {
+   "visual": {
+    "emoji": "📉"
+   },
+   "parts": [
+    "15",
+    "13",
+    "7"
+   ],
+   "given": [],
+   "extra": [],
+   "say": "15, 13, 7",
+   "instruction": {
+    "ms": "Susun dari besar ke kecil!",
+    "en": "Order from biggest to smallest!",
+    "zh": "从大到小排列!"
+   }
+  },
+  {
+   "visual": {
+    "emoji": "📈"
+   },
+   "parts": [
+    "6",
+    "9",
+    "15"
+   ],
+   "given": [],
+   "extra": [],
+   "say": "6, 9, 15",
+   "instruction": {
+    "ms": "Susun dari kecil ke besar!",
+    "en": "Order from smallest to biggest!",
+    "zh": "从小到大排列!"
+   }
+  },
+  {
+   "visual": {
+    "emoji": "📈"
+   },
+   "parts": [
+    "2",
+    "7",
+    "10",
+    "17"
+   ],
+   "given": [],
+   "extra": [],
+   "say": "2, 7, 10, 17",
+   "instruction": {
+    "ms": "Susun dari kecil ke besar!",
+    "en": "Order from smallest to biggest!",
+    "zh": "从小到大排列!"
+   }
+  },
+  {
+   "visual": {
+    "emoji": "📉"
+   },
+   "parts": [
+    "20",
+    "11",
+    "7",
+    "6"
+   ],
+   "given": [],
+   "extra": [],
+   "say": "20, 11, 7, 6",
+   "instruction": {
+    "ms": "Susun dari besar ke kecil!",
+    "en": "Order from biggest to smallest!",
+    "zh": "从大到小排列!"
+   }
+  },
+  {
+   "visual": {
+    "emoji": "📈"
+   },
+   "parts": [
+    "1",
+    "5",
+    "6"
+   ],
+   "given": [],
+   "extra": [],
+   "say": "1, 5, 6",
+   "instruction": {
+    "ms": "Susun dari kecil ke besar!",
+    "en": "Order from smallest to biggest!",
+    "zh": "从小到大排列!"
+   }
+  },
+  {
+   "visual": {
+    "emoji": "📈"
+   },
+   "parts": [
+    "6",
+    "9",
+    "17"
+   ],
+   "given": [],
+   "extra": [],
+   "say": "6, 9, 17",
+   "instruction": {
+    "ms": "Susun dari kecil ke besar!",
+    "en": "Order from smallest to biggest!",
+    "zh": "从小到大排列!"
+   }
+  },
+  {
+   "visual": {
+    "emoji": "📉"
+   },
+   "parts": [
+    "12",
+    "5",
+    "2"
+   ],
+   "given": [],
+   "extra": [],
+   "say": "12, 5, 2",
+   "instruction": {
+    "ms": "Susun dari besar ke kecil!",
+    "en": "Order from biggest to smallest!",
+    "zh": "从大到小排列!"
+   }
+  }
+ ],
+ "rounds": 12
+}

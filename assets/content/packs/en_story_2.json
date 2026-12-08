@@ -1,0 +1,460 @@
+{
+ "id": "en_story_2",
+ "template": "pick",
+ "lang": "en",
+ "title": {
+  "ms": "Baca Cerita 2 (English)",
+  "en": "Read the Story 2",
+  "zh": "读故事2"
+ },
+ "icon": "📗",
+ "sticker": "🦀",
+ "instruction": {
+  "ms": "Baca cerita. Pilih jawapan!",
+  "en": "Read the story. Pick the answer!",
+  "zh": "读故事,选答案!"
+ },
+ "items": [
+  {
+   "prompt": {
+    "text": "👧🐠🫙\nLina has a small fish.\nIt swims in a bowl.\nLina gives it food."
+   },
+   "options": [
+    {
+     "text": "fish"
+    },
+    {
+     "text": "frog"
+    }
+   ],
+   "answer": 0,
+   "instruction": "What does Lina have?",
+   "say": "What does Lina have?",
+   "readAloud": "Lina has a small fish. It swims in a bowl. Lina gives it food.",
+   "optionSay": [
+    "fish",
+    "frog"
+   ],
+   "optionAspect": 2.6
+  },
+  {
+   "prompt": {
+    "text": "👧🐠🫙\nLina has a small fish.\nIt swims in a bowl.\nLina gives it food."
+   },
+   "options": [
+    {
+     "text": "small"
+    },
+    {
+     "text": "big"
+    }
+   ],
+   "answer": 0,
+   "instruction": "The fish is ___.",
+   "say": "The fish is ___.",
+   "readAloud": "Lina has a small fish. It swims in a bowl. Lina gives it food.",
+   "optionSay": [
+    "small",
+    "big"
+   ],
+   "optionAspect": 2.6
+  },
+  {
+   "prompt": {
+    "text": "👧🐠🫙\nLina has a small fish.\nIt swims in a bowl.\nLina gives it food."
+   },
+   "options": [
+    {
+     "text": "bowl"
+    },
+    {
+     "text": "sea"
+    }
+   ],
+   "answer": 0,
+   "instruction": "Where does it swim?",
+   "say": "Where does it swim?",
+   "readAloud": "Lina has a small fish. It swims in a bowl. Lina gives it food.",
+   "optionSay": [
+    "bowl",
+    "sea"
+   ],
+   "optionAspect": 2.6
+  },
+  {
+   "prompt": {
+    "text": "👧🐠🫙\nLina has a small fish.\nIt swims in a bowl.\nLina gives it food."
+   },
+   "options": [
+    {
+     "text": "Lina"
+    },
+    {
+     "text": "Ben"
+    }
+   ],
+   "answer": 0,
+   "instruction": "Who gives it food?",
+   "say": "Who gives it food?",
+   "readAloud": "Lina has a small fish. It swims in a bowl. Lina gives it food.",
+   "optionSay": [
+    "Lina",
+    "Ben"
+   ],
+   "optionAspect": 2.6
+  },
+  {
+   "prompt": {
+    "text": "👦🪁💨\nSam has a kite.\nThe kite is yellow.\nIt flies in the sky."
+   },
+   "options": [
+    {
+     "text": "kite"
+    },
+    {
+     "text": "ball"
+    }
+   ],
+   "answer": 0,
+   "instruction": "What does Sam have?",
+   "say": "What does Sam have?",
+   "readAloud": "Sam has a kite. The kite is yellow. It flies in the sky.",
+   "optionSay": [
+    "kite",
+    "ball"
+   ],
+   "optionAspect": 2.6
+  },
+  {
+   "prompt": {
+    "text": "👦🪁💨\nSam has a kite.\nThe kite is yellow.\nIt flies in the sky."
+   },
+   "options": [
+    {
+     "text": "yellow"
+    },
+    {
+     "text": "red"
+    }
+   ],
+   "answer": 0,
+   "instruction": "The kite is ___.",
+   "say": "The kite is ___.",
+   "readAloud": "Sam has a kite. The kite is yellow. It flies in the sky.",
+   "optionSay": [
+    "yellow",
+    "red"
+   ],
+   "optionAspect": 2.6
+  },
+  {
+   "prompt": {
+    "text": "👦🪁💨\nSam has a kite.\nThe kite is yellow.\nIt flies in the sky."
+   },
+   "options": [
+    {
+     "text": "sky"
+    },
+    {
+     "text": "sea"
+    }
+   ],
+   "answer": 0,
+   "instruction": "Where does the kite fly?",
+   "say": "Where does the kite fly?",
+   "readAloud": "Sam has a kite. The kite is yellow. It flies in the sky.",
+   "optionSay": [
+    "sky",
+    "sea"
+   ],
+   "optionAspect": 2.6
+  },
+  {
+   "prompt": {
+    "text": "👦🪁💨\nSam has a kite.\nThe kite is yellow.\nIt flies in the sky."
+   },
+   "options": [
+    {
+     "text": "Sam"
+    },
+    {
+     "text": "Mia"
+    }
+   ],
+   "answer": 0,
+   "instruction": "Who has a kite?",
+   "say": "Who has a kite?",
+   "readAloud": "Sam has a kite. The kite is yellow. It flies in the sky.",
+   "optionSay": [
+    "Sam",
+    "Mia"
+   ],
+   "optionAspect": 2.6
+  },
+  {
+   "prompt": {
+    "text": "👵🐔🥚\nGrandma has a hen.\nThe hen lays eggs.\nGrandma cooks the eggs."
+   },
+   "options": [
+    {
+     "text": "Grandma"
+    },
+    {
+     "text": "Dad"
+    }
+   ],
+   "answer": 0,
+   "instruction": "Who has a hen?",
+   "say": "Who has a hen?",
+   "readAloud": "Grandma has a hen. The hen lays eggs. Grandma cooks the eggs.",
+   "optionSay": [
+    "Grandma",
+    "Dad"
+   ],
+   "optionAspect": 2.6
+  },
+  {
+   "prompt": {
+    "text": "👵🐔🥚\nGrandma has a hen.\nThe hen lays eggs.\nGrandma cooks the eggs."
+   },
+   "options": [
+    {
+     "text": "eggs"
+    },
+    {
+     "text": "apples"
+    }
+   ],
+   "answer": 0,
+   "instruction": "What does the hen lay?",
+   "say": "What does the hen lay?",
+   "readAloud": "Grandma has a hen. The hen lays eggs. Grandma cooks the eggs.",
+   "optionSay": [
+    "eggs",
+    "apples"
+   ],
+   "optionAspect": 2.6
+  },
+  {
+   "prompt": {
+    "text": "👵🐔🥚\nGrandma has a hen.\nThe hen lays eggs.\nGrandma cooks the eggs."
+   },
+   "options": [
+    {
+     "text": "Grandma"
+    },
+    {
+     "text": "the hen"
+    }
+   ],
+   "answer": 0,
+   "instruction": "Who cooks the eggs?",
+   "say": "Who cooks the eggs?",
+   "readAloud": "Grandma has a hen. The hen lays eggs. Grandma cooks the eggs.",
+   "optionSay": [
+    "Grandma",
+    "the hen"
+   ],
+   "optionAspect": 2.6
+  },
+  {
+   "prompt": {
+    "text": "👵🐔🥚\nGrandma has a hen.\nThe hen lays eggs.\nGrandma cooks the eggs."
+   },
+   "options": [
+    {
+     "text": "bird"
+    },
+    {
+     "text": "fish"
+    }
+   ],
+   "answer": 0,
+   "instruction": "A hen is a ___.",
+   "say": "A hen is a ___.",
+   "readAloud": "Grandma has a hen. The hen lays eggs. Grandma cooks the eggs.",
+   "optionSay": [
+    "bird",
+    "fish"
+   ],
+   "optionAspect": 2.6
+  },
+  {
+   "prompt": {
+    "text": "🧒🏖️🦀\nRaef goes to the beach.\nHe sees a crab.\nThe crab is red."
+   },
+   "options": [
+    {
+     "text": "beach"
+    },
+    {
+     "text": "park"
+    }
+   ],
+   "answer": 0,
+   "instruction": "Where does Raef go?",
+   "say": "Where does Raef go?",
+   "readAloud": "Raef goes to the beach. He sees a crab. The crab is red.",
+   "optionSay": [
+    "beach",
+    "park"
+   ],
+   "optionAspect": 2.6
+  },
+  {
+   "prompt": {
+    "text": "🧒🏖️🦀\nRaef goes to the beach.\nHe sees a crab.\nThe crab is red."
+   },
+   "options": [
+    {
+     "text": "crab"
+    },
+    {
+     "text": "cow"
+    }
+   ],
+   "answer": 0,
+   "instruction": "What does he see?",
+   "say": "What does he see?",
+   "readAloud": "Raef goes to the beach. He sees a crab. The crab is red.",
+   "optionSay": [
+    "crab",
+    "cow"
+   ],
+   "optionAspect": 2.6
+  },
+  {
+   "prompt": {
+    "text": "🧒🏖️🦀\nRaef goes to the beach.\nHe sees a crab.\nThe crab is red."
+   },
+   "options": [
+    {
+     "text": "red"
+    },
+    {
+     "text": "blue"
+    }
+   ],
+   "answer": 0,
+   "instruction": "What colour is the crab?",
+   "say": "What colour is the crab?",
+   "readAloud": "Raef goes to the beach. He sees a crab. The crab is red.",
+   "optionSay": [
+    "red",
+    "blue"
+   ],
+   "optionAspect": 2.6
+  },
+  {
+   "prompt": {
+    "text": "🧒🏖️🦀\nRaef goes to the beach.\nHe sees a crab.\nThe crab is red."
+   },
+   "options": [
+    {
+     "text": "Raef"
+    },
+    {
+     "text": "Ben"
+    }
+   ],
+   "answer": 0,
+   "instruction": "Who goes to the beach?",
+   "say": "Who goes to the beach?",
+   "readAloud": "Raef goes to the beach. He sees a crab. The crab is red.",
+   "optionSay": [
+    "Raef",
+    "Ben"
+   ],
+   "optionAspect": 2.6
+  },
+  {
+   "prompt": {
+    "text": "👧🎂🎈\nToday is Nina's birthday.\nShe has a big cake.\nShe has five balloons."
+   },
+   "options": [
+    {
+     "text": "Nina"
+    },
+    {
+     "text": "Sam"
+    }
+   ],
+   "answer": 0,
+   "instruction": "Whose birthday is it?",
+   "say": "Whose birthday is it?",
+   "readAloud": "Today is Nina's birthday. She has a big cake. She has five balloons.",
+   "optionSay": [
+    "Nina",
+    "Sam"
+   ],
+   "optionAspect": 2.6
+  },
+  {
+   "prompt": {
+    "text": "👧🎂🎈\nToday is Nina's birthday.\nShe has a big cake.\nShe has five balloons."
+   },
+   "options": [
+    {
+     "text": "big"
+    },
+    {
+     "text": "small"
+    }
+   ],
+   "answer": 0,
+   "instruction": "The cake is ___.",
+   "say": "The cake is ___.",
+   "readAloud": "Today is Nina's birthday. She has a big cake. She has five balloons.",
+   "optionSay": [
+    "big",
+    "small"
+   ],
+   "optionAspect": 2.6
+  },
+  {
+   "prompt": {
+    "text": "👧🎂🎈\nToday is Nina's birthday.\nShe has a big cake.\nShe has five balloons."
+   },
+   "options": [
+    {
+     "text": "five"
+    },
+    {
+     "text": "two"
+    }
+   ],
+   "answer": 0,
+   "instruction": "How many balloons?",
+   "say": "How many balloons?",
+   "readAloud": "Today is Nina's birthday. She has a big cake. She has five balloons.",
+   "optionSay": [
+    "five",
+    "two"
+   ],
+   "optionAspect": 2.6
+  },
+  {
+   "prompt": {
+    "text": "👧🎂🎈\nToday is Nina's birthday.\nShe has a big cake.\nShe has five balloons."
+   },
+   "options": [
+    {
+     "text": "cake"
+    },
+    {
+     "text": "bike"
+    }
+   ],
+   "answer": 0,
+   "instruction": "What does Nina have?",
+   "say": "What does Nina have?",
+   "readAloud": "Today is Nina's birthday. She has a big cake. She has five balloons.",
+   "optionSay": [
+    "cake",
+    "bike"
+   ],
+   "optionAspect": 2.6
+  }
+ ],
+ "rounds": 12
+}

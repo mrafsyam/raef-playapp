@@ -1,0 +1,423 @@
+{
+ "id": "en_spell_3",
+ "template": "build_word",
+ "lang": "en",
+ "title": {
+  "ms": "Eja Kenderaan (English)",
+  "en": "Spell Vehicles & Tech",
+  "zh": "拼交通和科技(英语)"
+ },
+ "icon": "🚀",
+ "sticker": "🤖",
+ "instruction": {
+  "ms": "Eja perkataan English!",
+  "en": "Spell the word!",
+  "zh": "拼英语单词!"
+ },
+ "items": [
+  {
+   "visual": {
+    "emoji": "🚗"
+   },
+   "parts": [
+    "C",
+    "A",
+    "R"
+   ],
+   "given": [],
+   "extra": [
+    "P",
+    "D"
+   ],
+   "say": "car"
+  },
+  {
+   "visual": {
+    "emoji": "🚌"
+   },
+   "parts": [
+    "B",
+    "U",
+    "S"
+   ],
+   "given": [],
+   "extra": [
+    "C",
+    "D"
+   ],
+   "say": "bus"
+  },
+  {
+   "visual": {
+    "emoji": "🚐"
+   },
+   "parts": [
+    "V",
+    "A",
+    "N"
+   ],
+   "given": [],
+   "extra": [
+    "I",
+    "U"
+   ],
+   "say": "van"
+  },
+  {
+   "visual": {
+    "emoji": "🚕"
+   },
+   "parts": [
+    "T",
+    "A",
+    "X",
+    "I"
+   ],
+   "given": [],
+   "extra": [
+    "F",
+    "L"
+   ],
+   "say": "taxi"
+  },
+  {
+   "visual": {
+    "emoji": "🚢"
+   },
+   "parts": [
+    "S",
+    "H",
+    "I",
+    "P"
+   ],
+   "given": [],
+   "extra": [
+    "D",
+    "J"
+   ],
+   "say": "ship"
+  },
+  {
+   "visual": {
+    "emoji": "⛵"
+   },
+   "parts": [
+    "B",
+    "O",
+    "A",
+    "T"
+   ],
+   "given": [],
+   "extra": [
+    "G",
+    "I"
+   ],
+   "say": "boat"
+  },
+  {
+   "visual": {
+    "emoji": "🚲"
+   },
+   "parts": [
+    "B",
+    "I",
+    "K",
+    "E"
+   ],
+   "given": [],
+   "extra": [
+    "J",
+    "P"
+   ],
+   "say": "bike"
+  },
+  {
+   "visual": {
+    "emoji": "🚆"
+   },
+   "parts": [
+    "T",
+    "R",
+    "A",
+    "I",
+    "N"
+   ],
+   "given": [],
+   "extra": [
+    "C"
+   ],
+   "say": "train"
+  },
+  {
+   "visual": {
+    "emoji": "🚚"
+   },
+   "parts": [
+    "T",
+    "R",
+    "U",
+    "C",
+    "K"
+   ],
+   "given": [],
+   "extra": [
+    "S"
+   ],
+   "say": "truck"
+  },
+  {
+   "visual": {
+    "emoji": "✈️"
+   },
+   "parts": [
+    "P",
+    "L",
+    "A",
+    "N",
+    "E"
+   ],
+   "given": [],
+   "extra": [
+    "S"
+   ],
+   "say": "plane"
+  },
+  {
+   "visual": {
+    "emoji": "🚀"
+   },
+   "parts": [
+    "R",
+    "O",
+    "C",
+    "K",
+    "E",
+    "T"
+   ],
+   "given": [],
+   "extra": [
+    "J"
+   ],
+   "say": "rocket"
+  },
+  {
+   "visual": {
+    "emoji": "🤖"
+   },
+   "parts": [
+    "R",
+    "O",
+    "B",
+    "O",
+    "T"
+   ],
+   "given": [],
+   "extra": [
+    "J"
+   ],
+   "say": "robot"
+  },
+  {
+   "visual": {
+    "emoji": "📱"
+   },
+   "parts": [
+    "P",
+    "H",
+    "O",
+    "N",
+    "E"
+   ],
+   "given": [],
+   "extra": [
+    "I"
+   ],
+   "say": "phone"
+  },
+  {
+   "visual": {
+    "emoji": "📻"
+   },
+   "parts": [
+    "R",
+    "A",
+    "D",
+    "I",
+    "O"
+   ],
+   "given": [],
+   "extra": [
+    "J"
+   ],
+   "say": "radio"
+  },
+  {
+   "visual": {
+    "emoji": "📷"
+   },
+   "parts": [
+    "C",
+    "A",
+    "M",
+    "E",
+    "R",
+    "A"
+   ],
+   "given": [],
+   "extra": [
+    "G"
+   ],
+   "say": "camera"
+  },
+  {
+   "visual": {
+    "emoji": "⏰"
+   },
+   "parts": [
+    "C",
+    "L",
+    "O",
+    "C",
+    "K"
+   ],
+   "given": [],
+   "extra": [
+    "S"
+   ],
+   "say": "clock"
+  },
+  {
+   "visual": {
+    "emoji": "💡"
+   },
+   "parts": [
+    "L",
+    "A",
+    "M",
+    "P"
+   ],
+   "given": [],
+   "extra": [
+    "E",
+    "W"
+   ],
+   "say": "lamp"
+  },
+  {
+   "visual": {
+    "emoji": "📺"
+   },
+   "parts": [
+    "T",
+    "V"
+   ],
+   "given": [],
+   "extra": [
+    "D",
+    "B"
+   ],
+   "say": "tv"
+  },
+  {
+   "visual": {
+    "emoji": "🥁"
+   },
+   "parts": [
+    "D",
+    "R",
+    "U",
+    "M"
+   ],
+   "given": [],
+   "extra": [
+    "E",
+    "B"
+   ],
+   "say": "drum"
+  },
+  {
+   "visual": {
+    "emoji": "🪁"
+   },
+   "parts": [
+    "K",
+    "I",
+    "T",
+    "E"
+   ],
+   "given": [],
+   "extra": [
+    "P",
+    "C"
+   ],
+   "say": "kite"
+  },
+  {
+   "visual": {
+    "emoji": "⚽"
+   },
+   "parts": [
+    "B",
+    "A",
+    "L",
+    "L"
+   ],
+   "given": [],
+   "extra": [
+    "S",
+    "C"
+   ],
+   "say": "ball"
+  },
+  {
+   "visual": {
+    "emoji": "🪆"
+   },
+   "parts": [
+    "D",
+    "O",
+    "L",
+    "L"
+   ],
+   "given": [],
+   "extra": [
+    "N",
+    "H"
+   ],
+   "say": "doll"
+  },
+  {
+   "visual": {
+    "emoji": "🔑"
+   },
+   "parts": [
+    "K",
+    "E",
+    "Y"
+   ],
+   "given": [],
+   "extra": [
+    "U",
+    "R"
+   ],
+   "say": "key"
+  },
+  {
+   "visual": {
+    "emoji": "🗺️"
+   },
+   "parts": [
+    "M",
+    "A",
+    "P"
+   ],
+   "given": [],
+   "extra": [
+    "S",
+    "G"
+   ],
+   "say": "map"
+  }
+ ],
+ "rounds": 12
+}

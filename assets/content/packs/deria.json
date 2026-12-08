@@ -1,0 +1,902 @@
+{
+ "id": "deria",
+ "template": "match",
+ "lang": "ms",
+ "title": {
+  "ms": "Deria",
+  "en": "Five Senses",
+  "zh": "五种感官"
+ },
+ "icon": "👃",
+ "sticker": "👂",
+ "instruction": {
+  "ms": "Baca aktiviti. Sambungkan dengan deria!",
+  "en": "Match each Malay activity to the sense we use!",
+  "zh": "把活动和感官连起来!"
+ },
+ "items": [
+  {
+   "pairs": [
+    [
+     {
+      "text": "melihat\nkomik"
+     },
+     {
+      "emoji": "👁️"
+     }
+    ],
+    [
+     {
+      "text": "mendengar\nloceng"
+     },
+     {
+      "emoji": "👂"
+     }
+    ],
+    [
+     {
+      "text": "menghidu\nminyak wangi"
+     },
+     {
+      "emoji": "👃"
+     }
+    ],
+    [
+     {
+      "text": "merasa\ngaram"
+     },
+     {
+      "emoji": "👅"
+     }
+    ]
+   ],
+   "say": [
+    "melihat komik",
+    "mendengar loceng",
+    "menghidu minyak wangi",
+    "merasa garam"
+   ]
+  },
+  {
+   "pairs": [
+    [
+     {
+      "text": "melihat\npelangi"
+     },
+     {
+      "emoji": "👁️"
+     }
+    ],
+    [
+     {
+      "text": "menyentuh\nbulu kucing"
+     },
+     {
+      "emoji": "✋"
+     }
+    ],
+    [
+     {
+      "text": "merasa\naiskrim"
+     },
+     {
+      "emoji": "👅"
+     }
+    ],
+    [
+     {
+      "text": "menghidu\nbau roti"
+     },
+     {
+      "emoji": "👃"
+     }
+    ]
+   ],
+   "say": [
+    "melihat pelangi",
+    "menyentuh bulu kucing",
+    "merasa aiskrim",
+    "menghidu bau roti"
+   ]
+  },
+  {
+   "pairs": [
+    [
+     {
+      "text": "menyentuh\nbulu kucing"
+     },
+     {
+      "emoji": "✋"
+     }
+    ],
+    [
+     {
+      "text": "mendengar\nguruh"
+     },
+     {
+      "emoji": "👂"
+     }
+    ],
+    [
+     {
+      "text": "menghidu\nbau roti"
+     },
+     {
+      "emoji": "👃"
+     }
+    ],
+    [
+     {
+      "text": "menonton\ntelevisyen"
+     },
+     {
+      "emoji": "👁️"
+     }
+    ]
+   ],
+   "say": [
+    "menyentuh bulu kucing",
+    "mendengar guruh",
+    "menghidu bau roti",
+    "menonton televisyen"
+   ]
+  },
+  {
+   "pairs": [
+    [
+     {
+      "text": "melihat\nkomik"
+     },
+     {
+      "emoji": "👁️"
+     }
+    ],
+    [
+     {
+      "text": "mendengar\nburung berkicau"
+     },
+     {
+      "emoji": "👂"
+     }
+    ],
+    [
+     {
+      "text": "merasa\naiskrim"
+     },
+     {
+      "emoji": "👅"
+     }
+    ],
+    [
+     {
+      "text": "memegang\nais sejuk"
+     },
+     {
+      "emoji": "✋"
+     }
+    ]
+   ],
+   "say": [
+    "melihat komik",
+    "mendengar burung berkicau",
+    "merasa aiskrim",
+    "memegang ais sejuk"
+   ]
+  },
+  {
+   "pairs": [
+    [
+     {
+      "text": "menghidu\nbunga"
+     },
+     {
+      "emoji": "👃"
+     }
+    ],
+    [
+     {
+      "text": "mendengar\nguruh"
+     },
+     {
+      "emoji": "👂"
+     }
+    ],
+    [
+     {
+      "text": "merasa\nlimau masam"
+     },
+     {
+      "emoji": "👅"
+     }
+    ],
+    [
+     {
+      "text": "memegang\nais sejuk"
+     },
+     {
+      "emoji": "✋"
+     }
+    ]
+   ],
+   "say": [
+    "menghidu bunga",
+    "mendengar guruh",
+    "merasa limau masam",
+    "memegang ais sejuk"
+   ]
+  },
+  {
+   "pairs": [
+    [
+     {
+      "text": "melihat\npelangi"
+     },
+     {
+      "emoji": "👁️"
+     }
+    ],
+    [
+     {
+      "text": "menghidu\nbau roti"
+     },
+     {
+      "emoji": "👃"
+     }
+    ],
+    [
+     {
+      "text": "menyentuh\nbulu kucing"
+     },
+     {
+      "emoji": "✋"
+     }
+    ],
+    [
+     {
+      "text": "merasa\naiskrim"
+     },
+     {
+      "emoji": "👅"
+     }
+    ]
+   ],
+   "say": [
+    "melihat pelangi",
+    "menghidu bau roti",
+    "menyentuh bulu kucing",
+    "merasa aiskrim"
+   ]
+  },
+  {
+   "pairs": [
+    [
+     {
+      "text": "menyentuh\npasir"
+     },
+     {
+      "emoji": "✋"
+     }
+    ],
+    [
+     {
+      "text": "menghidu\nbau roti"
+     },
+     {
+      "emoji": "👃"
+     }
+    ],
+    [
+     {
+      "text": "merasa\nlimau masam"
+     },
+     {
+      "emoji": "👅"
+     }
+    ],
+    [
+     {
+      "text": "melihat\npelangi"
+     },
+     {
+      "emoji": "👁️"
+     }
+    ]
+   ],
+   "say": [
+    "menyentuh pasir",
+    "menghidu bau roti",
+    "merasa limau masam",
+    "melihat pelangi"
+   ]
+  },
+  {
+   "pairs": [
+    [
+     {
+      "text": "mendengar\nguruh"
+     },
+     {
+      "emoji": "👂"
+     }
+    ],
+    [
+     {
+      "text": "menghidu\nminyak wangi"
+     },
+     {
+      "emoji": "👃"
+     }
+    ],
+    [
+     {
+      "text": "merasa\ngula"
+     },
+     {
+      "emoji": "👅"
+     }
+    ],
+    [
+     {
+      "text": "melihat\nkomik"
+     },
+     {
+      "emoji": "👁️"
+     }
+    ]
+   ],
+   "say": [
+    "mendengar guruh",
+    "menghidu minyak wangi",
+    "merasa gula",
+    "melihat komik"
+   ]
+  },
+  {
+   "pairs": [
+    [
+     {
+      "text": "mendengar\nmuzik"
+     },
+     {
+      "emoji": "👂"
+     }
+    ],
+    [
+     {
+      "text": "merasa\ngaram"
+     },
+     {
+      "emoji": "👅"
+     }
+    ],
+    [
+     {
+      "text": "menyentuh\npasir"
+     },
+     {
+      "emoji": "✋"
+     }
+    ],
+    [
+     {
+      "text": "menonton\ntelevisyen"
+     },
+     {
+      "emoji": "👁️"
+     }
+    ]
+   ],
+   "say": [
+    "mendengar muzik",
+    "merasa garam",
+    "menyentuh pasir",
+    "menonton televisyen"
+   ]
+  },
+  {
+   "pairs": [
+    [
+     {
+      "text": "menonton\ntelevisyen"
+     },
+     {
+      "emoji": "👁️"
+     }
+    ],
+    [
+     {
+      "text": "merasa\naiskrim"
+     },
+     {
+      "emoji": "👅"
+     }
+    ],
+    [
+     {
+      "text": "mendengar\nguruh"
+     },
+     {
+      "emoji": "👂"
+     }
+    ],
+    [
+     {
+      "text": "menghidu\nbau roti"
+     },
+     {
+      "emoji": "👃"
+     }
+    ]
+   ],
+   "say": [
+    "menonton televisyen",
+    "merasa aiskrim",
+    "mendengar guruh",
+    "menghidu bau roti"
+   ]
+  },
+  {
+   "pairs": [
+    [
+     {
+      "text": "memegang\nais sejuk"
+     },
+     {
+      "emoji": "✋"
+     }
+    ],
+    [
+     {
+      "text": "menghidu\nbau roti"
+     },
+     {
+      "emoji": "👃"
+     }
+    ],
+    [
+     {
+      "text": "mendengar\nguruh"
+     },
+     {
+      "emoji": "👂"
+     }
+    ],
+    [
+     {
+      "text": "melihat\npelangi"
+     },
+     {
+      "emoji": "👁️"
+     }
+    ]
+   ],
+   "say": [
+    "memegang ais sejuk",
+    "menghidu bau roti",
+    "mendengar guruh",
+    "melihat pelangi"
+   ]
+  },
+  {
+   "pairs": [
+    [
+     {
+      "text": "menghidu\nminyak wangi"
+     },
+     {
+      "emoji": "👃"
+     }
+    ],
+    [
+     {
+      "text": "melihat\npelangi"
+     },
+     {
+      "emoji": "👁️"
+     }
+    ],
+    [
+     {
+      "text": "merasa\nlimau masam"
+     },
+     {
+      "emoji": "👅"
+     }
+    ],
+    [
+     {
+      "text": "menyentuh\npasir"
+     },
+     {
+      "emoji": "✋"
+     }
+    ]
+   ],
+   "say": [
+    "menghidu minyak wangi",
+    "melihat pelangi",
+    "merasa limau masam",
+    "menyentuh pasir"
+   ]
+  },
+  {
+   "pairs": [
+    [
+     {
+      "text": "mendengar\nguruh"
+     },
+     {
+      "emoji": "👂"
+     }
+    ],
+    [
+     {
+      "text": "merasa\ngaram"
+     },
+     {
+      "emoji": "👅"
+     }
+    ],
+    [
+     {
+      "text": "menghidu\nminyak wangi"
+     },
+     {
+      "emoji": "👃"
+     }
+    ],
+    [
+     {
+      "text": "memegang\nais sejuk"
+     },
+     {
+      "emoji": "✋"
+     }
+    ]
+   ],
+   "say": [
+    "mendengar guruh",
+    "merasa garam",
+    "menghidu minyak wangi",
+    "memegang ais sejuk"
+   ]
+  },
+  {
+   "pairs": [
+    [
+     {
+      "text": "mendengar\nguruh"
+     },
+     {
+      "emoji": "👂"
+     }
+    ],
+    [
+     {
+      "text": "merasa\naiskrim"
+     },
+     {
+      "emoji": "👅"
+     }
+    ],
+    [
+     {
+      "text": "melihat\nkomik"
+     },
+     {
+      "emoji": "👁️"
+     }
+    ],
+    [
+     {
+      "text": "memegang\nais sejuk"
+     },
+     {
+      "emoji": "✋"
+     }
+    ]
+   ],
+   "say": [
+    "mendengar guruh",
+    "merasa aiskrim",
+    "melihat komik",
+    "memegang ais sejuk"
+   ]
+  },
+  {
+   "pairs": [
+    [
+     {
+      "text": "menghidu\nbau roti"
+     },
+     {
+      "emoji": "👃"
+     }
+    ],
+    [
+     {
+      "text": "mendengar\nmuzik"
+     },
+     {
+      "emoji": "👂"
+     }
+    ],
+    [
+     {
+      "text": "memegang\nais sejuk"
+     },
+     {
+      "emoji": "✋"
+     }
+    ],
+    [
+     {
+      "text": "merasa\nlimau masam"
+     },
+     {
+      "emoji": "👅"
+     }
+    ]
+   ],
+   "say": [
+    "menghidu bau roti",
+    "mendengar muzik",
+    "memegang ais sejuk",
+    "merasa limau masam"
+   ]
+  },
+  {
+   "pairs": [
+    [
+     {
+      "text": "menghidu\nbunga"
+     },
+     {
+      "emoji": "👃"
+     }
+    ],
+    [
+     {
+      "text": "mendengar\nmuzik"
+     },
+     {
+      "emoji": "👂"
+     }
+    ],
+    [
+     {
+      "text": "merasa\ngaram"
+     },
+     {
+      "emoji": "👅"
+     }
+    ],
+    [
+     {
+      "text": "menyentuh\nbulu kucing"
+     },
+     {
+      "emoji": "✋"
+     }
+    ]
+   ],
+   "say": [
+    "menghidu bunga",
+    "mendengar muzik",
+    "merasa garam",
+    "menyentuh bulu kucing"
+   ]
+  },
+  {
+   "pairs": [
+    [
+     {
+      "text": "merasa\naiskrim"
+     },
+     {
+      "emoji": "👅"
+     }
+    ],
+    [
+     {
+      "text": "menghidu\nminyak wangi"
+     },
+     {
+      "emoji": "👃"
+     }
+    ],
+    [
+     {
+      "text": "melihat\npelangi"
+     },
+     {
+      "emoji": "👁️"
+     }
+    ],
+    [
+     {
+      "text": "mendengar\nmuzik"
+     },
+     {
+      "emoji": "👂"
+     }
+    ]
+   ],
+   "say": [
+    "merasa aiskrim",
+    "menghidu minyak wangi",
+    "melihat pelangi",
+    "mendengar muzik"
+   ]
+  },
+  {
+   "pairs": [
+    [
+     {
+      "text": "merasa\ngaram"
+     },
+     {
+      "emoji": "👅"
+     }
+    ],
+    [
+     {
+      "text": "menyentuh\npasir"
+     },
+     {
+      "emoji": "✋"
+     }
+    ],
+    [
+     {
+      "text": "mendengar\nguruh"
+     },
+     {
+      "emoji": "👂"
+     }
+    ],
+    [
+     {
+      "text": "melihat\nkomik"
+     },
+     {
+      "emoji": "👁️"
+     }
+    ]
+   ],
+   "say": [
+    "merasa garam",
+    "menyentuh pasir",
+    "mendengar guruh",
+    "melihat komik"
+   ]
+  },
+  {
+   "pairs": [
+    [
+     {
+      "text": "merasa\ngula"
+     },
+     {
+      "emoji": "👅"
+     }
+    ],
+    [
+     {
+      "text": "mendengar\nloceng"
+     },
+     {
+      "emoji": "👂"
+     }
+    ],
+    [
+     {
+      "text": "melihat\nkomik"
+     },
+     {
+      "emoji": "👁️"
+     }
+    ],
+    [
+     {
+      "text": "menyentuh\npasir"
+     },
+     {
+      "emoji": "✋"
+     }
+    ]
+   ],
+   "say": [
+    "merasa gula",
+    "mendengar loceng",
+    "melihat komik",
+    "menyentuh pasir"
+   ]
+  },
+  {
+   "pairs": [
+    [
+     {
+      "text": "mendengar\nloceng"
+     },
+     {
+      "emoji": "👂"
+     }
+    ],
+    [
+     {
+      "text": "memegang\nais sejuk"
+     },
+     {
+      "emoji": "✋"
+     }
+    ],
+    [
+     {
+      "text": "menonton\ntelevisyen"
+     },
+     {
+      "emoji": "👁️"
+     }
+    ],
+    [
+     {
+      "text": "merasa\nlimau masam"
+     },
+     {
+      "emoji": "👅"
+     }
+    ]
+   ],
+   "say": [
+    "mendengar loceng",
+    "memegang ais sejuk",
+    "menonton televisyen",
+    "merasa limau masam"
+   ]
+  },
+  {
+   "pairs": [
+    [
+     {
+      "text": "merasa\naiskrim"
+     },
+     {
+      "emoji": "👅"
+     }
+    ],
+    [
+     {
+      "text": "menghidu\nbunga"
+     },
+     {
+      "emoji": "👃"
+     }
+    ],
+    [
+     {
+      "text": "menyentuh\npasir"
+     },
+     {
+      "emoji": "✋"
+     }
+    ],
+    [
+     {
+      "text": "mendengar\nguruh"
+     },
+     {
+      "emoji": "👂"
+     }
+    ]
+   ],
+   "say": [
+    "merasa aiskrim",
+    "menghidu bunga",
+    "menyentuh pasir",
+    "mendengar guruh"
+   ]
+  }
+ ],
+ "rounds": 12
+}

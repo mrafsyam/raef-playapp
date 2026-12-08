@@ -1,0 +1,839 @@
+{
+ "id": "duit_2",
+ "template": "pick",
+ "title": {
+  "ms": "Beli-belah",
+  "en": "Shopping",
+  "zh": "购物"
+ },
+ "icon": "🛒",
+ "sticker": "🛍️",
+ "instruction": {
+  "ms": "Berapa baki?",
+  "en": "How much is left?",
+  "zh": "还剩多少钱?"
+ },
+ "items": [
+  {
+   "prompt": {
+    "text": "✏️ RM4",
+    "sub": "RM5 − RM4 = ?"
+   },
+   "options": [
+    {
+     "text": "RM1"
+    },
+    {
+     "text": "RM0"
+    },
+    {
+     "text": "RM2"
+    }
+   ],
+   "answer": 0,
+   "instruction": {
+    "ms": "Raef ada RM5. Dia beli pensel. Berapa baki?",
+    "en": "Raef has RM5. He buys a pencil. How much is left?",
+    "zh": "Raef有5令吉,买了东西,还剩多少?"
+   },
+   "optionSay": [
+    {
+     "ms": "1 ringgit",
+     "en": "1 ringgit",
+     "zh": "1令吉"
+    },
+    {
+     "ms": "0 ringgit",
+     "en": "0 ringgit",
+     "zh": "0令吉"
+    },
+    {
+     "ms": "2 ringgit",
+     "en": "2 ringgit",
+     "zh": "2令吉"
+    }
+   ],
+   "optionAspect": 2.2
+  },
+  {
+   "prompt": {
+    "text": "🍎 RM1",
+    "sub": "RM5 − RM1 = ?"
+   },
+   "options": [
+    {
+     "text": "RM4"
+    },
+    {
+     "text": "RM2"
+    },
+    {
+     "text": "RM1"
+    }
+   ],
+   "answer": 0,
+   "instruction": {
+    "ms": "Raef ada RM5. Dia beli epal. Berapa baki?",
+    "en": "Raef has RM5. He buys an apple. How much is left?",
+    "zh": "Raef有5令吉,买了东西,还剩多少?"
+   },
+   "optionSay": [
+    {
+     "ms": "4 ringgit",
+     "en": "4 ringgit",
+     "zh": "4令吉"
+    },
+    {
+     "ms": "2 ringgit",
+     "en": "2 ringgit",
+     "zh": "2令吉"
+    },
+    {
+     "ms": "1 ringgit",
+     "en": "1 ringgit",
+     "zh": "1令吉"
+    }
+   ],
+   "optionAspect": 2.2
+  },
+  {
+   "prompt": {
+    "text": "🍞 RM1",
+    "sub": "RM5 − RM1 = ?"
+   },
+   "options": [
+    {
+     "text": "RM4"
+    },
+    {
+     "text": "RM1"
+    },
+    {
+     "text": "RM2"
+    }
+   ],
+   "answer": 0,
+   "instruction": {
+    "ms": "Raef ada RM5. Dia beli roti. Berapa baki?",
+    "en": "Raef has RM5. He buys bread. How much is left?",
+    "zh": "Raef有5令吉,买了东西,还剩多少?"
+   },
+   "optionSay": [
+    {
+     "ms": "4 ringgit",
+     "en": "4 ringgit",
+     "zh": "4令吉"
+    },
+    {
+     "ms": "1 ringgit",
+     "en": "1 ringgit",
+     "zh": "1令吉"
+    },
+    {
+     "ms": "2 ringgit",
+     "en": "2 ringgit",
+     "zh": "2令吉"
+    }
+   ],
+   "optionAspect": 2.2
+  },
+  {
+   "prompt": {
+    "text": "🎈 RM3",
+    "sub": "RM5 − RM3 = ?"
+   },
+   "options": [
+    {
+     "text": "RM2"
+    },
+    {
+     "text": "RM4"
+    },
+    {
+     "text": "RM5"
+    }
+   ],
+   "answer": 0,
+   "instruction": {
+    "ms": "Raef ada RM5. Dia beli belon. Berapa baki?",
+    "en": "Raef has RM5. He buys a balloon. How much is left?",
+    "zh": "Raef有5令吉,买了东西,还剩多少?"
+   },
+   "optionSay": [
+    {
+     "ms": "2 ringgit",
+     "en": "2 ringgit",
+     "zh": "2令吉"
+    },
+    {
+     "ms": "4 ringgit",
+     "en": "4 ringgit",
+     "zh": "4令吉"
+    },
+    {
+     "ms": "5 ringgit",
+     "en": "5 ringgit",
+     "zh": "5令吉"
+    }
+   ],
+   "optionAspect": 2.2
+  },
+  {
+   "prompt": {
+    "text": "🍦 RM9",
+    "sub": "RM10 − RM9 = ?"
+   },
+   "options": [
+    {
+     "text": "RM1"
+    },
+    {
+     "text": "RM0"
+    },
+    {
+     "text": "RM2"
+    }
+   ],
+   "answer": 0,
+   "instruction": {
+    "ms": "Raef ada RM10. Dia beli aiskrim. Berapa baki?",
+    "en": "Raef has RM10. He buys an ice cream. How much is left?",
+    "zh": "Raef有10令吉,买了东西,还剩多少?"
+   },
+   "optionSay": [
+    {
+     "ms": "1 ringgit",
+     "en": "1 ringgit",
+     "zh": "1令吉"
+    },
+    {
+     "ms": "0 ringgit",
+     "en": "0 ringgit",
+     "zh": "0令吉"
+    },
+    {
+     "ms": "2 ringgit",
+     "en": "2 ringgit",
+     "zh": "2令吉"
+    }
+   ],
+   "optionAspect": 2.2
+  },
+  {
+   "prompt": {
+    "text": "✏️ RM2",
+    "sub": "RM5 − RM2 = ?"
+   },
+   "options": [
+    {
+     "text": "RM3"
+    },
+    {
+     "text": "RM0"
+    },
+    {
+     "text": "RM1"
+    }
+   ],
+   "answer": 0,
+   "instruction": {
+    "ms": "Raef ada RM5. Dia beli pensel. Berapa baki?",
+    "en": "Raef has RM5. He buys a pencil. How much is left?",
+    "zh": "Raef有5令吉,买了东西,还剩多少?"
+   },
+   "optionSay": [
+    {
+     "ms": "3 ringgit",
+     "en": "3 ringgit",
+     "zh": "3令吉"
+    },
+    {
+     "ms": "0 ringgit",
+     "en": "0 ringgit",
+     "zh": "0令吉"
+    },
+    {
+     "ms": "1 ringgit",
+     "en": "1 ringgit",
+     "zh": "1令吉"
+    }
+   ],
+   "optionAspect": 2.2
+  },
+  {
+   "prompt": {
+    "text": "🍞 RM2",
+    "sub": "RM5 − RM2 = ?"
+   },
+   "options": [
+    {
+     "text": "RM3"
+    },
+    {
+     "text": "RM4"
+    },
+    {
+     "text": "RM0"
+    }
+   ],
+   "answer": 0,
+   "instruction": {
+    "ms": "Raef ada RM5. Dia beli roti. Berapa baki?",
+    "en": "Raef has RM5. He buys bread. How much is left?",
+    "zh": "Raef有5令吉,买了东西,还剩多少?"
+   },
+   "optionSay": [
+    {
+     "ms": "3 ringgit",
+     "en": "3 ringgit",
+     "zh": "3令吉"
+    },
+    {
+     "ms": "4 ringgit",
+     "en": "4 ringgit",
+     "zh": "4令吉"
+    },
+    {
+     "ms": "0 ringgit",
+     "en": "0 ringgit",
+     "zh": "0令吉"
+    }
+   ],
+   "optionAspect": 2.2
+  },
+  {
+   "prompt": {
+    "text": "🍦 RM1",
+    "sub": "RM5 − RM1 = ?"
+   },
+   "options": [
+    {
+     "text": "RM4"
+    },
+    {
+     "text": "RM1"
+    },
+    {
+     "text": "RM5"
+    }
+   ],
+   "answer": 0,
+   "instruction": {
+    "ms": "Raef ada RM5. Dia beli aiskrim. Berapa baki?",
+    "en": "Raef has RM5. He buys an ice cream. How much is left?",
+    "zh": "Raef有5令吉,买了东西,还剩多少?"
+   },
+   "optionSay": [
+    {
+     "ms": "4 ringgit",
+     "en": "4 ringgit",
+     "zh": "4令吉"
+    },
+    {
+     "ms": "1 ringgit",
+     "en": "1 ringgit",
+     "zh": "1令吉"
+    },
+    {
+     "ms": "5 ringgit",
+     "en": "5 ringgit",
+     "zh": "5令吉"
+    }
+   ],
+   "optionAspect": 2.2
+  },
+  {
+   "prompt": {
+    "text": "🧸 RM3",
+    "sub": "RM10 − RM3 = ?"
+   },
+   "options": [
+    {
+     "text": "RM7"
+    },
+    {
+     "text": "RM5"
+    },
+    {
+     "text": "RM4"
+    }
+   ],
+   "answer": 0,
+   "instruction": {
+    "ms": "Raef ada RM10. Dia beli teddy. Berapa baki?",
+    "en": "Raef has RM10. He buys a teddy. How much is left?",
+    "zh": "Raef有10令吉,买了东西,还剩多少?"
+   },
+   "optionSay": [
+    {
+     "ms": "7 ringgit",
+     "en": "7 ringgit",
+     "zh": "7令吉"
+    },
+    {
+     "ms": "5 ringgit",
+     "en": "5 ringgit",
+     "zh": "5令吉"
+    },
+    {
+     "ms": "4 ringgit",
+     "en": "4 ringgit",
+     "zh": "4令吉"
+    }
+   ],
+   "optionAspect": 2.2
+  },
+  {
+   "prompt": {
+    "text": "🎈 RM3",
+    "sub": "RM5 − RM3 = ?"
+   },
+   "options": [
+    {
+     "text": "RM2"
+    },
+    {
+     "text": "RM0"
+    },
+    {
+     "text": "RM4"
+    }
+   ],
+   "answer": 0,
+   "instruction": {
+    "ms": "Raef ada RM5. Dia beli belon. Berapa baki?",
+    "en": "Raef has RM5. He buys a balloon. How much is left?",
+    "zh": "Raef有5令吉,买了东西,还剩多少?"
+   },
+   "optionSay": [
+    {
+     "ms": "2 ringgit",
+     "en": "2 ringgit",
+     "zh": "2令吉"
+    },
+    {
+     "ms": "0 ringgit",
+     "en": "0 ringgit",
+     "zh": "0令吉"
+    },
+    {
+     "ms": "4 ringgit",
+     "en": "4 ringgit",
+     "zh": "4令吉"
+    }
+   ],
+   "optionAspect": 2.2
+  },
+  {
+   "prompt": {
+    "text": "✏️ RM1",
+    "sub": "RM5 − RM1 = ?"
+   },
+   "options": [
+    {
+     "text": "RM4"
+    },
+    {
+     "text": "RM3"
+    },
+    {
+     "text": "RM5"
+    }
+   ],
+   "answer": 0,
+   "instruction": {
+    "ms": "Raef ada RM5. Dia beli pensel. Berapa baki?",
+    "en": "Raef has RM5. He buys a pencil. How much is left?",
+    "zh": "Raef有5令吉,买了东西,还剩多少?"
+   },
+   "optionSay": [
+    {
+     "ms": "4 ringgit",
+     "en": "4 ringgit",
+     "zh": "4令吉"
+    },
+    {
+     "ms": "3 ringgit",
+     "en": "3 ringgit",
+     "zh": "3令吉"
+    },
+    {
+     "ms": "5 ringgit",
+     "en": "5 ringgit",
+     "zh": "5令吉"
+    }
+   ],
+   "optionAspect": 2.2
+  },
+  {
+   "prompt": {
+    "text": "🍦 RM2",
+    "sub": "RM10 − RM2 = ?"
+   },
+   "options": [
+    {
+     "text": "RM8"
+    },
+    {
+     "text": "RM7"
+    },
+    {
+     "text": "RM5"
+    }
+   ],
+   "answer": 0,
+   "instruction": {
+    "ms": "Raef ada RM10. Dia beli aiskrim. Berapa baki?",
+    "en": "Raef has RM10. He buys an ice cream. How much is left?",
+    "zh": "Raef有10令吉,买了东西,还剩多少?"
+   },
+   "optionSay": [
+    {
+     "ms": "8 ringgit",
+     "en": "8 ringgit",
+     "zh": "8令吉"
+    },
+    {
+     "ms": "7 ringgit",
+     "en": "7 ringgit",
+     "zh": "7令吉"
+    },
+    {
+     "ms": "5 ringgit",
+     "en": "5 ringgit",
+     "zh": "5令吉"
+    }
+   ],
+   "optionAspect": 2.2
+  },
+  {
+   "prompt": {
+    "text": "🍞 RM3",
+    "sub": "RM10 − RM3 = ?"
+   },
+   "options": [
+    {
+     "text": "RM7"
+    },
+    {
+     "text": "RM10"
+    },
+    {
+     "text": "RM8"
+    }
+   ],
+   "answer": 0,
+   "instruction": {
+    "ms": "Raef ada RM10. Dia beli roti. Berapa baki?",
+    "en": "Raef has RM10. He buys bread. How much is left?",
+    "zh": "Raef有10令吉,买了东西,还剩多少?"
+   },
+   "optionSay": [
+    {
+     "ms": "7 ringgit",
+     "en": "7 ringgit",
+     "zh": "7令吉"
+    },
+    {
+     "ms": "10 ringgit",
+     "en": "10 ringgit",
+     "zh": "10令吉"
+    },
+    {
+     "ms": "8 ringgit",
+     "en": "8 ringgit",
+     "zh": "8令吉"
+    }
+   ],
+   "optionAspect": 2.2
+  },
+  {
+   "prompt": {
+    "text": "🍎 RM4",
+    "sub": "RM10 − RM4 = ?"
+   },
+   "options": [
+    {
+     "text": "RM6"
+    },
+    {
+     "text": "RM4"
+    },
+    {
+     "text": "RM8"
+    }
+   ],
+   "answer": 0,
+   "instruction": {
+    "ms": "Raef ada RM10. Dia beli epal. Berapa baki?",
+    "en": "Raef has RM10. He buys an apple. How much is left?",
+    "zh": "Raef有10令吉,买了东西,还剩多少?"
+   },
+   "optionSay": [
+    {
+     "ms": "6 ringgit",
+     "en": "6 ringgit",
+     "zh": "6令吉"
+    },
+    {
+     "ms": "4 ringgit",
+     "en": "4 ringgit",
+     "zh": "4令吉"
+    },
+    {
+     "ms": "8 ringgit",
+     "en": "8 ringgit",
+     "zh": "8令吉"
+    }
+   ],
+   "optionAspect": 2.2
+  },
+  {
+   "prompt": {
+    "text": "🎈 RM4",
+    "sub": "RM10 − RM4 = ?"
+   },
+   "options": [
+    {
+     "text": "RM6"
+    },
+    {
+     "text": "RM5"
+    },
+    {
+     "text": "RM3"
+    }
+   ],
+   "answer": 0,
+   "instruction": {
+    "ms": "Raef ada RM10. Dia beli belon. Berapa baki?",
+    "en": "Raef has RM10. He buys a balloon. How much is left?",
+    "zh": "Raef有10令吉,买了东西,还剩多少?"
+   },
+   "optionSay": [
+    {
+     "ms": "6 ringgit",
+     "en": "6 ringgit",
+     "zh": "6令吉"
+    },
+    {
+     "ms": "5 ringgit",
+     "en": "5 ringgit",
+     "zh": "5令吉"
+    },
+    {
+     "ms": "3 ringgit",
+     "en": "3 ringgit",
+     "zh": "3令吉"
+    }
+   ],
+   "optionAspect": 2.2
+  },
+  {
+   "prompt": {
+    "text": "🍦 RM7",
+    "sub": "RM10 − RM7 = ?"
+   },
+   "options": [
+    {
+     "text": "RM3"
+    },
+    {
+     "text": "RM6"
+    },
+    {
+     "text": "RM2"
+    }
+   ],
+   "answer": 0,
+   "instruction": {
+    "ms": "Raef ada RM10. Dia beli aiskrim. Berapa baki?",
+    "en": "Raef has RM10. He buys an ice cream. How much is left?",
+    "zh": "Raef有10令吉,买了东西,还剩多少?"
+   },
+   "optionSay": [
+    {
+     "ms": "3 ringgit",
+     "en": "3 ringgit",
+     "zh": "3令吉"
+    },
+    {
+     "ms": "6 ringgit",
+     "en": "6 ringgit",
+     "zh": "6令吉"
+    },
+    {
+     "ms": "2 ringgit",
+     "en": "2 ringgit",
+     "zh": "2令吉"
+    }
+   ],
+   "optionAspect": 2.2
+  },
+  {
+   "prompt": {
+    "text": "✏️ RM3",
+    "sub": "RM5 − RM3 = ?"
+   },
+   "options": [
+    {
+     "text": "RM2"
+    },
+    {
+     "text": "RM4"
+    },
+    {
+     "text": "RM0"
+    }
+   ],
+   "answer": 0,
+   "instruction": {
+    "ms": "Raef ada RM5. Dia beli pensel. Berapa baki?",
+    "en": "Raef has RM5. He buys a pencil. How much is left?",
+    "zh": "Raef有5令吉,买了东西,还剩多少?"
+   },
+   "optionSay": [
+    {
+     "ms": "2 ringgit",
+     "en": "2 ringgit",
+     "zh": "2令吉"
+    },
+    {
+     "ms": "4 ringgit",
+     "en": "4 ringgit",
+     "zh": "4令吉"
+    },
+    {
+     "ms": "0 ringgit",
+     "en": "0 ringgit",
+     "zh": "0令吉"
+    }
+   ],
+   "optionAspect": 2.2
+  },
+  {
+   "prompt": {
+    "text": "📖 RM3",
+    "sub": "RM5 − RM3 = ?"
+   },
+   "options": [
+    {
+     "text": "RM2"
+    },
+    {
+     "text": "RM1"
+    },
+    {
+     "text": "RM0"
+    }
+   ],
+   "answer": 0,
+   "instruction": {
+    "ms": "Raef ada RM5. Dia beli buku. Berapa baki?",
+    "en": "Raef has RM5. He buys a book. How much is left?",
+    "zh": "Raef有5令吉,买了东西,还剩多少?"
+   },
+   "optionSay": [
+    {
+     "ms": "2 ringgit",
+     "en": "2 ringgit",
+     "zh": "2令吉"
+    },
+    {
+     "ms": "1 ringgit",
+     "en": "1 ringgit",
+     "zh": "1令吉"
+    },
+    {
+     "ms": "0 ringgit",
+     "en": "0 ringgit",
+     "zh": "0令吉"
+    }
+   ],
+   "optionAspect": 2.2
+  },
+  {
+   "prompt": {
+    "text": "🍦 RM2",
+    "sub": "RM5 − RM2 = ?"
+   },
+   "options": [
+    {
+     "text": "RM3"
+    },
+    {
+     "text": "RM5"
+    },
+    {
+     "text": "RM0"
+    }
+   ],
+   "answer": 0,
+   "instruction": {
+    "ms": "Raef ada RM5. Dia beli aiskrim. Berapa baki?",
+    "en": "Raef has RM5. He buys an ice cream. How much is left?",
+    "zh": "Raef有5令吉,买了东西,还剩多少?"
+   },
+   "optionSay": [
+    {
+     "ms": "3 ringgit",
+     "en": "3 ringgit",
+     "zh": "3令吉"
+    },
+    {
+     "ms": "5 ringgit",
+     "en": "5 ringgit",
+     "zh": "5令吉"
+    },
+    {
+     "ms": "0 ringgit",
+     "en": "0 ringgit",
+     "zh": "0令吉"
+    }
+   ],
+   "optionAspect": 2.2
+  },
+  {
+   "prompt": {
+    "text": "🍞 RM4",
+    "sub": "RM5 − RM4 = ?"
+   },
+   "options": [
+    {
+     "text": "RM1"
+    },
+    {
+     "text": "RM4"
+    },
+    {
+     "text": "RM0"
+    }
+   ],
+   "answer": 0,
+   "instruction": {
+    "ms": "Raef ada RM5. Dia beli roti. Berapa baki?",
+    "en": "Raef has RM5. He buys bread. How much is left?",
+    "zh": "Raef有5令吉,买了东西,还剩多少?"
+   },
+   "optionSay": [
+    {
+     "ms": "1 ringgit",
+     "en": "1 ringgit",
+     "zh": "1令吉"
+    },
+    {
+     "ms": "4 ringgit",
+     "en": "4 ringgit",
+     "zh": "4令吉"
+    },
+    {
+     "ms": "0 ringgit",
+     "en": "0 ringgit",
+     "zh": "0令吉"
+    }
+   ],
+   "optionAspect": 2.2
+  }
+ ],
+ "rounds": 12
+}

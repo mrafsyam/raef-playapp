@@ -1,0 +1,955 @@
+{
+ "id": "sebelum_selepas",
+ "template": "pick",
+ "title": {
+  "ms": "Sebelum & Selepas",
+  "en": "Before & After",
+  "zh": "前后数字"
+ },
+ "icon": "⏭️",
+ "sticker": "🔢",
+ "instruction": {
+  "ms": "Cari nombor yang hilang!",
+  "en": "Find the missing number!",
+  "zh": "找出缺少的数字!"
+ },
+ "items": [
+  {
+   "prompt": {
+    "text": "❓, 14"
+   },
+   "options": [
+    {
+     "text": "13"
+    },
+    {
+     "text": "10"
+    },
+    {
+     "text": "15"
+    }
+   ],
+   "answer": 0,
+   "instruction": {
+    "ms": "Nombor sebelum 14?",
+    "en": "What comes before 14?",
+    "zh": "14前面是几?"
+   },
+   "optionSay": [
+    {
+     "ms": "tiga belas",
+     "en": "13",
+     "zh": "13"
+    },
+    {
+     "ms": "sepuluh",
+     "en": "10",
+     "zh": "10"
+    },
+    {
+     "ms": "lima belas",
+     "en": "15",
+     "zh": "15"
+    }
+   ]
+  },
+  {
+   "prompt": {
+    "text": "6, ❓"
+   },
+   "options": [
+    {
+     "text": "7"
+    },
+    {
+     "text": "5"
+    },
+    {
+     "text": "10"
+    }
+   ],
+   "answer": 0,
+   "instruction": {
+    "ms": "Nombor selepas 6?",
+    "en": "What comes after 6?",
+    "zh": "6后面是几?"
+   },
+   "optionSay": [
+    {
+     "ms": "tujuh",
+     "en": "7",
+     "zh": "7"
+    },
+    {
+     "ms": "lima",
+     "en": "5",
+     "zh": "5"
+    },
+    {
+     "ms": "sepuluh",
+     "en": "10",
+     "zh": "10"
+    }
+   ]
+  },
+  {
+   "prompt": {
+    "text": "12, ❓"
+   },
+   "options": [
+    {
+     "text": "13"
+    },
+    {
+     "text": "15"
+    },
+    {
+     "text": "14"
+    }
+   ],
+   "answer": 0,
+   "instruction": {
+    "ms": "Nombor selepas 12?",
+    "en": "What comes after 12?",
+    "zh": "12后面是几?"
+   },
+   "optionSay": [
+    {
+     "ms": "tiga belas",
+     "en": "13",
+     "zh": "13"
+    },
+    {
+     "ms": "lima belas",
+     "en": "15",
+     "zh": "15"
+    },
+    {
+     "ms": "empat belas",
+     "en": "14",
+     "zh": "14"
+    }
+   ]
+  },
+  {
+   "prompt": {
+    "text": "7, ❓"
+   },
+   "options": [
+    {
+     "text": "8"
+    },
+    {
+     "text": "6"
+    },
+    {
+     "text": "7"
+    }
+   ],
+   "answer": 0,
+   "instruction": {
+    "ms": "Nombor selepas 7?",
+    "en": "What comes after 7?",
+    "zh": "7后面是几?"
+   },
+   "optionSay": [
+    {
+     "ms": "lapan",
+     "en": "8",
+     "zh": "8"
+    },
+    {
+     "ms": "enam",
+     "en": "6",
+     "zh": "6"
+    },
+    {
+     "ms": "tujuh",
+     "en": "7",
+     "zh": "7"
+    }
+   ]
+  },
+  {
+   "prompt": {
+    "text": "❓, 5"
+   },
+   "options": [
+    {
+     "text": "4"
+    },
+    {
+     "text": "6"
+    },
+    {
+     "text": "5"
+    }
+   ],
+   "answer": 0,
+   "instruction": {
+    "ms": "Nombor sebelum 5?",
+    "en": "What comes before 5?",
+    "zh": "5前面是几?"
+   },
+   "optionSay": [
+    {
+     "ms": "empat",
+     "en": "4",
+     "zh": "4"
+    },
+    {
+     "ms": "enam",
+     "en": "6",
+     "zh": "6"
+    },
+    {
+     "ms": "lima",
+     "en": "5",
+     "zh": "5"
+    }
+   ]
+  },
+  {
+   "prompt": {
+    "text": "9, ❓"
+   },
+   "options": [
+    {
+     "text": "10"
+    },
+    {
+     "text": "12"
+    },
+    {
+     "text": "11"
+    }
+   ],
+   "answer": 0,
+   "instruction": {
+    "ms": "Nombor selepas 9?",
+    "en": "What comes after 9?",
+    "zh": "9后面是几?"
+   },
+   "optionSay": [
+    {
+     "ms": "sepuluh",
+     "en": "10",
+     "zh": "10"
+    },
+    {
+     "ms": "dua belas",
+     "en": "12",
+     "zh": "12"
+    },
+    {
+     "ms": "sebelas",
+     "en": "11",
+     "zh": "11"
+    }
+   ]
+  },
+  {
+   "prompt": {
+    "text": "❓, 5"
+   },
+   "options": [
+    {
+     "text": "4"
+    },
+    {
+     "text": "5"
+    },
+    {
+     "text": "1"
+    }
+   ],
+   "answer": 0,
+   "instruction": {
+    "ms": "Nombor sebelum 5?",
+    "en": "What comes before 5?",
+    "zh": "5前面是几?"
+   },
+   "optionSay": [
+    {
+     "ms": "empat",
+     "en": "4",
+     "zh": "4"
+    },
+    {
+     "ms": "lima",
+     "en": "5",
+     "zh": "5"
+    },
+    {
+     "ms": "satu",
+     "en": "1",
+     "zh": "1"
+    }
+   ]
+  },
+  {
+   "prompt": {
+    "text": "❓, 19"
+   },
+   "options": [
+    {
+     "text": "18"
+    },
+    {
+     "text": "21"
+    },
+    {
+     "text": "17"
+    }
+   ],
+   "answer": 0,
+   "instruction": {
+    "ms": "Nombor sebelum 19?",
+    "en": "What comes before 19?",
+    "zh": "19前面是几?"
+   },
+   "optionSay": [
+    {
+     "ms": "lapan belas",
+     "en": "18",
+     "zh": "18"
+    },
+    {
+     "ms": "21",
+     "en": "21",
+     "zh": "21"
+    },
+    {
+     "ms": "tujuh belas",
+     "en": "17",
+     "zh": "17"
+    }
+   ]
+  },
+  {
+   "prompt": {
+    "text": "❓, 2"
+   },
+   "options": [
+    {
+     "text": "1"
+    },
+    {
+     "text": "0"
+    },
+    {
+     "text": "3"
+    }
+   ],
+   "answer": 0,
+   "instruction": {
+    "ms": "Nombor sebelum 2?",
+    "en": "What comes before 2?",
+    "zh": "2前面是几?"
+   },
+   "optionSay": [
+    {
+     "ms": "satu",
+     "en": "1",
+     "zh": "1"
+    },
+    {
+     "ms": "kosong",
+     "en": "0",
+     "zh": "0"
+    },
+    {
+     "ms": "tiga",
+     "en": "3",
+     "zh": "3"
+    }
+   ]
+  },
+  {
+   "prompt": {
+    "text": "❓, 14"
+   },
+   "options": [
+    {
+     "text": "13"
+    },
+    {
+     "text": "14"
+    },
+    {
+     "text": "15"
+    }
+   ],
+   "answer": 0,
+   "instruction": {
+    "ms": "Nombor sebelum 14?",
+    "en": "What comes before 14?",
+    "zh": "14前面是几?"
+   },
+   "optionSay": [
+    {
+     "ms": "tiga belas",
+     "en": "13",
+     "zh": "13"
+    },
+    {
+     "ms": "empat belas",
+     "en": "14",
+     "zh": "14"
+    },
+    {
+     "ms": "lima belas",
+     "en": "15",
+     "zh": "15"
+    }
+   ]
+  },
+  {
+   "prompt": {
+    "text": "❓, 6"
+   },
+   "options": [
+    {
+     "text": "5"
+    },
+    {
+     "text": "6"
+    },
+    {
+     "text": "2"
+    }
+   ],
+   "answer": 0,
+   "instruction": {
+    "ms": "Nombor sebelum 6?",
+    "en": "What comes before 6?",
+    "zh": "6前面是几?"
+   },
+   "optionSay": [
+    {
+     "ms": "lima",
+     "en": "5",
+     "zh": "5"
+    },
+    {
+     "ms": "enam",
+     "en": "6",
+     "zh": "6"
+    },
+    {
+     "ms": "dua",
+     "en": "2",
+     "zh": "2"
+    }
+   ]
+  },
+  {
+   "prompt": {
+    "text": "❓, 3"
+   },
+   "options": [
+    {
+     "text": "2"
+    },
+    {
+     "text": "3"
+    },
+    {
+     "text": "5"
+    }
+   ],
+   "answer": 0,
+   "instruction": {
+    "ms": "Nombor sebelum 3?",
+    "en": "What comes before 3?",
+    "zh": "3前面是几?"
+   },
+   "optionSay": [
+    {
+     "ms": "dua",
+     "en": "2",
+     "zh": "2"
+    },
+    {
+     "ms": "tiga",
+     "en": "3",
+     "zh": "3"
+    },
+    {
+     "ms": "lima",
+     "en": "5",
+     "zh": "5"
+    }
+   ]
+  },
+  {
+   "prompt": {
+    "text": "❓, 11"
+   },
+   "options": [
+    {
+     "text": "10"
+    },
+    {
+     "text": "8"
+    },
+    {
+     "text": "13"
+    }
+   ],
+   "answer": 0,
+   "instruction": {
+    "ms": "Nombor sebelum 11?",
+    "en": "What comes before 11?",
+    "zh": "11前面是几?"
+   },
+   "optionSay": [
+    {
+     "ms": "sepuluh",
+     "en": "10",
+     "zh": "10"
+    },
+    {
+     "ms": "lapan",
+     "en": "8",
+     "zh": "8"
+    },
+    {
+     "ms": "tiga belas",
+     "en": "13",
+     "zh": "13"
+    }
+   ]
+  },
+  {
+   "prompt": {
+    "text": "❓, 17"
+   },
+   "options": [
+    {
+     "text": "16"
+    },
+    {
+     "text": "17"
+    },
+    {
+     "text": "14"
+    }
+   ],
+   "answer": 0,
+   "instruction": {
+    "ms": "Nombor sebelum 17?",
+    "en": "What comes before 17?",
+    "zh": "17前面是几?"
+   },
+   "optionSay": [
+    {
+     "ms": "enam belas",
+     "en": "16",
+     "zh": "16"
+    },
+    {
+     "ms": "tujuh belas",
+     "en": "17",
+     "zh": "17"
+    },
+    {
+     "ms": "empat belas",
+     "en": "14",
+     "zh": "14"
+    }
+   ]
+  },
+  {
+   "prompt": {
+    "text": "❓, 19"
+   },
+   "options": [
+    {
+     "text": "18"
+    },
+    {
+     "text": "16"
+    },
+    {
+     "text": "19"
+    }
+   ],
+   "answer": 0,
+   "instruction": {
+    "ms": "Nombor sebelum 19?",
+    "en": "What comes before 19?",
+    "zh": "19前面是几?"
+   },
+   "optionSay": [
+    {
+     "ms": "lapan belas",
+     "en": "18",
+     "zh": "18"
+    },
+    {
+     "ms": "enam belas",
+     "en": "16",
+     "zh": "16"
+    },
+    {
+     "ms": "sembilan belas",
+     "en": "19",
+     "zh": "19"
+    }
+   ]
+  },
+  {
+   "prompt": {
+    "text": "❓, 4"
+   },
+   "options": [
+    {
+     "text": "3"
+    },
+    {
+     "text": "4"
+    },
+    {
+     "text": "6"
+    }
+   ],
+   "answer": 0,
+   "instruction": {
+    "ms": "Nombor sebelum 4?",
+    "en": "What comes before 4?",
+    "zh": "4前面是几?"
+   },
+   "optionSay": [
+    {
+     "ms": "tiga",
+     "en": "3",
+     "zh": "3"
+    },
+    {
+     "ms": "empat",
+     "en": "4",
+     "zh": "4"
+    },
+    {
+     "ms": "enam",
+     "en": "6",
+     "zh": "6"
+    }
+   ]
+  },
+  {
+   "prompt": {
+    "text": "1, ❓"
+   },
+   "options": [
+    {
+     "text": "2"
+    },
+    {
+     "text": "1"
+    },
+    {
+     "text": "0"
+    }
+   ],
+   "answer": 0,
+   "instruction": {
+    "ms": "Nombor selepas 1?",
+    "en": "What comes after 1?",
+    "zh": "1后面是几?"
+   },
+   "optionSay": [
+    {
+     "ms": "dua",
+     "en": "2",
+     "zh": "2"
+    },
+    {
+     "ms": "satu",
+     "en": "1",
+     "zh": "1"
+    },
+    {
+     "ms": "kosong",
+     "en": "0",
+     "zh": "0"
+    }
+   ]
+  },
+  {
+   "prompt": {
+    "text": "❓, 17"
+   },
+   "options": [
+    {
+     "text": "16"
+    },
+    {
+     "text": "15"
+    },
+    {
+     "text": "19"
+    }
+   ],
+   "answer": 0,
+   "instruction": {
+    "ms": "Nombor sebelum 17?",
+    "en": "What comes before 17?",
+    "zh": "17前面是几?"
+   },
+   "optionSay": [
+    {
+     "ms": "enam belas",
+     "en": "16",
+     "zh": "16"
+    },
+    {
+     "ms": "lima belas",
+     "en": "15",
+     "zh": "15"
+    },
+    {
+     "ms": "sembilan belas",
+     "en": "19",
+     "zh": "19"
+    }
+   ]
+  },
+  {
+   "prompt": {
+    "text": "❓, 9"
+   },
+   "options": [
+    {
+     "text": "8"
+    },
+    {
+     "text": "10"
+    },
+    {
+     "text": "6"
+    }
+   ],
+   "answer": 0,
+   "instruction": {
+    "ms": "Nombor sebelum 9?",
+    "en": "What comes before 9?",
+    "zh": "9前面是几?"
+   },
+   "optionSay": [
+    {
+     "ms": "lapan",
+     "en": "8",
+     "zh": "8"
+    },
+    {
+     "ms": "sepuluh",
+     "en": "10",
+     "zh": "10"
+    },
+    {
+     "ms": "enam",
+     "en": "6",
+     "zh": "6"
+    }
+   ]
+  },
+  {
+   "prompt": {
+    "text": "4, ❓"
+   },
+   "options": [
+    {
+     "text": "5"
+    },
+    {
+     "text": "4"
+    },
+    {
+     "text": "3"
+    }
+   ],
+   "answer": 0,
+   "instruction": {
+    "ms": "Nombor selepas 4?",
+    "en": "What comes after 4?",
+    "zh": "4后面是几?"
+   },
+   "optionSay": [
+    {
+     "ms": "lima",
+     "en": "5",
+     "zh": "5"
+    },
+    {
+     "ms": "empat",
+     "en": "4",
+     "zh": "4"
+    },
+    {
+     "ms": "tiga",
+     "en": "3",
+     "zh": "3"
+    }
+   ]
+  },
+  {
+   "prompt": {
+    "text": "❓, 8"
+   },
+   "options": [
+    {
+     "text": "7"
+    },
+    {
+     "text": "9"
+    },
+    {
+     "text": "6"
+    }
+   ],
+   "answer": 0,
+   "instruction": {
+    "ms": "Nombor sebelum 8?",
+    "en": "What comes before 8?",
+    "zh": "8前面是几?"
+   },
+   "optionSay": [
+    {
+     "ms": "tujuh",
+     "en": "7",
+     "zh": "7"
+    },
+    {
+     "ms": "sembilan",
+     "en": "9",
+     "zh": "9"
+    },
+    {
+     "ms": "enam",
+     "en": "6",
+     "zh": "6"
+    }
+   ]
+  },
+  {
+   "prompt": {
+    "text": "3, ❓"
+   },
+   "options": [
+    {
+     "text": "4"
+    },
+    {
+     "text": "2"
+    },
+    {
+     "text": "1"
+    }
+   ],
+   "answer": 0,
+   "instruction": {
+    "ms": "Nombor selepas 3?",
+    "en": "What comes after 3?",
+    "zh": "3后面是几?"
+   },
+   "optionSay": [
+    {
+     "ms": "empat",
+     "en": "4",
+     "zh": "4"
+    },
+    {
+     "ms": "dua",
+     "en": "2",
+     "zh": "2"
+    },
+    {
+     "ms": "satu",
+     "en": "1",
+     "zh": "1"
+    }
+   ]
+  },
+  {
+   "prompt": {
+    "text": "4, ❓"
+   },
+   "options": [
+    {
+     "text": "5"
+    },
+    {
+     "text": "3"
+    },
+    {
+     "text": "7"
+    }
+   ],
+   "answer": 0,
+   "instruction": {
+    "ms": "Nombor selepas 4?",
+    "en": "What comes after 4?",
+    "zh": "4后面是几?"
+   },
+   "optionSay": [
+    {
+     "ms": "lima",
+     "en": "5",
+     "zh": "5"
+    },
+    {
+     "ms": "tiga",
+     "en": "3",
+     "zh": "3"
+    },
+    {
+     "ms": "tujuh",
+     "en": "7",
+     "zh": "7"
+    }
+   ]
+  },
+  {
+   "prompt": {
+    "text": "❓, 2"
+   },
+   "options": [
+    {
+     "text": "1"
+    },
+    {
+     "text": "0"
+    },
+    {
+     "text": "4"
+    }
+   ],
+   "answer": 0,
+   "instruction": {
+    "ms": "Nombor sebelum 2?",
+    "en": "What comes before 2?",
+    "zh": "2前面是几?"
+   },
+   "optionSay": [
+    {
+     "ms": "satu",
+     "en": "1",
+     "zh": "1"
+    },
+    {
+     "ms": "kosong",
+     "en": "0",
+     "zh": "0"
+    },
+    {
+     "ms": "empat",
+     "en": "4",
+     "zh": "4"
+    }
+   ]
+  }
+ ],
+ "rounds": 12
+}

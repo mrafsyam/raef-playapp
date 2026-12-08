@@ -1,0 +1,770 @@
+{
+ "id": "jawi_ba",
+ "template": "pick",
+ "lang": "ms",
+ "title": {
+  "ms": "Baca Jawi: Baba Bubu",
+  "en": "Read Jawi: Baba Bubu",
+  "zh": "读爪夷文"
+ },
+ "icon": "🔡",
+ "sticker": "📿",
+ "instruction": {
+  "ms": "Baca perkataan Jawi. Pilih bacaan rumi!",
+  "en": "Read the Jawi word. Pick how it sounds!",
+  "zh": "读爪夷文,选读音!"
+ },
+ "items": [
+  {
+   "prompt": {
+    "text": "بابا"
+   },
+   "options": [
+    {
+     "text": "Baba"
+    },
+    {
+     "text": "Babu"
+    },
+    {
+     "text": "Bibi"
+    }
+   ],
+   "answer": 0,
+   "say": "baba",
+   "sayAfter": "baba",
+   "optionSay": [
+    "baba",
+    "babu",
+    "bibi"
+   ],
+   "optionAspect": 2.2
+  },
+  {
+   "prompt": {
+    "text": "بوبو"
+   },
+   "options": [
+    {
+     "text": "Bubu"
+    },
+    {
+     "text": "Bibi"
+    },
+    {
+     "text": "Baba"
+    }
+   ],
+   "answer": 0,
+   "say": "bubu",
+   "sayAfter": "bubu",
+   "optionSay": [
+    "bubu",
+    "bibi",
+    "baba"
+   ],
+   "optionAspect": 2.2
+  },
+  {
+   "prompt": {
+    "text": "بابو"
+   },
+   "options": [
+    {
+     "text": "Babu"
+    },
+    {
+     "text": "Biba"
+    },
+    {
+     "text": "Bubu"
+    }
+   ],
+   "answer": 0,
+   "say": "babu",
+   "sayAfter": "babu",
+   "optionSay": [
+    "babu",
+    "biba",
+    "bubu"
+   ],
+   "optionAspect": 2.2
+  },
+  {
+   "prompt": {
+    "text": "بيبي"
+   },
+   "options": [
+    {
+     "text": "Bibi"
+    },
+    {
+     "text": "Biba"
+    },
+    {
+     "text": "Baba"
+    }
+   ],
+   "answer": 0,
+   "say": "bibi",
+   "sayAfter": "bibi",
+   "optionSay": [
+    "bibi",
+    "biba",
+    "baba"
+   ],
+   "optionAspect": 2.2
+  },
+  {
+   "prompt": {
+    "text": "بيبا"
+   },
+   "options": [
+    {
+     "text": "Biba"
+    },
+    {
+     "text": "Bubu"
+    },
+    {
+     "text": "Baba"
+    }
+   ],
+   "answer": 0,
+   "say": "biba",
+   "sayAfter": "biba",
+   "optionSay": [
+    "biba",
+    "bubu",
+    "baba"
+   ],
+   "optionAspect": 2.2
+  },
+  {
+   "prompt": {
+    "text": "بوبا"
+   },
+   "options": [
+    {
+     "text": "Boba"
+    },
+    {
+     "text": "Bibi"
+    },
+    {
+     "text": "Baba"
+    }
+   ],
+   "answer": 0,
+   "say": "boba",
+   "sayAfter": "boba",
+   "optionSay": [
+    "boba",
+    "bibi",
+    "baba"
+   ],
+   "optionAspect": 2.2
+  },
+  {
+   "prompt": {
+    "text": "مامو"
+   },
+   "options": [
+    {
+     "text": "Mamu"
+    },
+    {
+     "text": "Mumi"
+    },
+    {
+     "text": "Mami"
+    }
+   ],
+   "answer": 0,
+   "say": "mamu",
+   "sayAfter": "mamu",
+   "optionSay": [
+    "mamu",
+    "mumi",
+    "mami"
+   ],
+   "optionAspect": 2.2
+  },
+  {
+   "prompt": {
+    "text": "موما"
+   },
+   "options": [
+    {
+     "text": "Muma"
+    },
+    {
+     "text": "Mamu"
+    },
+    {
+     "text": "Mumi"
+    }
+   ],
+   "answer": 0,
+   "say": "muma",
+   "sayAfter": "muma",
+   "optionSay": [
+    "muma",
+    "mamu",
+    "mumi"
+   ],
+   "optionAspect": 2.2
+  },
+  {
+   "prompt": {
+    "text": "ميمي"
+   },
+   "options": [
+    {
+     "text": "Mimi"
+    },
+    {
+     "text": "Mimu"
+    },
+    {
+     "text": "Mumu"
+    }
+   ],
+   "answer": 0,
+   "say": "mimi",
+   "sayAfter": "mimi",
+   "optionSay": [
+    "mimi",
+    "mimu",
+    "mumu"
+   ],
+   "optionAspect": 2.2
+  },
+  {
+   "prompt": {
+    "text": "ميمو"
+   },
+   "options": [
+    {
+     "text": "Mimu"
+    },
+    {
+     "text": "Muma"
+    },
+    {
+     "text": "Mama"
+    }
+   ],
+   "answer": 0,
+   "say": "mimu",
+   "sayAfter": "mimu",
+   "optionSay": [
+    "mimu",
+    "muma",
+    "mama"
+   ],
+   "optionAspect": 2.2
+  },
+  {
+   "prompt": {
+    "text": "ديدو"
+   },
+   "options": [
+    {
+     "text": "Didu"
+    },
+    {
+     "text": "Dudu"
+    },
+    {
+     "text": "Dida"
+    }
+   ],
+   "answer": 0,
+   "say": "didu",
+   "sayAfter": "didu",
+   "optionSay": [
+    "didu",
+    "dudu",
+    "dida"
+   ],
+   "optionAspect": 2.2
+  },
+  {
+   "prompt": {
+    "text": "ديدي"
+   },
+   "options": [
+    {
+     "text": "Didi"
+    },
+    {
+     "text": "Dada"
+    },
+    {
+     "text": "Dadu"
+    }
+   ],
+   "answer": 0,
+   "say": "didi",
+   "sayAfter": "didi",
+   "optionSay": [
+    "didi",
+    "dada",
+    "dadu"
+   ],
+   "optionAspect": 2.2
+  },
+  {
+   "prompt": {
+    "text": "دادو"
+   },
+   "options": [
+    {
+     "text": "Dadu"
+    },
+    {
+     "text": "Dudi"
+    },
+    {
+     "text": "Dadi"
+    }
+   ],
+   "answer": 0,
+   "say": "dadu",
+   "sayAfter": "dadu",
+   "optionSay": [
+    "dadu",
+    "dudi",
+    "dadi"
+   ],
+   "optionAspect": 2.2
+  },
+  {
+   "prompt": {
+    "text": "دودا"
+   },
+   "options": [
+    {
+     "text": "Duda"
+    },
+    {
+     "text": "Dada"
+    },
+    {
+     "text": "Didu"
+    }
+   ],
+   "answer": 0,
+   "say": "duda",
+   "sayAfter": "duda",
+   "optionSay": [
+    "duda",
+    "dada",
+    "didu"
+   ],
+   "optionAspect": 2.2
+  },
+  {
+   "prompt": {
+    "text": "سوسي"
+   },
+   "options": [
+    {
+     "text": "Susi"
+    },
+    {
+     "text": "Susa"
+    },
+    {
+     "text": "Sasa"
+    }
+   ],
+   "answer": 0,
+   "say": "susi",
+   "sayAfter": "susi",
+   "optionSay": [
+    "susi",
+    "susa",
+    "sasa"
+   ],
+   "optionAspect": 2.2
+  },
+  {
+   "prompt": {
+    "text": "سيسا"
+   },
+   "options": [
+    {
+     "text": "Sisa"
+    },
+    {
+     "text": "Sisu"
+    },
+    {
+     "text": "Susa"
+    }
+   ],
+   "answer": 0,
+   "say": "sisa",
+   "sayAfter": "sisa",
+   "optionSay": [
+    "sisa",
+    "sisu",
+    "susa"
+   ],
+   "optionAspect": 2.2
+  },
+  {
+   "prompt": {
+    "text": "سيسي"
+   },
+   "options": [
+    {
+     "text": "Sisi"
+    },
+    {
+     "text": "Sisu"
+    },
+    {
+     "text": "Sasa"
+    }
+   ],
+   "answer": 0,
+   "say": "sisi",
+   "sayAfter": "sisi",
+   "optionSay": [
+    "sisi",
+    "sisu",
+    "sasa"
+   ],
+   "optionAspect": 2.2
+  },
+  {
+   "prompt": {
+    "text": "سوسو"
+   },
+   "options": [
+    {
+     "text": "Susu"
+    },
+    {
+     "text": "Sisi"
+    },
+    {
+     "text": "Sasi"
+    }
+   ],
+   "answer": 0,
+   "say": "susu",
+   "sayAfter": "susu",
+   "optionSay": [
+    "susu",
+    "sisi",
+    "sasi"
+   ],
+   "optionAspect": 2.2
+  },
+  {
+   "prompt": {
+    "text": "تيتو"
+   },
+   "options": [
+    {
+     "text": "Titu"
+    },
+    {
+     "text": "Tata"
+    },
+    {
+     "text": "Tuta"
+    }
+   ],
+   "answer": 0,
+   "say": "titu",
+   "sayAfter": "titu",
+   "optionSay": [
+    "titu",
+    "tata",
+    "tuta"
+   ],
+   "optionAspect": 2.2
+  },
+  {
+   "prompt": {
+    "text": "توتا"
+   },
+   "options": [
+    {
+     "text": "Tuta"
+    },
+    {
+     "text": "Tata"
+    },
+    {
+     "text": "Titi"
+    }
+   ],
+   "answer": 0,
+   "say": "tuta",
+   "sayAfter": "tuta",
+   "optionSay": [
+    "tuta",
+    "tata",
+    "titi"
+   ],
+   "optionAspect": 2.2
+  },
+  {
+   "prompt": {
+    "text": "تيتي"
+   },
+   "options": [
+    {
+     "text": "Titi"
+    },
+    {
+     "text": "Tatu"
+    },
+    {
+     "text": "Tati"
+    }
+   ],
+   "answer": 0,
+   "say": "titi",
+   "sayAfter": "titi",
+   "optionSay": [
+    "titi",
+    "tatu",
+    "tati"
+   ],
+   "optionAspect": 2.2
+  },
+  {
+   "prompt": {
+    "text": "توتو"
+   },
+   "options": [
+    {
+     "text": "Tutu"
+    },
+    {
+     "text": "Titi"
+    },
+    {
+     "text": "Tati"
+    }
+   ],
+   "answer": 0,
+   "say": "tutu",
+   "sayAfter": "tutu",
+   "optionSay": [
+    "tutu",
+    "titi",
+    "tati"
+   ],
+   "optionAspect": 2.2
+  },
+  {
+   "prompt": {
+    "text": "ليلي"
+   },
+   "options": [
+    {
+     "text": "Lili"
+    },
+    {
+     "text": "Lalu"
+    },
+    {
+     "text": "Lala"
+    }
+   ],
+   "answer": 0,
+   "say": "lili",
+   "sayAfter": "lili",
+   "optionSay": [
+    "lili",
+    "lalu",
+    "lala"
+   ],
+   "optionAspect": 2.2
+  },
+  {
+   "prompt": {
+    "text": "لالو"
+   },
+   "options": [
+    {
+     "text": "Lalu"
+    },
+    {
+     "text": "Lila"
+    },
+    {
+     "text": "Lala"
+    }
+   ],
+   "answer": 0,
+   "say": "lalu",
+   "sayAfter": "lalu",
+   "optionSay": [
+    "lalu",
+    "lila",
+    "lala"
+   ],
+   "optionAspect": 2.2
+  },
+  {
+   "prompt": {
+    "text": "لالي"
+   },
+   "options": [
+    {
+     "text": "Lali"
+    },
+    {
+     "text": "Lula"
+    },
+    {
+     "text": "Lalu"
+    }
+   ],
+   "answer": 0,
+   "say": "lali",
+   "sayAfter": "lali",
+   "optionSay": [
+    "lali",
+    "lula",
+    "lalu"
+   ],
+   "optionAspect": 2.2
+  },
+  {
+   "prompt": {
+    "text": "ليلو"
+   },
+   "options": [
+    {
+     "text": "Lilu"
+    },
+    {
+     "text": "Lala"
+    },
+    {
+     "text": "Luli"
+    }
+   ],
+   "answer": 0,
+   "say": "lilu",
+   "sayAfter": "lilu",
+   "optionSay": [
+    "lilu",
+    "lala",
+    "luli"
+   ],
+   "optionAspect": 2.2
+  },
+  {
+   "prompt": {
+    "text": "كيكو"
+   },
+   "options": [
+    {
+     "text": "Kiku"
+    },
+    {
+     "text": "Kaku"
+    },
+    {
+     "text": "Kuku"
+    }
+   ],
+   "answer": 0,
+   "say": "kiku",
+   "sayAfter": "kiku",
+   "optionSay": [
+    "kiku",
+    "kaku",
+    "kuku"
+   ],
+   "optionAspect": 2.2
+  },
+  {
+   "prompt": {
+    "text": "كاكي"
+   },
+   "options": [
+    {
+     "text": "Kaki"
+    },
+    {
+     "text": "Kuku"
+    },
+    {
+     "text": "Kuki"
+    }
+   ],
+   "answer": 0,
+   "say": "kaki",
+   "sayAfter": "kaki",
+   "optionSay": [
+    "kaki",
+    "kuku",
+    "kuki"
+   ],
+   "optionAspect": 2.2
+  },
+  {
+   "prompt": {
+    "text": "كوكو"
+   },
+   "options": [
+    {
+     "text": "Kuku"
+    },
+    {
+     "text": "Kika"
+    },
+    {
+     "text": "Kuki"
+    }
+   ],
+   "answer": 0,
+   "say": "kuku",
+   "sayAfter": "kuku",
+   "optionSay": [
+    "kuku",
+    "kika",
+    "kuki"
+   ],
+   "optionAspect": 2.2
+  },
+  {
+   "prompt": {
+    "text": "كاكو"
+   },
+   "options": [
+    {
+     "text": "Kaku"
+    },
+    {
+     "text": "Kika"
+    },
+    {
+     "text": "Kaki"
+    }
+   ],
+   "answer": 0,
+   "say": "kaku",
+   "sayAfter": "kaku",
+   "optionSay": [
+    "kaku",
+    "kika",
+    "kaki"
+   ],
+   "optionAspect": 2.2
+  }
+ ],
+ "rounds": 12
+}
