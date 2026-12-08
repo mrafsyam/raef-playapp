@@ -37,6 +37,7 @@ class _GameScreenState extends State<GameScreen> {
   bool roundDone = false;
   RaefMood mood = RaefMood.idle;
   int moodTick = 0;
+  int celebrateTick = 0;
   String? bubble;
   Timer? _next;
   Timer? _bubbleReset;
@@ -135,6 +136,7 @@ class _GameScreenState extends State<GameScreen> {
     totalMistakes += mistakes;
     if (mistakes == 0) firstTry++;
     roundDone = true;
+    celebrateTick++;
     Sound.I.play(Sfx.correct);
     final p = Sound.I.pickRandom(praise[lang] ?? praise['en']!);
     _setBubble(p, RaefMood.happy);
@@ -190,48 +192,57 @@ class _GameScreenState extends State<GameScreen> {
     final instruction = ctx.instruction();
     return Scaffold(
       body: SkyBackground(
-        child: SafeArea(
-          child: Padding(
-            padding: EdgeInsets.all(12 * sc),
-            child: Column(
-              children: [
-                Row(
+        child: Stack(
+          children: [
+            SafeArea(
+              child: Padding(
+                padding: EdgeInsets.all(12 * sc),
+                child: Column(
                   children: [
-                    RoundButton(
-                      icon: Icons.home_rounded,
-                      color: Palette.yellow,
-                      onTap: () => Navigator.of(context).pop(),
+                    Row(
+                      children: [
+                        RoundButton(
+                          icon: Icons.home_rounded,
+                          color: Palette.yellow,
+                          onTap: () => Navigator.of(context).pop(),
+                        ),
+                        SizedBox(width: 12 * sc),
+                        Expanded(
+                          child: _Progress(total: rounds.length, index: index, done: roundDone),
+                        ),
+                      ],
                     ),
-                    SizedBox(width: 12 * sc),
+                    SizedBox(height: 10 * sc),
+                    RaefGuide(
+                      message: bubble ?? instruction,
+                      mood: mood,
+                      moodTick: moodTick,
+                      maxLines: 3,
+                      onTap: () => Sound.I.say([Speech(instruction, st.lang), ctx.speech(r.item['say'])]),
+                    ),
+                    SizedBox(height: 12 * sc),
                     Expanded(
-                      child: _Progress(total: rounds.length, index: index, done: roundDone),
+                      child: AnimatedSwitcher(
+                        duration: const Duration(milliseconds: 350),
+                        transitionBuilder: (child, a) => FadeTransition(
+                          opacity: a,
+                          child: ScaleTransition(scale: Tween(begin: 0.92, end: 1.0).animate(a), child: child),
+                        ),
+                        child: builder == null
+                            ? Center(child: Text('Unknown game: ${r.pack.template}', style: txt(20)))
+                            : builder(ctx, ValueKey('round$index')),
+                      ),
                     ),
                   ],
                 ),
-                SizedBox(height: 10 * sc),
-                RaefGuide(
-                  message: bubble ?? instruction,
-                  mood: mood,
-                  moodTick: moodTick,
-                  maxLines: 3,
-                  onTap: () => Sound.I.say([Speech(instruction, st.lang), ctx.speech(r.item['say'])]),
-                ),
-                SizedBox(height: 12 * sc),
-                Expanded(
-                  child: AnimatedSwitcher(
-                    duration: const Duration(milliseconds: 350),
-                    transitionBuilder: (child, a) => FadeTransition(
-                      opacity: a,
-                      child: ScaleTransition(scale: Tween(begin: 0.92, end: 1.0).animate(a), child: child),
-                    ),
-                    child: builder == null
-                        ? Center(child: Text('Unknown game: ${r.pack.template}', style: txt(20)))
-                        : builder(ctx, ValueKey('round$index')),
-                  ),
-                ),
-              ],
+              ),
             ),
-          ),
+            Positioned(
+              right: 8 * sc,
+              bottom: 0,
+              child: RaefCelebratePop(tick: celebrateTick, height: 200 * sc),
+            ),
+          ],
         ),
       ),
     );

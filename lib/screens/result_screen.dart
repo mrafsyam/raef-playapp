@@ -1,3 +1,4 @@
+import 'dart:math';
 import 'dart:async';
 
 import 'package:flutter/material.dart';
@@ -84,7 +85,7 @@ class _ResultScreenState extends State<ResultScreen> {
                     child: Column(
                       mainAxisSize: MainAxisSize.min,
                       children: [
-                        RaefFigure(height: 230 * sc, mood: RaefMood.happy, moodTick: shown),
+                        RaefCelebrate(height: min(250 * sc, MediaQuery.sizeOf(context).height * 0.3)),
                         SizedBox(height: 12 * sc),
                         Container(
                           padding: EdgeInsets.all(20 * sc),

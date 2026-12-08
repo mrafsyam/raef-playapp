@@ -278,3 +278,119 @@ class _RaefFigureState extends State<RaefFigure> with TickerProviderStateMixin {
     );
   }
 }
+
+const _celebrateAsset = 'assets/images/raef_celebrate.png';
+const _celebrateAspect = 639 / 1000;
+
+/// Raef jumping for joy (celebrate pose), bouncing on a loop.
+class RaefCelebrate extends StatefulWidget {
+  final double height;
+  const RaefCelebrate({super.key, required this.height});
+
+  @override
+  State<RaefCelebrate> createState() => _RaefCelebrateState();
+}
+
+class _RaefCelebrateState extends State<RaefCelebrate> with SingleTickerProviderStateMixin {
+  late final AnimationController _c = AnimationController(vsync: this, duration: const Duration(milliseconds: 900))
+    ..repeat();
+
+  @override
+  void dispose() {
+    _c.dispose();
+    super.dispose();
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final h = widget.height;
+    final w = h * _celebrateAspect;
+    return SizedBox(
+      height: h * 1.08,
+      width: w,
+      child: AnimatedBuilder(
+        animation: _c,
+        builder: (context, child) {
+          final t = Curves.easeOut.transform(sin(_c.value * pi).abs());
+          final squash = _c.value < 0.08 || _c.value > 0.92 ? 0.96 : 1.0;
+          return Stack(
+            alignment: Alignment.bottomCenter,
+            children: [
+              Positioned(
+                bottom: 0,
+                child: Container(
+                  width: w * (0.55 - 0.2 * t),
+                  height: h * 0.035,
+                  decoration: BoxDecoration(
+                    color: Colors.black.withValues(alpha: 0.18 - 0.08 * t),
+                    borderRadius: BorderRadius.circular(h),
+                  ),
+                ),
+              ),
+              Positioned(
+                bottom: h * 0.01 + h * 0.07 * t,
+                child: Transform.scale(scaleY: squash, alignment: Alignment.bottomCenter, child: child),
+              ),
+            ],
+          );
+        },
+        child: Image.asset(_celebrateAsset, height: h, width: w, fit: BoxFit.contain),
+      ),
+    );
+  }
+}
+
+/// Celebrate pose that pops up from the bottom corner each time [tick] changes.
+class RaefCelebratePop extends StatefulWidget {
+  final int tick;
+  final double height;
+  const RaefCelebratePop({super.key, required this.tick, required this.height});
+
+  @override
+  State<RaefCelebratePop> createState() => _RaefCelebratePopState();
+}
+
+class _RaefCelebratePopState extends State<RaefCelebratePop> with SingleTickerProviderStateMixin {
+  late final AnimationController _c = AnimationController(vsync: this, duration: const Duration(milliseconds: 1700));
+
+  @override
+  void didUpdateWidget(RaefCelebratePop old) {
+    super.didUpdateWidget(old);
+    if (widget.tick != old.tick && widget.tick > 0) _c.forward(from: 0);
+  }
+
+  @override
+  void dispose() {
+    _c.dispose();
+    super.dispose();
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final h = widget.height;
+    return IgnorePointer(
+      child: AnimatedBuilder(
+        animation: _c,
+        builder: (context, child) {
+          final v = _c.value;
+          if (v == 0 || v == 1) return const SizedBox.shrink();
+          // in 0..0.22, hold with a little hop, out 0.8..1
+          double show;
+          if (v < 0.22) {
+            show = Curves.easeOutBack.transform(v / 0.22);
+          } else if (v > 0.8) {
+            show = 1 - Curves.easeIn.transform((v - 0.8) / 0.2);
+          } else {
+            show = 1;
+          }
+          final hop = v >= 0.22 && v <= 0.8 ? sin((v - 0.22) / 0.58 * 2 * pi).abs() * 0.06 : 0.0;
+          return Transform.translate(
+            offset: Offset(0, h * (1 - show) * 1.1 - h * hop),
+            child: Transform.rotate(angle: -0.08 * show, child: child),
+          );
+        },
+        child: Image.asset(_celebrateAsset, height: h, width: h * _celebrateAspect, fit: BoxFit.contain),
+      ),
+    );
+  }
+}
