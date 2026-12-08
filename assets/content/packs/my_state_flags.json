@@ -1,7 +1,7 @@
 {
  "id": "my_state_flags",
  "template": "pick",
- "rounds": 6,
+ "rounds": 20,
  "title": {
   "ms": "Bendera Negeri",
   "en": "State Flags",

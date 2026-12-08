@@ -1,7 +1,7 @@
 {
  "id": "tambah_tolak",
  "template": "pick",
- "rounds": 6,
+ "rounds": 20,
  "title": {
   "ms": "Tambah & Tolak",
   "en": "Add & Take Away",

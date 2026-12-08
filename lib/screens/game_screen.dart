@@ -64,8 +64,21 @@ class _GameScreenState extends State<GameScreen> {
       }
       return out;
     }
-    final items = [...p.items]..shuffle(_rnd);
-    return items.take(min(p.rounds, items.length)).map((e) => _Round(p, e)).toList();
+    // Draw [p.rounds] items; small packs repeat (reshuffled) without
+    // asking the same question twice in a row.
+    final out = <_Round>[];
+    var bag = <Map<String, dynamic>>[];
+    while (out.length < p.rounds && p.items.isNotEmpty) {
+      if (bag.isEmpty) bag = [...p.items]..shuffle(_rnd);
+      var it = bag.removeLast();
+      if (out.isNotEmpty && identical(out.last.item, it) && bag.isNotEmpty) {
+        final other = bag.removeLast();
+        bag.add(it);
+        it = other;
+      }
+      out.add(_Round(p, it));
+    }
+    return out;
   }
 
   RoundCtx _ctx(String lang) {
@@ -233,25 +246,32 @@ class _Progress extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final sc = uiScale(context);
+    final finished = index + (done ? 1 : 0);
     return Container(
-      height: 30 * sc,
-      padding: EdgeInsets.symmetric(horizontal: 8 * sc),
-      decoration: BoxDecoration(color: Colors.white.withValues(alpha: 0.7), borderRadius: BorderRadius.circular(20)),
+      height: 34 * sc,
+      padding: EdgeInsets.symmetric(horizontal: 8 * sc, vertical: 6 * sc),
+      decoration: BoxDecoration(color: Colors.white.withValues(alpha: 0.75), borderRadius: BorderRadius.circular(20)),
       child: Row(
-        mainAxisAlignment: MainAxisAlignment.spaceEvenly,
         children: [
-          for (var i = 0; i < total; i++)
-            AnimatedScale(
-              duration: const Duration(milliseconds: 300),
-              scale: i == index ? 1.3 : 1,
-              child: Icon(
-                Icons.star_rounded,
-                size: 20 * sc,
-                color: (i < index || (i == index && done))
-                    ? Palette.yellow
-                    : (i == index ? Palette.orange.withValues(alpha: 0.5) : Colors.black12),
+          Icon(Icons.star_rounded, color: Palette.yellow, size: 24 * sc),
+          SizedBox(width: 6 * sc),
+          Expanded(
+            child: ClipRRect(
+              borderRadius: BorderRadius.circular(12),
+              child: TweenAnimationBuilder<double>(
+                tween: Tween(end: total == 0 ? 0 : finished / total),
+                duration: const Duration(milliseconds: 400),
+                builder: (_, v, __) => LinearProgressIndicator(
+                  value: v,
+                  minHeight: 16 * sc,
+                  color: Palette.yellow,
+                  backgroundColor: Colors.black.withValues(alpha: 0.08),
+                ),
               ),
             ),
+          ),
+          SizedBox(width: 8 * sc),
+          Text('${min(index + 1, total)}/$total', style: txt(18 * sc)),
         ],
       ),
     );

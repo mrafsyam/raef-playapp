@@ -2,7 +2,7 @@
  "id": "bm_eja",
  "template": "build_word",
  "lang": "ms",
- "rounds": 6,
+ "rounds": 20,
  "title": {
   "ms": "Eja Suku Kata",
   "en": "Spell by Syllables (BM)",

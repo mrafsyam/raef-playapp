@@ -1,7 +1,7 @@
 {
  "id": "my_map",
  "template": "map",
- "rounds": 6,
+ "rounds": 20,
  "title": {
   "ms": "Peta Malaysia",
   "en": "Map of Malaysia",

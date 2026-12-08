@@ -2,7 +2,7 @@
  "id": "zh_numbers",
  "template": "match",
  "lang": "zh",
- "rounds": 4,
+ "rounds": 20,
  "title": {
   "ms": "Nombor Cina 一 - 十",
   "en": "Chinese Numbers 一 - 十",

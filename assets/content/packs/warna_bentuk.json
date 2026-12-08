@@ -1,7 +1,7 @@
 {
  "id": "warna_bentuk",
  "template": "pick",
- "rounds": 6,
+ "rounds": 20,
  "title": {
   "ms": "Warna & Bentuk",
   "en": "Colours & Shapes",

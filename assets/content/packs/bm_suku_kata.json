@@ -2,7 +2,7 @@
  "id": "bm_suku_kata",
  "template": "build_word",
  "lang": "ms",
- "rounds": 6,
+ "rounds": 20,
  "title": {
   "ms": "Suku Kata",
   "en": "Syllables (BM)",

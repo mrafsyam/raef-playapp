@@ -9,38 +9,38 @@
  "icon": "📝",
  "sticker": "🏅",
  "instruction": {
-  "ms": "Jawab 10 soalan!",
-  "en": "Answer 10 questions!",
-  "zh": "回答10道题!"
+  "ms": "Jawab 20 soalan!",
+  "en": "Answer 20 questions!",
+  "zh": "回答20道题!"
  },
  "sources": [
   {
    "pack": "bm_eja",
-   "n": 2
+   "n": 4
   },
   {
    "pack": "bm_cantum",
-   "n": 1
+   "n": 2
   },
   {
    "pack": "en_first_letter",
-   "n": 2
+   "n": 4
   },
   {
    "pack": "en_everyday",
-   "n": 1
-  },
-  {
-   "pack": "besar_kecil",
    "n": 2
   },
   {
+   "pack": "besar_kecil",
+   "n": 4
+  },
+  {
    "pack": "tambah_tolak",
-   "n": 1
+   "n": 2
   },
   {
    "pack": "zh_hanzi",
-   "n": 1
+   "n": 2
   }
  ],
  "items": []

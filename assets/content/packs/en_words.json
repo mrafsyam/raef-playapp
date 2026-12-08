@@ -2,7 +2,7 @@
  "id": "en_words",
  "template": "pick",
  "lang": "en",
- "rounds": 6,
+ "rounds": 20,
  "title": {
   "ms": "Baca & Padan",
   "en": "Read & Match",
