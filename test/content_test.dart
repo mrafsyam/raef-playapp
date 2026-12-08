@@ -24,6 +24,7 @@ void main() {
           x.svg != null ||
           x.color != null ||
           x.shape != null ||
+          x.money != null ||
           x.listen;
       expect(hasSomething, isTrue, reason: 'empty visual in $where');
     }
@@ -45,6 +46,18 @@ void main() {
             expect(opts.length, greaterThanOrEqualTo(2), reason: where);
             final a = (it['answer'] as num).toInt();
             expect(a >= 0 && a < opts.length, isTrue, reason: where);
+            visual(it['prompt'], where);
+            for (final o in opts) {
+              visual(o, where);
+            }
+            final keys = opts.map((o) => Visual.fromJson(o).key('en')).toSet();
+            expect(keys.length, opts.length, reason: 'duplicate options in $where');
+          case 'pick_many':
+            final opts = it['options'] as List;
+            final ans = (it['answers'] as List).map((e) => (e as num).toInt()).toSet();
+            expect(ans, isNotEmpty, reason: where);
+            expect(ans.every((a) => a >= 0 && a < opts.length), isTrue, reason: where);
+            expect(ans.length, lessThan(opts.length), reason: where);
             visual(it['prompt'], where);
             for (final o in opts) {
               visual(o, where);

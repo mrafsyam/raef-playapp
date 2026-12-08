@@ -1,0 +1,1840 @@
+{
+ "id": "en_find_letter",
+ "template": "pick_many",
+ "lang": "en",
+ "rounds": 20,
+ "title": {
+  "ms": "Cari Semua (English)",
+  "en": "Find Them All",
+  "zh": "全部找出来"
+ },
+ "icon": "🔎",
+ "sticker": "🐱",
+ "instruction": {
+  "ms": "Tekan SEMUA gambar yang bermula dengan huruf {label}!",
+  "en": "Tap ALL the pictures that begin with {label}!",
+  "zh": "点出所有以{label}开头的图片!"
+ },
+ "items": [
+  {
+   "prompt": {
+    "text": "Bb"
+   },
+   "say": "B",
+   "options": [
+    {
+     "emoji": "📖",
+     "sub": "book"
+    },
+    {
+     "emoji": "🍌",
+     "sub": "banana"
+    },
+    {
+     "emoji": "🥤",
+     "sub": "cup"
+    },
+    {
+     "emoji": "🌹",
+     "sub": "rose"
+    },
+    {
+     "emoji": "✋",
+     "sub": "hand"
+    },
+    {
+     "emoji": "🏠",
+     "sub": "house"
+    }
+   ],
+   "optionSay": [
+    "book",
+    "banana",
+    "cup",
+    "rose",
+    "hand",
+    "house"
+   ],
+   "answers": [
+    0,
+    1
+   ],
+   "label": "B"
+  },
+  {
+   "prompt": {
+    "text": "Cc"
+   },
+   "say": "C",
+   "options": [
+    {
+     "emoji": "🥤",
+     "sub": "cup"
+    },
+    {
+     "emoji": "🧀",
+     "sub": "cheese"
+    },
+    {
+     "emoji": "📺",
+     "sub": "tv"
+    },
+    {
+     "emoji": "🐧",
+     "sub": "penguin"
+    },
+    {
+     "emoji": "🐻",
+     "sub": "bear"
+    },
+    {
+     "emoji": "🐔",
+     "sub": "hen"
+    }
+   ],
+   "optionSay": [
+    "cup",
+    "cheese",
+    "tv",
+    "penguin",
+    "bear",
+    "hen"
+   ],
+   "answers": [
+    0,
+    1
+   ],
+   "label": "C"
+  },
+  {
+   "prompt": {
+    "text": "Dd"
+   },
+   "say": "D",
+   "options": [
+    {
+     "emoji": "👗",
+     "sub": "dress"
+    },
+    {
+     "emoji": "🚪",
+     "sub": "door"
+    },
+    {
+     "emoji": "🎂",
+     "sub": "cake"
+    },
+    {
+     "emoji": "🌹",
+     "sub": "rose"
+    },
+    {
+     "emoji": "🦊",
+     "sub": "fox"
+    },
+    {
+     "emoji": "🌳",
+     "sub": "tree"
+    }
+   ],
+   "optionSay": [
+    "dress",
+    "door",
+    "cake",
+    "rose",
+    "fox",
+    "tree"
+   ],
+   "answers": [
+    0,
+    1
+   ],
+   "label": "D"
+  },
+  {
+   "prompt": {
+    "text": "Ff"
+   },
+   "say": "F",
+   "options": [
+    {
+     "emoji": "🐟",
+     "sub": "fish"
+    },
+    {
+     "emoji": "🦊",
+     "sub": "fox"
+    },
+    {
+     "emoji": "🚪",
+     "sub": "door"
+    },
+    {
+     "emoji": "🥛",
+     "sub": "milk"
+    },
+    {
+     "emoji": "🍌",
+     "sub": "banana"
+    },
+    {
+     "emoji": "🚂",
+     "sub": "train"
+    }
+   ],
+   "optionSay": [
+    "fish",
+    "fox",
+    "door",
+    "milk",
+    "banana",
+    "train"
+   ],
+   "answers": [
+    0,
+    1
+   ],
+   "label": "F"
+  },
+  {
+   "prompt": {
+    "text": "Hh"
+   },
+   "say": "H",
+   "options": [
+    {
+     "emoji": "🎩",
+     "sub": "hat"
+    },
+    {
+     "emoji": "🐔",
+     "sub": "hen"
+    },
+    {
+     "emoji": "🐴",
+     "sub": "horse"
+    },
+    {
+     "emoji": "🐶",
+     "sub": "dog"
+    },
+    {
+     "emoji": "📺",
+     "sub": "tv"
+    },
+    {
+     "emoji": "🌳",
+     "sub": "tree"
+    }
+   ],
+   "optionSay": [
+    "hat",
+    "hen",
+    "horse",
+    "dog",
+    "tv",
+    "tree"
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "label": "H"
+  },
+  {
+   "prompt": {
+    "text": "Mm"
+   },
+   "say": "M",
+   "options": [
+    {
+     "emoji": "🐒",
+     "sub": "monkey"
+    },
+    {
+     "emoji": "🐭",
+     "sub": "mouse"
+    },
+    {
+     "emoji": "🗺️",
+     "sub": "map"
+    },
+    {
+     "emoji": "🐯",
+     "sub": "tiger"
+    },
+    {
+     "emoji": "🧦",
+     "sub": "sock"
+    },
+    {
+     "emoji": "🐟",
+     "sub": "fish"
+    }
+   ],
+   "optionSay": [
+    "monkey",
+    "mouse",
+    "map",
+    "tiger",
+    "sock",
+    "fish"
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "label": "M"
+  },
+  {
+   "prompt": {
+    "text": "Ss"
+   },
+   "say": "S",
+   "options": [
+    {
+     "emoji": "🥄",
+     "sub": "spoon"
+    },
+    {
+     "emoji": "🧦",
+     "sub": "sock"
+    },
+    {
+     "emoji": "🐼",
+     "sub": "panda"
+    },
+    {
+     "emoji": "🐄",
+     "sub": "cow"
+    },
+    {
+     "emoji": "🐸",
+     "sub": "frog"
+    },
+    {
+     "emoji": "🐶",
+     "sub": "dog"
+    }
+   ],
+   "optionSay": [
+    "spoon",
+    "sock",
+    "panda",
+    "cow",
+    "frog",
+    "dog"
+   ],
+   "answers": [
+    0,
+    1
+   ],
+   "label": "S"
+  },
+  {
+   "prompt": {
+    "text": "Tt"
+   },
+   "say": "T",
+   "options": [
+    {
+     "emoji": "🌳",
+     "sub": "tree"
+    },
+    {
+     "emoji": "📺",
+     "sub": "tv"
+    },
+    {
+     "emoji": "🚀",
+     "sub": "rocket"
+    },
+    {
+     "emoji": "💍",
+     "sub": "ring"
+    },
+    {
+     "emoji": "🍴",
+     "sub": "fork"
+    },
+    {
+     "emoji": "🥛",
+     "sub": "milk"
+    }
+   ],
+   "optionSay": [
+    "tree",
+    "tv",
+    "rocket",
+    "ring",
+    "fork",
+    "milk"
+   ],
+   "answers": [
+    0,
+    1
+   ],
+   "label": "T"
+  },
+  {
+   "prompt": {
+    "text": "Pp"
+   },
+   "say": "P",
+   "options": [
+    {
+     "emoji": "🐧",
+     "sub": "penguin"
+    },
+    {
+     "emoji": "🐼",
+     "sub": "panda"
+    },
+    {
+     "emoji": "🌈",
+     "sub": "rainbow"
+    },
+    {
+     "emoji": "🌹",
+     "sub": "rose"
+    },
+    {
+     "emoji": "✋",
+     "sub": "hand"
+    },
+    {
+     "emoji": "🐶",
+     "sub": "dog"
+    }
+   ],
+   "optionSay": [
+    "penguin",
+    "panda",
+    "rainbow",
+    "rose",
+    "hand",
+    "dog"
+   ],
+   "answers": [
+    0,
+    1
+   ],
+   "label": "P"
+  },
+  {
+   "prompt": {
+    "text": "Rr"
+   },
+   "say": "R",
+   "options": [
+    {
+     "emoji": "🌈",
+     "sub": "rainbow"
+    },
+    {
+     "emoji": "💍",
+     "sub": "ring"
+    },
+    {
+     "emoji": "🌹",
+     "sub": "rose"
+    },
+    {
+     "emoji": "🍅",
+     "sub": "tomato"
+    },
+    {
+     "emoji": "🐱",
+     "sub": "cat"
+    },
+    {
+     "emoji": "🦊",
+     "sub": "fox"
+    }
+   ],
+   "optionSay": [
+    "rainbow",
+    "ring",
+    "rose",
+    "tomato",
+    "cat",
+    "fox"
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "label": "R"
+  },
+  {
+   "prompt": {
+    "text": "Bb"
+   },
+   "say": "B",
+   "options": [
+    {
+     "emoji": "🍌",
+     "sub": "banana"
+    },
+    {
+     "emoji": "🐻",
+     "sub": "bear"
+    },
+    {
+     "emoji": "📖",
+     "sub": "book"
+    },
+    {
+     "emoji": "📺",
+     "sub": "tv"
+    },
+    {
+     "emoji": "🥭",
+     "sub": "mango"
+    },
+    {
+     "emoji": "🐶",
+     "sub": "dog"
+    }
+   ],
+   "optionSay": [
+    "banana",
+    "bear",
+    "book",
+    "tv",
+    "mango",
+    "dog"
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "label": "B"
+  },
+  {
+   "prompt": {
+    "text": "Cc"
+   },
+   "say": "C",
+   "options": [
+    {
+     "emoji": "🎂",
+     "sub": "cake"
+    },
+    {
+     "emoji": "🧀",
+     "sub": "cheese"
+    },
+    {
+     "emoji": "🦊",
+     "sub": "fox"
+    },
+    {
+     "emoji": "🐧",
+     "sub": "penguin"
+    },
+    {
+     "emoji": "🥄",
+     "sub": "spoon"
+    },
+    {
+     "emoji": "❤️",
+     "sub": "heart"
+    }
+   ],
+   "optionSay": [
+    "cake",
+    "cheese",
+    "fox",
+    "penguin",
+    "spoon",
+    "heart"
+   ],
+   "answers": [
+    0,
+    1
+   ],
+   "label": "C"
+  },
+  {
+   "prompt": {
+    "text": "Dd"
+   },
+   "say": "D",
+   "options": [
+    {
+     "emoji": "🐬",
+     "sub": "dolphin"
+    },
+    {
+     "emoji": "🐶",
+     "sub": "dog"
+    },
+    {
+     "emoji": "🐍",
+     "sub": "snake"
+    },
+    {
+     "emoji": "🐴",
+     "sub": "horse"
+    },
+    {
+     "emoji": "💍",
+     "sub": "ring"
+    },
+    {
+     "emoji": "🌹",
+     "sub": "rose"
+    }
+   ],
+   "optionSay": [
+    "dolphin",
+    "dog",
+    "snake",
+    "horse",
+    "ring",
+    "rose"
+   ],
+   "answers": [
+    0,
+    1
+   ],
+   "label": "D"
+  },
+  {
+   "prompt": {
+    "text": "Ff"
+   },
+   "say": "F",
+   "options": [
+    {
+     "emoji": "🐟",
+     "sub": "fish"
+    },
+    {
+     "emoji": "🦊",
+     "sub": "fox"
+    },
+    {
+     "emoji": "🐸",
+     "sub": "frog"
+    },
+    {
+     "emoji": "🐦",
+     "sub": "bird"
+    },
+    {
+     "emoji": "🐭",
+     "sub": "mouse"
+    },
+    {
+     "emoji": "🍚",
+     "sub": "rice"
+    }
+   ],
+   "optionSay": [
+    "fish",
+    "fox",
+    "frog",
+    "bird",
+    "mouse",
+    "rice"
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "label": "F"
+  },
+  {
+   "prompt": {
+    "text": "Hh"
+   },
+   "say": "H",
+   "options": [
+    {
+     "emoji": "🏠",
+     "sub": "house"
+    },
+    {
+     "emoji": "🐔",
+     "sub": "hen"
+    },
+    {
+     "emoji": "🐴",
+     "sub": "horse"
+    },
+    {
+     "emoji": "🌈",
+     "sub": "rainbow"
+    },
+    {
+     "emoji": "🐬",
+     "sub": "dolphin"
+    },
+    {
+     "emoji": "🌸",
+     "sub": "flower"
+    }
+   ],
+   "optionSay": [
+    "house",
+    "hen",
+    "horse",
+    "rainbow",
+    "dolphin",
+    "flower"
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "label": "H"
+  },
+  {
+   "prompt": {
+    "text": "Mm"
+   },
+   "say": "M",
+   "options": [
+    {
+     "emoji": "🐒",
+     "sub": "monkey"
+    },
+    {
+     "emoji": "🥭",
+     "sub": "mango"
+    },
+    {
+     "emoji": "🥛",
+     "sub": "milk"
+    },
+    {
+     "emoji": "⭐",
+     "sub": "star"
+    },
+    {
+     "emoji": "🌹",
+     "sub": "rose"
+    },
+    {
+     "emoji": "🍅",
+     "sub": "tomato"
+    }
+   ],
+   "optionSay": [
+    "monkey",
+    "mango",
+    "milk",
+    "star",
+    "rose",
+    "tomato"
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "label": "M"
+  },
+  {
+   "prompt": {
+    "text": "Ss"
+   },
+   "say": "S",
+   "options": [
+    {
+     "emoji": "🚢",
+     "sub": "ship"
+    },
+    {
+     "emoji": "🧦",
+     "sub": "sock"
+    },
+    {
+     "emoji": "☀️",
+     "sub": "sun"
+    },
+    {
+     "emoji": "🐢",
+     "sub": "turtle"
+    },
+    {
+     "emoji": "🌹",
+     "sub": "rose"
+    },
+    {
+     "emoji": "🌙",
+     "sub": "moon"
+    }
+   ],
+   "optionSay": [
+    "ship",
+    "sock",
+    "sun",
+    "turtle",
+    "rose",
+    "moon"
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "label": "S"
+  },
+  {
+   "prompt": {
+    "text": "Tt"
+   },
+   "say": "T",
+   "options": [
+    {
+     "emoji": "🚂",
+     "sub": "train"
+    },
+    {
+     "emoji": "📺",
+     "sub": "tv"
+    },
+    {
+     "emoji": "🌳",
+     "sub": "tree"
+    },
+    {
+     "emoji": "🐻",
+     "sub": "bear"
+    },
+    {
+     "emoji": "🐄",
+     "sub": "cow"
+    },
+    {
+     "emoji": "🎩",
+     "sub": "hat"
+    }
+   ],
+   "optionSay": [
+    "train",
+    "tv",
+    "tree",
+    "bear",
+    "cow",
+    "hat"
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "label": "T"
+  },
+  {
+   "prompt": {
+    "text": "Pp"
+   },
+   "say": "P",
+   "options": [
+    {
+     "emoji": "🐷",
+     "sub": "pig"
+    },
+    {
+     "emoji": "🐼",
+     "sub": "panda"
+    },
+    {
+     "emoji": "🎂",
+     "sub": "cake"
+    },
+    {
+     "emoji": "🍅",
+     "sub": "tomato"
+    },
+    {
+     "emoji": "🐰",
+     "sub": "rabbit"
+    },
+    {
+     "emoji": "🌸",
+     "sub": "flower"
+    }
+   ],
+   "optionSay": [
+    "pig",
+    "panda",
+    "cake",
+    "tomato",
+    "rabbit",
+    "flower"
+   ],
+   "answers": [
+    0,
+    1
+   ],
+   "label": "P"
+  },
+  {
+   "prompt": {
+    "text": "Rr"
+   },
+   "say": "R",
+   "options": [
+    {
+     "emoji": "🚀",
+     "sub": "rocket"
+    },
+    {
+     "emoji": "🍚",
+     "sub": "rice"
+    },
+    {
+     "emoji": "🌈",
+     "sub": "rainbow"
+    },
+    {
+     "emoji": "🚗",
+     "sub": "car"
+    },
+    {
+     "emoji": "🐻",
+     "sub": "bear"
+    },
+    {
+     "emoji": "🍌",
+     "sub": "banana"
+    }
+   ],
+   "optionSay": [
+    "rocket",
+    "rice",
+    "rainbow",
+    "car",
+    "bear",
+    "banana"
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "label": "R"
+  },
+  {
+   "prompt": {
+    "text": "Bb"
+   },
+   "say": "B",
+   "options": [
+    {
+     "emoji": "🚌",
+     "sub": "bus"
+    },
+    {
+     "emoji": "🐻",
+     "sub": "bear"
+    },
+    {
+     "emoji": "🐄",
+     "sub": "cow"
+    },
+    {
+     "emoji": "🐒",
+     "sub": "monkey"
+    },
+    {
+     "emoji": "⭐",
+     "sub": "star"
+    },
+    {
+     "emoji": "🌳",
+     "sub": "tree"
+    }
+   ],
+   "optionSay": [
+    "bus",
+    "bear",
+    "cow",
+    "monkey",
+    "star",
+    "tree"
+   ],
+   "answers": [
+    0,
+    1
+   ],
+   "label": "B"
+  },
+  {
+   "prompt": {
+    "text": "Cc"
+   },
+   "say": "C",
+   "options": [
+    {
+     "emoji": "🚗",
+     "sub": "car"
+    },
+    {
+     "emoji": "🎂",
+     "sub": "cake"
+    },
+    {
+     "emoji": "🧀",
+     "sub": "cheese"
+    },
+    {
+     "emoji": "🦊",
+     "sub": "fox"
+    },
+    {
+     "emoji": "🐍",
+     "sub": "snake"
+    },
+    {
+     "emoji": "⚽",
+     "sub": "ball"
+    }
+   ],
+   "optionSay": [
+    "car",
+    "cake",
+    "cheese",
+    "fox",
+    "snake",
+    "ball"
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "label": "C"
+  },
+  {
+   "prompt": {
+    "text": "Dd"
+   },
+   "say": "D",
+   "options": [
+    {
+     "emoji": "🐬",
+     "sub": "dolphin"
+    },
+    {
+     "emoji": "🚪",
+     "sub": "door"
+    },
+    {
+     "emoji": "🗺️",
+     "sub": "map"
+    },
+    {
+     "emoji": "🚌",
+     "sub": "bus"
+    },
+    {
+     "emoji": "✋",
+     "sub": "hand"
+    },
+    {
+     "emoji": "🔥",
+     "sub": "fire"
+    }
+   ],
+   "optionSay": [
+    "dolphin",
+    "door",
+    "map",
+    "bus",
+    "hand",
+    "fire"
+   ],
+   "answers": [
+    0,
+    1
+   ],
+   "label": "D"
+  },
+  {
+   "prompt": {
+    "text": "Ff"
+   },
+   "say": "F",
+   "options": [
+    {
+     "emoji": "🦊",
+     "sub": "fox"
+    },
+    {
+     "emoji": "🐟",
+     "sub": "fish"
+    },
+    {
+     "emoji": "🔥",
+     "sub": "fire"
+    },
+    {
+     "emoji": "🐄",
+     "sub": "cow"
+    },
+    {
+     "emoji": "❤️",
+     "sub": "heart"
+    },
+    {
+     "emoji": "🐦",
+     "sub": "bird"
+    }
+   ],
+   "optionSay": [
+    "fox",
+    "fish",
+    "fire",
+    "cow",
+    "heart",
+    "bird"
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "label": "F"
+  },
+  {
+   "prompt": {
+    "text": "Hh"
+   },
+   "say": "H",
+   "options": [
+    {
+     "emoji": "🏠",
+     "sub": "house"
+    },
+    {
+     "emoji": "✋",
+     "sub": "hand"
+    },
+    {
+     "emoji": "🗺️",
+     "sub": "map"
+    },
+    {
+     "emoji": "🐻",
+     "sub": "bear"
+    },
+    {
+     "emoji": "🌙",
+     "sub": "moon"
+    },
+    {
+     "emoji": "🔥",
+     "sub": "fire"
+    }
+   ],
+   "optionSay": [
+    "house",
+    "hand",
+    "map",
+    "bear",
+    "moon",
+    "fire"
+   ],
+   "answers": [
+    0,
+    1
+   ],
+   "label": "H"
+  },
+  {
+   "prompt": {
+    "text": "Mm"
+   },
+   "say": "M",
+   "options": [
+    {
+     "emoji": "🌙",
+     "sub": "moon"
+    },
+    {
+     "emoji": "🥛",
+     "sub": "milk"
+    },
+    {
+     "emoji": "🍴",
+     "sub": "fork"
+    },
+    {
+     "emoji": "✏️",
+     "sub": "pencil"
+    },
+    {
+     "emoji": "🌸",
+     "sub": "flower"
+    },
+    {
+     "emoji": "⭐",
+     "sub": "star"
+    }
+   ],
+   "optionSay": [
+    "moon",
+    "milk",
+    "fork",
+    "pencil",
+    "flower",
+    "star"
+   ],
+   "answers": [
+    0,
+    1
+   ],
+   "label": "M"
+  },
+  {
+   "prompt": {
+    "text": "Ss"
+   },
+   "say": "S",
+   "options": [
+    {
+     "emoji": "⭐",
+     "sub": "star"
+    },
+    {
+     "emoji": "🧦",
+     "sub": "sock"
+    },
+    {
+     "emoji": "🚢",
+     "sub": "ship"
+    },
+    {
+     "emoji": "🐰",
+     "sub": "rabbit"
+    },
+    {
+     "emoji": "🐷",
+     "sub": "pig"
+    },
+    {
+     "emoji": "🥤",
+     "sub": "cup"
+    }
+   ],
+   "optionSay": [
+    "star",
+    "sock",
+    "ship",
+    "rabbit",
+    "pig",
+    "cup"
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "label": "S"
+  },
+  {
+   "prompt": {
+    "text": "Tt"
+   },
+   "say": "T",
+   "options": [
+    {
+     "emoji": "🐢",
+     "sub": "turtle"
+    },
+    {
+     "emoji": "🍅",
+     "sub": "tomato"
+    },
+    {
+     "emoji": "🐯",
+     "sub": "tiger"
+    },
+    {
+     "emoji": "🚗",
+     "sub": "car"
+    },
+    {
+     "emoji": "🐧",
+     "sub": "penguin"
+    },
+    {
+     "emoji": "🐒",
+     "sub": "monkey"
+    }
+   ],
+   "optionSay": [
+    "turtle",
+    "tomato",
+    "tiger",
+    "car",
+    "penguin",
+    "monkey"
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "label": "T"
+  },
+  {
+   "prompt": {
+    "text": "Pp"
+   },
+   "say": "P",
+   "options": [
+    {
+     "emoji": "✏️",
+     "sub": "pencil"
+    },
+    {
+     "emoji": "🐼",
+     "sub": "panda"
+    },
+    {
+     "emoji": "🍍",
+     "sub": "pineapple"
+    },
+    {
+     "emoji": "🚢",
+     "sub": "ship"
+    },
+    {
+     "emoji": "🐶",
+     "sub": "dog"
+    },
+    {
+     "emoji": "🐭",
+     "sub": "mouse"
+    }
+   ],
+   "optionSay": [
+    "pencil",
+    "panda",
+    "pineapple",
+    "ship",
+    "dog",
+    "mouse"
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "label": "P"
+  },
+  {
+   "prompt": {
+    "text": "Rr"
+   },
+   "say": "R",
+   "options": [
+    {
+     "emoji": "🌹",
+     "sub": "rose"
+    },
+    {
+     "emoji": "🍚",
+     "sub": "rice"
+    },
+    {
+     "emoji": "🐱",
+     "sub": "cat"
+    },
+    {
+     "emoji": "👗",
+     "sub": "dress"
+    },
+    {
+     "emoji": "🐧",
+     "sub": "penguin"
+    },
+    {
+     "emoji": "🍍",
+     "sub": "pineapple"
+    }
+   ],
+   "optionSay": [
+    "rose",
+    "rice",
+    "cat",
+    "dress",
+    "penguin",
+    "pineapple"
+   ],
+   "answers": [
+    0,
+    1
+   ],
+   "label": "R"
+  },
+  {
+   "prompt": {
+    "text": "Bb"
+   },
+   "say": "B",
+   "options": [
+    {
+     "emoji": "📖",
+     "sub": "book"
+    },
+    {
+     "emoji": "🎈",
+     "sub": "balloon"
+    },
+    {
+     "emoji": "🚪",
+     "sub": "door"
+    },
+    {
+     "emoji": "☀️",
+     "sub": "sun"
+    },
+    {
+     "emoji": "🥤",
+     "sub": "cup"
+    },
+    {
+     "emoji": "🐔",
+     "sub": "hen"
+    }
+   ],
+   "optionSay": [
+    "book",
+    "balloon",
+    "door",
+    "sun",
+    "cup",
+    "hen"
+   ],
+   "answers": [
+    0,
+    1
+   ],
+   "label": "B"
+  },
+  {
+   "prompt": {
+    "text": "Cc"
+   },
+   "say": "C",
+   "options": [
+    {
+     "emoji": "🐄",
+     "sub": "cow"
+    },
+    {
+     "emoji": "🥤",
+     "sub": "cup"
+    },
+    {
+     "emoji": "🐱",
+     "sub": "cat"
+    },
+    {
+     "emoji": "🐰",
+     "sub": "rabbit"
+    },
+    {
+     "emoji": "🌈",
+     "sub": "rainbow"
+    },
+    {
+     "emoji": "🎈",
+     "sub": "balloon"
+    }
+   ],
+   "optionSay": [
+    "cow",
+    "cup",
+    "cat",
+    "rabbit",
+    "rainbow",
+    "balloon"
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "label": "C"
+  },
+  {
+   "prompt": {
+    "text": "Dd"
+   },
+   "say": "D",
+   "options": [
+    {
+     "emoji": "🐬",
+     "sub": "dolphin"
+    },
+    {
+     "emoji": "🐶",
+     "sub": "dog"
+    },
+    {
+     "emoji": "🚪",
+     "sub": "door"
+    },
+    {
+     "emoji": "🌙",
+     "sub": "moon"
+    },
+    {
+     "emoji": "🎩",
+     "sub": "hat"
+    },
+    {
+     "emoji": "📖",
+     "sub": "book"
+    }
+   ],
+   "optionSay": [
+    "dolphin",
+    "dog",
+    "door",
+    "moon",
+    "hat",
+    "book"
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "label": "D"
+  },
+  {
+   "prompt": {
+    "text": "Ff"
+   },
+   "say": "F",
+   "options": [
+    {
+     "emoji": "🔥",
+     "sub": "fire"
+    },
+    {
+     "emoji": "🌸",
+     "sub": "flower"
+    },
+    {
+     "emoji": "🐟",
+     "sub": "fish"
+    },
+    {
+     "emoji": "⚽",
+     "sub": "ball"
+    },
+    {
+     "emoji": "🍕",
+     "sub": "pizza"
+    },
+    {
+     "emoji": "🐯",
+     "sub": "tiger"
+    }
+   ],
+   "optionSay": [
+    "fire",
+    "flower",
+    "fish",
+    "ball",
+    "pizza",
+    "tiger"
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "label": "F"
+  },
+  {
+   "prompt": {
+    "text": "Hh"
+   },
+   "say": "H",
+   "options": [
+    {
+     "emoji": "🐔",
+     "sub": "hen"
+    },
+    {
+     "emoji": "🎩",
+     "sub": "hat"
+    },
+    {
+     "emoji": "🏠",
+     "sub": "house"
+    },
+    {
+     "emoji": "🐯",
+     "sub": "tiger"
+    },
+    {
+     "emoji": "🧦",
+     "sub": "sock"
+    },
+    {
+     "emoji": "⚽",
+     "sub": "ball"
+    }
+   ],
+   "optionSay": [
+    "hen",
+    "hat",
+    "house",
+    "tiger",
+    "sock",
+    "ball"
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "label": "H"
+  },
+  {
+   "prompt": {
+    "text": "Mm"
+   },
+   "say": "M",
+   "options": [
+    {
+     "emoji": "🥭",
+     "sub": "mango"
+    },
+    {
+     "emoji": "🌙",
+     "sub": "moon"
+    },
+    {
+     "emoji": "🐰",
+     "sub": "rabbit"
+    },
+    {
+     "emoji": "🐯",
+     "sub": "tiger"
+    },
+    {
+     "emoji": "🐸",
+     "sub": "frog"
+    },
+    {
+     "emoji": "🧀",
+     "sub": "cheese"
+    }
+   ],
+   "optionSay": [
+    "mango",
+    "moon",
+    "rabbit",
+    "tiger",
+    "frog",
+    "cheese"
+   ],
+   "answers": [
+    0,
+    1
+   ],
+   "label": "M"
+  },
+  {
+   "prompt": {
+    "text": "Ss"
+   },
+   "say": "S",
+   "options": [
+    {
+     "emoji": "🥄",
+     "sub": "spoon"
+    },
+    {
+     "emoji": "🐍",
+     "sub": "snake"
+    },
+    {
+     "emoji": "🗺️",
+     "sub": "map"
+    },
+    {
+     "emoji": "🐄",
+     "sub": "cow"
+    },
+    {
+     "emoji": "🥭",
+     "sub": "mango"
+    },
+    {
+     "emoji": "🐒",
+     "sub": "monkey"
+    }
+   ],
+   "optionSay": [
+    "spoon",
+    "snake",
+    "map",
+    "cow",
+    "mango",
+    "monkey"
+   ],
+   "answers": [
+    0,
+    1
+   ],
+   "label": "S"
+  },
+  {
+   "prompt": {
+    "text": "Tt"
+   },
+   "say": "T",
+   "options": [
+    {
+     "emoji": "🐢",
+     "sub": "turtle"
+    },
+    {
+     "emoji": "🌳",
+     "sub": "tree"
+    },
+    {
+     "emoji": "🐭",
+     "sub": "mouse"
+    },
+    {
+     "emoji": "🐧",
+     "sub": "penguin"
+    },
+    {
+     "emoji": "🥄",
+     "sub": "spoon"
+    },
+    {
+     "emoji": "🍕",
+     "sub": "pizza"
+    }
+   ],
+   "optionSay": [
+    "turtle",
+    "tree",
+    "mouse",
+    "penguin",
+    "spoon",
+    "pizza"
+   ],
+   "answers": [
+    0,
+    1
+   ],
+   "label": "T"
+  },
+  {
+   "prompt": {
+    "text": "Pp"
+   },
+   "say": "P",
+   "options": [
+    {
+     "emoji": "🍍",
+     "sub": "pineapple"
+    },
+    {
+     "emoji": "✏️",
+     "sub": "pencil"
+    },
+    {
+     "emoji": "🍕",
+     "sub": "pizza"
+    },
+    {
+     "emoji": "🚂",
+     "sub": "train"
+    },
+    {
+     "emoji": "🎈",
+     "sub": "balloon"
+    },
+    {
+     "emoji": "🏠",
+     "sub": "house"
+    }
+   ],
+   "optionSay": [
+    "pineapple",
+    "pencil",
+    "pizza",
+    "train",
+    "balloon",
+    "house"
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "label": "P"
+  },
+  {
+   "prompt": {
+    "text": "Rr"
+   },
+   "say": "R",
+   "options": [
+    {
+     "emoji": "🌹",
+     "sub": "rose"
+    },
+    {
+     "emoji": "🌈",
+     "sub": "rainbow"
+    },
+    {
+     "emoji": "🏠",
+     "sub": "house"
+    },
+    {
+     "emoji": "🔥",
+     "sub": "fire"
+    },
+    {
+     "emoji": "🦊",
+     "sub": "fox"
+    },
+    {
+     "emoji": "🦆",
+     "sub": "duck"
+    }
+   ],
+   "optionSay": [
+    "rose",
+    "rainbow",
+    "house",
+    "fire",
+    "fox",
+    "duck"
+   ],
+   "answers": [
+    0,
+    1
+   ],
+   "label": "R"
+  }
+ ]
+}

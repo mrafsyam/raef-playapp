@@ -1,0 +1,1839 @@
+{
+ "id": "bm_cari_huruf",
+ "template": "pick_many",
+ "lang": "ms",
+ "rounds": 20,
+ "title": {
+  "ms": "Cari Semua",
+  "en": "Find Them All (BM)",
+  "zh": "全部找出来(马来语)"
+ },
+ "icon": "🔦",
+ "sticker": "🐘",
+ "instruction": {
+  "ms": "Tekan SEMUA gambar yang bermula dengan huruf {label}!",
+  "en": "Tap ALL the pictures whose Malay word begins with {label}!",
+  "zh": "点出所有马来语以{label}开头的图片!"
+ },
+ "items": [
+  {
+   "prompt": {
+    "text": "Bb"
+   },
+   "say": "B",
+   "options": [
+    {
+     "emoji": "⚽",
+     "sub": "Bola"
+    },
+    {
+     "emoji": "🌙",
+     "sub": "Bulan"
+    },
+    {
+     "emoji": "💡",
+     "sub": "Lampu"
+    },
+    {
+     "emoji": "☂️",
+     "sub": "Payung"
+    },
+    {
+     "emoji": "🦷",
+     "sub": "Gigi"
+    },
+    {
+     "emoji": "🐘",
+     "sub": "Gajah"
+    }
+   ],
+   "optionSay": [
+    "bola",
+    "bulan",
+    "lampu",
+    "payung",
+    "gigi",
+    "gajah"
+   ],
+   "answers": [
+    0,
+    1
+   ],
+   "label": "B"
+  },
+  {
+   "prompt": {
+    "text": "Kk"
+   },
+   "say": "K",
+   "options": [
+    {
+     "emoji": "👟",
+     "sub": "Kasut"
+    },
+    {
+     "emoji": "🎂",
+     "sub": "Kek"
+    },
+    {
+     "emoji": "🧦",
+     "sub": "Stoking"
+    },
+    {
+     "emoji": "🌸",
+     "sub": "Bunga"
+    },
+    {
+     "emoji": "🦌",
+     "sub": "Rusa"
+    },
+    {
+     "emoji": "🌿",
+     "sub": "Rumput"
+    }
+   ],
+   "optionSay": [
+    "kasut",
+    "kek",
+    "stoking",
+    "bunga",
+    "rusa",
+    "rumput"
+   ],
+   "answers": [
+    0,
+    1
+   ],
+   "label": "K"
+  },
+  {
+   "prompt": {
+    "text": "Pp"
+   },
+   "say": "P",
+   "options": [
+    {
+     "emoji": "🚪",
+     "sub": "Pintu"
+    },
+    {
+     "emoji": "🍌",
+     "sub": "Pisang"
+    },
+    {
+     "emoji": "📻",
+     "sub": "Radio"
+    },
+    {
+     "emoji": "✋",
+     "sub": "Tangan"
+    },
+    {
+     "emoji": "🐝",
+     "sub": "Lebah"
+    },
+    {
+     "emoji": "🧢",
+     "sub": "Topi"
+    }
+   ],
+   "optionSay": [
+    "pintu",
+    "pisang",
+    "radio",
+    "tangan",
+    "lebah",
+    "topi"
+   ],
+   "answers": [
+    0,
+    1
+   ],
+   "label": "P"
+  },
+  {
+   "prompt": {
+    "text": "Rr"
+   },
+   "say": "R",
+   "options": [
+    {
+     "emoji": "🍞",
+     "sub": "Roti"
+    },
+    {
+     "emoji": "📻",
+     "sub": "Radio"
+    },
+    {
+     "emoji": "🌿",
+     "sub": "Rumput"
+    },
+    {
+     "emoji": "✋",
+     "sub": "Tangan"
+    },
+    {
+     "emoji": "🚪",
+     "sub": "Pintu"
+    },
+    {
+     "emoji": "🥄",
+     "sub": "Sudu"
+    }
+   ],
+   "optionSay": [
+    "roti",
+    "radio",
+    "rumput",
+    "tangan",
+    "pintu",
+    "sudu"
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "label": "R"
+  },
+  {
+   "prompt": {
+    "text": "Ss"
+   },
+   "say": "S",
+   "options": [
+    {
+     "emoji": "🧦",
+     "sub": "Stoking"
+    },
+    {
+     "emoji": "🛋️",
+     "sub": "Sofa"
+    },
+    {
+     "emoji": "🥄",
+     "sub": "Sudu"
+    },
+    {
+     "emoji": "🚚",
+     "sub": "Lori"
+    },
+    {
+     "emoji": "🌊",
+     "sub": "Laut"
+    },
+    {
+     "emoji": "🧢",
+     "sub": "Topi"
+    }
+   ],
+   "optionSay": [
+    "stoking",
+    "sofa",
+    "sudu",
+    "lori",
+    "laut",
+    "topi"
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "label": "S"
+  },
+  {
+   "prompt": {
+    "text": "Gg"
+   },
+   "say": "G",
+   "options": [
+    {
+     "emoji": "🦷",
+     "sub": "Gigi"
+    },
+    {
+     "emoji": "🦍",
+     "sub": "Gorila"
+    },
+    {
+     "emoji": "🎸",
+     "sub": "Gitar"
+    },
+    {
+     "emoji": "✏️",
+     "sub": "Pensel"
+    },
+    {
+     "emoji": "🦌",
+     "sub": "Rusa"
+    },
+    {
+     "emoji": "🔑",
+     "sub": "Kunci"
+    }
+   ],
+   "optionSay": [
+    "gigi",
+    "gorila",
+    "gitar",
+    "pensel",
+    "rusa",
+    "kunci"
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "label": "G"
+  },
+  {
+   "prompt": {
+    "text": "Tt"
+   },
+   "say": "T",
+   "options": [
+    {
+     "emoji": "✋",
+     "sub": "Tangan"
+    },
+    {
+     "emoji": "📺",
+     "sub": "Televisyen"
+    },
+    {
+     "emoji": "🥚",
+     "sub": "Telur"
+    },
+    {
+     "emoji": "🌿",
+     "sub": "Rumput"
+    },
+    {
+     "emoji": "🌸",
+     "sub": "Bunga"
+    },
+    {
+     "emoji": "📖",
+     "sub": "Buku"
+    }
+   ],
+   "optionSay": [
+    "tangan",
+    "televisyen",
+    "telur",
+    "rumput",
+    "bunga",
+    "buku"
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "label": "T"
+  },
+  {
+   "prompt": {
+    "text": "Ll"
+   },
+   "say": "L",
+   "options": [
+    {
+     "emoji": "🌊",
+     "sub": "Laut"
+    },
+    {
+     "emoji": "🐝",
+     "sub": "Lebah"
+    },
+    {
+     "emoji": "☂️",
+     "sub": "Payung"
+    },
+    {
+     "emoji": "🧦",
+     "sub": "Stoking"
+    },
+    {
+     "emoji": "🏠",
+     "sub": "Rumah"
+    },
+    {
+     "emoji": "🥄",
+     "sub": "Sudu"
+    }
+   ],
+   "optionSay": [
+    "laut",
+    "lebah",
+    "payung",
+    "stoking",
+    "rumah",
+    "sudu"
+   ],
+   "answers": [
+    0,
+    1
+   ],
+   "label": "L"
+  },
+  {
+   "prompt": {
+    "text": "Bb"
+   },
+   "say": "B",
+   "options": [
+    {
+     "emoji": "⚽",
+     "sub": "Bola"
+    },
+    {
+     "emoji": "🌙",
+     "sub": "Bulan"
+    },
+    {
+     "emoji": "🐦",
+     "sub": "Burung"
+    },
+    {
+     "emoji": "📺",
+     "sub": "Televisyen"
+    },
+    {
+     "emoji": "🦌",
+     "sub": "Rusa"
+    },
+    {
+     "emoji": "📻",
+     "sub": "Radio"
+    }
+   ],
+   "optionSay": [
+    "bola",
+    "bulan",
+    "burung",
+    "televisyen",
+    "rusa",
+    "radio"
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "label": "B"
+  },
+  {
+   "prompt": {
+    "text": "Kk"
+   },
+   "say": "K",
+   "options": [
+    {
+     "emoji": "🎂",
+     "sub": "Kek"
+    },
+    {
+     "emoji": "🐱",
+     "sub": "Kucing"
+    },
+    {
+     "emoji": "🐴",
+     "sub": "Kuda"
+    },
+    {
+     "emoji": "🛋️",
+     "sub": "Sofa"
+    },
+    {
+     "emoji": "📖",
+     "sub": "Buku"
+    },
+    {
+     "emoji": "🍞",
+     "sub": "Roti"
+    }
+   ],
+   "optionSay": [
+    "kek",
+    "kucing",
+    "kuda",
+    "sofa",
+    "buku",
+    "roti"
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "label": "K"
+  },
+  {
+   "prompt": {
+    "text": "Pp"
+   },
+   "say": "P",
+   "options": [
+    {
+     "emoji": "☂️",
+     "sub": "Payung"
+    },
+    {
+     "emoji": "✏️",
+     "sub": "Pensel"
+    },
+    {
+     "emoji": "🌳",
+     "sub": "Pokok"
+    },
+    {
+     "emoji": "👟",
+     "sub": "Kasut"
+    },
+    {
+     "emoji": "🥛",
+     "sub": "Susu"
+    },
+    {
+     "emoji": "🦌",
+     "sub": "Rusa"
+    }
+   ],
+   "optionSay": [
+    "payung",
+    "pensel",
+    "pokok",
+    "kasut",
+    "susu",
+    "rusa"
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "label": "P"
+  },
+  {
+   "prompt": {
+    "text": "Rr"
+   },
+   "say": "R",
+   "options": [
+    {
+     "emoji": "📻",
+     "sub": "Radio"
+    },
+    {
+     "emoji": "🍞",
+     "sub": "Roti"
+    },
+    {
+     "emoji": "📺",
+     "sub": "Televisyen"
+    },
+    {
+     "emoji": "📖",
+     "sub": "Buku"
+    },
+    {
+     "emoji": "✏️",
+     "sub": "Pensel"
+    },
+    {
+     "emoji": "🚚",
+     "sub": "Lori"
+    }
+   ],
+   "optionSay": [
+    "radio",
+    "roti",
+    "televisyen",
+    "buku",
+    "pensel",
+    "lori"
+   ],
+   "answers": [
+    0,
+    1
+   ],
+   "label": "R"
+  },
+  {
+   "prompt": {
+    "text": "Ss"
+   },
+   "say": "S",
+   "options": [
+    {
+     "emoji": "🐜",
+     "sub": "Semut"
+    },
+    {
+     "emoji": "🥛",
+     "sub": "Susu"
+    },
+    {
+     "emoji": "🛋️",
+     "sub": "Sofa"
+    },
+    {
+     "emoji": "📻",
+     "sub": "Radio"
+    },
+    {
+     "emoji": "🦷",
+     "sub": "Gigi"
+    },
+    {
+     "emoji": "🍋",
+     "sub": "Limau"
+    }
+   ],
+   "optionSay": [
+    "semut",
+    "susu",
+    "sofa",
+    "radio",
+    "gigi",
+    "limau"
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "label": "S"
+  },
+  {
+   "prompt": {
+    "text": "Gg"
+   },
+   "say": "G",
+   "options": [
+    {
+     "emoji": "🦍",
+     "sub": "Gorila"
+    },
+    {
+     "emoji": "🦷",
+     "sub": "Gigi"
+    },
+    {
+     "emoji": "🐝",
+     "sub": "Lebah"
+    },
+    {
+     "emoji": "🍋",
+     "sub": "Limau"
+    },
+    {
+     "emoji": "🏠",
+     "sub": "Rumah"
+    },
+    {
+     "emoji": "🐴",
+     "sub": "Kuda"
+    }
+   ],
+   "optionSay": [
+    "gorila",
+    "gigi",
+    "lebah",
+    "limau",
+    "rumah",
+    "kuda"
+   ],
+   "answers": [
+    0,
+    1
+   ],
+   "label": "G"
+  },
+  {
+   "prompt": {
+    "text": "Tt"
+   },
+   "say": "T",
+   "options": [
+    {
+     "emoji": "📺",
+     "sub": "Televisyen"
+    },
+    {
+     "emoji": "🧢",
+     "sub": "Topi"
+    },
+    {
+     "emoji": "🍋",
+     "sub": "Limau"
+    },
+    {
+     "emoji": "🔑",
+     "sub": "Kunci"
+    },
+    {
+     "emoji": "🦆",
+     "sub": "Itik"
+    },
+    {
+     "emoji": "✏️",
+     "sub": "Pensel"
+    }
+   ],
+   "optionSay": [
+    "televisyen",
+    "topi",
+    "limau",
+    "kunci",
+    "itik",
+    "pensel"
+   ],
+   "answers": [
+    0,
+    1
+   ],
+   "label": "T"
+  },
+  {
+   "prompt": {
+    "text": "Ll"
+   },
+   "say": "L",
+   "options": [
+    {
+     "emoji": "🍋",
+     "sub": "Limau"
+    },
+    {
+     "emoji": "🐝",
+     "sub": "Lebah"
+    },
+    {
+     "emoji": "🌊",
+     "sub": "Laut"
+    },
+    {
+     "emoji": "🚪",
+     "sub": "Pintu"
+    },
+    {
+     "emoji": "🐘",
+     "sub": "Gajah"
+    },
+    {
+     "emoji": "🐜",
+     "sub": "Semut"
+    }
+   ],
+   "optionSay": [
+    "limau",
+    "lebah",
+    "laut",
+    "pintu",
+    "gajah",
+    "semut"
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "label": "L"
+  },
+  {
+   "prompt": {
+    "text": "Bb"
+   },
+   "say": "B",
+   "options": [
+    {
+     "emoji": "🐦",
+     "sub": "Burung"
+    },
+    {
+     "emoji": "🌸",
+     "sub": "Bunga"
+    },
+    {
+     "emoji": "🦆",
+     "sub": "Itik"
+    },
+    {
+     "emoji": "🐘",
+     "sub": "Gajah"
+    },
+    {
+     "emoji": "🔑",
+     "sub": "Kunci"
+    },
+    {
+     "emoji": "🚚",
+     "sub": "Lori"
+    }
+   ],
+   "optionSay": [
+    "burung",
+    "bunga",
+    "itik",
+    "gajah",
+    "kunci",
+    "lori"
+   ],
+   "answers": [
+    0,
+    1
+   ],
+   "label": "B"
+  },
+  {
+   "prompt": {
+    "text": "Kk"
+   },
+   "say": "K",
+   "options": [
+    {
+     "emoji": "🔑",
+     "sub": "Kunci"
+    },
+    {
+     "emoji": "👟",
+     "sub": "Kasut"
+    },
+    {
+     "emoji": "🐦",
+     "sub": "Burung"
+    },
+    {
+     "emoji": "🌳",
+     "sub": "Pokok"
+    },
+    {
+     "emoji": "📻",
+     "sub": "Radio"
+    },
+    {
+     "emoji": "🦌",
+     "sub": "Rusa"
+    }
+   ],
+   "optionSay": [
+    "kunci",
+    "kasut",
+    "burung",
+    "pokok",
+    "radio",
+    "rusa"
+   ],
+   "answers": [
+    0,
+    1
+   ],
+   "label": "K"
+  },
+  {
+   "prompt": {
+    "text": "Pp"
+   },
+   "say": "P",
+   "options": [
+    {
+     "emoji": "🚪",
+     "sub": "Pintu"
+    },
+    {
+     "emoji": "☂️",
+     "sub": "Payung"
+    },
+    {
+     "emoji": "🌳",
+     "sub": "Pokok"
+    },
+    {
+     "emoji": "🚲",
+     "sub": "Basikal"
+    },
+    {
+     "emoji": "👕",
+     "sub": "Baju"
+    },
+    {
+     "emoji": "🍞",
+     "sub": "Roti"
+    }
+   ],
+   "optionSay": [
+    "pintu",
+    "payung",
+    "pokok",
+    "basikal",
+    "baju",
+    "roti"
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "label": "P"
+  },
+  {
+   "prompt": {
+    "text": "Rr"
+   },
+   "say": "R",
+   "options": [
+    {
+     "emoji": "🦌",
+     "sub": "Rusa"
+    },
+    {
+     "emoji": "📻",
+     "sub": "Radio"
+    },
+    {
+     "emoji": "🚗",
+     "sub": "Kereta"
+    },
+    {
+     "emoji": "🎂",
+     "sub": "Kek"
+    },
+    {
+     "emoji": "🐘",
+     "sub": "Gajah"
+    },
+    {
+     "emoji": "🧢",
+     "sub": "Topi"
+    }
+   ],
+   "optionSay": [
+    "rusa",
+    "radio",
+    "kereta",
+    "kek",
+    "gajah",
+    "topi"
+   ],
+   "answers": [
+    0,
+    1
+   ],
+   "label": "R"
+  },
+  {
+   "prompt": {
+    "text": "Ss"
+   },
+   "say": "S",
+   "options": [
+    {
+     "emoji": "🥛",
+     "sub": "Susu"
+    },
+    {
+     "emoji": "🥄",
+     "sub": "Sudu"
+    },
+    {
+     "emoji": "🦆",
+     "sub": "Itik"
+    },
+    {
+     "emoji": "🐘",
+     "sub": "Gajah"
+    },
+    {
+     "emoji": "🎸",
+     "sub": "Gitar"
+    },
+    {
+     "emoji": "🐴",
+     "sub": "Kuda"
+    }
+   ],
+   "optionSay": [
+    "susu",
+    "sudu",
+    "itik",
+    "gajah",
+    "gitar",
+    "kuda"
+   ],
+   "answers": [
+    0,
+    1
+   ],
+   "label": "S"
+  },
+  {
+   "prompt": {
+    "text": "Gg"
+   },
+   "say": "G",
+   "options": [
+    {
+     "emoji": "🎸",
+     "sub": "Gitar"
+    },
+    {
+     "emoji": "🐘",
+     "sub": "Gajah"
+    },
+    {
+     "emoji": "🦍",
+     "sub": "Gorila"
+    },
+    {
+     "emoji": "🐱",
+     "sub": "Kucing"
+    },
+    {
+     "emoji": "🛋️",
+     "sub": "Sofa"
+    },
+    {
+     "emoji": "📻",
+     "sub": "Radio"
+    }
+   ],
+   "optionSay": [
+    "gitar",
+    "gajah",
+    "gorila",
+    "kucing",
+    "sofa",
+    "radio"
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "label": "G"
+  },
+  {
+   "prompt": {
+    "text": "Tt"
+   },
+   "say": "T",
+   "options": [
+    {
+     "emoji": "🪟",
+     "sub": "Tingkap"
+    },
+    {
+     "emoji": "🥚",
+     "sub": "Telur"
+    },
+    {
+     "emoji": "📺",
+     "sub": "Televisyen"
+    },
+    {
+     "emoji": "⚽",
+     "sub": "Bola"
+    },
+    {
+     "emoji": "🐱",
+     "sub": "Kucing"
+    },
+    {
+     "emoji": "🌊",
+     "sub": "Laut"
+    }
+   ],
+   "optionSay": [
+    "tingkap",
+    "telur",
+    "televisyen",
+    "bola",
+    "kucing",
+    "laut"
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "label": "T"
+  },
+  {
+   "prompt": {
+    "text": "Ll"
+   },
+   "say": "L",
+   "options": [
+    {
+     "emoji": "💡",
+     "sub": "Lampu"
+    },
+    {
+     "emoji": "🌊",
+     "sub": "Laut"
+    },
+    {
+     "emoji": "🐝",
+     "sub": "Lebah"
+    },
+    {
+     "emoji": "🌿",
+     "sub": "Rumput"
+    },
+    {
+     "emoji": "🌙",
+     "sub": "Bulan"
+    },
+    {
+     "emoji": "📻",
+     "sub": "Radio"
+    }
+   ],
+   "optionSay": [
+    "lampu",
+    "laut",
+    "lebah",
+    "rumput",
+    "bulan",
+    "radio"
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "label": "L"
+  },
+  {
+   "prompt": {
+    "text": "Bb"
+   },
+   "say": "B",
+   "options": [
+    {
+     "emoji": "🌸",
+     "sub": "Bunga"
+    },
+    {
+     "emoji": "🌙",
+     "sub": "Bulan"
+    },
+    {
+     "emoji": "🐦",
+     "sub": "Burung"
+    },
+    {
+     "emoji": "🧢",
+     "sub": "Topi"
+    },
+    {
+     "emoji": "🥚",
+     "sub": "Telur"
+    },
+    {
+     "emoji": "🏠",
+     "sub": "Rumah"
+    }
+   ],
+   "optionSay": [
+    "bunga",
+    "bulan",
+    "burung",
+    "topi",
+    "telur",
+    "rumah"
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "label": "B"
+  },
+  {
+   "prompt": {
+    "text": "Kk"
+   },
+   "say": "K",
+   "options": [
+    {
+     "emoji": "🦶",
+     "sub": "Kaki"
+    },
+    {
+     "emoji": "🚗",
+     "sub": "Kereta"
+    },
+    {
+     "emoji": "🐝",
+     "sub": "Lebah"
+    },
+    {
+     "emoji": "🧢",
+     "sub": "Topi"
+    },
+    {
+     "emoji": "🐦",
+     "sub": "Burung"
+    },
+    {
+     "emoji": "🍞",
+     "sub": "Roti"
+    }
+   ],
+   "optionSay": [
+    "kaki",
+    "kereta",
+    "lebah",
+    "topi",
+    "burung",
+    "roti"
+   ],
+   "answers": [
+    0,
+    1
+   ],
+   "label": "K"
+  },
+  {
+   "prompt": {
+    "text": "Pp"
+   },
+   "say": "P",
+   "options": [
+    {
+     "emoji": "✏️",
+     "sub": "Pensel"
+    },
+    {
+     "emoji": "🌳",
+     "sub": "Pokok"
+    },
+    {
+     "emoji": "🍌",
+     "sub": "Pisang"
+    },
+    {
+     "emoji": "🌸",
+     "sub": "Bunga"
+    },
+    {
+     "emoji": "🐝",
+     "sub": "Lebah"
+    },
+    {
+     "emoji": "🔑",
+     "sub": "Kunci"
+    }
+   ],
+   "optionSay": [
+    "pensel",
+    "pokok",
+    "pisang",
+    "bunga",
+    "lebah",
+    "kunci"
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "label": "P"
+  },
+  {
+   "prompt": {
+    "text": "Rr"
+   },
+   "say": "R",
+   "options": [
+    {
+     "emoji": "🏠",
+     "sub": "Rumah"
+    },
+    {
+     "emoji": "📻",
+     "sub": "Radio"
+    },
+    {
+     "emoji": "☂️",
+     "sub": "Payung"
+    },
+    {
+     "emoji": "🎸",
+     "sub": "Gitar"
+    },
+    {
+     "emoji": "🥚",
+     "sub": "Telur"
+    },
+    {
+     "emoji": "🐝",
+     "sub": "Lebah"
+    }
+   ],
+   "optionSay": [
+    "rumah",
+    "radio",
+    "payung",
+    "gitar",
+    "telur",
+    "lebah"
+   ],
+   "answers": [
+    0,
+    1
+   ],
+   "label": "R"
+  },
+  {
+   "prompt": {
+    "text": "Ss"
+   },
+   "say": "S",
+   "options": [
+    {
+     "emoji": "🛋️",
+     "sub": "Sofa"
+    },
+    {
+     "emoji": "🥛",
+     "sub": "Susu"
+    },
+    {
+     "emoji": "🧦",
+     "sub": "Stoking"
+    },
+    {
+     "emoji": "🦌",
+     "sub": "Rusa"
+    },
+    {
+     "emoji": "🐝",
+     "sub": "Lebah"
+    },
+    {
+     "emoji": "🐘",
+     "sub": "Gajah"
+    }
+   ],
+   "optionSay": [
+    "sofa",
+    "susu",
+    "stoking",
+    "rusa",
+    "lebah",
+    "gajah"
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "label": "S"
+  },
+  {
+   "prompt": {
+    "text": "Gg"
+   },
+   "say": "G",
+   "options": [
+    {
+     "emoji": "🥛",
+     "sub": "Gelas"
+    },
+    {
+     "emoji": "🎸",
+     "sub": "Gitar"
+    },
+    {
+     "emoji": "🦷",
+     "sub": "Gigi"
+    },
+    {
+     "emoji": "🚗",
+     "sub": "Kereta"
+    },
+    {
+     "emoji": "📻",
+     "sub": "Radio"
+    },
+    {
+     "emoji": "💡",
+     "sub": "Lampu"
+    }
+   ],
+   "optionSay": [
+    "gelas",
+    "gitar",
+    "gigi",
+    "kereta",
+    "radio",
+    "lampu"
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "label": "G"
+  },
+  {
+   "prompt": {
+    "text": "Tt"
+   },
+   "say": "T",
+   "options": [
+    {
+     "emoji": "🥚",
+     "sub": "Telur"
+    },
+    {
+     "emoji": "🧢",
+     "sub": "Topi"
+    },
+    {
+     "emoji": "🐜",
+     "sub": "Semut"
+    },
+    {
+     "emoji": "🚗",
+     "sub": "Kereta"
+    },
+    {
+     "emoji": "🐘",
+     "sub": "Gajah"
+    },
+    {
+     "emoji": "🦶",
+     "sub": "Kaki"
+    }
+   ],
+   "optionSay": [
+    "telur",
+    "topi",
+    "semut",
+    "kereta",
+    "gajah",
+    "kaki"
+   ],
+   "answers": [
+    0,
+    1
+   ],
+   "label": "T"
+  },
+  {
+   "prompt": {
+    "text": "Ll"
+   },
+   "say": "L",
+   "options": [
+    {
+     "emoji": "🍋",
+     "sub": "Limau"
+    },
+    {
+     "emoji": "🌊",
+     "sub": "Laut"
+    },
+    {
+     "emoji": "🔑",
+     "sub": "Kunci"
+    },
+    {
+     "emoji": "🎸",
+     "sub": "Gitar"
+    },
+    {
+     "emoji": "📺",
+     "sub": "Televisyen"
+    },
+    {
+     "emoji": "👟",
+     "sub": "Kasut"
+    }
+   ],
+   "optionSay": [
+    "limau",
+    "laut",
+    "kunci",
+    "gitar",
+    "televisyen",
+    "kasut"
+   ],
+   "answers": [
+    0,
+    1
+   ],
+   "label": "L"
+  },
+  {
+   "prompt": {
+    "text": "Bb"
+   },
+   "say": "B",
+   "options": [
+    {
+     "emoji": "🐦",
+     "sub": "Burung"
+    },
+    {
+     "emoji": "🌸",
+     "sub": "Bunga"
+    },
+    {
+     "emoji": "🚗",
+     "sub": "Kereta"
+    },
+    {
+     "emoji": "🎂",
+     "sub": "Kek"
+    },
+    {
+     "emoji": "🧦",
+     "sub": "Stoking"
+    },
+    {
+     "emoji": "🍞",
+     "sub": "Roti"
+    }
+   ],
+   "optionSay": [
+    "burung",
+    "bunga",
+    "kereta",
+    "kek",
+    "stoking",
+    "roti"
+   ],
+   "answers": [
+    0,
+    1
+   ],
+   "label": "B"
+  },
+  {
+   "prompt": {
+    "text": "Kk"
+   },
+   "say": "K",
+   "options": [
+    {
+     "emoji": "🐴",
+     "sub": "Kuda"
+    },
+    {
+     "emoji": "🔑",
+     "sub": "Kunci"
+    },
+    {
+     "emoji": "🐜",
+     "sub": "Semut"
+    },
+    {
+     "emoji": "🦆",
+     "sub": "Itik"
+    },
+    {
+     "emoji": "🐦",
+     "sub": "Burung"
+    },
+    {
+     "emoji": "✏️",
+     "sub": "Pensel"
+    }
+   ],
+   "optionSay": [
+    "kuda",
+    "kunci",
+    "semut",
+    "itik",
+    "burung",
+    "pensel"
+   ],
+   "answers": [
+    0,
+    1
+   ],
+   "label": "K"
+  },
+  {
+   "prompt": {
+    "text": "Pp"
+   },
+   "say": "P",
+   "options": [
+    {
+     "emoji": "🍌",
+     "sub": "Pisang"
+    },
+    {
+     "emoji": "🚪",
+     "sub": "Pintu"
+    },
+    {
+     "emoji": "🎸",
+     "sub": "Gitar"
+    },
+    {
+     "emoji": "🌿",
+     "sub": "Rumput"
+    },
+    {
+     "emoji": "🐟",
+     "sub": "Ikan"
+    },
+    {
+     "emoji": "📻",
+     "sub": "Radio"
+    }
+   ],
+   "optionSay": [
+    "pisang",
+    "pintu",
+    "gitar",
+    "rumput",
+    "ikan",
+    "radio"
+   ],
+   "answers": [
+    0,
+    1
+   ],
+   "label": "P"
+  },
+  {
+   "prompt": {
+    "text": "Rr"
+   },
+   "say": "R",
+   "options": [
+    {
+     "emoji": "📻",
+     "sub": "Radio"
+    },
+    {
+     "emoji": "🌿",
+     "sub": "Rumput"
+    },
+    {
+     "emoji": "🦌",
+     "sub": "Rusa"
+    },
+    {
+     "emoji": "🧦",
+     "sub": "Stoking"
+    },
+    {
+     "emoji": "🐘",
+     "sub": "Gajah"
+    },
+    {
+     "emoji": "✏️",
+     "sub": "Pensel"
+    }
+   ],
+   "optionSay": [
+    "radio",
+    "rumput",
+    "rusa",
+    "stoking",
+    "gajah",
+    "pensel"
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "label": "R"
+  },
+  {
+   "prompt": {
+    "text": "Ss"
+   },
+   "say": "S",
+   "options": [
+    {
+     "emoji": "🛋️",
+     "sub": "Sofa"
+    },
+    {
+     "emoji": "🥄",
+     "sub": "Sudu"
+    },
+    {
+     "emoji": "🐦",
+     "sub": "Burung"
+    },
+    {
+     "emoji": "💡",
+     "sub": "Lampu"
+    },
+    {
+     "emoji": "🐘",
+     "sub": "Gajah"
+    },
+    {
+     "emoji": "🧢",
+     "sub": "Topi"
+    }
+   ],
+   "optionSay": [
+    "sofa",
+    "sudu",
+    "burung",
+    "lampu",
+    "gajah",
+    "topi"
+   ],
+   "answers": [
+    0,
+    1
+   ],
+   "label": "S"
+  },
+  {
+   "prompt": {
+    "text": "Gg"
+   },
+   "say": "G",
+   "options": [
+    {
+     "emoji": "🐘",
+     "sub": "Gajah"
+    },
+    {
+     "emoji": "🦍",
+     "sub": "Gorila"
+    },
+    {
+     "emoji": "🚪",
+     "sub": "Pintu"
+    },
+    {
+     "emoji": "🦆",
+     "sub": "Itik"
+    },
+    {
+     "emoji": "🐦",
+     "sub": "Burung"
+    },
+    {
+     "emoji": "🐜",
+     "sub": "Semut"
+    }
+   ],
+   "optionSay": [
+    "gajah",
+    "gorila",
+    "pintu",
+    "itik",
+    "burung",
+    "semut"
+   ],
+   "answers": [
+    0,
+    1
+   ],
+   "label": "G"
+  },
+  {
+   "prompt": {
+    "text": "Tt"
+   },
+   "say": "T",
+   "options": [
+    {
+     "emoji": "📺",
+     "sub": "Televisyen"
+    },
+    {
+     "emoji": "🥚",
+     "sub": "Telur"
+    },
+    {
+     "emoji": "🧢",
+     "sub": "Topi"
+    },
+    {
+     "emoji": "🌊",
+     "sub": "Laut"
+    },
+    {
+     "emoji": "👕",
+     "sub": "Baju"
+    },
+    {
+     "emoji": "🥛",
+     "sub": "Susu"
+    }
+   ],
+   "optionSay": [
+    "televisyen",
+    "telur",
+    "topi",
+    "laut",
+    "baju",
+    "susu"
+   ],
+   "answers": [
+    0,
+    1,
+    2
+   ],
+   "label": "T"
+  },
+  {
+   "prompt": {
+    "text": "Ll"
+   },
+   "say": "L",
+   "options": [
+    {
+     "emoji": "🌊",
+     "sub": "Laut"
+    },
+    {
+     "emoji": "💡",
+     "sub": "Lampu"
+    },
+    {
+     "emoji": "🐟",
+     "sub": "Ikan"
+    },
+    {
+     "emoji": "📻",
+     "sub": "Radio"
+    },
+    {
+     "emoji": "🦆",
+     "sub": "Itik"
+    },
+    {
+     "emoji": "🌙",
+     "sub": "Bulan"
+    }
+   ],
+   "optionSay": [
+    "laut",
+    "lampu",
+    "ikan",
+    "radio",
+    "itik",
+    "bulan"
+   ],
+   "answers": [
+    0,
+    1
+   ],
+   "label": "L"
+  }
+ ]
+}

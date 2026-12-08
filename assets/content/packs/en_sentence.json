@@ -1,0 +1,802 @@
+{
+ "id": "en_sentence",
+ "template": "pick",
+ "lang": "en",
+ "rounds": 20,
+ "title": {
+  "ms": "Baca Ayat (English)",
+  "en": "Read the Sentence",
+  "zh": "读英语句子"
+ },
+ "icon": "📝",
+ "sticker": "🦊",
+ "instruction": {
+  "ms": "Lihat gambar. Pilih ayat English yang betul!",
+  "en": "Look at the picture. Pick the right sentence!",
+  "zh": "看图,选出正确的英语句子!"
+ },
+ "items": [
+  {
+   "prompt": {
+    "emoji": "🦇"
+   },
+   "options": [
+    {
+     "text": "This is a bat."
+    },
+    {
+     "text": "This is a cat."
+    },
+    {
+     "text": "This is a hat."
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    "This is a bat.",
+    "This is a cat.",
+    "This is a hat."
+   ],
+   "optionAspect": 4.2
+  },
+  {
+   "prompt": {
+    "emoji": "🦊"
+   },
+   "options": [
+    {
+     "text": "A fox runs fast."
+    },
+    {
+     "text": "A fox is sleeping."
+    },
+    {
+     "text": "A dog runs fast."
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    "A fox runs fast.",
+    "A fox is sleeping.",
+    "A dog runs fast."
+   ],
+   "optionAspect": 4.2
+  },
+  {
+   "prompt": {
+    "emoji": "👗"
+   },
+   "options": [
+    {
+     "text": "It is a beautiful dress."
+    },
+    {
+     "text": "It is a big hat."
+    },
+    {
+     "text": "It is a red shoe."
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    "It is a beautiful dress.",
+    "It is a big hat.",
+    "It is a red shoe."
+   ],
+   "optionAspect": 4.2
+  },
+  {
+   "prompt": {
+    "emoji": "😴"
+   },
+   "options": [
+    {
+     "text": "The boy is sleeping."
+    },
+    {
+     "text": "The boy is eating."
+    },
+    {
+     "text": "The boy is running."
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    "The boy is sleeping.",
+    "The boy is eating.",
+    "The boy is running."
+   ],
+   "optionAspect": 4.2
+  },
+  {
+   "prompt": {
+    "emoji": "🏊"
+   },
+   "options": [
+    {
+     "text": "He is swimming."
+    },
+    {
+     "text": "He is reading."
+    },
+    {
+     "text": "He is cooking."
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    "He is swimming.",
+    "He is reading.",
+    "He is cooking."
+   ],
+   "optionAspect": 4.2
+  },
+  {
+   "prompt": {
+    "emoji": "🚴"
+   },
+   "options": [
+    {
+     "text": "She rides a bike."
+    },
+    {
+     "text": "She rides a horse."
+    },
+    {
+     "text": "She reads a book."
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    "She rides a bike.",
+    "She rides a horse.",
+    "She reads a book."
+   ],
+   "optionAspect": 4.2
+  },
+  {
+   "prompt": {
+    "emoji": "📖"
+   },
+   "options": [
+    {
+     "text": "This is a book."
+    },
+    {
+     "text": "This is a bag."
+    },
+    {
+     "text": "This is a ball."
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    "This is a book.",
+    "This is a bag.",
+    "This is a ball."
+   ],
+   "optionAspect": 4.2
+  },
+  {
+   "prompt": {
+    "emoji": "🍎"
+   },
+   "options": [
+    {
+     "text": "The apple is red."
+    },
+    {
+     "text": "The apple is blue."
+    },
+    {
+     "text": "The banana is red."
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    "The apple is red.",
+    "The apple is blue.",
+    "The banana is red."
+   ],
+   "optionAspect": 4.2
+  },
+  {
+   "prompt": {
+    "emoji": "🍌"
+   },
+   "options": [
+    {
+     "text": "The banana is yellow."
+    },
+    {
+     "text": "The banana is blue."
+    },
+    {
+     "text": "The apple is yellow."
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    "The banana is yellow.",
+    "The banana is blue.",
+    "The apple is yellow."
+   ],
+   "optionAspect": 4.2
+  },
+  {
+   "prompt": {
+    "emoji": "🐟"
+   },
+   "options": [
+    {
+     "text": "The fish can swim."
+    },
+    {
+     "text": "The fish can fly."
+    },
+    {
+     "text": "The bird can swim."
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    "The fish can swim.",
+    "The fish can fly.",
+    "The bird can swim."
+   ],
+   "optionAspect": 4.2
+  },
+  {
+   "prompt": {
+    "emoji": "🐦"
+   },
+   "options": [
+    {
+     "text": "The bird can fly."
+    },
+    {
+     "text": "The bird can read."
+    },
+    {
+     "text": "The cow can fly."
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    "The bird can fly.",
+    "The bird can read.",
+    "The cow can fly."
+   ],
+   "optionAspect": 4.2
+  },
+  {
+   "prompt": {
+    "emoji": "🌞"
+   },
+   "options": [
+    {
+     "text": "The sun is hot."
+    },
+    {
+     "text": "The moon is hot."
+    },
+    {
+     "text": "The sun is cold."
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    "The sun is hot.",
+    "The moon is hot.",
+    "The sun is cold."
+   ],
+   "optionAspect": 4.2
+  },
+  {
+   "prompt": {
+    "emoji": "🌧️"
+   },
+   "options": [
+    {
+     "text": "It is raining."
+    },
+    {
+     "text": "It is sunny."
+    },
+    {
+     "text": "It is snowing."
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    "It is raining.",
+    "It is sunny.",
+    "It is snowing."
+   ],
+   "optionAspect": 4.2
+  },
+  {
+   "prompt": {
+    "emoji": "⚽"
+   },
+   "options": [
+    {
+     "text": "I kick the ball."
+    },
+    {
+     "text": "I eat the ball."
+    },
+    {
+     "text": "I kick the cup."
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    "I kick the ball.",
+    "I eat the ball.",
+    "I kick the cup."
+   ],
+   "optionAspect": 4.2
+  },
+  {
+   "prompt": {
+    "emoji": "🐘"
+   },
+   "options": [
+    {
+     "text": "The elephant is big."
+    },
+    {
+     "text": "The ant is big."
+    },
+    {
+     "text": "The elephant is small."
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    "The elephant is big.",
+    "The ant is big.",
+    "The elephant is small."
+   ],
+   "optionAspect": 4.2
+  },
+  {
+   "prompt": {
+    "emoji": "🐜"
+   },
+   "options": [
+    {
+     "text": "The ant is small."
+    },
+    {
+     "text": "The ant is big."
+    },
+    {
+     "text": "The elephant is small."
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    "The ant is small.",
+    "The ant is big.",
+    "The elephant is small."
+   ],
+   "optionAspect": 4.2
+  },
+  {
+   "prompt": {
+    "emoji": "🎂"
+   },
+   "options": [
+    {
+     "text": "This is a cake."
+    },
+    {
+     "text": "This is a car."
+    },
+    {
+     "text": "This is a cat."
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    "This is a cake.",
+    "This is a car.",
+    "This is a cat."
+   ],
+   "optionAspect": 4.2
+  },
+  {
+   "prompt": {
+    "emoji": "🚌"
+   },
+   "options": [
+    {
+     "text": "I go by bus."
+    },
+    {
+     "text": "I go by boat."
+    },
+    {
+     "text": "I go by plane."
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    "I go by bus.",
+    "I go by boat.",
+    "I go by plane."
+   ],
+   "optionAspect": 4.2
+  },
+  {
+   "prompt": {
+    "emoji": "✈️"
+   },
+   "options": [
+    {
+     "text": "The plane is in the sky."
+    },
+    {
+     "text": "The plane is in the sea."
+    },
+    {
+     "text": "The ship is in the sky."
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    "The plane is in the sky.",
+    "The plane is in the sea.",
+    "The ship is in the sky."
+   ],
+   "optionAspect": 4.2
+  },
+  {
+   "prompt": {
+    "emoji": "🚢"
+   },
+   "options": [
+    {
+     "text": "The ship is on the sea."
+    },
+    {
+     "text": "The ship is in the sky."
+    },
+    {
+     "text": "The car is on the sea."
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    "The ship is on the sea.",
+    "The ship is in the sky.",
+    "The car is on the sea."
+   ],
+   "optionAspect": 4.2
+  },
+  {
+   "prompt": {
+    "emoji": "🐶"
+   },
+   "options": [
+    {
+     "text": "This is a dog."
+    },
+    {
+     "text": "This is a duck."
+    },
+    {
+     "text": "This is a doll."
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    "This is a dog.",
+    "This is a duck.",
+    "This is a doll."
+   ],
+   "optionAspect": 4.2
+  },
+  {
+   "prompt": {
+    "emoji": "🦆"
+   },
+   "options": [
+    {
+     "text": "This is a duck."
+    },
+    {
+     "text": "This is a dog."
+    },
+    {
+     "text": "This is a drum."
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    "This is a duck.",
+    "This is a dog.",
+    "This is a drum."
+   ],
+   "optionAspect": 4.2
+  },
+  {
+   "prompt": {
+    "emoji": "🥚"
+   },
+   "options": [
+    {
+     "text": "This is an egg."
+    },
+    {
+     "text": "This is an apple."
+    },
+    {
+     "text": "This is a cup."
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    "This is an egg.",
+    "This is an apple.",
+    "This is a cup."
+   ],
+   "optionAspect": 4.2
+  },
+  {
+   "prompt": {
+    "emoji": "🐄"
+   },
+   "options": [
+    {
+     "text": "The cow says moo."
+    },
+    {
+     "text": "The cat says moo."
+    },
+    {
+     "text": "The cow says quack."
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    "The cow says moo.",
+    "The cat says moo.",
+    "The cow says quack."
+   ],
+   "optionAspect": 4.2
+  },
+  {
+   "prompt": {
+    "emoji": "🐔"
+   },
+   "options": [
+    {
+     "text": "The hen lays eggs."
+    },
+    {
+     "text": "The cow lays eggs."
+    },
+    {
+     "text": "The hen reads books."
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    "The hen lays eggs.",
+    "The cow lays eggs.",
+    "The hen reads books."
+   ],
+   "optionAspect": 4.2
+  },
+  {
+   "prompt": {
+    "emoji": "🪥"
+   },
+   "options": [
+    {
+     "text": "I brush my teeth."
+    },
+    {
+     "text": "I brush my shoes."
+    },
+    {
+     "text": "I eat my teeth."
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    "I brush my teeth.",
+    "I brush my shoes.",
+    "I eat my teeth."
+   ],
+   "optionAspect": 4.2
+  },
+  {
+   "prompt": {
+    "emoji": "🛁"
+   },
+   "options": [
+    {
+     "text": "He takes a bath."
+    },
+    {
+     "text": "He takes a bus."
+    },
+    {
+     "text": "He takes a book."
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    "He takes a bath.",
+    "He takes a bus.",
+    "He takes a book."
+   ],
+   "optionAspect": 4.2
+  },
+  {
+   "prompt": {
+    "emoji": "🍚"
+   },
+   "options": [
+    {
+     "text": "I eat rice."
+    },
+    {
+     "text": "I drink rice."
+    },
+    {
+     "text": "I eat books."
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    "I eat rice.",
+    "I drink rice.",
+    "I eat books."
+   ],
+   "optionAspect": 4.2
+  },
+  {
+   "prompt": {
+    "emoji": "🥛"
+   },
+   "options": [
+    {
+     "text": "I drink milk."
+    },
+    {
+     "text": "I eat milk."
+    },
+    {
+     "text": "I drink sand."
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    "I drink milk.",
+    "I eat milk.",
+    "I drink sand."
+   ],
+   "optionAspect": 4.2
+  },
+  {
+   "prompt": {
+    "emoji": "🎈"
+   },
+   "options": [
+    {
+     "text": "The balloon is red."
+    },
+    {
+     "text": "The balloon is green."
+    },
+    {
+     "text": "The ball is red."
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    "The balloon is red.",
+    "The balloon is green.",
+    "The ball is red."
+   ],
+   "optionAspect": 4.2
+  },
+  {
+   "prompt": {
+    "emoji": "🐸"
+   },
+   "options": [
+    {
+     "text": "The frog can jump."
+    },
+    {
+     "text": "The frog can fly."
+    },
+    {
+     "text": "The frog can read."
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    "The frog can jump.",
+    "The frog can fly.",
+    "The frog can read."
+   ],
+   "optionAspect": 4.2
+  },
+  {
+   "prompt": {
+    "emoji": "🚂"
+   },
+   "options": [
+    {
+     "text": "This is a train."
+    },
+    {
+     "text": "This is a tree."
+    },
+    {
+     "text": "This is a tray."
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    "This is a train.",
+    "This is a tree.",
+    "This is a tray."
+   ],
+   "optionAspect": 4.2
+  },
+  {
+   "prompt": {
+    "emoji": "🔥"
+   },
+   "options": [
+    {
+     "text": "The fire is hot."
+    },
+    {
+     "text": "The fire is cold."
+    },
+    {
+     "text": "The ice is hot."
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    "The fire is hot.",
+    "The fire is cold.",
+    "The ice is hot."
+   ],
+   "optionAspect": 4.2
+  },
+  {
+   "prompt": {
+    "emoji": "🍦"
+   },
+   "options": [
+    {
+     "text": "The ice cream is cold."
+    },
+    {
+     "text": "The ice cream is hot."
+    },
+    {
+     "text": "The fire is cold."
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    "The ice cream is cold.",
+    "The ice cream is hot.",
+    "The fire is cold."
+   ],
+   "optionAspect": 4.2
+  }
+ ]
+}

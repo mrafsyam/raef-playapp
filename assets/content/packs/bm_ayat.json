@@ -1,0 +1,710 @@
+{
+ "id": "bm_ayat",
+ "template": "pick",
+ "lang": "ms",
+ "rounds": 20,
+ "title": {
+  "ms": "Baca Ayat",
+  "en": "Read a Sentence (BM)",
+  "zh": "读马来语句子"
+ },
+ "icon": "📜",
+ "sticker": "🐸",
+ "instruction": {
+  "ms": "Lihat gambar. Pilih ayat yang betul!",
+  "en": "Look at the picture. Pick the right Malay sentence!",
+  "zh": "看图,选出正确的句子!"
+ },
+ "items": [
+  {
+   "prompt": {
+    "emoji": "😴"
+   },
+   "options": [
+    {
+     "text": "Adik sedang tidur."
+    },
+    {
+     "text": "Adik sedang makan."
+    },
+    {
+     "text": "Adik sedang mandi."
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    "Adik sedang tidur.",
+    "Adik sedang makan.",
+    "Adik sedang mandi."
+   ],
+   "optionAspect": 4.2
+  },
+  {
+   "prompt": {
+    "emoji": "🏊"
+   },
+   "options": [
+    {
+     "text": "Abang sedang berenang."
+    },
+    {
+     "text": "Abang sedang membaca."
+    },
+    {
+     "text": "Abang sedang memasak."
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    "Abang sedang berenang.",
+    "Abang sedang membaca.",
+    "Abang sedang memasak."
+   ],
+   "optionAspect": 4.2
+  },
+  {
+   "prompt": {
+    "emoji": "🚴"
+   },
+   "options": [
+    {
+     "text": "Kakak naik basikal."
+    },
+    {
+     "text": "Kakak naik kuda."
+    },
+    {
+     "text": "Kakak naik kapal."
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    "Kakak naik basikal.",
+    "Kakak naik kuda.",
+    "Kakak naik kapal."
+   ],
+   "optionAspect": 4.2
+  },
+  {
+   "prompt": {
+    "emoji": "📖"
+   },
+   "options": [
+    {
+     "text": "Ini buku."
+    },
+    {
+     "text": "Ini bola."
+    },
+    {
+     "text": "Ini baju."
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    "Ini buku.",
+    "Ini bola.",
+    "Ini baju."
+   ],
+   "optionAspect": 4.2
+  },
+  {
+   "prompt": {
+    "emoji": "🍎"
+   },
+   "options": [
+    {
+     "text": "Epal itu merah."
+    },
+    {
+     "text": "Epal itu biru."
+    },
+    {
+     "text": "Pisang itu merah."
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    "Epal itu merah.",
+    "Epal itu biru.",
+    "Pisang itu merah."
+   ],
+   "optionAspect": 4.2
+  },
+  {
+   "prompt": {
+    "emoji": "🍌"
+   },
+   "options": [
+    {
+     "text": "Pisang itu kuning."
+    },
+    {
+     "text": "Pisang itu biru."
+    },
+    {
+     "text": "Epal itu kuning."
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    "Pisang itu kuning.",
+    "Pisang itu biru.",
+    "Epal itu kuning."
+   ],
+   "optionAspect": 4.2
+  },
+  {
+   "prompt": {
+    "emoji": "🐟"
+   },
+   "options": [
+    {
+     "text": "Ikan boleh berenang."
+    },
+    {
+     "text": "Ikan boleh terbang."
+    },
+    {
+     "text": "Burung boleh berenang."
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    "Ikan boleh berenang.",
+    "Ikan boleh terbang.",
+    "Burung boleh berenang."
+   ],
+   "optionAspect": 4.2
+  },
+  {
+   "prompt": {
+    "emoji": "🐦"
+   },
+   "options": [
+    {
+     "text": "Burung boleh terbang."
+    },
+    {
+     "text": "Burung boleh membaca."
+    },
+    {
+     "text": "Lembu boleh terbang."
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    "Burung boleh terbang.",
+    "Burung boleh membaca.",
+    "Lembu boleh terbang."
+   ],
+   "optionAspect": 4.2
+  },
+  {
+   "prompt": {
+    "emoji": "🌞"
+   },
+   "options": [
+    {
+     "text": "Matahari panas."
+    },
+    {
+     "text": "Bulan panas."
+    },
+    {
+     "text": "Matahari sejuk."
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    "Matahari panas.",
+    "Bulan panas.",
+    "Matahari sejuk."
+   ],
+   "optionAspect": 4.2
+  },
+  {
+   "prompt": {
+    "emoji": "🌧️"
+   },
+   "options": [
+    {
+     "text": "Hari hujan."
+    },
+    {
+     "text": "Hari panas."
+    },
+    {
+     "text": "Hari cerah."
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    "Hari hujan.",
+    "Hari panas.",
+    "Hari cerah."
+   ],
+   "optionAspect": 4.2
+  },
+  {
+   "prompt": {
+    "emoji": "⚽"
+   },
+   "options": [
+    {
+     "text": "Saya tendang bola."
+    },
+    {
+     "text": "Saya makan bola."
+    },
+    {
+     "text": "Saya tendang cawan."
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    "Saya tendang bola.",
+    "Saya makan bola.",
+    "Saya tendang cawan."
+   ],
+   "optionAspect": 4.2
+  },
+  {
+   "prompt": {
+    "emoji": "🐘"
+   },
+   "options": [
+    {
+     "text": "Gajah itu besar."
+    },
+    {
+     "text": "Semut itu besar."
+    },
+    {
+     "text": "Gajah itu kecil."
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    "Gajah itu besar.",
+    "Semut itu besar.",
+    "Gajah itu kecil."
+   ],
+   "optionAspect": 4.2
+  },
+  {
+   "prompt": {
+    "emoji": "🐜"
+   },
+   "options": [
+    {
+     "text": "Semut itu kecil."
+    },
+    {
+     "text": "Semut itu besar."
+    },
+    {
+     "text": "Gajah itu kecil."
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    "Semut itu kecil.",
+    "Semut itu besar.",
+    "Gajah itu kecil."
+   ],
+   "optionAspect": 4.2
+  },
+  {
+   "prompt": {
+    "emoji": "🎂"
+   },
+   "options": [
+    {
+     "text": "Ini kek."
+    },
+    {
+     "text": "Ini kereta."
+    },
+    {
+     "text": "Ini kucing."
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    "Ini kek.",
+    "Ini kereta.",
+    "Ini kucing."
+   ],
+   "optionAspect": 4.2
+  },
+  {
+   "prompt": {
+    "emoji": "🚌"
+   },
+   "options": [
+    {
+     "text": "Saya naik bas."
+    },
+    {
+     "text": "Saya naik bot."
+    },
+    {
+     "text": "Saya naik kapal terbang."
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    "Saya naik bas.",
+    "Saya naik bot.",
+    "Saya naik kapal terbang."
+   ],
+   "optionAspect": 4.2
+  },
+  {
+   "prompt": {
+    "emoji": "✈️"
+   },
+   "options": [
+    {
+     "text": "Kapal terbang di langit."
+    },
+    {
+     "text": "Kapal terbang di laut."
+    },
+    {
+     "text": "Kapal di langit."
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    "Kapal terbang di langit.",
+    "Kapal terbang di laut.",
+    "Kapal di langit."
+   ],
+   "optionAspect": 4.2
+  },
+  {
+   "prompt": {
+    "emoji": "🐄"
+   },
+   "options": [
+    {
+     "text": "Lembu makan rumput."
+    },
+    {
+     "text": "Lembu makan buku."
+    },
+    {
+     "text": "Ikan makan rumput."
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    "Lembu makan rumput.",
+    "Lembu makan buku.",
+    "Ikan makan rumput."
+   ],
+   "optionAspect": 4.2
+  },
+  {
+   "prompt": {
+    "emoji": "🐔"
+   },
+   "options": [
+    {
+     "text": "Ayam bertelur."
+    },
+    {
+     "text": "Lembu bertelur."
+    },
+    {
+     "text": "Ayam membaca."
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    "Ayam bertelur.",
+    "Lembu bertelur.",
+    "Ayam membaca."
+   ],
+   "optionAspect": 4.2
+  },
+  {
+   "prompt": {
+    "emoji": "🪥"
+   },
+   "options": [
+    {
+     "text": "Saya gosok gigi."
+    },
+    {
+     "text": "Saya gosok kasut."
+    },
+    {
+     "text": "Saya makan gigi."
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    "Saya gosok gigi.",
+    "Saya gosok kasut.",
+    "Saya makan gigi."
+   ],
+   "optionAspect": 4.2
+  },
+  {
+   "prompt": {
+    "emoji": "🛁"
+   },
+   "options": [
+    {
+     "text": "Adik mandi."
+    },
+    {
+     "text": "Adik memasak."
+    },
+    {
+     "text": "Adik menulis."
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    "Adik mandi.",
+    "Adik memasak.",
+    "Adik menulis."
+   ],
+   "optionAspect": 4.2
+  },
+  {
+   "prompt": {
+    "emoji": "🍚"
+   },
+   "options": [
+    {
+     "text": "Saya makan nasi."
+    },
+    {
+     "text": "Saya minum nasi."
+    },
+    {
+     "text": "Saya makan buku."
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    "Saya makan nasi.",
+    "Saya minum nasi.",
+    "Saya makan buku."
+   ],
+   "optionAspect": 4.2
+  },
+  {
+   "prompt": {
+    "emoji": "🥛"
+   },
+   "options": [
+    {
+     "text": "Saya minum susu."
+    },
+    {
+     "text": "Saya makan susu."
+    },
+    {
+     "text": "Saya minum pasir."
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    "Saya minum susu.",
+    "Saya makan susu.",
+    "Saya minum pasir."
+   ],
+   "optionAspect": 4.2
+  },
+  {
+   "prompt": {
+    "emoji": "🎈"
+   },
+   "options": [
+    {
+     "text": "Belon itu merah."
+    },
+    {
+     "text": "Belon itu hijau."
+    },
+    {
+     "text": "Bola itu merah."
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    "Belon itu merah.",
+    "Belon itu hijau.",
+    "Bola itu merah."
+   ],
+   "optionAspect": 4.2
+  },
+  {
+   "prompt": {
+    "emoji": "🐸"
+   },
+   "options": [
+    {
+     "text": "Katak melompat."
+    },
+    {
+     "text": "Katak terbang."
+    },
+    {
+     "text": "Katak membaca."
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    "Katak melompat.",
+    "Katak terbang.",
+    "Katak membaca."
+   ],
+   "optionAspect": 4.2
+  },
+  {
+   "prompt": {
+    "emoji": "🚂"
+   },
+   "options": [
+    {
+     "text": "Ini kereta api."
+    },
+    {
+     "text": "Ini pokok."
+    },
+    {
+     "text": "Ini dulang."
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    "Ini kereta api.",
+    "Ini pokok.",
+    "Ini dulang."
+   ],
+   "optionAspect": 4.2
+  },
+  {
+   "prompt": {
+    "emoji": "🐱"
+   },
+   "options": [
+    {
+     "text": "Ini kucing."
+    },
+    {
+     "text": "Ini kuda."
+    },
+    {
+     "text": "Ini kunci."
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    "Ini kucing.",
+    "Ini kuda.",
+    "Ini kunci."
+   ],
+   "optionAspect": 4.2
+  },
+  {
+   "prompt": {
+    "emoji": "🔥"
+   },
+   "options": [
+    {
+     "text": "Api itu panas."
+    },
+    {
+     "text": "Api itu sejuk."
+    },
+    {
+     "text": "Ais itu panas."
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    "Api itu panas.",
+    "Api itu sejuk.",
+    "Ais itu panas."
+   ],
+   "optionAspect": 4.2
+  },
+  {
+   "prompt": {
+    "emoji": "🍦"
+   },
+   "options": [
+    {
+     "text": "Ais krim itu sejuk."
+    },
+    {
+     "text": "Ais krim itu panas."
+    },
+    {
+     "text": "Api itu sejuk."
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    "Ais krim itu sejuk.",
+    "Ais krim itu panas.",
+    "Api itu sejuk."
+   ],
+   "optionAspect": 4.2
+  },
+  {
+   "prompt": {
+    "emoji": "🌙"
+   },
+   "options": [
+    {
+     "text": "Saya nampak bulan."
+    },
+    {
+     "text": "Saya nampak matahari."
+    },
+    {
+     "text": "Saya nampak laut."
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    "Saya nampak bulan.",
+    "Saya nampak matahari.",
+    "Saya nampak laut."
+   ],
+   "optionAspect": 4.2
+  },
+  {
+   "prompt": {
+    "emoji": "🚗"
+   },
+   "options": [
+    {
+     "text": "Ayah memandu kereta."
+    },
+    {
+     "text": "Ayah memandu kapal."
+    },
+    {
+     "text": "Ayah membaca kereta."
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    "Ayah memandu kereta.",
+    "Ayah memandu kapal.",
+    "Ayah membaca kereta."
+   ],
+   "optionAspect": 4.2
+  }
+ ]
+}
