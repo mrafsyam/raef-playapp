@@ -471,19 +471,23 @@ class _Scene extends StatelessWidget {
           w = c.maxWidth;
           h = w / 0.8;
         }
+        // place: x = centre (stage width), y = bottom (stage height), s = box size (stage height).
         Widget placed(Gift g) {
           final p = g.place!;
           final s = (p['s'] as num).toDouble() * h;
           return Positioned(
             left: (p['x'] as num).toDouble() * w - s / 2,
-            top: (p['y'] as num).toDouble() * h - s / 2,
+            top: (p['y'] as num).toDouble() * h - s,
             child: GiftIcon(g, size: s),
           );
         }
 
-        final back = owned.where((g) => g.place != null && g.place!['back'] == true).toList();
-        final front = owned.where((g) => g.place != null && g.place!['back'] != true).toList();
-        final raefH = h * 0.72;
+        const raefFoot = 0.9;
+        final onGround = owned.where((g) => g.place != null).toList()
+          ..sort((a, b) => (a.place!['y'] as num).compareTo(b.place!['y'] as num));
+        final back = onGround.where((g) => (g.place!['y'] as num) <= raefFoot).toList();
+        final front = onGround.where((g) => (g.place!['y'] as num) > raefFoot).toList();
+        final raefH = h * 0.66;
         return Center(
           child: ClipRRect(
             borderRadius: BorderRadius.circular(28),
@@ -493,62 +497,15 @@ class _Scene extends StatelessWidget {
               child: Stack(
                 clipBehavior: Clip.hardEdge,
                 children: [
-                  // stage: night sky, hills and a spotlight
-                  Positioned.fill(
-                    child: DecoratedBox(
-                      decoration: const BoxDecoration(
-                        gradient: LinearGradient(
-                          begin: Alignment.topCenter,
-                          end: Alignment.bottomCenter,
-                          colors: [Color(0xFF283593), Color(0xFF5C6BC0), Color(0xFF9FA8DA)],
-                        ),
-                      ),
-                    ),
-                  ),
-                  const Positioned.fill(child: Sparkles(count: 25)),
-                  Positioned(
-                    left: -w * 0.2,
-                    right: -w * 0.2,
-                    top: h * 0.66,
-                    bottom: -h * 0.3,
-                    child: Container(
-                      decoration: const BoxDecoration(
-                        color: Color(0xFF66BB6A),
-                        borderRadius: BorderRadius.all(Radius.elliptical(400, 120)),
-                      ),
-                    ),
-                  ),
-                  Positioned(
-                    left: w * 0.22,
-                    width: w * 0.56,
-                    top: h * 0.83,
-                    height: h * 0.1,
-                    child: Container(
-                      decoration: BoxDecoration(
-                        color: Colors.white.withValues(alpha: 0.35),
-                        borderRadius: const BorderRadius.all(Radius.elliptical(200, 40)),
-                      ),
-                    ),
-                  ),
-                  if (owned.any((g) => g.id == 'trophy'))
-                    Positioned(
-                      left: w * 0.8,
-                      width: w * 0.12,
-                      top: h * 0.53,
-                      height: h * 0.1,
-                      child: Container(
-                        decoration: BoxDecoration(
-                          gradient: const LinearGradient(colors: [Color(0xFFFFE082), Color(0xFFFFA000)]),
-                          borderRadius: BorderRadius.circular(6),
-                        ),
-                      ),
-                    ),
+                  // stage: night-time park (drawn by tools/draw_scene.py)
+                  Positioned.fill(child: Image.asset('assets/images/gifts/scene_bg.jpg', fit: BoxFit.cover)),
+                  Positioned(left: 0, right: 0, top: 0, height: h * 0.42, child: const Sparkles(count: 18)),
                   for (final g in back) placed(g),
                   AnimatedBuilder(
                     animation: bob,
                     builder: (context, child) => Positioned(
                       left: w / 2 - raefH * RaefDressed.aspect / 2,
-                      top: h * 0.9 - raefH - sin(bob.value * 2 * pi).abs() * h * 0.012,
+                      top: h * raefFoot - raefH - sin(bob.value * 2 * pi).abs() * h * 0.012,
                       child: child!,
                     ),
                     child: RaefDressed(height: raefH, worn: owned),
