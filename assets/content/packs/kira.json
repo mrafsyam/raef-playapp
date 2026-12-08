@@ -1,7 +1,7 @@
 {
  "id": "kira",
  "template": "pick",
- "rounds": 20,
+ "rounds": 12,
  "title": {
   "ms": "Jom Kira",
   "en": "Let's Count",

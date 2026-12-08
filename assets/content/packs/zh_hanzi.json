@@ -2,7 +2,7 @@
  "id": "zh_hanzi",
  "template": "pick",
  "lang": "zh",
- "rounds": 20,
+ "rounds": 12,
  "title": {
   "ms": "Hanzi Mudah",
   "en": "Simple Hanzi",

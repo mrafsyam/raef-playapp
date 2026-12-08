@@ -1,7 +1,7 @@
 {
  "id": "duit",
  "template": "pick",
- "rounds": 20,
+ "rounds": 12,
  "title": {
   "ms": "Duit",
   "en": "Money",

@@ -1,7 +1,7 @@
 {
  "id": "besar_kecil",
  "template": "pick",
- "rounds": 20,
+ "rounds": 12,
  "title": {
   "ms": "Besar & Kecil",
   "en": "Big & Small",

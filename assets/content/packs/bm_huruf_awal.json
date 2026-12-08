@@ -2,7 +2,7 @@
  "id": "bm_huruf_awal",
  "template": "pick",
  "lang": "ms",
- "rounds": 20,
+ "rounds": 12,
  "title": {
   "ms": "Huruf Awal",
   "en": "First Letter (BM)",

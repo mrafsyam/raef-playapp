@@ -1,7 +1,7 @@
 {
  "id": "world_map",
  "template": "map",
- "rounds": 20,
+ "rounds": 12,
  "title": {
   "ms": "Peta Dunia",
   "en": "World Map",

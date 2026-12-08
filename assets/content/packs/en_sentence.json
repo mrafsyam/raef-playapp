@@ -2,7 +2,7 @@
  "id": "en_sentence",
  "template": "pick",
  "lang": "en",
- "rounds": 20,
+ "rounds": 12,
  "title": {
   "ms": "Baca Ayat (English)",
   "en": "Read the Sentence",
