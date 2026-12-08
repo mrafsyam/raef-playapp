@@ -1,0 +1,635 @@
+{
+ "id": "en_everyday",
+ "template": "build_word",
+ "lang": "en",
+ "rounds": 6,
+ "title": {
+  "ms": "Eja Perkataan Harian",
+  "en": "Spell Everyday Words",
+  "zh": "拼日常单词"
+ },
+ "icon": "🛋️",
+ "sticker": "🦜",
+ "instruction": {
+  "ms": "Dengar, kemudian eja perkataan (English).",
+  "en": "Listen, then spell the word.",
+  "zh": "听一听,拼出英文单词。"
+ },
+ "items": [
+  {
+   "visual": {
+    "emoji": "🍽️"
+   },
+   "parts": [
+    "E",
+    "A",
+    "T"
+   ],
+   "given": [],
+   "extra": [
+    "I",
+    "B"
+   ],
+   "say": "eat"
+  },
+  {
+   "visual": {
+    "emoji": "🥤"
+   },
+   "parts": [
+    "D",
+    "R",
+    "I",
+    "N",
+    "K"
+   ],
+   "given": [],
+   "extra": [
+    "S"
+   ],
+   "say": "drink"
+  },
+  {
+   "visual": {
+    "emoji": "😴"
+   },
+   "parts": [
+    "S",
+    "L",
+    "E",
+    "E",
+    "P"
+   ],
+   "given": [],
+   "extra": [
+    "U"
+   ],
+   "say": "sleep"
+  },
+  {
+   "visual": {
+    "emoji": "🏃"
+   },
+   "parts": [
+    "R",
+    "U",
+    "N"
+   ],
+   "given": [],
+   "extra": [
+    "K",
+    "A"
+   ],
+   "say": "run"
+  },
+  {
+   "visual": {
+    "emoji": "📖"
+   },
+   "parts": [
+    "R",
+    "E",
+    "A",
+    "D"
+   ],
+   "given": [],
+   "extra": [
+    "Y",
+    "N"
+   ],
+   "say": "read"
+  },
+  {
+   "visual": {
+    "emoji": "🏊"
+   },
+   "parts": [
+    "S",
+    "W",
+    "I",
+    "M"
+   ],
+   "given": [],
+   "extra": [
+    "G",
+    "U"
+   ],
+   "say": "swim"
+  },
+  {
+   "visual": {
+    "emoji": "🎤"
+   },
+   "parts": [
+    "S",
+    "I",
+    "N",
+    "G"
+   ],
+   "given": [],
+   "extra": [
+    "W",
+    "H"
+   ],
+   "say": "sing"
+  },
+  {
+   "visual": {
+    "emoji": "🍳"
+   },
+   "parts": [
+    "C",
+    "O",
+    "O",
+    "K"
+   ],
+   "given": [],
+   "extra": [
+    "S",
+    "P"
+   ],
+   "say": "cook"
+  },
+  {
+   "visual": {
+    "emoji": "💃"
+   },
+   "parts": [
+    "D",
+    "A",
+    "N",
+    "C",
+    "E"
+   ],
+   "given": [],
+   "extra": [
+    "R"
+   ],
+   "say": "dance"
+  },
+  {
+   "visual": {
+    "emoji": "😢"
+   },
+   "parts": [
+    "C",
+    "R",
+    "Y"
+   ],
+   "given": [],
+   "extra": [
+    "I",
+    "G"
+   ],
+   "say": "cry"
+  },
+  {
+   "visual": {
+    "emoji": "😂"
+   },
+   "parts": [
+    "L",
+    "A",
+    "U",
+    "G",
+    "H"
+   ],
+   "given": [],
+   "extra": [
+    "S"
+   ],
+   "say": "laugh"
+  },
+  {
+   "visual": {
+    "emoji": "🚶"
+   },
+   "parts": [
+    "W",
+    "A",
+    "L",
+    "K"
+   ],
+   "given": [],
+   "extra": [
+    "H",
+    "D"
+   ],
+   "say": "walk"
+  },
+  {
+   "visual": {
+    "emoji": "✍️"
+   },
+   "parts": [
+    "W",
+    "R",
+    "I",
+    "T",
+    "E"
+   ],
+   "given": [],
+   "extra": [
+    "G"
+   ],
+   "say": "write"
+  },
+  {
+   "visual": {
+    "emoji": "🦘"
+   },
+   "parts": [
+    "J",
+    "U",
+    "M",
+    "P"
+   ],
+   "given": [],
+   "extra": [
+    "E",
+    "C"
+   ],
+   "say": "jump"
+  },
+  {
+   "visual": {
+    "emoji": "🧸"
+   },
+   "parts": [
+    "P",
+    "L",
+    "A",
+    "Y"
+   ],
+   "given": [],
+   "extra": [
+    "V",
+    "N"
+   ],
+   "say": "play"
+  },
+  {
+   "visual": {
+    "emoji": "🧼"
+   },
+   "parts": [
+    "W",
+    "A",
+    "S",
+    "H"
+   ],
+   "given": [],
+   "extra": [
+    "I",
+    "R"
+   ],
+   "say": "wash"
+  },
+  {
+   "visual": {
+    "emoji": "🚪"
+   },
+   "parts": [
+    "D",
+    "O",
+    "O",
+    "R"
+   ],
+   "given": [],
+   "extra": [
+    "Y",
+    "L"
+   ],
+   "say": "door"
+  },
+  {
+   "visual": {
+    "emoji": "🛋️"
+   },
+   "parts": [
+    "S",
+    "O",
+    "F",
+    "A"
+   ],
+   "given": [],
+   "extra": [
+    "T",
+    "R"
+   ],
+   "say": "sofa"
+  },
+  {
+   "visual": {
+    "emoji": "🪑"
+   },
+   "parts": [
+    "C",
+    "H",
+    "A",
+    "I",
+    "R"
+   ],
+   "given": [],
+   "extra": [
+    "E"
+   ],
+   "say": "chair"
+  },
+  {
+   "visual": {
+    "emoji": "🛏️"
+   },
+   "parts": [
+    "B",
+    "E",
+    "D"
+   ],
+   "given": [],
+   "extra": [
+    "V",
+    "N"
+   ],
+   "say": "bed"
+  },
+  {
+   "visual": {
+    "emoji": "🚲"
+   },
+   "parts": [
+    "B",
+    "I",
+    "K",
+    "E"
+   ],
+   "given": [],
+   "extra": [
+    "V",
+    "S"
+   ],
+   "say": "bike"
+  },
+  {
+   "visual": {
+    "emoji": "⏰"
+   },
+   "parts": [
+    "C",
+    "L",
+    "O",
+    "C",
+    "K"
+   ],
+   "given": [],
+   "extra": [
+    "W"
+   ],
+   "say": "clock"
+  },
+  {
+   "visual": {
+    "emoji": "📱"
+   },
+   "parts": [
+    "P",
+    "H",
+    "O",
+    "N",
+    "E"
+   ],
+   "given": [],
+   "extra": [
+    "I"
+   ],
+   "say": "phone"
+  },
+  {
+   "visual": {
+    "emoji": "💡"
+   },
+   "parts": [
+    "L",
+    "A",
+    "M",
+    "P"
+   ],
+   "given": [],
+   "extra": [
+    "C",
+    "B"
+   ],
+   "say": "lamp"
+  },
+  {
+   "visual": {
+    "emoji": "🥄"
+   },
+   "parts": [
+    "S",
+    "P",
+    "O",
+    "O",
+    "N"
+   ],
+   "given": [],
+   "extra": [
+    "L"
+   ],
+   "say": "spoon"
+  },
+  {
+   "visual": {
+    "emoji": "🍴"
+   },
+   "parts": [
+    "F",
+    "O",
+    "R",
+    "K"
+   ],
+   "given": [],
+   "extra": [
+    "P",
+    "W"
+   ],
+   "say": "fork"
+  },
+  {
+   "visual": {
+    "emoji": "☕"
+   },
+   "parts": [
+    "C",
+    "U",
+    "P"
+   ],
+   "given": [],
+   "extra": [
+    "W",
+    "B"
+   ],
+   "say": "cup"
+  },
+  {
+   "visual": {
+    "emoji": "👟"
+   },
+   "parts": [
+    "S",
+    "H",
+    "O",
+    "E"
+   ],
+   "given": [],
+   "extra": [
+    "K",
+    "G"
+   ],
+   "say": "shoe"
+  },
+  {
+   "visual": {
+    "emoji": "👕"
+   },
+   "parts": [
+    "S",
+    "H",
+    "I",
+    "R",
+    "T"
+   ],
+   "given": [],
+   "extra": [
+    "W"
+   ],
+   "say": "shirt"
+  },
+  {
+   "visual": {
+    "emoji": "🧦"
+   },
+   "parts": [
+    "S",
+    "O",
+    "C",
+    "K"
+   ],
+   "given": [],
+   "extra": [
+    "D",
+    "I"
+   ],
+   "say": "sock"
+  },
+  {
+   "visual": {
+    "emoji": "🔑"
+   },
+   "parts": [
+    "K",
+    "E",
+    "Y"
+   ],
+   "given": [],
+   "extra": [
+    "T",
+    "D"
+   ],
+   "say": "key"
+  },
+  {
+   "visual": {
+    "emoji": "✏️"
+   },
+   "parts": [
+    "P",
+    "E",
+    "N",
+    "C",
+    "I",
+    "L"
+   ],
+   "given": [
+    0
+   ],
+   "extra": [
+    "D"
+   ],
+   "say": "pencil"
+  },
+  {
+   "visual": {
+    "emoji": "🪮"
+   },
+   "parts": [
+    "C",
+    "O",
+    "M",
+    "B"
+   ],
+   "given": [],
+   "extra": [
+    "V",
+    "J"
+   ],
+   "say": "comb"
+  },
+  {
+   "visual": {
+    "emoji": "🪞"
+   },
+   "parts": [
+    "M",
+    "I",
+    "R",
+    "R",
+    "O",
+    "R"
+   ],
+   "given": [
+    0
+   ],
+   "extra": [
+    "J"
+   ],
+   "say": "mirror"
+  },
+  {
+   "visual": {
+    "emoji": "🪟"
+   },
+   "parts": [
+    "W",
+    "I",
+    "N",
+    "D",
+    "O",
+    "W"
+   ],
+   "given": [
+    0
+   ],
+   "extra": [
+    "S"
+   ],
+   "say": "window"
+  },
+  {
+   "visual": {
+    "emoji": "🧹"
+   },
+   "parts": [
+    "B",
+    "R",
+    "O",
+    "O",
+    "M"
+   ],
+   "given": [],
+   "extra": [
+    "P"
+   ],
+   "say": "broom"
+  }
+ ]
+}

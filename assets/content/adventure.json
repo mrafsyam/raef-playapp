@@ -1,5 +1,5 @@
 {
- "version": 1,
+ "version": 2,
  "stops": [
   {
    "id": "kampung",
@@ -7,17 +7,17 @@
    "color": "#4CAF50",
    "unlockStars": 0,
    "title": {
-    "ms": "Kampung Raef",
-    "en": "Raef's Village",
-    "zh": "Raef的村庄"
+    "ms": "Gelang Patah",
+    "en": "Gelang Patah",
+    "zh": "振林山"
    },
    "story": {
-    "ms": "Nenek perlukan bantuan untuk label kedai runcit. Jom belajar huruf dan suku kata!",
-    "en": "Grandma needs help labelling her little shop. Let's learn letters and syllables!",
-    "zh": "奶奶的小店需要帮忙贴标签。我们来学字母和音节吧!"
+    "ms": "Di Gelang Patah, Nenek perlukan bantuan label barang di kedai runcit. Jom eja perkataan!",
+    "en": "In Gelang Patah, Grandma needs help labelling things in her shop. Let's spell some words!",
+    "zh": "在振林山,奶奶的杂货店需要帮忙贴标签。我们来拼单词吧!"
    },
    "games": [
-    "bm_huruf",
+    "bm_eja",
     "bm_suku_kata",
     "bm_cantum",
     "bm_huruf_awal",
@@ -26,18 +26,18 @@
   },
   {
    "id": "kota_nombor",
-   "icon": "🚌",
+   "icon": "🍍",
    "color": "#FF9800",
    "unlockStars": 3,
    "title": {
-    "ms": "Kota Nombor",
-    "en": "Number Town",
-    "zh": "数字城"
+    "ms": "Pekan Nanas",
+    "en": "Pekan Nanas",
+    "zh": "北干那那"
    },
    "story": {
-    "ms": "Pemandu bas perlukan bantuan kira penumpang. Jom kira!",
-    "en": "The bus driver needs help counting passengers. Let's count!",
-    "zh": "巴士司机需要帮忙数乘客。我们来数一数!"
+    "ms": "Di Pekan Nanas, pak cik peladang perlukan bantuan kira nanas. Jom kira!",
+    "en": "In Pekan Nanas, the pineapple farmer needs help counting pineapples. Let's count!",
+    "zh": "在北干那那,黄梨农夫需要帮忙数黄梨。我们来数一数!"
    },
    "games": [
     "kira",
@@ -47,21 +47,21 @@
   },
   {
    "id": "english_island",
-   "icon": "🏝️",
+   "icon": "🎣",
    "color": "#03A9F4",
    "unlockStars": 6,
    "title": {
-    "ms": "Pulau English",
-    "en": "English Island",
-    "zh": "英语岛"
+    "ms": "Pontian",
+    "en": "Pontian",
+    "zh": "笨珍"
    },
    "story": {
-    "ms": "Haiwan di pulau ini cakap English! Jom belajar ABC.",
-    "en": "The animals on this island speak English! Let's learn our ABC.",
-    "zh": "岛上的动物说英语!我们来学ABC。"
+    "ms": "Di jeti Pontian, Raef jumpa pelancong yang cakap English. Jom belajar English!",
+    "en": "At the Pontian jetty, Raef meets visitors who speak English. Let's learn English!",
+    "zh": "在笨珍的码头,Raef遇到说英语的游客。我们来学英语吧!"
    },
    "games": [
-    "en_alphabet",
+    "en_everyday",
     "en_first_letter",
     "en_spell",
     "en_words"
@@ -69,18 +69,18 @@
   },
   {
    "id": "taman_panda",
-   "icon": "🐼",
+   "icon": "🏮",
    "color": "#E53935",
    "unlockStars": 10,
    "title": {
-    "ms": "Taman Panda 华语",
-    "en": "Panda Park 华语",
-    "zh": "熊猫公园"
+    "ms": "Batu Pahat",
+    "en": "Batu Pahat",
+    "zh": "峇株巴辖"
    },
    "story": {
-    "ms": "Kawan panda mahu ajar Raef bahasa Cina. Ni hao!",
-    "en": "A panda friend wants to teach Raef some Chinese. Ni hao!",
-    "zh": "熊猫朋友要教Raef说华语。你好!"
+    "ms": "Di Batu Pahat, kawan panda di kedai kopi mahu ajar Raef bahasa Cina. Ni hao!",
+    "en": "In Batu Pahat, a panda friend at the coffee shop wants to teach Raef some Chinese. Ni hao!",
+    "zh": "在峇株巴辖,咖啡店的熊猫朋友要教Raef说华语。你好!"
    },
    "games": [
     "zh_hanzi",
@@ -90,18 +90,18 @@
   },
   {
    "id": "jelajah_malaysia",
-   "icon": "🚂",
+   "icon": "🌉",
    "color": "#3F51B5",
    "unlockStars": 14,
    "title": {
-    "ms": "Jelajah Malaysia",
-    "en": "Explore Malaysia",
-    "zh": "游马来西亚"
+    "ms": "Muar",
+    "en": "Muar",
+    "zh": "麻坡"
    },
    "story": {
-    "ms": "Naik kereta api merentasi Malaysia! Kumpul setem bendera setiap negeri.",
-    "en": "Ride the train across Malaysia! Collect a flag stamp from every state.",
-    "zh": "坐火车游遍马来西亚!收集每个州的州旗印章。"
+    "ms": "Di Bandar Diraja Muar, Raef buka peta Malaysia. Jom kenal semua negeri dan benderanya!",
+    "en": "In the royal town of Muar, Raef opens a map of Malaysia. Let's learn every state and its flag!",
+    "zh": "在皇城麻坡,Raef打开马来西亚地图。我们来认识每个州和州旗!"
    },
    "games": [
     "my_map",
@@ -111,18 +111,18 @@
   },
   {
    "id": "world_tour",
-   "icon": "✈️",
+   "icon": "🚢",
    "color": "#9C27B0",
    "unlockStars": 18,
    "title": {
-    "ms": "Jelajah Dunia",
-    "en": "World Tour",
-    "zh": "环游世界"
+    "ms": "Melaka",
+    "en": "Melaka",
+    "zh": "马六甲"
    },
    "story": {
-    "ms": "Kapal terbang sedia! Jom terbang ke setiap benua dan kenal bendera dunia.",
-    "en": "The plane is ready! Let's fly to every continent and learn world flags.",
-    "zh": "飞机准备好了!我们飞到每个大洲,认识世界国旗。"
+    "ms": "Dulu kapal dari seluruh dunia datang ke pelabuhan Melaka. Jom kenal benua dan bendera dunia!",
+    "en": "Long ago, ships from all over the world came to Melaka's port. Let's learn the continents and world flags!",
+    "zh": "很久以前,世界各地的船都来到马六甲港口。我们来认识大洲和世界国旗!"
    },
    "games": [
     "world_map",

@@ -22,21 +22,21 @@
    },
    "options": [
     {
-     "emoji": "🍎"
-    },
-    {
      "emoji": "🐱"
     },
     {
-     "emoji": "🍌"
+     "emoji": "🏠"
+    },
+    {
+     "emoji": "🥛"
     }
    ],
-   "answer": 1,
+   "answer": 0,
    "say": "猫",
    "optionSay": [
-    "苹果",
     "猫",
-    "香蕉"
+    "房子",
+    "牛奶"
    ],
    "sayAfter": "猫"
   },
@@ -46,21 +46,21 @@
    },
    "options": [
     {
-     "emoji": "🌙"
-    },
-    {
-     "emoji": "⚽"
+     "emoji": "🍌"
     },
     {
      "emoji": "🐶"
+    },
+    {
+     "emoji": "🍎"
     }
    ],
-   "answer": 2,
+   "answer": 1,
    "say": "狗",
    "optionSay": [
-    "月亮",
-    "球",
-    "狗"
+    "香蕉",
+    "狗",
+    "苹果"
    ],
    "sayAfter": "狗"
   },
@@ -76,7 +76,7 @@
      "emoji": "🚗"
     },
     {
-     "emoji": "✈️"
+     "emoji": "🍚"
     }
    ],
    "answer": 0,
@@ -84,7 +84,7 @@
    "optionSay": [
     "苹果",
     "汽车",
-    "飞机"
+    "米饭"
    ],
    "sayAfter": "苹果"
   },
@@ -94,95 +94,23 @@
    },
    "options": [
     {
-     "emoji": "👨"
-    },
-    {
-     "emoji": "🍉"
+     "emoji": "✈️"
     },
     {
      "emoji": "🍌"
+    },
+    {
+     "emoji": "🌙"
     }
    ],
-   "answer": 2,
+   "answer": 1,
    "say": "香蕉",
    "optionSay": [
-    "爸爸",
-    "西瓜",
-    "香蕉"
+    "飞机",
+    "香蕉",
+    "月亮"
    ],
    "sayAfter": "香蕉"
-  },
-  {
-   "prompt": {
-    "listen": true
-   },
-   "options": [
-    {
-     "emoji": "🍚"
-    },
-    {
-     "emoji": "⚽"
-    },
-    {
-     "emoji": "👨"
-    }
-   ],
-   "answer": 2,
-   "say": "爸爸",
-   "optionSay": [
-    "米饭",
-    "球",
-    "爸爸"
-   ],
-   "sayAfter": "爸爸"
-  },
-  {
-   "prompt": {
-    "listen": true
-   },
-   "options": [
-    {
-     "emoji": "👩"
-    },
-    {
-     "emoji": "⚽"
-    },
-    {
-     "emoji": "🐯"
-    }
-   ],
-   "answer": 0,
-   "say": "妈妈",
-   "optionSay": [
-    "妈妈",
-    "球",
-    "老虎"
-   ],
-   "sayAfter": "妈妈"
-  },
-  {
-   "prompt": {
-    "listen": true
-   },
-   "options": [
-    {
-     "emoji": "🍌"
-    },
-    {
-     "emoji": "🐶"
-    },
-    {
-     "emoji": "👶"
-    }
-   ],
-   "answer": 2,
-   "say": "宝宝",
-   "optionSay": [
-    "香蕉",
-    "狗",
-    "宝宝"
-   ],
-   "sayAfter": "宝宝"
   },
   {
    "prompt": {
@@ -193,18 +121,90 @@
      "emoji": "🐼"
     },
     {
-     "emoji": "🐱"
+     "emoji": "👨"
     },
     {
-     "emoji": "🍉"
+     "emoji": "🍚"
+    }
+   ],
+   "answer": 1,
+   "say": "爸爸",
+   "optionSay": [
+    "熊猫",
+    "爸爸",
+    "米饭"
+   ],
+   "sayAfter": "爸爸"
+  },
+  {
+   "prompt": {
+    "listen": true
+   },
+   "options": [
+    {
+     "emoji": "⚽"
+    },
+    {
+     "emoji": "👩"
+    },
+    {
+     "emoji": "🍚"
+    }
+   ],
+   "answer": 1,
+   "say": "妈妈",
+   "optionSay": [
+    "球",
+    "妈妈",
+    "米饭"
+   ],
+   "sayAfter": "妈妈"
+  },
+  {
+   "prompt": {
+    "listen": true
+   },
+   "options": [
+    {
+     "emoji": "👶"
+    },
+    {
+     "emoji": "🚗"
+    },
+    {
+     "emoji": "🏠"
     }
    ],
    "answer": 0,
+   "say": "宝宝",
+   "optionSay": [
+    "宝宝",
+    "汽车",
+    "房子"
+   ],
+   "sayAfter": "宝宝"
+  },
+  {
+   "prompt": {
+    "listen": true
+   },
+   "options": [
+    {
+     "emoji": "👶"
+    },
+    {
+     "emoji": "🐱"
+    },
+    {
+     "emoji": "🐼"
+    }
+   ],
+   "answer": 2,
    "say": "熊猫",
    "optionSay": [
-    "熊猫",
+    "宝宝",
     "猫",
-    "西瓜"
+    "熊猫"
    ],
    "sayAfter": "熊猫"
   },
@@ -214,21 +214,21 @@
    },
    "options": [
     {
-     "emoji": "👩"
+     "emoji": "🐯"
+    },
+    {
+     "emoji": "🍎"
     },
     {
      "emoji": "🚗"
-    },
-    {
-     "emoji": "🌙"
     }
    ],
-   "answer": 1,
+   "answer": 2,
    "say": "汽车",
    "optionSay": [
-    "妈妈",
-    "汽车",
-    "月亮"
+    "老虎",
+    "苹果",
+    "汽车"
    ],
    "sayAfter": "汽车"
   },
@@ -238,21 +238,21 @@
    },
    "options": [
     {
-     "emoji": "🐶"
-    },
-    {
      "emoji": "✈️"
     },
     {
-     "emoji": "👶"
+     "emoji": "🍉"
+    },
+    {
+     "emoji": "👨"
     }
    ],
-   "answer": 1,
+   "answer": 0,
    "say": "飞机",
    "optionSay": [
-    "狗",
     "飞机",
-    "宝宝"
+    "西瓜",
+    "爸爸"
    ],
    "sayAfter": "飞机"
   },
@@ -262,21 +262,21 @@
    },
    "options": [
     {
+     "emoji": "🐼"
+    },
+    {
+     "emoji": "🚗"
+    },
+    {
      "emoji": "☀️"
-    },
-    {
-     "emoji": "🍎"
-    },
-    {
-     "emoji": "👩"
     }
    ],
-   "answer": 0,
+   "answer": 2,
    "say": "太阳",
    "optionSay": [
-    "太阳",
-    "苹果",
-    "妈妈"
+    "熊猫",
+    "汽车",
+    "太阳"
    ],
    "sayAfter": "太阳"
   },
@@ -286,21 +286,21 @@
    },
    "options": [
     {
+     "emoji": "🐟"
+    },
+    {
      "emoji": "🌙"
     },
     {
-     "emoji": "🍉"
-    },
-    {
-     "emoji": "☀️"
+     "emoji": "🐯"
     }
    ],
-   "answer": 0,
+   "answer": 1,
    "say": "月亮",
    "optionSay": [
+    "鱼",
     "月亮",
-    "西瓜",
-    "太阳"
+    "老虎"
    ],
    "sayAfter": "月亮"
   },
@@ -313,18 +313,18 @@
      "emoji": "🍉"
     },
     {
-     "emoji": "🐯"
+     "emoji": "🐟"
     },
     {
-     "emoji": "🐶"
+     "emoji": "🐯"
     }
    ],
    "answer": 0,
    "say": "西瓜",
    "optionSay": [
     "西瓜",
-    "老虎",
-    "狗"
+    "鱼",
+    "老虎"
    ],
    "sayAfter": "西瓜"
   },
@@ -334,71 +334,23 @@
    },
    "options": [
     {
-     "emoji": "🍌"
-    },
-    {
      "emoji": "🐯"
     },
     {
-     "emoji": "👩"
-    }
-   ],
-   "answer": 1,
-   "say": "老虎",
-   "optionSay": [
-    "香蕉",
-    "老虎",
-    "妈妈"
-   ],
-   "sayAfter": "老虎"
-  },
-  {
-   "prompt": {
-    "listen": true
-   },
-   "options": [
-    {
-     "emoji": "🍎"
+     "emoji": "☀️"
     },
     {
-     "emoji": "🐟"
-    },
-    {
-     "emoji": "🌙"
-    }
-   ],
-   "answer": 1,
-   "say": "鱼",
-   "optionSay": [
-    "苹果",
-    "鱼",
-    "月亮"
-   ],
-   "sayAfter": "鱼"
-  },
-  {
-   "prompt": {
-    "listen": true
-   },
-   "options": [
-    {
-     "emoji": "🏠"
-    },
-    {
-     "emoji": "🐟"
-    },
-    {
-     "emoji": "🍎"
+     "emoji": "🎒"
     }
    ],
    "answer": 0,
-   "say": "房子",
+   "say": "老虎",
    "optionSay": [
-    "房子",
-    "鱼",
-    "苹果"
+    "老虎",
+    "太阳",
+    "书包"
    ],
-   "sayAfter": "房子"
+   "sayAfter": "老虎"
   },
   {
    "prompt": {
@@ -409,18 +361,66 @@
      "emoji": "🍉"
     },
     {
+     "emoji": "🐟"
+    },
+    {
+     "emoji": "👶"
+    }
+   ],
+   "answer": 1,
+   "say": "鱼",
+   "optionSay": [
+    "西瓜",
+    "鱼",
+    "宝宝"
+   ],
+   "sayAfter": "鱼"
+  },
+  {
+   "prompt": {
+    "listen": true
+   },
+   "options": [
+    {
      "emoji": "🎒"
     },
     {
-     "emoji": "🚗"
+     "emoji": "🏠"
+    },
+    {
+     "emoji": "🐼"
+    }
+   ],
+   "answer": 1,
+   "say": "房子",
+   "optionSay": [
+    "书包",
+    "房子",
+    "熊猫"
+   ],
+   "sayAfter": "房子"
+  },
+  {
+   "prompt": {
+    "listen": true
+   },
+   "options": [
+    {
+     "emoji": "🥛"
+    },
+    {
+     "emoji": "🎒"
+    },
+    {
+     "emoji": "🐱"
     }
    ],
    "answer": 1,
    "say": "书包",
    "optionSay": [
-    "西瓜",
+    "牛奶",
     "书包",
-    "汽车"
+    "猫"
    ],
    "sayAfter": "书包"
   },
@@ -430,10 +430,10 @@
    },
    "options": [
     {
-     "emoji": "☀️"
+     "emoji": "🐶"
     },
     {
-     "emoji": "🥛"
+     "emoji": "🍌"
     },
     {
      "emoji": "⚽"
@@ -442,8 +442,8 @@
    "answer": 2,
    "say": "球",
    "optionSay": [
-    "太阳",
-    "牛奶",
+    "狗",
+    "香蕉",
     "球"
    ],
    "sayAfter": "球"
@@ -457,18 +457,18 @@
      "emoji": "🥛"
     },
     {
-     "emoji": "🌙"
+     "emoji": "🍉"
     },
     {
-     "emoji": "🐼"
+     "emoji": "🐟"
     }
    ],
    "answer": 0,
    "say": "牛奶",
    "optionSay": [
     "牛奶",
-    "月亮",
-    "熊猫"
+    "西瓜",
+    "鱼"
    ],
    "sayAfter": "牛奶"
   },
@@ -478,21 +478,21 @@
    },
    "options": [
     {
+     "emoji": "🏠"
+    },
+    {
+     "emoji": "🌙"
+    },
+    {
      "emoji": "🍚"
-    },
-    {
-     "emoji": "🍉"
-    },
-    {
-     "emoji": "🐯"
     }
    ],
-   "answer": 0,
+   "answer": 2,
    "say": "米饭",
    "optionSay": [
-    "米饭",
-    "西瓜",
-    "老虎"
+    "房子",
+    "月亮",
+    "米饭"
    ],
    "sayAfter": "米饭"
   }

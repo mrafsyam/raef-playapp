@@ -78,17 +78,31 @@ write_pack({
     'items': cantum,
 })
 
-LETTERS = list('ABCDEFGHIJKLMNOPRSTUWYZ')
-huruf = []
-for ch in LETTERS:
-    opts = [ch] + others(LETTERS, 3, ch)
-    random.shuffle(opts)
-    huruf.append(pick_item({'listen': True}, [{'text': o} for o in opts], opts.index(ch), say=ch.lower() if ch not in 'AEIOU' else ch))
+EJA_BM = [  # everyday objects and verbs, split into syllables
+    ('basikal', 'ba-si-kal', '🚲'), ('pintu', 'pin-tu', '🚪'), ('sofa', 'so-fa', '🛋️'), ('kerusi', 'ke-ru-si', '🪑'),
+    ('tingkap', 'ting-kap', '🪟'), ('cawan', 'ca-wan', '☕'), ('katil', 'ka-til', '🛏️'), ('gunting', 'gun-ting', '✂️'),
+    ('pensel', 'pen-sel', '✏️'), ('sabun', 'sa-bun', '🧼'), ('sikat', 'si-kat', '🪮'), ('payung', 'pa-yung', '☂️'),
+    ('kasut', 'ka-sut', '👟'), ('seluar', 'se-lu-ar', '👖'), ('stokin', 'sto-kin', '🧦'), ('kereta', 'ke-re-ta', '🚗'),
+    ('lampu', 'lam-pu', '💡'), ('cermin', 'cer-min', '🪞'), ('kunci', 'kun-ci', '🔑'), ('sudu', 'su-du', '🥄'),
+    ('garpu', 'gar-pu', '🍴'), ('telefon', 'te-le-fon', '📱'), ('televisyen', 'te-le-vi-syen', '📺'), ('penyapu', 'pe-nya-pu', '🧹'),
+    ('beg', 'beg', None), ('nasi', 'na-si', '🍚'), ('roti', 'ro-ti', '🍞'), ('susu', 'su-su', '🥛'), ('bola', 'bo-la', '⚽'),
+    ('makan', 'ma-kan', '🍽️'), ('minum', 'mi-num', '🥤'), ('tidur', 'ti-dur', '😴'), ('mandi', 'man-di', '🛁'),
+    ('lari', 'la-ri', '🏃'), ('baca', 'ba-ca', '📖'), ('tulis', 'tu-lis', '✍️'), ('nyanyi', 'nya-nyi', '🎤'),
+    ('masak', 'ma-sak', '🍳'), ('menari', 'me-na-ri', '💃'), ('berenang', 'be-re-nang', '🏊'), ('menangis', 'me-na-ngis', '😢'),
+    ('ketawa', 'ke-ta-wa', '😂'), ('sapu', 'sa-pu', '🧹'), ('main', 'ma-in', '🧸'), ('tolak', 'to-lak', '🛒'),
+]
+EJA_BM = [w for w in EJA_BM if w[2] and '-' in w[1]]
+EJA_SYL = sorted({x.upper() for w in EJA_BM for x in w[1].split('-')} | {x.upper() for x in ALL_SYL})
+eja = []
+for word, split, emo in EJA_BM:
+    parts = [x.upper() for x in split.split('-')]
+    extra = others([x for x in EJA_SYL if x not in parts], 3 if len(parts) <= 2 else 2, None)
+    eja.append({'visual': {'emoji': emo}, 'parts': parts, 'given': [], 'extra': extra, 'say': word})
 write_pack({
-    'id': 'bm_huruf', 'template': 'pick', 'lang': 'ms', 'rounds': 6,
-    'title': L('Huruf', 'Letters (BM)', '马来语字母'), 'icon': '🔤', 'sticker': '🅰️',
-    'instruction': L('Dengar, kemudian tekan huruf yang betul.', 'Listen, then tap the right letter.', '听一听,然后点出正确的字母。'),
-    'items': huruf,
+    'id': 'bm_eja', 'template': 'build_word', 'lang': 'ms', 'rounds': 6,
+    'title': L('Eja Suku Kata', 'Spell by Syllables (BM)', '马来语拼读'), 'icon': '🔤', 'sticker': '🚲',
+    'instruction': L('Dengar, kemudian eja ikut suku kata!', 'Listen, then spell the Malay word by syllables!', '听一听,按音节拼出马来语单词!'),
+    'items': eja,
 })
 
 awal = []
@@ -207,15 +221,23 @@ write_pack({
 })
 
 # ---------------------------------------------------------------- English
-abc = []
-for i in range(12):
-    letters = random.sample(list('ABCDEFGHIJKLMNOPQRSTUVWXYZ'), 4)
-    abc.append({'pairs': [[{'text': c}, {'text': c.lower()}] for c in letters], 'say': [c for c in letters]})
+EN_EVERYDAY = [('eat', '🍽️'), ('drink', '🥤'), ('sleep', '😴'), ('run', '🏃'), ('read', '📖'), ('swim', '🏊'),
+               ('sing', '🎤'), ('cook', '🍳'), ('dance', '💃'), ('cry', '😢'), ('laugh', '😂'), ('walk', '🚶'),
+               ('write', '✍️'), ('jump', '🦘'), ('play', '🧸'), ('wash', '🧼'), ('door', '🚪'), ('sofa', '🛋️'),
+               ('chair', '🪑'), ('bed', '🛏️'), ('bike', '🚲'), ('clock', '⏰'), ('phone', '📱'), ('lamp', '💡'),
+               ('spoon', '🥄'), ('fork', '🍴'), ('cup', '☕'), ('shoe', '👟'), ('shirt', '👕'), ('sock', '🧦'),
+               ('key', '🔑'), ('pencil', '✏️'), ('comb', '🪮'), ('mirror', '🪞'), ('window', '🪟'), ('broom', '🧹')]
+ALPHA = list('ABCDEFGHIJKLMNOPRSTUVWY')
+ev = []
+for word, emo in EN_EVERYDAY:
+    letters = list(word.upper())
+    extra = others([c for c in ALPHA if c not in letters], 1 if len(letters) >= 5 else 2, None)
+    ev.append({'visual': {'emoji': emo}, 'parts': letters, 'given': [0] if len(letters) >= 6 else [], 'extra': extra, 'say': word})
 write_pack({
-    'id': 'en_alphabet', 'template': 'match', 'lang': 'en', 'rounds': 4,
-    'title': L('ABC Besar & Kecil', 'Big & Small ABC', '大小写字母'), 'icon': '🔠', 'sticker': '🦜',
-    'instruction': L('Padankan huruf besar dengan huruf kecil.', 'Match the big letter with the small letter.', '把大写字母和小写字母配对。'),
-    'items': abc,
+    'id': 'en_everyday', 'template': 'build_word', 'lang': 'en', 'rounds': 6,
+    'title': L('Eja Perkataan Harian', 'Spell Everyday Words', '拼日常单词'), 'icon': '🛋️', 'sticker': '🦜',
+    'instruction': L('Dengar, kemudian eja perkataan (English).', 'Listen, then spell the word.', '听一听,拼出英文单词。'),
+    'items': ev,
 })
 
 EN_WORDS = [('ball', '⚽'), ('car', '🚗'), ('cat', '🐱'), ('apple', '🍎'), ('hat', '🎩'), ('cake', '🎂'),
@@ -422,8 +444,8 @@ write_pack({
     'id': 'ujian_mini', 'template': 'test',
     'title': L('Ujian Mini', 'Mini Test', '小测验'), 'icon': '📝', 'sticker': '🏅',
     'instruction': L('Jawab 10 soalan!', 'Answer 10 questions!', '回答10道题!'),
-    'sources': [{'pack': 'bm_suku_kata', 'n': 2}, {'pack': 'bm_cantum', 'n': 1}, {'pack': 'en_first_letter', 'n': 2},
-                {'pack': 'en_spell', 'n': 1}, {'pack': 'besar_kecil', 'n': 2}, {'pack': 'tambah_tolak', 'n': 1},
+    'sources': [{'pack': 'bm_eja', 'n': 2}, {'pack': 'bm_cantum', 'n': 1}, {'pack': 'en_first_letter', 'n': 2},
+                {'pack': 'en_everyday', 'n': 1}, {'pack': 'besar_kecil', 'n': 2}, {'pack': 'tambah_tolak', 'n': 1},
                 {'pack': 'zh_hanzi', 'n': 1}],
     'items': [],
 })
@@ -437,43 +459,43 @@ write_pack({
 
 # ---------------------------------------------------------------- Adventure
 adventure = {
-    'version': 1,
+    'version': 2,
     'stops': [
         {'id': 'kampung', 'icon': '🏡', 'color': '#4CAF50', 'unlockStars': 0,
-         'title': L('Kampung Raef', "Raef's Village", 'Raef的村庄'),
-         'story': L('Nenek perlukan bantuan untuk label kedai runcit. Jom belajar huruf dan suku kata!',
-                    "Grandma needs help labelling her little shop. Let's learn letters and syllables!",
-                    '奶奶的小店需要帮忙贴标签。我们来学字母和音节吧!'),
-         'games': ['bm_huruf', 'bm_suku_kata', 'bm_cantum', 'bm_huruf_awal', 'warna_bentuk']},
-        {'id': 'kota_nombor', 'icon': '🚌', 'color': '#FF9800', 'unlockStars': 3,
-         'title': L('Kota Nombor', 'Number Town', '数字城'),
-         'story': L('Pemandu bas perlukan bantuan kira penumpang. Jom kira!',
-                    "The bus driver needs help counting passengers. Let's count!",
-                    '巴士司机需要帮忙数乘客。我们来数一数!'),
+         'title': L('Gelang Patah', 'Gelang Patah', '振林山'),
+         'story': L('Di Gelang Patah, Nenek perlukan bantuan label barang di kedai runcit. Jom eja perkataan!',
+                    "In Gelang Patah, Grandma needs help labelling things in her shop. Let's spell some words!",
+                    '在振林山,奶奶的杂货店需要帮忙贴标签。我们来拼单词吧!'),
+         'games': ['bm_eja', 'bm_suku_kata', 'bm_cantum', 'bm_huruf_awal', 'warna_bentuk']},
+        {'id': 'kota_nombor', 'icon': '🍍', 'color': '#FF9800', 'unlockStars': 3,
+         'title': L('Pekan Nanas', 'Pekan Nanas', '北干那那'),
+         'story': L('Di Pekan Nanas, pak cik peladang perlukan bantuan kira nanas. Jom kira!',
+                    "In Pekan Nanas, the pineapple farmer needs help counting pineapples. Let's count!",
+                    '在北干那那,黄梨农夫需要帮忙数黄梨。我们来数一数!'),
          'games': ['kira', 'besar_kecil', 'tambah_tolak']},
-        {'id': 'english_island', 'icon': '🏝️', 'color': '#03A9F4', 'unlockStars': 6,
-         'title': L('Pulau English', 'English Island', '英语岛'),
-         'story': L('Haiwan di pulau ini cakap English! Jom belajar ABC.',
-                    "The animals on this island speak English! Let's learn our ABC.",
-                    '岛上的动物说英语!我们来学ABC。'),
-         'games': ['en_alphabet', 'en_first_letter', 'en_spell', 'en_words']},
-        {'id': 'taman_panda', 'icon': '🐼', 'color': '#E53935', 'unlockStars': 10,
-         'title': L('Taman Panda 华语', 'Panda Park 华语', '熊猫公园'),
-         'story': L('Kawan panda mahu ajar Raef bahasa Cina. Ni hao!',
-                    'A panda friend wants to teach Raef some Chinese. Ni hao!',
-                    '熊猫朋友要教Raef说华语。你好!'),
+        {'id': 'english_island', 'icon': '🎣', 'color': '#03A9F4', 'unlockStars': 6,
+         'title': L('Pontian', 'Pontian', '笨珍'),
+         'story': L('Di jeti Pontian, Raef jumpa pelancong yang cakap English. Jom belajar English!',
+                    "At the Pontian jetty, Raef meets visitors who speak English. Let's learn English!",
+                    '在笨珍的码头,Raef遇到说英语的游客。我们来学英语吧!'),
+         'games': ['en_everyday', 'en_first_letter', 'en_spell', 'en_words']},
+        {'id': 'taman_panda', 'icon': '🏮', 'color': '#E53935', 'unlockStars': 10,
+         'title': L('Batu Pahat', 'Batu Pahat', '峇株巴辖'),
+         'story': L('Di Batu Pahat, kawan panda di kedai kopi mahu ajar Raef bahasa Cina. Ni hao!',
+                    'In Batu Pahat, a panda friend at the coffee shop wants to teach Raef some Chinese. Ni hao!',
+                    '在峇株巴辖,咖啡店的熊猫朋友要教Raef说华语。你好!'),
          'games': ['zh_hanzi', 'zh_numbers', 'zh_words']},
-        {'id': 'jelajah_malaysia', 'icon': '🚂', 'color': '#3F51B5', 'unlockStars': 14,
-         'title': L('Jelajah Malaysia', 'Explore Malaysia', '游马来西亚'),
-         'story': L('Naik kereta api merentasi Malaysia! Kumpul setem bendera setiap negeri.',
-                    "Ride the train across Malaysia! Collect a flag stamp from every state.",
-                    '坐火车游遍马来西亚!收集每个州的州旗印章。'),
+        {'id': 'jelajah_malaysia', 'icon': '🌉', 'color': '#3F51B5', 'unlockStars': 14,
+         'title': L('Muar', 'Muar', '麻坡'),
+         'story': L('Di Bandar Diraja Muar, Raef buka peta Malaysia. Jom kenal semua negeri dan benderanya!',
+                    "In the royal town of Muar, Raef opens a map of Malaysia. Let's learn every state and its flag!",
+                    '在皇城麻坡,Raef打开马来西亚地图。我们来认识每个州和州旗!'),
          'games': ['my_map', 'my_state_flags', 'my_flag_match']},
-        {'id': 'world_tour', 'icon': '✈️', 'color': '#9C27B0', 'unlockStars': 18,
-         'title': L('Jelajah Dunia', 'World Tour', '环游世界'),
-         'story': L('Kapal terbang sedia! Jom terbang ke setiap benua dan kenal bendera dunia.',
-                    "The plane is ready! Let's fly to every continent and learn world flags.",
-                    '飞机准备好了!我们飞到每个大洲,认识世界国旗。'),
+        {'id': 'world_tour', 'icon': '🚢', 'color': '#9C27B0', 'unlockStars': 18,
+         'title': L('Melaka', 'Melaka', '马六甲'),
+         'story': L('Dulu kapal dari seluruh dunia datang ke pelabuhan Melaka. Jom kenal benua dan bendera dunia!',
+                    "Long ago, ships from all over the world came to Melaka's port. Let's learn the continents and world flags!",
+                    '很久以前,世界各地的船都来到马六甲港口。我们来认识大洲和世界国旗!'),
          'games': ['world_map', 'world_flags', 'ujian_geografi']},
         {'id': 'hari_pertama', 'icon': '🏫', 'color': '#795548', 'unlockStars': 22,
          'title': L('Hari Pertama Tahun 1', 'First Day of Year 1', '一年级第一天'),

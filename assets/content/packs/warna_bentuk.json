@@ -25,138 +25,16 @@
    },
    "options": [
     {
+     "color": "#FB8C00"
+    },
+    {
      "color": "#795548"
     },
     {
      "color": "#E53935"
     },
     {
-     "color": "#8E24AA"
-    },
-    {
-     "color": "#FFFFFF"
-    }
-   ],
-   "answer": 1,
-   "instruction": {
-    "ms": "Tekan warna {label}!",
-    "en": "Tap the colour {label}!",
-    "zh": "点一点{label}!"
-   },
-   "label": {
-    "ms": "merah",
-    "en": "red",
-    "zh": "红色"
-   },
-   "say": {
-    "ms": "merah",
-    "en": "red",
-    "zh": "红色"
-   },
-   "optionSay": [
-    {
-     "ms": "coklat",
-     "en": "brown",
-     "zh": "棕色"
-    },
-    {
-     "ms": "merah",
-     "en": "red",
-     "zh": "红色"
-    },
-    {
-     "ms": "ungu",
-     "en": "purple",
-     "zh": "紫色"
-    },
-    {
-     "ms": "putih",
-     "en": "white",
-     "zh": "白色"
-    }
-   ]
-  },
-  {
-   "prompt": {
-    "text": {
-     "ms": "biru",
-     "en": "blue",
-     "zh": "蓝色"
-    }
-   },
-   "options": [
-    {
-     "color": "#FB8C00"
-    },
-    {
-     "color": "#E53935"
-    },
-    {
-     "color": "#FDD835"
-    },
-    {
-     "color": "#1E88E5"
-    }
-   ],
-   "answer": 3,
-   "instruction": {
-    "ms": "Tekan warna {label}!",
-    "en": "Tap the colour {label}!",
-    "zh": "点一点{label}!"
-   },
-   "label": {
-    "ms": "biru",
-    "en": "blue",
-    "zh": "蓝色"
-   },
-   "say": {
-    "ms": "biru",
-    "en": "blue",
-    "zh": "蓝色"
-   },
-   "optionSay": [
-    {
-     "ms": "oren",
-     "en": "orange",
-     "zh": "橙色"
-    },
-    {
-     "ms": "merah",
-     "en": "red",
-     "zh": "红色"
-    },
-    {
-     "ms": "kuning",
-     "en": "yellow",
-     "zh": "黄色"
-    },
-    {
-     "ms": "biru",
-     "en": "blue",
-     "zh": "蓝色"
-    }
-   ]
-  },
-  {
-   "prompt": {
-    "text": {
-     "ms": "kuning",
-     "en": "yellow",
-     "zh": "黄色"
-    }
-   },
-   "options": [
-    {
      "color": "#F06292"
-    },
-    {
-     "color": "#43A047"
-    },
-    {
-     "color": "#FDD835"
-    },
-    {
-     "color": "#FB8C00"
     }
    ],
    "answer": 2,
@@ -166,86 +44,20 @@
     "zh": "点一点{label}!"
    },
    "label": {
-    "ms": "kuning",
-    "en": "yellow",
-    "zh": "黄色"
+    "ms": "merah",
+    "en": "red",
+    "zh": "红色"
    },
    "say": {
-    "ms": "kuning",
-    "en": "yellow",
-    "zh": "黄色"
+    "ms": "merah",
+    "en": "red",
+    "zh": "红色"
    },
    "optionSay": [
-    {
-     "ms": "merah jambu",
-     "en": "pink",
-     "zh": "粉红色"
-    },
-    {
-     "ms": "hijau",
-     "en": "green",
-     "zh": "绿色"
-    },
-    {
-     "ms": "kuning",
-     "en": "yellow",
-     "zh": "黄色"
-    },
     {
      "ms": "oren",
      "en": "orange",
      "zh": "橙色"
-    }
-   ]
-  },
-  {
-   "prompt": {
-    "text": {
-     "ms": "hijau",
-     "en": "green",
-     "zh": "绿色"
-    }
-   },
-   "options": [
-    {
-     "color": "#F06292"
-    },
-    {
-     "color": "#1E88E5"
-    },
-    {
-     "color": "#795548"
-    },
-    {
-     "color": "#43A047"
-    }
-   ],
-   "answer": 3,
-   "instruction": {
-    "ms": "Tekan warna {label}!",
-    "en": "Tap the colour {label}!",
-    "zh": "点一点{label}!"
-   },
-   "label": {
-    "ms": "hijau",
-    "en": "green",
-    "zh": "绿色"
-   },
-   "say": {
-    "ms": "hijau",
-    "en": "green",
-    "zh": "绿色"
-   },
-   "optionSay": [
-    {
-     "ms": "merah jambu",
-     "en": "pink",
-     "zh": "粉红色"
-    },
-    {
-     "ms": "biru",
-     "en": "blue",
-     "zh": "蓝色"
     },
     {
      "ms": "coklat",
@@ -253,21 +65,29 @@
      "zh": "棕色"
     },
     {
-     "ms": "hijau",
-     "en": "green",
-     "zh": "绿色"
+     "ms": "merah",
+     "en": "red",
+     "zh": "红色"
+    },
+    {
+     "ms": "merah jambu",
+     "en": "pink",
+     "zh": "粉红色"
     }
    ]
   },
   {
    "prompt": {
     "text": {
-     "ms": "oren",
-     "en": "orange",
-     "zh": "橙色"
+     "ms": "biru",
+     "en": "blue",
+     "zh": "蓝色"
     }
    },
    "options": [
+    {
+     "color": "#FB8C00"
+    },
     {
      "color": "#212121"
     },
@@ -275,10 +95,7 @@
      "color": "#795548"
     },
     {
-     "color": "#FDD835"
-    },
-    {
-     "color": "#FB8C00"
+     "color": "#1E88E5"
     }
    ],
    "answer": 3,
@@ -288,16 +105,21 @@
     "zh": "点一点{label}!"
    },
    "label": {
-    "ms": "oren",
-    "en": "orange",
-    "zh": "橙色"
+    "ms": "biru",
+    "en": "blue",
+    "zh": "蓝色"
    },
    "say": {
-    "ms": "oren",
-    "en": "orange",
-    "zh": "橙色"
+    "ms": "biru",
+    "en": "blue",
+    "zh": "蓝色"
    },
    "optionSay": [
+    {
+     "ms": "oren",
+     "en": "orange",
+     "zh": "橙色"
+    },
     {
      "ms": "hitam",
      "en": "black",
@@ -309,28 +131,84 @@
      "zh": "棕色"
     },
     {
-     "ms": "kuning",
-     "en": "yellow",
-     "zh": "黄色"
-    },
-    {
-     "ms": "oren",
-     "en": "orange",
-     "zh": "橙色"
+     "ms": "biru",
+     "en": "blue",
+     "zh": "蓝色"
     }
    ]
   },
   {
    "prompt": {
     "text": {
-     "ms": "ungu",
-     "en": "purple",
-     "zh": "紫色"
+     "ms": "kuning",
+     "en": "yellow",
+     "zh": "黄色"
     }
    },
    "options": [
     {
-     "color": "#8E24AA"
+     "color": "#795548"
+    },
+    {
+     "color": "#E53935"
+    },
+    {
+     "color": "#FFFFFF"
+    },
+    {
+     "color": "#FDD835"
+    }
+   ],
+   "answer": 3,
+   "instruction": {
+    "ms": "Tekan warna {label}!",
+    "en": "Tap the colour {label}!",
+    "zh": "点一点{label}!"
+   },
+   "label": {
+    "ms": "kuning",
+    "en": "yellow",
+    "zh": "黄色"
+   },
+   "say": {
+    "ms": "kuning",
+    "en": "yellow",
+    "zh": "黄色"
+   },
+   "optionSay": [
+    {
+     "ms": "coklat",
+     "en": "brown",
+     "zh": "棕色"
+    },
+    {
+     "ms": "merah",
+     "en": "red",
+     "zh": "红色"
+    },
+    {
+     "ms": "putih",
+     "en": "white",
+     "zh": "白色"
+    },
+    {
+     "ms": "kuning",
+     "en": "yellow",
+     "zh": "黄色"
+    }
+   ]
+  },
+  {
+   "prompt": {
+    "text": {
+     "ms": "hijau",
+     "en": "green",
+     "zh": "绿色"
+    }
+   },
+   "options": [
+    {
+     "color": "#43A047"
     },
     {
      "color": "#F06292"
@@ -349,20 +227,20 @@
     "zh": "点一点{label}!"
    },
    "label": {
-    "ms": "ungu",
-    "en": "purple",
-    "zh": "紫色"
+    "ms": "hijau",
+    "en": "green",
+    "zh": "绿色"
    },
    "say": {
-    "ms": "ungu",
-    "en": "purple",
-    "zh": "紫色"
+    "ms": "hijau",
+    "en": "green",
+    "zh": "绿色"
    },
    "optionSay": [
     {
-     "ms": "ungu",
-     "en": "purple",
-     "zh": "紫色"
+     "ms": "hijau",
+     "en": "green",
+     "zh": "绿色"
     },
     {
      "ms": "merah jambu",
@@ -384,6 +262,128 @@
   {
    "prompt": {
     "text": {
+     "ms": "oren",
+     "en": "orange",
+     "zh": "橙色"
+    }
+   },
+   "options": [
+    {
+     "color": "#FDD835"
+    },
+    {
+     "color": "#FB8C00"
+    },
+    {
+     "color": "#43A047"
+    },
+    {
+     "color": "#F06292"
+    }
+   ],
+   "answer": 1,
+   "instruction": {
+    "ms": "Tekan warna {label}!",
+    "en": "Tap the colour {label}!",
+    "zh": "点一点{label}!"
+   },
+   "label": {
+    "ms": "oren",
+    "en": "orange",
+    "zh": "橙色"
+   },
+   "say": {
+    "ms": "oren",
+    "en": "orange",
+    "zh": "橙色"
+   },
+   "optionSay": [
+    {
+     "ms": "kuning",
+     "en": "yellow",
+     "zh": "黄色"
+    },
+    {
+     "ms": "oren",
+     "en": "orange",
+     "zh": "橙色"
+    },
+    {
+     "ms": "hijau",
+     "en": "green",
+     "zh": "绿色"
+    },
+    {
+     "ms": "merah jambu",
+     "en": "pink",
+     "zh": "粉红色"
+    }
+   ]
+  },
+  {
+   "prompt": {
+    "text": {
+     "ms": "ungu",
+     "en": "purple",
+     "zh": "紫色"
+    }
+   },
+   "options": [
+    {
+     "color": "#FDD835"
+    },
+    {
+     "color": "#F06292"
+    },
+    {
+     "color": "#8E24AA"
+    },
+    {
+     "color": "#1E88E5"
+    }
+   ],
+   "answer": 2,
+   "instruction": {
+    "ms": "Tekan warna {label}!",
+    "en": "Tap the colour {label}!",
+    "zh": "点一点{label}!"
+   },
+   "label": {
+    "ms": "ungu",
+    "en": "purple",
+    "zh": "紫色"
+   },
+   "say": {
+    "ms": "ungu",
+    "en": "purple",
+    "zh": "紫色"
+   },
+   "optionSay": [
+    {
+     "ms": "kuning",
+     "en": "yellow",
+     "zh": "黄色"
+    },
+    {
+     "ms": "merah jambu",
+     "en": "pink",
+     "zh": "粉红色"
+    },
+    {
+     "ms": "ungu",
+     "en": "purple",
+     "zh": "紫色"
+    },
+    {
+     "ms": "biru",
+     "en": "blue",
+     "zh": "蓝色"
+    }
+   ]
+  },
+  {
+   "prompt": {
+    "text": {
      "ms": "merah jambu",
      "en": "pink",
      "zh": "粉红色"
@@ -391,16 +391,16 @@
    },
    "options": [
     {
-     "color": "#1E88E5"
+     "color": "#FDD835"
     },
     {
      "color": "#F06292"
     },
     {
-     "color": "#795548"
+     "color": "#E53935"
     },
     {
-     "color": "#212121"
+     "color": "#795548"
     }
    ],
    "answer": 1,
@@ -421,9 +421,9 @@
    },
    "optionSay": [
     {
-     "ms": "biru",
-     "en": "blue",
-     "zh": "蓝色"
+     "ms": "kuning",
+     "en": "yellow",
+     "zh": "黄色"
     },
     {
      "ms": "merah jambu",
@@ -431,14 +431,14 @@
      "zh": "粉红色"
     },
     {
+     "ms": "merah",
+     "en": "red",
+     "zh": "红色"
+    },
+    {
      "ms": "coklat",
      "en": "brown",
      "zh": "棕色"
-    },
-    {
-     "ms": "hitam",
-     "en": "black",
-     "zh": "黑色"
     }
    ]
   },
@@ -455,16 +455,16 @@
      "color": "#FFFFFF"
     },
     {
-     "color": "#8E24AA"
-    },
-    {
      "color": "#212121"
     },
     {
-     "color": "#FDD835"
+     "color": "#8E24AA"
+    },
+    {
+     "color": "#795548"
     }
    ],
-   "answer": 2,
+   "answer": 1,
    "instruction": {
     "ms": "Tekan warna {label}!",
     "en": "Tap the colour {label}!",
@@ -487,19 +487,19 @@
      "zh": "白色"
     },
     {
-     "ms": "ungu",
-     "en": "purple",
-     "zh": "紫色"
-    },
-    {
      "ms": "hitam",
      "en": "black",
      "zh": "黑色"
     },
     {
-     "ms": "kuning",
-     "en": "yellow",
-     "zh": "黄色"
+     "ms": "ungu",
+     "en": "purple",
+     "zh": "紫色"
+    },
+    {
+     "ms": "coklat",
+     "en": "brown",
+     "zh": "棕色"
     }
    ]
   },
@@ -513,10 +513,10 @@
    },
    "options": [
     {
-     "color": "#F06292"
+     "color": "#212121"
     },
     {
-     "color": "#E53935"
+     "color": "#8E24AA"
     },
     {
      "color": "#FFFFFF"
@@ -543,14 +543,14 @@
    },
    "optionSay": [
     {
-     "ms": "merah jambu",
-     "en": "pink",
-     "zh": "粉红色"
+     "ms": "hitam",
+     "en": "black",
+     "zh": "黑色"
     },
     {
-     "ms": "merah",
-     "en": "red",
-     "zh": "红色"
+     "ms": "ungu",
+     "en": "purple",
+     "zh": "紫色"
     },
     {
      "ms": "putih",
@@ -574,7 +574,7 @@
    },
    "options": [
     {
-     "color": "#FDD835"
+     "color": "#795548"
     },
     {
      "color": "#1E88E5"
@@ -583,10 +583,10 @@
      "color": "#212121"
     },
     {
-     "color": "#795548"
+     "color": "#E53935"
     }
    ],
-   "answer": 3,
+   "answer": 0,
    "instruction": {
     "ms": "Tekan warna {label}!",
     "en": "Tap the colour {label}!",
@@ -604,9 +604,9 @@
    },
    "optionSay": [
     {
-     "ms": "kuning",
-     "en": "yellow",
-     "zh": "黄色"
+     "ms": "coklat",
+     "en": "brown",
+     "zh": "棕色"
     },
     {
      "ms": "biru",
@@ -619,9 +619,9 @@
      "zh": "黑色"
     },
     {
-     "ms": "coklat",
-     "en": "brown",
-     "zh": "棕色"
+     "ms": "merah",
+     "en": "red",
+     "zh": "红色"
     }
    ]
   },
@@ -635,20 +635,20 @@
    },
    "options": [
     {
-     "shape": "diamond",
-     "color": "#43A047"
-    },
-    {
-     "shape": "rectangle",
+     "shape": "oval",
      "color": "#F06292"
     },
     {
-     "shape": "circle",
-     "color": "#E53935"
+     "shape": "heart",
+     "color": "#FB8C00"
     },
     {
-     "shape": "heart",
-     "color": "#43A047"
+     "shape": "circle",
+     "color": "#1E88E5"
+    },
+    {
+     "shape": "triangle",
+     "color": "#1E88E5"
     }
    ],
    "answer": 2,
@@ -669,14 +669,14 @@
    },
    "optionSay": [
     {
-     "ms": "berlian",
-     "en": "diamond",
-     "zh": "菱形"
+     "ms": "bujur",
+     "en": "oval",
+     "zh": "椭圆形"
     },
     {
-     "ms": "segi empat tepat",
-     "en": "rectangle",
-     "zh": "长方形"
+     "ms": "hati",
+     "en": "heart",
+     "zh": "心形"
     },
     {
      "ms": "bulatan",
@@ -684,9 +684,9 @@
      "zh": "圆形"
     },
     {
-     "ms": "hati",
-     "en": "heart",
-     "zh": "心形"
+     "ms": "segi tiga",
+     "en": "triangle",
+     "zh": "三角形"
     }
    ]
   },
@@ -700,19 +700,409 @@
    },
    "options": [
     {
+     "shape": "square",
+     "color": "#8E24AA"
+    },
+    {
+     "shape": "triangle",
+     "color": "#E53935"
+    },
+    {
+     "shape": "oval",
+     "color": "#43A047"
+    },
+    {
+     "shape": "star",
+     "color": "#43A047"
+    }
+   ],
+   "answer": 0,
+   "instruction": {
+    "ms": "Tekan bentuk {label}!",
+    "en": "Tap the {label}!",
+    "zh": "点一点{label}!"
+   },
+   "label": {
+    "ms": "segi empat sama",
+    "en": "square",
+    "zh": "正方形"
+   },
+   "say": {
+    "ms": "segi empat sama",
+    "en": "square",
+    "zh": "正方形"
+   },
+   "optionSay": [
+    {
+     "ms": "segi empat sama",
+     "en": "square",
+     "zh": "正方形"
+    },
+    {
+     "ms": "segi tiga",
+     "en": "triangle",
+     "zh": "三角形"
+    },
+    {
+     "ms": "bujur",
+     "en": "oval",
+     "zh": "椭圆形"
+    },
+    {
+     "ms": "bintang",
+     "en": "star",
+     "zh": "星形"
+    }
+   ]
+  },
+  {
+   "prompt": {
+    "text": {
+     "ms": "segi tiga",
+     "en": "triangle",
+     "zh": "三角形"
+    }
+   },
+   "options": [
+    {
+     "shape": "circle",
+     "color": "#1E88E5"
+    },
+    {
+     "shape": "heart",
+     "color": "#8E24AA"
+    },
+    {
      "shape": "star",
      "color": "#E53935"
     },
     {
+     "shape": "triangle",
+     "color": "#E53935"
+    }
+   ],
+   "answer": 3,
+   "instruction": {
+    "ms": "Tekan bentuk {label}!",
+    "en": "Tap the {label}!",
+    "zh": "点一点{label}!"
+   },
+   "label": {
+    "ms": "segi tiga",
+    "en": "triangle",
+    "zh": "三角形"
+   },
+   "say": {
+    "ms": "segi tiga",
+    "en": "triangle",
+    "zh": "三角形"
+   },
+   "optionSay": [
+    {
+     "ms": "bulatan",
+     "en": "circle",
+     "zh": "圆形"
+    },
+    {
+     "ms": "hati",
+     "en": "heart",
+     "zh": "心形"
+    },
+    {
+     "ms": "bintang",
+     "en": "star",
+     "zh": "星形"
+    },
+    {
+     "ms": "segi tiga",
+     "en": "triangle",
+     "zh": "三角形"
+    }
+   ]
+  },
+  {
+   "prompt": {
+    "text": {
+     "ms": "segi empat tepat",
+     "en": "rectangle",
+     "zh": "长方形"
+    }
+   },
+   "options": [
+    {
+     "shape": "heart",
+     "color": "#F06292"
+    },
+    {
      "shape": "circle",
-     "color": "#43A047"
+     "color": "#8E24AA"
+    },
+    {
+     "shape": "oval",
+     "color": "#F06292"
     },
     {
      "shape": "rectangle",
+     "color": "#43A047"
+    }
+   ],
+   "answer": 3,
+   "instruction": {
+    "ms": "Tekan bentuk {label}!",
+    "en": "Tap the {label}!",
+    "zh": "点一点{label}!"
+   },
+   "label": {
+    "ms": "segi empat tepat",
+    "en": "rectangle",
+    "zh": "长方形"
+   },
+   "say": {
+    "ms": "segi empat tepat",
+    "en": "rectangle",
+    "zh": "长方形"
+   },
+   "optionSay": [
+    {
+     "ms": "hati",
+     "en": "heart",
+     "zh": "心形"
+    },
+    {
+     "ms": "bulatan",
+     "en": "circle",
+     "zh": "圆形"
+    },
+    {
+     "ms": "bujur",
+     "en": "oval",
+     "zh": "椭圆形"
+    },
+    {
+     "ms": "segi empat tepat",
+     "en": "rectangle",
+     "zh": "长方形"
+    }
+   ]
+  },
+  {
+   "prompt": {
+    "text": {
+     "ms": "bintang",
+     "en": "star",
+     "zh": "星形"
+    }
+   },
+   "options": [
+    {
+     "shape": "triangle",
+     "color": "#E53935"
+    },
+    {
+     "shape": "square",
+     "color": "#43A047"
+    },
+    {
+     "shape": "diamond",
+     "color": "#43A047"
+    },
+    {
+     "shape": "star",
+     "color": "#E53935"
+    }
+   ],
+   "answer": 3,
+   "instruction": {
+    "ms": "Tekan bentuk {label}!",
+    "en": "Tap the {label}!",
+    "zh": "点一点{label}!"
+   },
+   "label": {
+    "ms": "bintang",
+    "en": "star",
+    "zh": "星形"
+   },
+   "say": {
+    "ms": "bintang",
+    "en": "star",
+    "zh": "星形"
+   },
+   "optionSay": [
+    {
+     "ms": "segi tiga",
+     "en": "triangle",
+     "zh": "三角形"
+    },
+    {
+     "ms": "segi empat sama",
+     "en": "square",
+     "zh": "正方形"
+    },
+    {
+     "ms": "berlian",
+     "en": "diamond",
+     "zh": "菱形"
+    },
+    {
+     "ms": "bintang",
+     "en": "star",
+     "zh": "星形"
+    }
+   ]
+  },
+  {
+   "prompt": {
+    "text": {
+     "ms": "hati",
+     "en": "heart",
+     "zh": "心形"
+    }
+   },
+   "options": [
+    {
+     "shape": "rectangle",
+     "color": "#E53935"
+    },
+    {
+     "shape": "diamond",
+     "color": "#8E24AA"
+    },
+    {
+     "shape": "square",
+     "color": "#F06292"
+    },
+    {
+     "shape": "heart",
+     "color": "#43A047"
+    }
+   ],
+   "answer": 3,
+   "instruction": {
+    "ms": "Tekan bentuk {label}!",
+    "en": "Tap the {label}!",
+    "zh": "点一点{label}!"
+   },
+   "label": {
+    "ms": "hati",
+    "en": "heart",
+    "zh": "心形"
+   },
+   "say": {
+    "ms": "hati",
+    "en": "heart",
+    "zh": "心形"
+   },
+   "optionSay": [
+    {
+     "ms": "segi empat tepat",
+     "en": "rectangle",
+     "zh": "长方形"
+    },
+    {
+     "ms": "berlian",
+     "en": "diamond",
+     "zh": "菱形"
+    },
+    {
+     "ms": "segi empat sama",
+     "en": "square",
+     "zh": "正方形"
+    },
+    {
+     "ms": "hati",
+     "en": "heart",
+     "zh": "心形"
+    }
+   ]
+  },
+  {
+   "prompt": {
+    "text": {
+     "ms": "bujur",
+     "en": "oval",
+     "zh": "椭圆形"
+    }
+   },
+   "options": [
+    {
+     "shape": "rectangle",
+     "color": "#F06292"
+    },
+    {
+     "shape": "star",
+     "color": "#8E24AA"
+    },
+    {
+     "shape": "oval",
+     "color": "#43A047"
+    },
+    {
+     "shape": "diamond",
+     "color": "#8E24AA"
+    }
+   ],
+   "answer": 2,
+   "instruction": {
+    "ms": "Tekan bentuk {label}!",
+    "en": "Tap the {label}!",
+    "zh": "点一点{label}!"
+   },
+   "label": {
+    "ms": "bujur",
+    "en": "oval",
+    "zh": "椭圆形"
+   },
+   "say": {
+    "ms": "bujur",
+    "en": "oval",
+    "zh": "椭圆形"
+   },
+   "optionSay": [
+    {
+     "ms": "segi empat tepat",
+     "en": "rectangle",
+     "zh": "长方形"
+    },
+    {
+     "ms": "bintang",
+     "en": "star",
+     "zh": "星形"
+    },
+    {
+     "ms": "bujur",
+     "en": "oval",
+     "zh": "椭圆形"
+    },
+    {
+     "ms": "berlian",
+     "en": "diamond",
+     "zh": "菱形"
+    }
+   ]
+  },
+  {
+   "prompt": {
+    "text": {
+     "ms": "berlian",
+     "en": "diamond",
+     "zh": "菱形"
+    }
+   },
+   "options": [
+    {
+     "shape": "star",
+     "color": "#1E88E5"
+    },
+    {
+     "shape": "circle",
      "color": "#FB8C00"
     },
     {
      "shape": "square",
+     "color": "#43A047"
+    },
+    {
+     "shape": "diamond",
      "color": "#1E88E5"
     }
    ],
@@ -723,14 +1113,14 @@
     "zh": "点一点{label}!"
    },
    "label": {
-    "ms": "segi empat sama",
-    "en": "square",
-    "zh": "正方形"
+    "ms": "berlian",
+    "en": "diamond",
+    "zh": "菱形"
    },
    "say": {
-    "ms": "segi empat sama",
-    "en": "square",
-    "zh": "正方形"
+    "ms": "berlian",
+    "en": "diamond",
+    "zh": "菱形"
    },
    "optionSay": [
     {
@@ -742,401 +1132,11 @@
      "ms": "bulatan",
      "en": "circle",
      "zh": "圆形"
-    },
-    {
-     "ms": "segi empat tepat",
-     "en": "rectangle",
-     "zh": "长方形"
     },
     {
      "ms": "segi empat sama",
      "en": "square",
      "zh": "正方形"
-    }
-   ]
-  },
-  {
-   "prompt": {
-    "text": {
-     "ms": "segi tiga",
-     "en": "triangle",
-     "zh": "三角形"
-    }
-   },
-   "options": [
-    {
-     "shape": "circle",
-     "color": "#F06292"
-    },
-    {
-     "shape": "star",
-     "color": "#1E88E5"
-    },
-    {
-     "shape": "oval",
-     "color": "#E53935"
-    },
-    {
-     "shape": "triangle",
-     "color": "#43A047"
-    }
-   ],
-   "answer": 3,
-   "instruction": {
-    "ms": "Tekan bentuk {label}!",
-    "en": "Tap the {label}!",
-    "zh": "点一点{label}!"
-   },
-   "label": {
-    "ms": "segi tiga",
-    "en": "triangle",
-    "zh": "三角形"
-   },
-   "say": {
-    "ms": "segi tiga",
-    "en": "triangle",
-    "zh": "三角形"
-   },
-   "optionSay": [
-    {
-     "ms": "bulatan",
-     "en": "circle",
-     "zh": "圆形"
-    },
-    {
-     "ms": "bintang",
-     "en": "star",
-     "zh": "星形"
-    },
-    {
-     "ms": "bujur",
-     "en": "oval",
-     "zh": "椭圆形"
-    },
-    {
-     "ms": "segi tiga",
-     "en": "triangle",
-     "zh": "三角形"
-    }
-   ]
-  },
-  {
-   "prompt": {
-    "text": {
-     "ms": "segi empat tepat",
-     "en": "rectangle",
-     "zh": "长方形"
-    }
-   },
-   "options": [
-    {
-     "shape": "oval",
-     "color": "#1E88E5"
-    },
-    {
-     "shape": "rectangle",
-     "color": "#FB8C00"
-    },
-    {
-     "shape": "triangle",
-     "color": "#1E88E5"
-    },
-    {
-     "shape": "heart",
-     "color": "#43A047"
-    }
-   ],
-   "answer": 1,
-   "instruction": {
-    "ms": "Tekan bentuk {label}!",
-    "en": "Tap the {label}!",
-    "zh": "点一点{label}!"
-   },
-   "label": {
-    "ms": "segi empat tepat",
-    "en": "rectangle",
-    "zh": "长方形"
-   },
-   "say": {
-    "ms": "segi empat tepat",
-    "en": "rectangle",
-    "zh": "长方形"
-   },
-   "optionSay": [
-    {
-     "ms": "bujur",
-     "en": "oval",
-     "zh": "椭圆形"
-    },
-    {
-     "ms": "segi empat tepat",
-     "en": "rectangle",
-     "zh": "长方形"
-    },
-    {
-     "ms": "segi tiga",
-     "en": "triangle",
-     "zh": "三角形"
-    },
-    {
-     "ms": "hati",
-     "en": "heart",
-     "zh": "心形"
-    }
-   ]
-  },
-  {
-   "prompt": {
-    "text": {
-     "ms": "bintang",
-     "en": "star",
-     "zh": "星形"
-    }
-   },
-   "options": [
-    {
-     "shape": "circle",
-     "color": "#FB8C00"
-    },
-    {
-     "shape": "heart",
-     "color": "#F06292"
-    },
-    {
-     "shape": "star",
-     "color": "#F06292"
-    },
-    {
-     "shape": "oval",
-     "color": "#E53935"
-    }
-   ],
-   "answer": 2,
-   "instruction": {
-    "ms": "Tekan bentuk {label}!",
-    "en": "Tap the {label}!",
-    "zh": "点一点{label}!"
-   },
-   "label": {
-    "ms": "bintang",
-    "en": "star",
-    "zh": "星形"
-   },
-   "say": {
-    "ms": "bintang",
-    "en": "star",
-    "zh": "星形"
-   },
-   "optionSay": [
-    {
-     "ms": "bulatan",
-     "en": "circle",
-     "zh": "圆形"
-    },
-    {
-     "ms": "hati",
-     "en": "heart",
-     "zh": "心形"
-    },
-    {
-     "ms": "bintang",
-     "en": "star",
-     "zh": "星形"
-    },
-    {
-     "ms": "bujur",
-     "en": "oval",
-     "zh": "椭圆形"
-    }
-   ]
-  },
-  {
-   "prompt": {
-    "text": {
-     "ms": "hati",
-     "en": "heart",
-     "zh": "心形"
-    }
-   },
-   "options": [
-    {
-     "shape": "heart",
-     "color": "#FB8C00"
-    },
-    {
-     "shape": "rectangle",
-     "color": "#8E24AA"
-    },
-    {
-     "shape": "circle",
-     "color": "#8E24AA"
-    },
-    {
-     "shape": "oval",
-     "color": "#F06292"
-    }
-   ],
-   "answer": 0,
-   "instruction": {
-    "ms": "Tekan bentuk {label}!",
-    "en": "Tap the {label}!",
-    "zh": "点一点{label}!"
-   },
-   "label": {
-    "ms": "hati",
-    "en": "heart",
-    "zh": "心形"
-   },
-   "say": {
-    "ms": "hati",
-    "en": "heart",
-    "zh": "心形"
-   },
-   "optionSay": [
-    {
-     "ms": "hati",
-     "en": "heart",
-     "zh": "心形"
-    },
-    {
-     "ms": "segi empat tepat",
-     "en": "rectangle",
-     "zh": "长方形"
-    },
-    {
-     "ms": "bulatan",
-     "en": "circle",
-     "zh": "圆形"
-    },
-    {
-     "ms": "bujur",
-     "en": "oval",
-     "zh": "椭圆形"
-    }
-   ]
-  },
-  {
-   "prompt": {
-    "text": {
-     "ms": "bujur",
-     "en": "oval",
-     "zh": "椭圆形"
-    }
-   },
-   "options": [
-    {
-     "shape": "star",
-     "color": "#1E88E5"
-    },
-    {
-     "shape": "oval",
-     "color": "#8E24AA"
-    },
-    {
-     "shape": "diamond",
-     "color": "#1E88E5"
-    },
-    {
-     "shape": "circle",
-     "color": "#8E24AA"
-    }
-   ],
-   "answer": 1,
-   "instruction": {
-    "ms": "Tekan bentuk {label}!",
-    "en": "Tap the {label}!",
-    "zh": "点一点{label}!"
-   },
-   "label": {
-    "ms": "bujur",
-    "en": "oval",
-    "zh": "椭圆形"
-   },
-   "say": {
-    "ms": "bujur",
-    "en": "oval",
-    "zh": "椭圆形"
-   },
-   "optionSay": [
-    {
-     "ms": "bintang",
-     "en": "star",
-     "zh": "星形"
-    },
-    {
-     "ms": "bujur",
-     "en": "oval",
-     "zh": "椭圆形"
-    },
-    {
-     "ms": "berlian",
-     "en": "diamond",
-     "zh": "菱形"
-    },
-    {
-     "ms": "bulatan",
-     "en": "circle",
-     "zh": "圆形"
-    }
-   ]
-  },
-  {
-   "prompt": {
-    "text": {
-     "ms": "berlian",
-     "en": "diamond",
-     "zh": "菱形"
-    }
-   },
-   "options": [
-    {
-     "shape": "rectangle",
-     "color": "#FB8C00"
-    },
-    {
-     "shape": "oval",
-     "color": "#43A047"
-    },
-    {
-     "shape": "heart",
-     "color": "#8E24AA"
-    },
-    {
-     "shape": "diamond",
-     "color": "#F06292"
-    }
-   ],
-   "answer": 3,
-   "instruction": {
-    "ms": "Tekan bentuk {label}!",
-    "en": "Tap the {label}!",
-    "zh": "点一点{label}!"
-   },
-   "label": {
-    "ms": "berlian",
-    "en": "diamond",
-    "zh": "菱形"
-   },
-   "say": {
-    "ms": "berlian",
-    "en": "diamond",
-    "zh": "菱形"
-   },
-   "optionSay": [
-    {
-     "ms": "segi empat tepat",
-     "en": "rectangle",
-     "zh": "长方形"
-    },
-    {
-     "ms": "bujur",
-     "en": "oval",
-     "zh": "椭圆形"
-    },
-    {
-     "ms": "hati",
-     "en": "heart",
-     "zh": "心形"
     },
     {
      "ms": "berlian",

@@ -6,17 +6,17 @@ It covers **Bahasa Melayu, English and basic Chinese (华语)**, numbers, colour
 Runs on Android phones and tablets (portrait and landscape).
 
 ## The story
-Raef's magic dino backpack opens an adventure map. Each place is a group of games.
+Raef's magic dino backpack opens an adventure map, a journey from Gelang Patah up the Johor coast to Melaka. Each town is a group of games.
 Finishing games earns stars (1–3 per game), and stars unlock the next place:
 
 | Place | Games | Unlocks at |
 |---|---|---|
-| 🏡 Kampung Raef | Huruf, Suku Kata, Cantum Suku Kata, Huruf Awal, Warna & Bentuk | start |
-| 🚌 Kota Nombor | Jom Kira, Besar & Kecil, Tambah & Tolak | 3 ⭐ |
-| 🏝️ Pulau English | Big & Small ABC, First Letter, Spell It, Read & Match | 6 ⭐ |
-| 🐼 Taman Panda 华语 | Simple Hanzi, 一–十 numbers, Listen & Pick | 10 ⭐ |
-| 🚂 Jelajah Malaysia | Map of Malaysia, State Flags, Match the Flags | 14 ⭐ |
-| ✈️ World Tour | World Map, World Flags, Explorer Quiz | 18 ⭐ |
+| 🏡 Gelang Patah | Eja Suku Kata, Suku Kata, Cantum Suku Kata, Huruf Awal, Warna & Bentuk | start |
+| 🍍 Pekan Nanas | Jom Kira, Besar & Kecil, Tambah & Tolak | 3 ⭐ |
+| 🎣 Pontian | Spell Everyday Words, First Letter, Spell It, Read & Match | 6 ⭐ |
+| 🏮 Batu Pahat | Simple Hanzi, 一–十 numbers, Listen & Pick | 10 ⭐ |
+| 🌉 Muar | Map of Malaysia, State Flags, Match the Flags | 14 ⭐ |
+| 🚢 Melaka | World Map, World Flags, Explorer Quiz | 18 ⭐ |
 | 🏫 Hari Pertama Tahun 1 | Mini Test (10 mixed questions + certificate) | 22 ⭐ |
 
 Every sticker earned goes into Raef's backpack (sticker album).
