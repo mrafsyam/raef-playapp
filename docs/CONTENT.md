@@ -81,5 +81,5 @@ Run the generators in order: `tools/gen_content.py`, `tools/gen_worksheet.py`, `
 
 Gifts live in `assets/content/gifts.json`: `rank` (common/rare/epic/legendary), `from` (first pick number it can
 appear at), `emoji` or `image`, and either `wear` (on Raef, fractions of his 424x1100 picture; `shoes`/`cape` are
-special) or `place` (in the collection scene: x, y, size, `back`). One gift pick per place won by stars, plus one
+special; `back`, `flip`, `strap`, `busy`+`alt`) or `place` (in the collection scene: x centre, y bottom, size; drawn back to front by y). One gift pick per place won by stars, plus one
 for finishing every game at the final stop.

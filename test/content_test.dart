@@ -103,9 +103,9 @@ void main() {
 
   test('gifts: 3 offered, skipped ones come back, legendary later', () async {
     final adv = await ContentRepo.load();
-    expect(adv.gifts.length, 20);
+    expect(adv.gifts.length, 19);
     final ids = adv.gifts.map((g) => g.id).toSet();
-    expect(ids.length, 20);
+    expect(ids.length, 19);
     for (final g in adv.gifts) {
       expect(g.place != null || g.wear != null, isTrue, reason: g.id);
       if (g.image != null) expect(File('assets/${g.image}').existsSync(), isTrue, reason: g.id);

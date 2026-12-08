@@ -5,15 +5,16 @@
    "rank": "common",
    "from": 1,
    "name": {
-    "ms": "Botol Air Angkasa",
-    "en": "Space Water Bottle",
-    "zh": "太空水壶"
+    "ms": "Botol Air",
+    "en": "Water Bottle",
+    "zh": "水壶"
    },
-   "image": "images/pics/gift_bottle.png",
-   "place": {
-    "x": 0.41,
-    "y": 0.955,
-    "s": 0.08
+   "image": "images/gifts/bottle.png",
+   "wear": {
+    "x": 0.11,
+    "y": 0.54,
+    "w": 0.3,
+    "r": -0.1
    }
   },
   {
@@ -25,12 +26,12 @@
     "en": "Explorer Cap",
     "zh": "探险帽"
    },
-   "emoji": "🧢",
+   "image": "images/gifts/hat.png",
    "wear": {
     "x": 0.6,
-    "y": 0.07,
-    "w": 0.66,
-    "r": -0.12
+    "y": 0.11,
+    "w": 0.82,
+    "r": 0
    }
   },
   {
@@ -42,12 +43,12 @@
     "en": "Cool Sunglasses",
     "zh": "酷炫墨镜"
    },
-   "emoji": "🕶️",
+   "image": "images/gifts/sunglasses.png",
    "wear": {
-    "x": 0.7,
+    "x": 0.62,
     "y": 0.235,
-    "w": 0.56,
-    "r": -0.04
+    "w": 0.68,
+    "r": -0.03
    }
   },
   {
@@ -59,12 +60,19 @@
     "en": "Night Flashlight",
     "zh": "手电筒"
    },
-   "emoji": "🔦",
+   "image": "images/gifts/flashlight.png",
    "wear": {
-    "x": 0.97,
-    "y": 0.67,
-    "w": 0.26,
-    "r": 0.5
+    "x": 0.98,
+    "y": 0.68,
+    "w": 0.32,
+    "r": -1.6,
+    "busy": "trophy",
+    "alt": {
+     "x": 0.36,
+     "y": 0.33,
+     "w": 0.3,
+     "r": 0.2
+    }
    }
   },
   {
@@ -76,10 +84,10 @@
     "en": "Mini Basketball",
     "zh": "小篮球"
    },
-   "emoji": "🏀",
+   "image": "images/gifts/basketball.png",
    "place": {
-    "x": 0.64,
-    "y": 0.95,
+    "x": 0.47,
+    "y": 0.99,
     "s": 0.08
    }
   },
@@ -92,11 +100,11 @@
     "en": "Rocket School Bag",
     "zh": "火箭书包"
    },
-   "emoji": "🎒",
+   "image": "images/gifts/bag.png",
    "place": {
-    "x": 0.31,
-    "y": 0.955,
-    "s": 0.085
+    "x": 0.09,
+    "y": 0.615,
+    "s": 0.09
    }
   },
   {
@@ -108,7 +116,7 @@
     "en": "Light-up Sneakers",
     "zh": "闪光运动鞋"
    },
-   "emoji": "👟",
+   "image": "images/gifts/shoes.png",
    "wear": {
     "shoes": true
    }
@@ -122,10 +130,10 @@
     "en": "Robot Watch",
     "zh": "机器人手表"
    },
-   "emoji": "⌚",
+   "image": "images/gifts/watch.png",
    "wear": {
-    "x": 0.93,
-    "y": 0.615,
+    "x": 0.9,
+    "y": 0.605,
     "w": 0.2,
     "r": 0.2
    }
@@ -139,28 +147,13 @@
     "en": "Binoculars",
     "zh": "望远镜"
    },
-   "image": "images/pics/gift_binoculars.png",
+   "image": "images/gifts/binoculars.png",
    "wear": {
     "x": 0.6,
-    "y": 0.42,
-    "w": 0.38,
-    "r": 0
-   }
-  },
-  {
-   "id": "blocks",
-   "rank": "rare",
-   "from": 3,
-   "name": {
-    "ms": "Blok Binaan",
-    "en": "Building Blocks",
-    "zh": "积木"
-   },
-   "emoji": "🧱",
-   "place": {
-    "x": 0.08,
-    "y": 0.96,
-    "s": 0.08
+    "y": 0.53,
+    "w": 0.4,
+    "r": 0,
+    "strap": true
    }
   },
   {
@@ -168,15 +161,15 @@
    "rank": "rare",
    "from": 3,
    "name": {
-    "ms": "T-Rex Peramah",
-    "en": "Friendly T-Rex",
-    "zh": "友善的霸王龙"
+    "ms": "T-Rex Toy",
+    "en": "T-Rex Toy",
+    "zh": "霸王龙玩具"
    },
-   "emoji": "🦖",
+   "image": "images/gifts/dino.png",
    "place": {
-    "x": 0.09,
-    "y": 0.78,
-    "s": 0.15
+    "x": 0.25,
+    "y": 0.63,
+    "s": 0.13
    }
   },
   {
@@ -188,9 +181,14 @@
     "en": "Superhero Cape",
     "zh": "超级英雄披风"
    },
-   "emoji": "🦸",
+   "image": "images/gifts/cape.png",
    "wear": {
-    "cape": true
+    "x": 0.7,
+    "y": 0.58,
+    "w": 1.2,
+    "r": 0,
+    "flip": false,
+    "back": true
    }
   },
   {
@@ -202,11 +200,11 @@
     "en": "Robot Buddy",
     "zh": "机器人伙伴"
    },
-   "emoji": "🤖",
+   "image": "images/gifts/robot.png",
    "place": {
     "x": 0.9,
-    "y": 0.74,
-    "s": 0.13
+    "y": 0.8,
+    "s": 0.17
    }
   },
   {
@@ -218,11 +216,11 @@
     "en": "Race Car",
     "zh": "赛车"
    },
-   "emoji": "🏎️",
+   "image": "images/gifts/racecar.png",
    "place": {
-    "x": 0.86,
-    "y": 0.95,
-    "s": 0.11
+    "x": 0.16,
+    "y": 0.83,
+    "s": 0.13
    }
   },
   {
@@ -234,12 +232,11 @@
     "en": "Fire Truck",
     "zh": "消防车"
    },
-   "emoji": "🚒",
+   "image": "images/gifts/firetruck.png",
    "place": {
-    "x": 0.14,
-    "y": 0.6,
-    "s": 0.12,
-    "back": true
+    "x": 0.19,
+    "y": 0.75,
+    "s": 0.15
    }
   },
   {
@@ -251,11 +248,11 @@
     "en": "Kick Scooter",
     "zh": "滑板车"
    },
-   "emoji": "🛴",
+   "image": "images/gifts/scooter.png",
    "place": {
-    "x": 0.78,
-    "y": 0.86,
-    "s": 0.17
+    "x": 0.8,
+    "y": 0.985,
+    "s": 0.21
    }
   },
   {
@@ -267,12 +264,11 @@
     "en": "Camping Tent",
     "zh": "帐篷"
    },
-   "emoji": "⛺",
+   "image": "images/gifts/tent.png",
    "place": {
-    "x": 0.18,
-    "y": 0.42,
-    "s": 0.24,
-    "back": true
+    "x": 0.17,
+    "y": 0.545,
+    "s": 0.25
    }
   },
   {
@@ -284,11 +280,11 @@
     "en": "Bicycle",
     "zh": "自行车"
    },
-   "emoji": "🚲",
+   "image": "images/gifts/bicycle.png",
    "place": {
-    "x": 0.15,
-    "y": 0.8,
-    "s": 0.2
+    "x": 0.18,
+    "y": 0.985,
+    "s": 0.25
    }
   },
   {
@@ -300,12 +296,11 @@
     "en": "Rocket Ship",
     "zh": "火箭飞船"
    },
-   "emoji": "🚀",
+   "image": "images/gifts/rocket.png",
    "place": {
-    "x": 0.84,
-    "y": 0.17,
-    "s": 0.17,
-    "back": true
+    "x": 0.83,
+    "y": 0.535,
+    "s": 0.22
    }
   },
   {
@@ -317,12 +312,12 @@
     "en": "Star Trophy",
     "zh": "冠军奖杯"
    },
-   "emoji": "🏆",
-   "place": {
-    "x": 0.86,
-    "y": 0.48,
-    "s": 0.13,
-    "back": true
+   "image": "images/gifts/trophy.png",
+   "wear": {
+    "x": 0.97,
+    "y": 0.55,
+    "w": 0.44,
+    "r": 0.08
    }
   }
  ]

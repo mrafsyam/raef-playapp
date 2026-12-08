@@ -3,7 +3,6 @@ import 'dart:math';
 import 'package:flutter/material.dart';
 
 import '../core/models.dart';
-import '../core/theme.dart';
 
 /// Colours and names for the 4 gift ranks.
 class GiftRank {
@@ -152,6 +151,10 @@ class _SparklePainter extends CustomPainter {
 }
 
 /// Raef wearing and holding his collected gifts. Sized by [height].
+/// A gift's `wear` gives its centre (x, y as fractions of Raef's picture),
+/// box size `w` (fraction of his width) and turn `r`. `back` draws it behind
+/// him, `flip` mirrors it, `strap` adds a neck strap, and `busy`/`alt` move it
+/// somewhere else when the named gift is also worn (one hand, two things).
 class RaefDressed extends StatelessWidget {
   const RaefDressed({super.key, required this.height, required this.worn});
   final double height;
@@ -163,89 +166,95 @@ class RaefDressed extends StatelessWidget {
   Widget build(BuildContext context) {
     final h = height;
     final w = h * aspect;
-    final hasCape = worn.any((g) => g.wear?['cape'] == true);
+    final ids = worn.map((g) => g.id).toSet();
     final hasShoes = worn.any((g) => g.wear?['shoes'] == true);
+    Map<String, dynamic> spot(Gift g) {
+      final m = g.wear!;
+      if (m['busy'] != null && ids.contains(m['busy']) && m['alt'] is Map) {
+        return (m['alt'] as Map).cast<String, dynamic>();
+      }
+      return m;
+    }
+
     final items = worn.where((g) => g.wear != null && g.wear!['x'] != null).toList();
-    Widget at(double x, double y, double size, double rot, Widget child) => Positioned(
+    Widget at(double x, double y, double size, double rot, bool flip, Widget child) => Positioned(
       left: x * w - size / 2,
       top: y * h - size / 2,
       width: size,
       height: size,
-      child: Transform.rotate(angle: rot, child: child),
+      child: Transform.rotate(
+        angle: rot,
+        child: flip ? Transform.flip(flipX: true, child: child) : child,
+      ),
     );
+    Widget item(Gift g) {
+      final m = spot(g);
+      final size = w * (m['w'] as num).toDouble();
+      return at(
+        (m['x'] as num).toDouble(),
+        (m['y'] as num).toDouble(),
+        size,
+        (m['r'] as num? ?? 0).toDouble(),
+        g.wear!['flip'] == true,
+        GiftIcon(g, size: size),
+      );
+    }
+
+    final shoe = worn.where((g) => g.wear?['shoes'] == true).firstOrNull;
+    final strap = items.where((g) => g.wear!['strap'] == true).firstOrNull;
     return SizedBox(
       width: w,
       height: h,
       child: Stack(
         clipBehavior: Clip.none,
         children: [
-          if (hasCape) Positioned.fill(child: CustomPaint(painter: _CapePainter())),
+          for (final g in items.where((g) => g.wear!['back'] == true)) item(g),
           Positioned.fill(child: Image.asset('assets/images/raef_full.png', fit: BoxFit.contain)),
-          if (hasShoes) ...[
-            at(0.40, 0.95, w * 0.42, 0, const FittedBox(child: Text('👟', style: TextStyle(fontSize: 100)))),
-            at(
-              0.79,
-              0.915,
-              w * 0.42,
-              0,
-              Transform.flip(
-                flipX: true,
-                child: const FittedBox(child: Text('👟', style: TextStyle(fontSize: 100))),
+          if (strap != null)
+            Positioned.fill(
+              child: CustomPaint(
+                painter: _StrapPainter(
+                  Offset((strap.wear!['x'] as num).toDouble(), (strap.wear!['y'] as num).toDouble()),
+                ),
               ),
             ),
+          if (hasShoes && shoe != null) ...[
+            at(0.43, 0.945, w * 0.56, 0, false, GiftIcon(shoe, size: w * 0.56)),
+            at(0.8, 0.9, w * 0.5, 0, true, GiftIcon(shoe, size: w * 0.5)),
           ],
-          for (final g in items)
-            at(
-              (g.wear!['x'] as num).toDouble(),
-              (g.wear!['y'] as num).toDouble(),
-              w * (g.wear!['w'] as num).toDouble(),
-              (g.wear!['r'] as num? ?? 0).toDouble(),
-              GiftIcon(g, size: w * (g.wear!['w'] as num).toDouble()),
-            ),
+          for (final g in items.where((g) => g.wear!['back'] != true)) item(g),
         ],
       ),
     );
   }
 }
 
-class _CapePainter extends CustomPainter {
+/// A dark strap from Raef's neck down to the binoculars.
+class _StrapPainter extends CustomPainter {
+  _StrapPainter(this.to);
+  final Offset to;
   @override
   void paint(Canvas c, Size s) {
-    final p = Path()
-      ..moveTo(s.width * 0.30, s.height * 0.37)
-      ..quadraticBezierTo(s.width * 0.62, s.height * 0.33, s.width * 0.88, s.height * 0.38)
-      ..quadraticBezierTo(s.width * 1.15, s.height * 0.62, s.width * 1.02, s.height * 0.86)
-      ..quadraticBezierTo(s.width * 0.6, s.height * 0.8, s.width * 0.06, s.height * 0.88)
-      ..quadraticBezierTo(s.width * -0.1, s.height * 0.6, s.width * 0.30, s.height * 0.37)
-      ..close();
+    final p = Paint()
+      ..color = const Color(0xFF263238)
+      ..style = PaintingStyle.stroke
+      ..strokeWidth = s.width * 0.02
+      ..strokeCap = StrokeCap.round;
+    final end = Offset(to.dx * s.width, (to.dy - 0.03) * s.height);
     c.drawPath(
+      Path()
+        ..moveTo(s.width * 0.47, s.height * 0.345)
+        ..quadraticBezierTo(s.width * 0.5, s.height * 0.44, end.dx - s.width * 0.1, end.dy),
       p,
-      Paint()
-        ..shader = const LinearGradient(
-          begin: Alignment.topCenter,
-          end: Alignment.bottomCenter,
-          colors: [Color(0xFFE53935), Color(0xFFB71C1C)],
-        ).createShader(Offset.zero & s),
     );
     c.drawPath(
+      Path()
+        ..moveTo(s.width * 0.76, s.height * 0.345)
+        ..quadraticBezierTo(s.width * 0.74, s.height * 0.44, end.dx + s.width * 0.1, end.dy),
       p,
-      Paint()
-        ..color = const Color(0xFF3B2A1A)
-        ..style = PaintingStyle.stroke
-        ..strokeWidth = s.width * 0.015,
     );
-    // gold star on the cape
-    final ctr = Offset(s.width * 0.1, s.height * 0.7);
-    final star = Path();
-    for (var i = 0; i < 10; i++) {
-      final r = (i.isEven ? 1.0 : 0.45) * s.width * 0.09;
-      final a = -pi / 2 + i * pi / 5;
-      final pt = ctr + Offset(cos(a), sin(a)) * r;
-      i == 0 ? star.moveTo(pt.dx, pt.dy) : star.lineTo(pt.dx, pt.dy);
-    }
-    c.drawPath(star..close(), Paint()..color = Palette.yellow);
   }
 
   @override
-  bool shouldRepaint(_CapePainter o) => false;
+  bool shouldRepaint(_StrapPainter o) => o.to != to;
 }
