@@ -1,0 +1,1084 @@
+{
+ "id": "benda_hidup",
+ "template": "pick",
+ "lang": "ms",
+ "title": {
+  "ms": "Benda Hidup",
+  "en": "Living or Not?",
+  "zh": "有没有生命?"
+ },
+ "icon": "🌱",
+ "sticker": "🐛",
+ "instruction": {
+  "ms": "Benda hidup atau bukan hidup?",
+  "en": "Is it a living thing?",
+  "zh": "它有生命吗?"
+ },
+ "items": [
+  {
+   "prompt": {
+    "emoji": "🐄",
+    "sub": "lembu"
+   },
+   "options": [
+    {
+     "text": {
+      "ms": "✅ Hidup",
+      "en": "✅ Living",
+      "zh": "✅ 有生命"
+     }
+    },
+    {
+     "text": {
+      "ms": "❌ Bukan hidup",
+      "en": "❌ Non-living",
+      "zh": "❌ 没有生命"
+     }
+    }
+   ],
+   "answer": 0,
+   "say": "lembu",
+   "optionSay": [
+    {
+     "ms": "benda hidup",
+     "en": "living thing",
+     "zh": "有生命"
+    },
+    {
+     "ms": "benda bukan hidup",
+     "en": "non-living thing",
+     "zh": "没有生命"
+    }
+   ],
+   "shuffle": false,
+   "optionAspect": 2.8
+  },
+  {
+   "prompt": {
+    "emoji": "⏰",
+    "sub": "jam"
+   },
+   "options": [
+    {
+     "text": {
+      "ms": "✅ Hidup",
+      "en": "✅ Living",
+      "zh": "✅ 有生命"
+     }
+    },
+    {
+     "text": {
+      "ms": "❌ Bukan hidup",
+      "en": "❌ Non-living",
+      "zh": "❌ 没有生命"
+     }
+    }
+   ],
+   "answer": 1,
+   "say": "jam",
+   "optionSay": [
+    {
+     "ms": "benda hidup",
+     "en": "living thing",
+     "zh": "有生命"
+    },
+    {
+     "ms": "benda bukan hidup",
+     "en": "non-living thing",
+     "zh": "没有生命"
+    }
+   ],
+   "shuffle": false,
+   "optionAspect": 2.8
+  },
+  {
+   "prompt": {
+    "emoji": "👶",
+    "sub": "bayi"
+   },
+   "options": [
+    {
+     "text": {
+      "ms": "✅ Hidup",
+      "en": "✅ Living",
+      "zh": "✅ 有生命"
+     }
+    },
+    {
+     "text": {
+      "ms": "❌ Bukan hidup",
+      "en": "❌ Non-living",
+      "zh": "❌ 没有生命"
+     }
+    }
+   ],
+   "answer": 0,
+   "say": "bayi",
+   "optionSay": [
+    {
+     "ms": "benda hidup",
+     "en": "living thing",
+     "zh": "有生命"
+    },
+    {
+     "ms": "benda bukan hidup",
+     "en": "non-living thing",
+     "zh": "没有生命"
+    }
+   ],
+   "shuffle": false,
+   "optionAspect": 2.8
+  },
+  {
+   "prompt": {
+    "emoji": "🥫",
+    "sub": "tin"
+   },
+   "options": [
+    {
+     "text": {
+      "ms": "✅ Hidup",
+      "en": "✅ Living",
+      "zh": "✅ 有生命"
+     }
+    },
+    {
+     "text": {
+      "ms": "❌ Bukan hidup",
+      "en": "❌ Non-living",
+      "zh": "❌ 没有生命"
+     }
+    }
+   ],
+   "answer": 1,
+   "say": "tin",
+   "optionSay": [
+    {
+     "ms": "benda hidup",
+     "en": "living thing",
+     "zh": "有生命"
+    },
+    {
+     "ms": "benda bukan hidup",
+     "en": "non-living thing",
+     "zh": "没有生命"
+    }
+   ],
+   "shuffle": false,
+   "optionAspect": 2.8
+  },
+  {
+   "prompt": {
+    "emoji": "🐛",
+    "sub": "ulat"
+   },
+   "options": [
+    {
+     "text": {
+      "ms": "✅ Hidup",
+      "en": "✅ Living",
+      "zh": "✅ 有生命"
+     }
+    },
+    {
+     "text": {
+      "ms": "❌ Bukan hidup",
+      "en": "❌ Non-living",
+      "zh": "❌ 没有生命"
+     }
+    }
+   ],
+   "answer": 0,
+   "say": "ulat",
+   "optionSay": [
+    {
+     "ms": "benda hidup",
+     "en": "living thing",
+     "zh": "有生命"
+    },
+    {
+     "ms": "benda bukan hidup",
+     "en": "non-living thing",
+     "zh": "没有生命"
+    }
+   ],
+   "shuffle": false,
+   "optionAspect": 2.8
+  },
+  {
+   "prompt": {
+    "emoji": "🔦",
+    "sub": "lampu suluh"
+   },
+   "options": [
+    {
+     "text": {
+      "ms": "✅ Hidup",
+      "en": "✅ Living",
+      "zh": "✅ 有生命"
+     }
+    },
+    {
+     "text": {
+      "ms": "❌ Bukan hidup",
+      "en": "❌ Non-living",
+      "zh": "❌ 没有生命"
+     }
+    }
+   ],
+   "answer": 1,
+   "say": "lampu suluh",
+   "optionSay": [
+    {
+     "ms": "benda hidup",
+     "en": "living thing",
+     "zh": "有生命"
+    },
+    {
+     "ms": "benda bukan hidup",
+     "en": "non-living thing",
+     "zh": "没有生命"
+    }
+   ],
+   "shuffle": false,
+   "optionAspect": 2.8
+  },
+  {
+   "prompt": {
+    "emoji": "🌳",
+    "sub": "pokok"
+   },
+   "options": [
+    {
+     "text": {
+      "ms": "✅ Hidup",
+      "en": "✅ Living",
+      "zh": "✅ 有生命"
+     }
+    },
+    {
+     "text": {
+      "ms": "❌ Bukan hidup",
+      "en": "❌ Non-living",
+      "zh": "❌ 没有生命"
+     }
+    }
+   ],
+   "answer": 0,
+   "say": "pokok",
+   "optionSay": [
+    {
+     "ms": "benda hidup",
+     "en": "living thing",
+     "zh": "有生命"
+    },
+    {
+     "ms": "benda bukan hidup",
+     "en": "non-living thing",
+     "zh": "没有生命"
+    }
+   ],
+   "shuffle": false,
+   "optionAspect": 2.8
+  },
+  {
+   "prompt": {
+    "emoji": "🐱",
+    "sub": "kucing"
+   },
+   "options": [
+    {
+     "text": {
+      "ms": "✅ Hidup",
+      "en": "✅ Living",
+      "zh": "✅ 有生命"
+     }
+    },
+    {
+     "text": {
+      "ms": "❌ Bukan hidup",
+      "en": "❌ Non-living",
+      "zh": "❌ 没有生命"
+     }
+    }
+   ],
+   "answer": 0,
+   "say": "kucing",
+   "optionSay": [
+    {
+     "ms": "benda hidup",
+     "en": "living thing",
+     "zh": "有生命"
+    },
+    {
+     "ms": "benda bukan hidup",
+     "en": "non-living thing",
+     "zh": "没有生命"
+    }
+   ],
+   "shuffle": false,
+   "optionAspect": 2.8
+  },
+  {
+   "prompt": {
+    "emoji": "🪑",
+    "sub": "kerusi"
+   },
+   "options": [
+    {
+     "text": {
+      "ms": "✅ Hidup",
+      "en": "✅ Living",
+      "zh": "✅ 有生命"
+     }
+    },
+    {
+     "text": {
+      "ms": "❌ Bukan hidup",
+      "en": "❌ Non-living",
+      "zh": "❌ 没有生命"
+     }
+    }
+   ],
+   "answer": 1,
+   "say": "kerusi",
+   "optionSay": [
+    {
+     "ms": "benda hidup",
+     "en": "living thing",
+     "zh": "有生命"
+    },
+    {
+     "ms": "benda bukan hidup",
+     "en": "non-living thing",
+     "zh": "没有生命"
+    }
+   ],
+   "shuffle": false,
+   "optionAspect": 2.8
+  },
+  {
+   "prompt": {
+    "emoji": "🌸",
+    "sub": "bunga"
+   },
+   "options": [
+    {
+     "text": {
+      "ms": "✅ Hidup",
+      "en": "✅ Living",
+      "zh": "✅ 有生命"
+     }
+    },
+    {
+     "text": {
+      "ms": "❌ Bukan hidup",
+      "en": "❌ Non-living",
+      "zh": "❌ 没有生命"
+     }
+    }
+   ],
+   "answer": 0,
+   "say": "bunga",
+   "optionSay": [
+    {
+     "ms": "benda hidup",
+     "en": "living thing",
+     "zh": "有生命"
+    },
+    {
+     "ms": "benda bukan hidup",
+     "en": "non-living thing",
+     "zh": "没有生命"
+    }
+   ],
+   "shuffle": false,
+   "optionAspect": 2.8
+  },
+  {
+   "prompt": {
+    "emoji": "🪨",
+    "sub": "batu"
+   },
+   "options": [
+    {
+     "text": {
+      "ms": "✅ Hidup",
+      "en": "✅ Living",
+      "zh": "✅ 有生命"
+     }
+    },
+    {
+     "text": {
+      "ms": "❌ Bukan hidup",
+      "en": "❌ Non-living",
+      "zh": "❌ 没有生命"
+     }
+    }
+   ],
+   "answer": 1,
+   "say": "batu",
+   "optionSay": [
+    {
+     "ms": "benda hidup",
+     "en": "living thing",
+     "zh": "有生命"
+    },
+    {
+     "ms": "benda bukan hidup",
+     "en": "non-living thing",
+     "zh": "没有生命"
+    }
+   ],
+   "shuffle": false,
+   "optionAspect": 2.8
+  },
+  {
+   "prompt": {
+    "emoji": "🐔",
+    "sub": "ayam"
+   },
+   "options": [
+    {
+     "text": {
+      "ms": "✅ Hidup",
+      "en": "✅ Living",
+      "zh": "✅ 有生命"
+     }
+    },
+    {
+     "text": {
+      "ms": "❌ Bukan hidup",
+      "en": "❌ Non-living",
+      "zh": "❌ 没有生命"
+     }
+    }
+   ],
+   "answer": 0,
+   "say": "ayam",
+   "optionSay": [
+    {
+     "ms": "benda hidup",
+     "en": "living thing",
+     "zh": "有生命"
+    },
+    {
+     "ms": "benda bukan hidup",
+     "en": "non-living thing",
+     "zh": "没有生命"
+    }
+   ],
+   "shuffle": false,
+   "optionAspect": 2.8
+  },
+  {
+   "prompt": {
+    "emoji": "⚽",
+    "sub": "bola"
+   },
+   "options": [
+    {
+     "text": {
+      "ms": "✅ Hidup",
+      "en": "✅ Living",
+      "zh": "✅ 有生命"
+     }
+    },
+    {
+     "text": {
+      "ms": "❌ Bukan hidup",
+      "en": "❌ Non-living",
+      "zh": "❌ 没有生命"
+     }
+    }
+   ],
+   "answer": 1,
+   "say": "bola",
+   "optionSay": [
+    {
+     "ms": "benda hidup",
+     "en": "living thing",
+     "zh": "有生命"
+    },
+    {
+     "ms": "benda bukan hidup",
+     "en": "non-living thing",
+     "zh": "没有生命"
+    }
+   ],
+   "shuffle": false,
+   "optionAspect": 2.8
+  },
+  {
+   "prompt": {
+    "emoji": "🐟",
+    "sub": "ikan"
+   },
+   "options": [
+    {
+     "text": {
+      "ms": "✅ Hidup",
+      "en": "✅ Living",
+      "zh": "✅ 有生命"
+     }
+    },
+    {
+     "text": {
+      "ms": "❌ Bukan hidup",
+      "en": "❌ Non-living",
+      "zh": "❌ 没有生命"
+     }
+    }
+   ],
+   "answer": 0,
+   "say": "ikan",
+   "optionSay": [
+    {
+     "ms": "benda hidup",
+     "en": "living thing",
+     "zh": "有生命"
+    },
+    {
+     "ms": "benda bukan hidup",
+     "en": "non-living thing",
+     "zh": "没有生命"
+    }
+   ],
+   "shuffle": false,
+   "optionAspect": 2.8
+  },
+  {
+   "prompt": {
+    "emoji": "🚗",
+    "sub": "kereta"
+   },
+   "options": [
+    {
+     "text": {
+      "ms": "✅ Hidup",
+      "en": "✅ Living",
+      "zh": "✅ 有生命"
+     }
+    },
+    {
+     "text": {
+      "ms": "❌ Bukan hidup",
+      "en": "❌ Non-living",
+      "zh": "❌ 没有生命"
+     }
+    }
+   ],
+   "answer": 1,
+   "say": "kereta",
+   "optionSay": [
+    {
+     "ms": "benda hidup",
+     "en": "living thing",
+     "zh": "有生命"
+    },
+    {
+     "ms": "benda bukan hidup",
+     "en": "non-living thing",
+     "zh": "没有生命"
+    }
+   ],
+   "shuffle": false,
+   "optionAspect": 2.8
+  },
+  {
+   "prompt": {
+    "emoji": "🐦",
+    "sub": "burung"
+   },
+   "options": [
+    {
+     "text": {
+      "ms": "✅ Hidup",
+      "en": "✅ Living",
+      "zh": "✅ 有生命"
+     }
+    },
+    {
+     "text": {
+      "ms": "❌ Bukan hidup",
+      "en": "❌ Non-living",
+      "zh": "❌ 没有生命"
+     }
+    }
+   ],
+   "answer": 0,
+   "say": "burung",
+   "optionSay": [
+    {
+     "ms": "benda hidup",
+     "en": "living thing",
+     "zh": "有生命"
+    },
+    {
+     "ms": "benda bukan hidup",
+     "en": "non-living thing",
+     "zh": "没有生命"
+    }
+   ],
+   "shuffle": false,
+   "optionAspect": 2.8
+  },
+  {
+   "prompt": {
+    "emoji": "📖",
+    "sub": "buku"
+   },
+   "options": [
+    {
+     "text": {
+      "ms": "✅ Hidup",
+      "en": "✅ Living",
+      "zh": "✅ 有生命"
+     }
+    },
+    {
+     "text": {
+      "ms": "❌ Bukan hidup",
+      "en": "❌ Non-living",
+      "zh": "❌ 没有生命"
+     }
+    }
+   ],
+   "answer": 1,
+   "say": "buku",
+   "optionSay": [
+    {
+     "ms": "benda hidup",
+     "en": "living thing",
+     "zh": "有生命"
+    },
+    {
+     "ms": "benda bukan hidup",
+     "en": "non-living thing",
+     "zh": "没有生命"
+    }
+   ],
+   "shuffle": false,
+   "optionAspect": 2.8
+  },
+  {
+   "prompt": {
+    "emoji": "🦋",
+    "sub": "rama-rama"
+   },
+   "options": [
+    {
+     "text": {
+      "ms": "✅ Hidup",
+      "en": "✅ Living",
+      "zh": "✅ 有生命"
+     }
+    },
+    {
+     "text": {
+      "ms": "❌ Bukan hidup",
+      "en": "❌ Non-living",
+      "zh": "❌ 没有生命"
+     }
+    }
+   ],
+   "answer": 0,
+   "say": "rama-rama",
+   "optionSay": [
+    {
+     "ms": "benda hidup",
+     "en": "living thing",
+     "zh": "有生命"
+    },
+    {
+     "ms": "benda bukan hidup",
+     "en": "non-living thing",
+     "zh": "没有生命"
+    }
+   ],
+   "shuffle": false,
+   "optionAspect": 2.8
+  },
+  {
+   "prompt": {
+    "emoji": "☕",
+    "sub": "cawan"
+   },
+   "options": [
+    {
+     "text": {
+      "ms": "✅ Hidup",
+      "en": "✅ Living",
+      "zh": "✅ 有生命"
+     }
+    },
+    {
+     "text": {
+      "ms": "❌ Bukan hidup",
+      "en": "❌ Non-living",
+      "zh": "❌ 没有生命"
+     }
+    }
+   ],
+   "answer": 1,
+   "say": "cawan",
+   "optionSay": [
+    {
+     "ms": "benda hidup",
+     "en": "living thing",
+     "zh": "有生命"
+    },
+    {
+     "ms": "benda bukan hidup",
+     "en": "non-living thing",
+     "zh": "没有生命"
+    }
+   ],
+   "shuffle": false,
+   "optionAspect": 2.8
+  },
+  {
+   "prompt": {
+    "emoji": "🐜",
+    "sub": "semut"
+   },
+   "options": [
+    {
+     "text": {
+      "ms": "✅ Hidup",
+      "en": "✅ Living",
+      "zh": "✅ 有生命"
+     }
+    },
+    {
+     "text": {
+      "ms": "❌ Bukan hidup",
+      "en": "❌ Non-living",
+      "zh": "❌ 没有生命"
+     }
+    }
+   ],
+   "answer": 0,
+   "say": "semut",
+   "optionSay": [
+    {
+     "ms": "benda hidup",
+     "en": "living thing",
+     "zh": "有生命"
+    },
+    {
+     "ms": "benda bukan hidup",
+     "en": "non-living thing",
+     "zh": "没有生命"
+    }
+   ],
+   "shuffle": false,
+   "optionAspect": 2.8
+  },
+  {
+   "prompt": {
+    "emoji": "👟",
+    "sub": "kasut"
+   },
+   "options": [
+    {
+     "text": {
+      "ms": "✅ Hidup",
+      "en": "✅ Living",
+      "zh": "✅ 有生命"
+     }
+    },
+    {
+     "text": {
+      "ms": "❌ Bukan hidup",
+      "en": "❌ Non-living",
+      "zh": "❌ 没有生命"
+     }
+    }
+   ],
+   "answer": 1,
+   "say": "kasut",
+   "optionSay": [
+    {
+     "ms": "benda hidup",
+     "en": "living thing",
+     "zh": "有生命"
+    },
+    {
+     "ms": "benda bukan hidup",
+     "en": "non-living thing",
+     "zh": "没有生命"
+    }
+   ],
+   "shuffle": false,
+   "optionAspect": 2.8
+  },
+  {
+   "prompt": {
+    "emoji": "🌿",
+    "sub": "rumput"
+   },
+   "options": [
+    {
+     "text": {
+      "ms": "✅ Hidup",
+      "en": "✅ Living",
+      "zh": "✅ 有生命"
+     }
+    },
+    {
+     "text": {
+      "ms": "❌ Bukan hidup",
+      "en": "❌ Non-living",
+      "zh": "❌ 没有生命"
+     }
+    }
+   ],
+   "answer": 0,
+   "say": "rumput",
+   "optionSay": [
+    {
+     "ms": "benda hidup",
+     "en": "living thing",
+     "zh": "有生命"
+    },
+    {
+     "ms": "benda bukan hidup",
+     "en": "non-living thing",
+     "zh": "没有生命"
+    }
+   ],
+   "shuffle": false,
+   "optionAspect": 2.8
+  },
+  {
+   "prompt": {
+    "emoji": "🤖",
+    "sub": "robot"
+   },
+   "options": [
+    {
+     "text": {
+      "ms": "✅ Hidup",
+      "en": "✅ Living",
+      "zh": "✅ 有生命"
+     }
+    },
+    {
+     "text": {
+      "ms": "❌ Bukan hidup",
+      "en": "❌ Non-living",
+      "zh": "❌ 没有生命"
+     }
+    }
+   ],
+   "answer": 1,
+   "say": "robot",
+   "optionSay": [
+    {
+     "ms": "benda hidup",
+     "en": "living thing",
+     "zh": "有生命"
+    },
+    {
+     "ms": "benda bukan hidup",
+     "en": "non-living thing",
+     "zh": "没有生命"
+    }
+   ],
+   "shuffle": false,
+   "optionAspect": 2.8
+  },
+  {
+   "prompt": {
+    "emoji": "🍄",
+    "sub": "cendawan"
+   },
+   "options": [
+    {
+     "text": {
+      "ms": "✅ Hidup",
+      "en": "✅ Living",
+      "zh": "✅ 有生命"
+     }
+    },
+    {
+     "text": {
+      "ms": "❌ Bukan hidup",
+      "en": "❌ Non-living",
+      "zh": "❌ 没有生命"
+     }
+    }
+   ],
+   "answer": 0,
+   "say": "cendawan",
+   "optionSay": [
+    {
+     "ms": "benda hidup",
+     "en": "living thing",
+     "zh": "有生命"
+    },
+    {
+     "ms": "benda bukan hidup",
+     "en": "non-living thing",
+     "zh": "没有生命"
+    }
+   ],
+   "shuffle": false,
+   "optionAspect": 2.8
+  },
+  {
+   "prompt": {
+    "emoji": "☂️",
+    "sub": "payung"
+   },
+   "options": [
+    {
+     "text": {
+      "ms": "✅ Hidup",
+      "en": "✅ Living",
+      "zh": "✅ 有生命"
+     }
+    },
+    {
+     "text": {
+      "ms": "❌ Bukan hidup",
+      "en": "❌ Non-living",
+      "zh": "❌ 没有生命"
+     }
+    }
+   ],
+   "answer": 1,
+   "say": "payung",
+   "optionSay": [
+    {
+     "ms": "benda hidup",
+     "en": "living thing",
+     "zh": "有生命"
+    },
+    {
+     "ms": "benda bukan hidup",
+     "en": "non-living thing",
+     "zh": "没有生命"
+    }
+   ],
+   "shuffle": false,
+   "optionAspect": 2.8
+  },
+  {
+   "prompt": {
+    "emoji": "🐰",
+    "sub": "arnab"
+   },
+   "options": [
+    {
+     "text": {
+      "ms": "✅ Hidup",
+      "en": "✅ Living",
+      "zh": "✅ 有生命"
+     }
+    },
+    {
+     "text": {
+      "ms": "❌ Bukan hidup",
+      "en": "❌ Non-living",
+      "zh": "❌ 没有生命"
+     }
+    }
+   ],
+   "answer": 0,
+   "say": "arnab",
+   "optionSay": [
+    {
+     "ms": "benda hidup",
+     "en": "living thing",
+     "zh": "有生命"
+    },
+    {
+     "ms": "benda bukan hidup",
+     "en": "non-living thing",
+     "zh": "没有生命"
+    }
+   ],
+   "shuffle": false,
+   "optionAspect": 2.8
+  },
+  {
+   "prompt": {
+    "emoji": "📺",
+    "sub": "televisyen"
+   },
+   "options": [
+    {
+     "text": {
+      "ms": "✅ Hidup",
+      "en": "✅ Living",
+      "zh": "✅ 有生命"
+     }
+    },
+    {
+     "text": {
+      "ms": "❌ Bukan hidup",
+      "en": "❌ Non-living",
+      "zh": "❌ 没有生命"
+     }
+    }
+   ],
+   "answer": 1,
+   "say": "televisyen",
+   "optionSay": [
+    {
+     "ms": "benda hidup",
+     "en": "living thing",
+     "zh": "有生命"
+    },
+    {
+     "ms": "benda bukan hidup",
+     "en": "non-living thing",
+     "zh": "没有生命"
+    }
+   ],
+   "shuffle": false,
+   "optionAspect": 2.8
+  },
+  {
+   "prompt": {
+    "emoji": "🌵",
+    "sub": "kaktus"
+   },
+   "options": [
+    {
+     "text": {
+      "ms": "✅ Hidup",
+      "en": "✅ Living",
+      "zh": "✅ 有生命"
+     }
+    },
+    {
+     "text": {
+      "ms": "❌ Bukan hidup",
+      "en": "❌ Non-living",
+      "zh": "❌ 没有生命"
+     }
+    }
+   ],
+   "answer": 0,
+   "say": "kaktus",
+   "optionSay": [
+    {
+     "ms": "benda hidup",
+     "en": "living thing",
+     "zh": "有生命"
+    },
+    {
+     "ms": "benda bukan hidup",
+     "en": "non-living thing",
+     "zh": "没有生命"
+    }
+   ],
+   "shuffle": false,
+   "optionAspect": 2.8
+  }
+ ],
+ "rounds": 12
+}

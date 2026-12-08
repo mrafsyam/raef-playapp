@@ -1,0 +1,608 @@
+{
+ "id": "jawi_eja",
+ "template": "build_word",
+ "lang": "ms",
+ "title": {
+  "ms": "Eja Huruf Jawi",
+  "en": "Spell in Jawi",
+  "zh": "拼爪夷文字母"
+ },
+ "icon": "✍️",
+ "sticker": "🪶",
+ "instruction": {
+  "ms": "Isi huruf Jawi dari kanan ke kiri!",
+  "en": "Fill in the Jawi letters, right to left!",
+  "zh": "从右到左填爪夷文字母!"
+ },
+ "items": [
+  {
+   "visual": {
+    "text": "بولا",
+    "sub": "bola"
+   },
+   "parts": [
+    "ب",
+    "و",
+    "ل",
+    "ا"
+   ],
+   "given": [
+    0
+   ],
+   "extra": [
+    "چ",
+    "ڤ"
+   ],
+   "say": "bola",
+   "rtl": true
+  },
+  {
+   "visual": {
+    "text": "دادو",
+    "sub": "dadu"
+   },
+   "parts": [
+    "د",
+    "ا",
+    "د",
+    "و"
+   ],
+   "given": [
+    2
+   ],
+   "extra": [
+    "ڤ",
+    "چ"
+   ],
+   "say": "dadu",
+   "rtl": true
+  },
+  {
+   "visual": {
+    "text": "سودو",
+    "sub": "sudu"
+   },
+   "parts": [
+    "س",
+    "و",
+    "د",
+    "و"
+   ],
+   "given": [
+    3
+   ],
+   "extra": [
+    "ا",
+    "ه"
+   ],
+   "say": "sudu",
+   "rtl": true
+  },
+  {
+   "visual": {
+    "text": "روتي",
+    "sub": "roti"
+   },
+   "parts": [
+    "ر",
+    "و",
+    "ت",
+    "ي"
+   ],
+   "given": [
+    0
+   ],
+   "extra": [
+    "ݢ",
+    "ب"
+   ],
+   "say": "roti",
+   "rtl": true
+  },
+  {
+   "visual": {
+    "text": "رودا",
+    "sub": "roda"
+   },
+   "parts": [
+    "ر",
+    "و",
+    "د",
+    "ا"
+   ],
+   "given": [
+    2
+   ],
+   "extra": [
+    "ي",
+    "ف"
+   ],
+   "say": "roda",
+   "rtl": true
+  },
+  {
+   "visual": {
+    "text": "كيجو",
+    "sub": "keju"
+   },
+   "parts": [
+    "ك",
+    "ي",
+    "ج",
+    "و"
+   ],
+   "given": [
+    1
+   ],
+   "extra": [
+    "ت",
+    "س"
+   ],
+   "say": "keju",
+   "rtl": true
+  },
+  {
+   "visual": {
+    "text": "لابو",
+    "sub": "labu"
+   },
+   "parts": [
+    "ل",
+    "ا",
+    "ب",
+    "و"
+   ],
+   "given": [
+    3
+   ],
+   "extra": [
+    "ه",
+    "س"
+   ],
+   "say": "labu",
+   "rtl": true
+  },
+  {
+   "visual": {
+    "text": "ساتو",
+    "sub": "satu"
+   },
+   "parts": [
+    "س",
+    "ا",
+    "ت",
+    "و"
+   ],
+   "given": [
+    2
+   ],
+   "extra": [
+    "ي",
+    "ر"
+   ],
+   "say": "satu",
+   "rtl": true
+  },
+  {
+   "visual": {
+    "text": "توڤي",
+    "sub": "topi"
+   },
+   "parts": [
+    "ت",
+    "و",
+    "ڤ",
+    "ي"
+   ],
+   "given": [
+    2
+   ],
+   "extra": [
+    "ج",
+    "ه"
+   ],
+   "say": "topi",
+   "rtl": true
+  },
+  {
+   "visual": {
+    "text": "ݢيݢي",
+    "sub": "gigi"
+   },
+   "parts": [
+    "ݢ",
+    "ي",
+    "ݢ",
+    "ي"
+   ],
+   "given": [
+    1
+   ],
+   "extra": [
+    "ڤ",
+    "م"
+   ],
+   "say": "gigi",
+   "rtl": true
+  },
+  {
+   "visual": {
+    "text": "لادا",
+    "sub": "lada"
+   },
+   "parts": [
+    "ل",
+    "ا",
+    "د",
+    "ا"
+   ],
+   "given": [
+    3
+   ],
+   "extra": [
+    "ف",
+    "ݢ"
+   ],
+   "say": "lada",
+   "rtl": true
+  },
+  {
+   "visual": {
+    "text": "باتو",
+    "sub": "batu"
+   },
+   "parts": [
+    "ب",
+    "ا",
+    "ت",
+    "و"
+   ],
+   "given": [
+    2
+   ],
+   "extra": [
+    "ج",
+    "ڤ"
+   ],
+   "say": "batu",
+   "rtl": true
+  },
+  {
+   "visual": {
+    "text": "كودا",
+    "sub": "kuda"
+   },
+   "parts": [
+    "ك",
+    "و",
+    "د",
+    "ا"
+   ],
+   "given": [
+    2
+   ],
+   "extra": [
+    "ي",
+    "ف"
+   ],
+   "say": "kuda",
+   "rtl": true
+  },
+  {
+   "visual": {
+    "text": "باجو",
+    "sub": "baju"
+   },
+   "parts": [
+    "ب",
+    "ا",
+    "ج",
+    "و"
+   ],
+   "given": [
+    1
+   ],
+   "extra": [
+    "ه",
+    "د"
+   ],
+   "say": "baju",
+   "rtl": true
+  },
+  {
+   "visual": {
+    "text": "بوكو",
+    "sub": "buku"
+   },
+   "parts": [
+    "ب",
+    "و",
+    "ك",
+    "و"
+   ],
+   "given": [
+    3
+   ],
+   "extra": [
+    "ݢ",
+    "ي"
+   ],
+   "say": "buku",
+   "rtl": true
+  },
+  {
+   "visual": {
+    "text": "سوسو",
+    "sub": "susu"
+   },
+   "parts": [
+    "س",
+    "و",
+    "س",
+    "و"
+   ],
+   "given": [
+    3
+   ],
+   "extra": [
+    "د",
+    "ا"
+   ],
+   "say": "susu",
+   "rtl": true
+  },
+  {
+   "visual": {
+    "text": "لوري",
+    "sub": "lori"
+   },
+   "parts": [
+    "ل",
+    "و",
+    "ر",
+    "ي"
+   ],
+   "given": [
+    0
+   ],
+   "extra": [
+    "چ",
+    "ا"
+   ],
+   "say": "lori",
+   "rtl": true
+  },
+  {
+   "visual": {
+    "text": "كاكي",
+    "sub": "kaki"
+   },
+   "parts": [
+    "ك",
+    "ا",
+    "ك",
+    "ي"
+   ],
+   "given": [
+    3
+   ],
+   "extra": [
+    "د",
+    "ت"
+   ],
+   "say": "kaki",
+   "rtl": true
+  },
+  {
+   "visual": {
+    "text": "تالي",
+    "sub": "tali"
+   },
+   "parts": [
+    "ت",
+    "ا",
+    "ل",
+    "ي"
+   ],
+   "given": [
+    2
+   ],
+   "extra": [
+    "ر",
+    "ن"
+   ],
+   "say": "tali",
+   "rtl": true
+  },
+  {
+   "visual": {
+    "text": "كايو",
+    "sub": "kayu"
+   },
+   "parts": [
+    "ك",
+    "ا",
+    "ي",
+    "و"
+   ],
+   "given": [
+    3
+   ],
+   "extra": [
+    "ر",
+    "م"
+   ],
+   "say": "kayu",
+   "rtl": true
+  },
+  {
+   "visual": {
+    "text": "ݢورو",
+    "sub": "guru"
+   },
+   "parts": [
+    "ݢ",
+    "و",
+    "ر",
+    "و"
+   ],
+   "given": [
+    2
+   ],
+   "extra": [
+    "ج",
+    "س"
+   ],
+   "say": "guru",
+   "rtl": true
+  },
+  {
+   "visual": {
+    "text": "روسا",
+    "sub": "rusa"
+   },
+   "parts": [
+    "ر",
+    "و",
+    "س",
+    "ا"
+   ],
+   "given": [
+    2
+   ],
+   "extra": [
+    "ف",
+    "چ"
+   ],
+   "say": "rusa",
+   "rtl": true
+  },
+  {
+   "visual": {
+    "text": "ناسي",
+    "sub": "nasi"
+   },
+   "parts": [
+    "ن",
+    "ا",
+    "س",
+    "ي"
+   ],
+   "given": [
+    1
+   ],
+   "extra": [
+    "ج",
+    "ل"
+   ],
+   "say": "nasi",
+   "rtl": true
+  },
+  {
+   "visual": {
+    "text": "ڤادي",
+    "sub": "padi"
+   },
+   "parts": [
+    "ڤ",
+    "ا",
+    "د",
+    "ي"
+   ],
+   "given": [
+    3
+   ],
+   "extra": [
+    "ن",
+    "ت"
+   ],
+   "say": "padi",
+   "rtl": true
+  },
+  {
+   "visual": {
+    "text": "كوڤي",
+    "sub": "kopi"
+   },
+   "parts": [
+    "ك",
+    "و",
+    "ڤ",
+    "ي"
+   ],
+   "given": [
+    3
+   ],
+   "extra": [
+    "ه",
+    "م"
+   ],
+   "say": "kopi",
+   "rtl": true
+  },
+  {
+   "visual": {
+    "text": "بولو",
+    "sub": "bulu"
+   },
+   "parts": [
+    "ب",
+    "و",
+    "ل",
+    "و"
+   ],
+   "given": [
+    3
+   ],
+   "extra": [
+    "چ",
+    "د"
+   ],
+   "say": "bulu",
+   "rtl": true
+  },
+  {
+   "visual": {
+    "text": "بايي",
+    "sub": "bayi"
+   },
+   "parts": [
+    "ب",
+    "ا",
+    "ي",
+    "ي"
+   ],
+   "given": [
+    2
+   ],
+   "extra": [
+    "ݢ",
+    "ك"
+   ],
+   "say": "bayi",
+   "rtl": true
+  },
+  {
+   "visual": {
+    "text": "مادو",
+    "sub": "madu"
+   },
+   "parts": [
+    "م",
+    "ا",
+    "د",
+    "و"
+   ],
+   "given": [
+    3
+   ],
+   "extra": [
+    "ر",
+    "ج"
+   ],
+   "say": "madu",
+   "rtl": true
+  }
+ ],
+ "rounds": 12
+}

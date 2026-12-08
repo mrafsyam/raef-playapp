@@ -161,11 +161,12 @@ class _GameScreenState extends State<GameScreen> {
     final n = rounds.length;
     int stars;
     if (widget.pack.template == 'test') {
+      // Right on the first try: 8-12 of 12 = 3 stars, 4-7 = 2, 0-3 = 1.
       final f = firstTry / n;
-      stars = f >= 0.9 ? 3 : (f >= 0.6 ? 2 : 1);
+      stars = f >= 8 / 12 ? 3 : (f >= 4 / 12 ? 2 : 1);
     } else {
-      final ratio = totalMistakes / n;
-      stars = ratio == 0 ? 3 : (ratio <= 0.5 ? 2 : 1);
+      // Wrong taps in the whole game: 0-3 = 3 stars, 4-6 = 2, more = 1.
+      stars = totalMistakes <= 3 ? 3 : (totalMistakes <= 6 ? 2 : 1);
     }
     Navigator.of(context).pushReplacement(
       MaterialPageRoute(

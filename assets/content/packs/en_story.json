@@ -1,0 +1,504 @@
+{
+ "id": "en_story",
+ "template": "pick",
+ "lang": "en",
+ "title": {
+  "ms": "Baca Cerita (English)",
+  "en": "Read the Story",
+  "zh": "读故事"
+ },
+ "icon": "📚",
+ "sticker": "🐶",
+ "instruction": {
+  "ms": "Baca cerita. Pilih jawapan!",
+  "en": "Read the story. Pick the answer!",
+  "zh": "读故事,选答案!"
+ },
+ "items": [
+  {
+   "prompt": {
+    "text": "🧒🐶⚽🌳\nBen has a dog. Its name is Spot.\nSpot has a ball.\nBen and Spot play in the park."
+   },
+   "options": [
+    {
+     "text": "Ben"
+    },
+    {
+     "text": "Sam"
+    }
+   ],
+   "answer": 0,
+   "instruction": "Who has a dog?",
+   "say": "Who has a dog?",
+   "readAloud": "Ben has a dog. Its name is Spot. Spot has a ball. Ben and Spot play in the park.",
+   "optionSay": [
+    "Ben",
+    "Sam"
+   ],
+   "optionAspect": 2.6
+  },
+  {
+   "prompt": {
+    "text": "🧒🐶⚽🌳\nBen has a dog. Its name is Spot.\nSpot has a ball.\nBen and Spot play in the park."
+   },
+   "options": [
+    {
+     "text": "Spot"
+    },
+    {
+     "text": "Skip"
+    }
+   ],
+   "answer": 0,
+   "instruction": "What is the dog's name?",
+   "say": "What is the dog's name?",
+   "readAloud": "Ben has a dog. Its name is Spot. Spot has a ball. Ben and Spot play in the park.",
+   "optionSay": [
+    "Spot",
+    "Skip"
+   ],
+   "optionAspect": 2.6
+  },
+  {
+   "prompt": {
+    "text": "🧒🐶⚽🌳\nBen has a dog. Its name is Spot.\nSpot has a ball.\nBen and Spot play in the park."
+   },
+   "options": [
+    {
+     "text": "ball"
+    },
+    {
+     "text": "book"
+    }
+   ],
+   "answer": 0,
+   "instruction": "What does Spot have?",
+   "say": "What does Spot have?",
+   "readAloud": "Ben has a dog. Its name is Spot. Spot has a ball. Ben and Spot play in the park.",
+   "optionSay": [
+    "ball",
+    "book"
+   ],
+   "optionAspect": 2.6
+  },
+  {
+   "prompt": {
+    "text": "🧒🐶⚽🌳\nBen has a dog. Its name is Spot.\nSpot has a ball.\nBen and Spot play in the park."
+   },
+   "options": [
+    {
+     "text": "park"
+    },
+    {
+     "text": "beach"
+    }
+   ],
+   "answer": 0,
+   "instruction": "Where do they play?",
+   "say": "Where do they play?",
+   "readAloud": "Ben has a dog. Its name is Spot. Spot has a ball. Ben and Spot play in the park.",
+   "optionSay": [
+    "park",
+    "beach"
+   ],
+   "optionAspect": 2.6
+  },
+  {
+   "prompt": {
+    "text": "🧒🐶⚽🌳\nBen has a dog. Its name is Spot.\nSpot has a ball.\nBen and Spot play in the park."
+   },
+   "options": [
+    {
+     "text": "dog"
+    },
+    {
+     "text": "cat"
+    }
+   ],
+   "answer": 0,
+   "instruction": "Spot is a ___.",
+   "say": "Spot is a ___.",
+   "readAloud": "Ben has a dog. Its name is Spot. Spot has a ball. Ben and Spot play in the park.",
+   "optionSay": [
+    "dog",
+    "cat"
+   ],
+   "optionAspect": 2.6
+  },
+  {
+   "prompt": {
+    "text": "👧🐱🥛🛏️\nMia has a cat. Its name is Tom.\nTom likes milk.\nTom sleeps on the bed."
+   },
+   "options": [
+    {
+     "text": "Mia"
+    },
+    {
+     "text": "Ben"
+    }
+   ],
+   "answer": 0,
+   "instruction": "Who has a cat?",
+   "say": "Who has a cat?",
+   "readAloud": "Mia has a cat. Its name is Tom. Tom likes milk. Tom sleeps on the bed.",
+   "optionSay": [
+    "Mia",
+    "Ben"
+   ],
+   "optionAspect": 2.6
+  },
+  {
+   "prompt": {
+    "text": "👧🐱🥛🛏️\nMia has a cat. Its name is Tom.\nTom likes milk.\nTom sleeps on the bed."
+   },
+   "options": [
+    {
+     "text": "Tom"
+    },
+    {
+     "text": "Tim"
+    }
+   ],
+   "answer": 0,
+   "instruction": "What is the cat's name?",
+   "say": "What is the cat's name?",
+   "readAloud": "Mia has a cat. Its name is Tom. Tom likes milk. Tom sleeps on the bed.",
+   "optionSay": [
+    "Tom",
+    "Tim"
+   ],
+   "optionAspect": 2.6
+  },
+  {
+   "prompt": {
+    "text": "👧🐱🥛🛏️\nMia has a cat. Its name is Tom.\nTom likes milk.\nTom sleeps on the bed."
+   },
+   "options": [
+    {
+     "text": "milk"
+    },
+    {
+     "text": "rice"
+    }
+   ],
+   "answer": 0,
+   "instruction": "What does Tom like?",
+   "say": "What does Tom like?",
+   "readAloud": "Mia has a cat. Its name is Tom. Tom likes milk. Tom sleeps on the bed.",
+   "optionSay": [
+    "milk",
+    "rice"
+   ],
+   "optionAspect": 2.6
+  },
+  {
+   "prompt": {
+    "text": "👧🐱🥛🛏️\nMia has a cat. Its name is Tom.\nTom likes milk.\nTom sleeps on the bed."
+   },
+   "options": [
+    {
+     "text": "bed"
+    },
+    {
+     "text": "box"
+    }
+   ],
+   "answer": 0,
+   "instruction": "Where does Tom sleep?",
+   "say": "Where does Tom sleep?",
+   "readAloud": "Mia has a cat. Its name is Tom. Tom likes milk. Tom sleeps on the bed.",
+   "optionSay": [
+    "bed",
+    "box"
+   ],
+   "optionAspect": 2.6
+  },
+  {
+   "prompt": {
+    "text": "👧🐱🥛🛏️\nMia has a cat. Its name is Tom.\nTom likes milk.\nTom sleeps on the bed."
+   },
+   "options": [
+    {
+     "text": "cat"
+    },
+    {
+     "text": "dog"
+    }
+   ],
+   "answer": 0,
+   "instruction": "Tom is a ___.",
+   "say": "Tom is a ___.",
+   "readAloud": "Mia has a cat. Its name is Tom. Tom likes milk. Tom sleeps on the bed.",
+   "optionSay": [
+    "cat",
+    "dog"
+   ],
+   "optionAspect": 2.6
+  },
+  {
+   "prompt": {
+    "text": "👦🔴⚽🌻\nAli has a red ball.\nHe plays with Abu in the garden.\nThe sun is hot."
+   },
+   "options": [
+    {
+     "text": "red"
+    },
+    {
+     "text": "blue"
+    }
+   ],
+   "answer": 0,
+   "instruction": "What colour is the ball?",
+   "say": "What colour is the ball?",
+   "readAloud": "Ali has a red ball. He plays with Abu in the garden. The sun is hot.",
+   "optionSay": [
+    "red",
+    "blue"
+   ],
+   "optionAspect": 2.6
+  },
+  {
+   "prompt": {
+    "text": "👦🔴⚽🌻\nAli has a red ball.\nHe plays with Abu in the garden.\nThe sun is hot."
+   },
+   "options": [
+    {
+     "text": "Abu"
+    },
+    {
+     "text": "Ben"
+    }
+   ],
+   "answer": 0,
+   "instruction": "Who plays with Ali?",
+   "say": "Who plays with Ali?",
+   "readAloud": "Ali has a red ball. He plays with Abu in the garden. The sun is hot.",
+   "optionSay": [
+    "Abu",
+    "Ben"
+   ],
+   "optionAspect": 2.6
+  },
+  {
+   "prompt": {
+    "text": "👦🔴⚽🌻\nAli has a red ball.\nHe plays with Abu in the garden.\nThe sun is hot."
+   },
+   "options": [
+    {
+     "text": "garden"
+    },
+    {
+     "text": "school"
+    }
+   ],
+   "answer": 0,
+   "instruction": "Where do they play?",
+   "say": "Where do they play?",
+   "readAloud": "Ali has a red ball. He plays with Abu in the garden. The sun is hot.",
+   "optionSay": [
+    "garden",
+    "school"
+   ],
+   "optionAspect": 2.6
+  },
+  {
+   "prompt": {
+    "text": "👦🔴⚽🌻\nAli has a red ball.\nHe plays with Abu in the garden.\nThe sun is hot."
+   },
+   "options": [
+    {
+     "text": "hot"
+    },
+    {
+     "text": "cold"
+    }
+   ],
+   "answer": 0,
+   "instruction": "The sun is ___.",
+   "say": "The sun is ___.",
+   "readAloud": "Ali has a red ball. He plays with Abu in the garden. The sun is hot.",
+   "optionSay": [
+    "hot",
+    "cold"
+   ],
+   "optionAspect": 2.6
+  },
+  {
+   "prompt": {
+    "text": "👧🚌🎒🐦\nSiti goes to school by bus.\nShe has a pink bag.\nShe sees a bird."
+   },
+   "options": [
+    {
+     "text": "bus"
+    },
+    {
+     "text": "car"
+    }
+   ],
+   "answer": 0,
+   "instruction": "How does Siti go to school?",
+   "say": "How does Siti go to school?",
+   "readAloud": "Siti goes to school by bus. She has a pink bag. She sees a bird.",
+   "optionSay": [
+    "bus",
+    "car"
+   ],
+   "optionAspect": 2.6
+  },
+  {
+   "prompt": {
+    "text": "👧🚌🎒🐦\nSiti goes to school by bus.\nShe has a pink bag.\nShe sees a bird."
+   },
+   "options": [
+    {
+     "text": "pink"
+    },
+    {
+     "text": "green"
+    }
+   ],
+   "answer": 0,
+   "instruction": "What colour is her bag?",
+   "say": "What colour is her bag?",
+   "readAloud": "Siti goes to school by bus. She has a pink bag. She sees a bird.",
+   "optionSay": [
+    "pink",
+    "green"
+   ],
+   "optionAspect": 2.6
+  },
+  {
+   "prompt": {
+    "text": "👧🚌🎒🐦\nSiti goes to school by bus.\nShe has a pink bag.\nShe sees a bird."
+   },
+   "options": [
+    {
+     "text": "bird"
+    },
+    {
+     "text": "cat"
+    }
+   ],
+   "answer": 0,
+   "instruction": "What does Siti see?",
+   "say": "What does Siti see?",
+   "readAloud": "Siti goes to school by bus. She has a pink bag. She sees a bird.",
+   "optionSay": [
+    "bird",
+    "cat"
+   ],
+   "optionAspect": 2.6
+  },
+  {
+   "prompt": {
+    "text": "👧🚌🎒🐦\nSiti goes to school by bus.\nShe has a pink bag.\nShe sees a bird."
+   },
+   "options": [
+    {
+     "text": "school"
+    },
+    {
+     "text": "shop"
+    }
+   ],
+   "answer": 0,
+   "instruction": "Where does Siti go?",
+   "say": "Where does Siti go?",
+   "readAloud": "Siti goes to school by bus. She has a pink bag. She sees a bird.",
+   "optionSay": [
+    "school",
+    "shop"
+   ],
+   "optionAspect": 2.6
+  },
+  {
+   "prompt": {
+    "text": "👨🚙🛒🍎\nDad has a blue car.\nDad and Amir go to the shop.\nThey buy apples."
+   },
+   "options": [
+    {
+     "text": "Dad"
+    },
+    {
+     "text": "Mum"
+    }
+   ],
+   "answer": 0,
+   "instruction": "Who has a car?",
+   "say": "Who has a car?",
+   "readAloud": "Dad has a blue car. Dad and Amir go to the shop. They buy apples.",
+   "optionSay": [
+    "Dad",
+    "Mum"
+   ],
+   "optionAspect": 2.6
+  },
+  {
+   "prompt": {
+    "text": "👨🚙🛒🍎\nDad has a blue car.\nDad and Amir go to the shop.\nThey buy apples."
+   },
+   "options": [
+    {
+     "text": "blue"
+    },
+    {
+     "text": "yellow"
+    }
+   ],
+   "answer": 0,
+   "instruction": "The car is ___.",
+   "say": "The car is ___.",
+   "readAloud": "Dad has a blue car. Dad and Amir go to the shop. They buy apples.",
+   "optionSay": [
+    "blue",
+    "yellow"
+   ],
+   "optionAspect": 2.6
+  },
+  {
+   "prompt": {
+    "text": "👨🚙🛒🍎\nDad has a blue car.\nDad and Amir go to the shop.\nThey buy apples."
+   },
+   "options": [
+    {
+     "text": "shop"
+    },
+    {
+     "text": "zoo"
+    }
+   ],
+   "answer": 0,
+   "instruction": "Where do they go?",
+   "say": "Where do they go?",
+   "readAloud": "Dad has a blue car. Dad and Amir go to the shop. They buy apples.",
+   "optionSay": [
+    "shop",
+    "zoo"
+   ],
+   "optionAspect": 2.6
+  },
+  {
+   "prompt": {
+    "text": "👨🚙🛒🍎\nDad has a blue car.\nDad and Amir go to the shop.\nThey buy apples."
+   },
+   "options": [
+    {
+     "text": "apples"
+    },
+    {
+     "text": "eggs"
+    }
+   ],
+   "answer": 0,
+   "instruction": "What do they buy?",
+   "say": "What do they buy?",
+   "readAloud": "Dad has a blue car. Dad and Amir go to the shop. They buy apples.",
+   "optionSay": [
+    "apples",
+    "eggs"
+   ],
+   "optionAspect": 2.6
+  }
+ ],
+ "rounds": 12
+}

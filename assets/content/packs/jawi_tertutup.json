@@ -1,0 +1,620 @@
+{
+ "id": "jawi_tertutup",
+ "template": "pick",
+ "lang": "ms",
+ "title": {
+  "ms": "Gabung Jawi",
+  "en": "Join Jawi Letters",
+  "zh": "组合爪夷文"
+ },
+ "icon": "➕",
+ "sticker": "🧕",
+ "instruction": {
+  "ms": "Gabungkan huruf. Pilih suku kata tertutup!",
+  "en": "Join the Jawi letters. Pick the syllable!",
+  "zh": "组合字母,选音节!"
+ },
+ "items": [
+  {
+   "prompt": {
+    "text": "ب + س",
+    "sub": "bas"
+   },
+   "options": [
+    {
+     "text": "بس"
+    },
+    {
+     "text": "كم"
+    },
+    {
+     "text": "فه"
+    }
+   ],
+   "answer": 0,
+   "say": "bas",
+   "sayAfter": "bas",
+   "optionSay": [
+    "bas",
+    "",
+    ""
+   ]
+  },
+  {
+   "prompt": {
+    "text": "ف + ه",
+    "sub": "fah"
+   },
+   "options": [
+    {
+     "text": "فه"
+    },
+    {
+     "text": "جم"
+    },
+    {
+     "text": "بس"
+    }
+   ],
+   "answer": 0,
+   "say": "fah",
+   "sayAfter": "fah",
+   "optionSay": [
+    "fah",
+    "",
+    ""
+   ]
+  },
+  {
+   "prompt": {
+    "text": "چ + ت",
+    "sub": "cat"
+   },
+   "options": [
+    {
+     "text": "چت"
+    },
+    {
+     "text": "فه"
+    },
+    {
+     "text": "دس"
+    }
+   ],
+   "answer": 0,
+   "say": "cat",
+   "sayAfter": "cat",
+   "optionSay": [
+    "cat",
+    "",
+    ""
+   ]
+  },
+  {
+   "prompt": {
+    "text": "د + س",
+    "sub": "das"
+   },
+   "options": [
+    {
+     "text": "دس"
+    },
+    {
+     "text": "من"
+    },
+    {
+     "text": "فه"
+    }
+   ],
+   "answer": 0,
+   "say": "das",
+   "sayAfter": "das",
+   "optionSay": [
+    "das",
+    "",
+    ""
+   ]
+  },
+  {
+   "prompt": {
+    "text": "ك + م",
+    "sub": "kam"
+   },
+   "options": [
+    {
+     "text": "كم"
+    },
+    {
+     "text": "من"
+    },
+    {
+     "text": "چت"
+    }
+   ],
+   "answer": 0,
+   "say": "kam",
+   "sayAfter": "kam",
+   "optionSay": [
+    "kam",
+    "",
+    ""
+   ]
+  },
+  {
+   "prompt": {
+    "text": "ج + م",
+    "sub": "jam"
+   },
+   "options": [
+    {
+     "text": "جم"
+    },
+    {
+     "text": "فه"
+    },
+    {
+     "text": "بس"
+    }
+   ],
+   "answer": 0,
+   "say": "jam",
+   "sayAfter": "jam",
+   "optionSay": [
+    "jam",
+    "",
+    ""
+   ]
+  },
+  {
+   "prompt": {
+    "text": "م + ن",
+    "sub": "man"
+   },
+   "options": [
+    {
+     "text": "من"
+    },
+    {
+     "text": "كم"
+    },
+    {
+     "text": "جم"
+    }
+   ],
+   "answer": 0,
+   "say": "man",
+   "sayAfter": "man",
+   "optionSay": [
+    "man",
+    "",
+    ""
+   ]
+  },
+  {
+   "prompt": {
+    "text": "ب + ت",
+    "sub": "bat"
+   },
+   "options": [
+    {
+     "text": "بت"
+    },
+    {
+     "text": "دن"
+    },
+    {
+     "text": "هن"
+    }
+   ],
+   "answer": 0,
+   "say": "bat",
+   "sayAfter": "bat",
+   "optionSay": [
+    "bat",
+    "",
+    ""
+   ]
+  },
+  {
+   "prompt": {
+    "text": "ت + ن",
+    "sub": "tan"
+   },
+   "options": [
+    {
+     "text": "تن"
+    },
+    {
+     "text": "بس"
+    },
+    {
+     "text": "دن"
+    }
+   ],
+   "answer": 0,
+   "say": "tan",
+   "sayAfter": "tan",
+   "optionSay": [
+    "tan",
+    "",
+    ""
+   ]
+  },
+  {
+   "prompt": {
+    "text": "س + ن",
+    "sub": "san"
+   },
+   "options": [
+    {
+     "text": "سن"
+    },
+    {
+     "text": "دن"
+    },
+    {
+     "text": "لڤ"
+    }
+   ],
+   "answer": 0,
+   "say": "san",
+   "sayAfter": "san",
+   "optionSay": [
+    "san",
+    "",
+    ""
+   ]
+  },
+  {
+   "prompt": {
+    "text": "ل + م",
+    "sub": "lam"
+   },
+   "options": [
+    {
+     "text": "لم"
+    },
+    {
+     "text": "دن"
+    },
+    {
+     "text": "جم"
+    }
+   ],
+   "answer": 0,
+   "say": "lam",
+   "sayAfter": "lam",
+   "optionSay": [
+    "lam",
+    "",
+    ""
+   ]
+  },
+  {
+   "prompt": {
+    "text": "ر + م",
+    "sub": "ram"
+   },
+   "options": [
+    {
+     "text": "رم"
+    },
+    {
+     "text": "فه"
+    },
+    {
+     "text": "كم"
+    }
+   ],
+   "answer": 0,
+   "say": "ram",
+   "sayAfter": "ram",
+   "optionSay": [
+    "ram",
+    "",
+    ""
+   ]
+  },
+  {
+   "prompt": {
+    "text": "ك + ت",
+    "sub": "kat"
+   },
+   "options": [
+    {
+     "text": "كت"
+    },
+    {
+     "text": "دس"
+    },
+    {
+     "text": "چت"
+    }
+   ],
+   "answer": 0,
+   "say": "kat",
+   "sayAfter": "kat",
+   "optionSay": [
+    "kat",
+    "",
+    ""
+   ]
+  },
+  {
+   "prompt": {
+    "text": "د + ن",
+    "sub": "dan"
+   },
+   "options": [
+    {
+     "text": "دن"
+    },
+    {
+     "text": "مس"
+    },
+    {
+     "text": "جم"
+    }
+   ],
+   "answer": 0,
+   "say": "dan",
+   "sayAfter": "dan",
+   "optionSay": [
+    "dan",
+    "",
+    ""
+   ]
+  },
+  {
+   "prompt": {
+    "text": "ڤ + ن",
+    "sub": "pan"
+   },
+   "options": [
+    {
+     "text": "ڤن"
+    },
+    {
+     "text": "لم"
+    },
+    {
+     "text": "رم"
+    }
+   ],
+   "answer": 0,
+   "say": "pan",
+   "sayAfter": "pan",
+   "optionSay": [
+    "pan",
+    "",
+    ""
+   ]
+  },
+  {
+   "prompt": {
+    "text": "ݢ + م",
+    "sub": "gam"
+   },
+   "options": [
+    {
+     "text": "ݢم"
+    },
+    {
+     "text": "دس"
+    },
+    {
+     "text": "تك"
+    }
+   ],
+   "answer": 0,
+   "say": "gam",
+   "sayAfter": "gam",
+   "optionSay": [
+    "gam",
+    "",
+    ""
+   ]
+  },
+  {
+   "prompt": {
+    "text": "ه + ن",
+    "sub": "han"
+   },
+   "options": [
+    {
+     "text": "هن"
+    },
+    {
+     "text": "جت"
+    },
+    {
+     "text": "نك"
+    }
+   ],
+   "answer": 0,
+   "say": "han",
+   "sayAfter": "han",
+   "optionSay": [
+    "han",
+    "",
+    ""
+   ]
+  },
+  {
+   "prompt": {
+    "text": "م + س",
+    "sub": "mas"
+   },
+   "options": [
+    {
+     "text": "مس"
+    },
+    {
+     "text": "كت"
+    },
+    {
+     "text": "كم"
+    }
+   ],
+   "answer": 0,
+   "say": "mas",
+   "sayAfter": "mas",
+   "optionSay": [
+    "mas",
+    "",
+    ""
+   ]
+  },
+  {
+   "prompt": {
+    "text": "ن + ك",
+    "sub": "nak"
+   },
+   "options": [
+    {
+     "text": "نك"
+    },
+    {
+     "text": "فه"
+    },
+    {
+     "text": "تك"
+    }
+   ],
+   "answer": 0,
+   "say": "nak",
+   "sayAfter": "nak",
+   "optionSay": [
+    "nak",
+    "",
+    ""
+   ]
+  },
+  {
+   "prompt": {
+    "text": "ب + ن",
+    "sub": "ban"
+   },
+   "options": [
+    {
+     "text": "بن"
+    },
+    {
+     "text": "لم"
+    },
+    {
+     "text": "بس"
+    }
+   ],
+   "answer": 0,
+   "say": "ban",
+   "sayAfter": "ban",
+   "optionSay": [
+    "ban",
+    "",
+    ""
+   ]
+  },
+  {
+   "prompt": {
+    "text": "ج + ت",
+    "sub": "jat"
+   },
+   "options": [
+    {
+     "text": "جت"
+    },
+    {
+     "text": "رم"
+    },
+    {
+     "text": "هن"
+    }
+   ],
+   "answer": 0,
+   "say": "jat",
+   "sayAfter": "jat",
+   "optionSay": [
+    "jat",
+    "",
+    ""
+   ]
+  },
+  {
+   "prompt": {
+    "text": "س + ك",
+    "sub": "sak"
+   },
+   "options": [
+    {
+     "text": "سك"
+    },
+    {
+     "text": "بس"
+    },
+    {
+     "text": "جت"
+    }
+   ],
+   "answer": 0,
+   "say": "sak",
+   "sayAfter": "sak",
+   "optionSay": [
+    "sak",
+    "",
+    ""
+   ]
+  },
+  {
+   "prompt": {
+    "text": "ت + ك",
+    "sub": "tak"
+   },
+   "options": [
+    {
+     "text": "تك"
+    },
+    {
+     "text": "سك"
+    },
+    {
+     "text": "كت"
+    }
+   ],
+   "answer": 0,
+   "say": "tak",
+   "sayAfter": "tak",
+   "optionSay": [
+    "tak",
+    "",
+    ""
+   ]
+  },
+  {
+   "prompt": {
+    "text": "ل + ڤ",
+    "sub": "lap"
+   },
+   "options": [
+    {
+     "text": "لڤ"
+    },
+    {
+     "text": "كت"
+    },
+    {
+     "text": "من"
+    }
+   ],
+   "answer": 0,
+   "say": "lap",
+   "sayAfter": "lap",
+   "optionSay": [
+    "lap",
+    "",
+    ""
+   ]
+  }
+ ],
+ "rounds": 12
+}

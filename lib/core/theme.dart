@@ -4,6 +4,7 @@ const kFont = 'Fredoka';
 
 TextStyle txt(double size, {double weight = 600, Color color = const Color(0xFF3B2A1A), double? height}) => TextStyle(
   fontFamily: kFont,
+  fontFamilyFallback: const ['Jawi'],
   fontSize: size,
   color: color,
   height: height,

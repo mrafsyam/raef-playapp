@@ -1,0 +1,444 @@
+{
+ "id": "zh_body",
+ "template": "pick",
+ "lang": "zh",
+ "title": {
+  "ms": "Anggota Badan (Cina)",
+  "en": "Body (Chinese)",
+  "zh": "身体"
+ },
+ "icon": "👂",
+ "sticker": "👃",
+ "instruction": {
+  "ms": "Lihat gambar. Pilih perkataan Cina!",
+  "en": "Look at the picture. Pick the Chinese word!",
+  "zh": "看图,选出正确的字!"
+ },
+ "items": [
+  {
+   "prompt": {
+    "emoji": "👁️"
+   },
+   "options": [
+    {
+     "text": "眼睛",
+     "sub": "yǎn jing"
+    },
+    {
+     "text": "鼻子",
+     "sub": "bí zi"
+    },
+    {
+     "text": "头发",
+     "sub": "tóu fa"
+    }
+   ],
+   "answer": 0,
+   "say": "眼睛",
+   "sayAfter": "眼睛",
+   "optionSay": [
+    "眼睛",
+    "鼻子",
+    "头发"
+   ],
+   "optionAspect": 1.3
+  },
+  {
+   "prompt": {
+    "emoji": "👂"
+   },
+   "options": [
+    {
+     "text": "耳朵",
+     "sub": "ěr duo"
+    },
+    {
+     "text": "头发",
+     "sub": "tóu fa"
+    },
+    {
+     "text": "眼睛",
+     "sub": "yǎn jing"
+    }
+   ],
+   "answer": 0,
+   "say": "耳朵",
+   "sayAfter": "耳朵",
+   "optionSay": [
+    "耳朵",
+    "头发",
+    "眼睛"
+   ],
+   "optionAspect": 1.3
+  },
+  {
+   "prompt": {
+    "emoji": "👃"
+   },
+   "options": [
+    {
+     "text": "鼻子",
+     "sub": "bí zi"
+    },
+    {
+     "text": "嘴巴",
+     "sub": "zuǐ ba"
+    },
+    {
+     "text": "脚",
+     "sub": "jiǎo"
+    }
+   ],
+   "answer": 0,
+   "say": "鼻子",
+   "sayAfter": "鼻子",
+   "optionSay": [
+    "鼻子",
+    "嘴巴",
+    "脚"
+   ],
+   "optionAspect": 1.3
+  },
+  {
+   "prompt": {
+    "emoji": "👄"
+   },
+   "options": [
+    {
+     "text": "嘴巴",
+     "sub": "zuǐ ba"
+    },
+    {
+     "text": "头发",
+     "sub": "tóu fa"
+    },
+    {
+     "text": "眼睛",
+     "sub": "yǎn jing"
+    }
+   ],
+   "answer": 0,
+   "say": "嘴巴",
+   "sayAfter": "嘴巴",
+   "optionSay": [
+    "嘴巴",
+    "头发",
+    "眼睛"
+   ],
+   "optionAspect": 1.3
+  },
+  {
+   "prompt": {
+    "emoji": "✋"
+   },
+   "options": [
+    {
+     "text": "手",
+     "sub": "shǒu"
+    },
+    {
+     "text": "耳朵",
+     "sub": "ěr duo"
+    },
+    {
+     "text": "眼睛",
+     "sub": "yǎn jing"
+    }
+   ],
+   "answer": 0,
+   "say": "手",
+   "sayAfter": "手",
+   "optionSay": [
+    "手",
+    "耳朵",
+    "眼睛"
+   ],
+   "optionAspect": 1.3
+  },
+  {
+   "prompt": {
+    "emoji": "🦶"
+   },
+   "options": [
+    {
+     "text": "脚",
+     "sub": "jiǎo"
+    },
+    {
+     "text": "嘴巴",
+     "sub": "zuǐ ba"
+    },
+    {
+     "text": "鼻子",
+     "sub": "bí zi"
+    }
+   ],
+   "answer": 0,
+   "say": "脚",
+   "sayAfter": "脚",
+   "optionSay": [
+    "脚",
+    "嘴巴",
+    "鼻子"
+   ],
+   "optionAspect": 1.3
+  },
+  {
+   "prompt": {
+    "emoji": "🦷"
+   },
+   "options": [
+    {
+     "text": "牙齿",
+     "sub": "yá chǐ"
+    },
+    {
+     "text": "鼻子",
+     "sub": "bí zi"
+    },
+    {
+     "text": "眼睛",
+     "sub": "yǎn jing"
+    }
+   ],
+   "answer": 0,
+   "say": "牙齿",
+   "sayAfter": "牙齿",
+   "optionSay": [
+    "牙齿",
+    "鼻子",
+    "眼睛"
+   ],
+   "optionAspect": 1.3
+  },
+  {
+   "prompt": {
+    "emoji": "💇"
+   },
+   "options": [
+    {
+     "text": "头发",
+     "sub": "tóu fa"
+    },
+    {
+     "text": "眼睛",
+     "sub": "yǎn jing"
+    },
+    {
+     "text": "鼻子",
+     "sub": "bí zi"
+    }
+   ],
+   "answer": 0,
+   "say": "头发",
+   "sayAfter": "头发",
+   "optionSay": [
+    "头发",
+    "眼睛",
+    "鼻子"
+   ],
+   "optionAspect": 1.3
+  },
+  {
+   "prompt": {
+    "listen": true,
+    "sub": "yǎn jing"
+   },
+   "options": [
+    {
+     "emoji": "👁️"
+    },
+    {
+     "emoji": "🦶"
+    },
+    {
+     "emoji": "💇"
+    }
+   ],
+   "answer": 0,
+   "say": "眼睛",
+   "sayAfter": "眼睛",
+   "optionSay": [
+    "眼睛",
+    "脚",
+    "头发"
+   ]
+  },
+  {
+   "prompt": {
+    "listen": true,
+    "sub": "ěr duo"
+   },
+   "options": [
+    {
+     "emoji": "👂"
+    },
+    {
+     "emoji": "✋"
+    },
+    {
+     "emoji": "🦷"
+    }
+   ],
+   "answer": 0,
+   "say": "耳朵",
+   "sayAfter": "耳朵",
+   "optionSay": [
+    "耳朵",
+    "手",
+    "牙齿"
+   ]
+  },
+  {
+   "prompt": {
+    "listen": true,
+    "sub": "bí zi"
+   },
+   "options": [
+    {
+     "emoji": "👃"
+    },
+    {
+     "emoji": "🦷"
+    },
+    {
+     "emoji": "👁️"
+    }
+   ],
+   "answer": 0,
+   "say": "鼻子",
+   "sayAfter": "鼻子",
+   "optionSay": [
+    "鼻子",
+    "牙齿",
+    "眼睛"
+   ]
+  },
+  {
+   "prompt": {
+    "listen": true,
+    "sub": "zuǐ ba"
+   },
+   "options": [
+    {
+     "emoji": "👄"
+    },
+    {
+     "emoji": "💇"
+    },
+    {
+     "emoji": "👁️"
+    }
+   ],
+   "answer": 0,
+   "say": "嘴巴",
+   "sayAfter": "嘴巴",
+   "optionSay": [
+    "嘴巴",
+    "头发",
+    "眼睛"
+   ]
+  },
+  {
+   "prompt": {
+    "listen": true,
+    "sub": "shǒu"
+   },
+   "options": [
+    {
+     "emoji": "✋"
+    },
+    {
+     "emoji": "👂"
+    },
+    {
+     "emoji": "👃"
+    }
+   ],
+   "answer": 0,
+   "say": "手",
+   "sayAfter": "手",
+   "optionSay": [
+    "手",
+    "耳朵",
+    "鼻子"
+   ]
+  },
+  {
+   "prompt": {
+    "listen": true,
+    "sub": "jiǎo"
+   },
+   "options": [
+    {
+     "emoji": "🦶"
+    },
+    {
+     "emoji": "🦷"
+    },
+    {
+     "emoji": "✋"
+    }
+   ],
+   "answer": 0,
+   "say": "脚",
+   "sayAfter": "脚",
+   "optionSay": [
+    "脚",
+    "牙齿",
+    "手"
+   ]
+  },
+  {
+   "prompt": {
+    "listen": true,
+    "sub": "yá chǐ"
+   },
+   "options": [
+    {
+     "emoji": "🦷"
+    },
+    {
+     "emoji": "👃"
+    },
+    {
+     "emoji": "💇"
+    }
+   ],
+   "answer": 0,
+   "say": "牙齿",
+   "sayAfter": "牙齿",
+   "optionSay": [
+    "牙齿",
+    "鼻子",
+    "头发"
+   ]
+  },
+  {
+   "prompt": {
+    "listen": true,
+    "sub": "tóu fa"
+   },
+   "options": [
+    {
+     "emoji": "💇"
+    },
+    {
+     "emoji": "👂"
+    },
+    {
+     "emoji": "👁️"
+    }
+   ],
+   "answer": 0,
+   "say": "头发",
+   "sayAfter": "头发",
+   "optionSay": [
+    "头发",
+    "耳朵",
+    "眼睛"
+   ]
+  }
+ ],
+ "rounds": 12
+}

@@ -1,0 +1,461 @@
+{
+ "id": "bm_lawan",
+ "template": "pick",
+ "lang": "ms",
+ "title": {
+  "ms": "Lawan Kata",
+  "en": "Opposites (BM)",
+  "zh": "反义词(马来语)"
+ },
+ "icon": "🔄",
+ "sticker": "🐆",
+ "instruction": {
+  "ms": "Apakah lawan kata ini?",
+  "en": "What is the opposite in Malay?",
+  "zh": "它的反义词是什么?"
+ },
+ "items": [
+  {
+   "prompt": {
+    "emoji": "🐘",
+    "sub": "besar"
+   },
+   "options": [
+    {
+     "text": "kecil"
+    },
+    {
+     "text": "tinggi"
+    }
+   ],
+   "answer": 0,
+   "say": "besar",
+   "optionSay": [
+    "kecil",
+    "tinggi"
+   ],
+   "optionAspect": 2.4
+  },
+  {
+   "prompt": {
+    "emoji": "🐜",
+    "sub": "kecil"
+   },
+   "options": [
+    {
+     "text": "besar"
+    },
+    {
+     "text": "laju"
+    }
+   ],
+   "answer": 0,
+   "say": "kecil",
+   "optionSay": [
+    "besar",
+    "laju"
+   ],
+   "optionAspect": 2.4
+  },
+  {
+   "prompt": {
+    "emoji": "🔥",
+    "sub": "panas"
+   },
+   "options": [
+    {
+     "text": "sejuk"
+    },
+    {
+     "text": "basah"
+    }
+   ],
+   "answer": 0,
+   "say": "panas",
+   "optionSay": [
+    "sejuk",
+    "basah"
+   ],
+   "optionAspect": 2.4
+  },
+  {
+   "prompt": {
+    "emoji": "🧊",
+    "sub": "sejuk"
+   },
+   "options": [
+    {
+     "text": "panas"
+    },
+    {
+     "text": "gembira"
+    }
+   ],
+   "answer": 0,
+   "say": "sejuk",
+   "optionSay": [
+    "panas",
+    "gembira"
+   ],
+   "optionAspect": 2.4
+  },
+  {
+   "prompt": {
+    "emoji": "😀",
+    "sub": "gembira"
+   },
+   "options": [
+    {
+     "text": "sedih"
+    },
+    {
+     "text": "lambat"
+    }
+   ],
+   "answer": 0,
+   "say": "gembira",
+   "optionSay": [
+    "sedih",
+    "lambat"
+   ],
+   "optionAspect": 2.4
+  },
+  {
+   "prompt": {
+    "emoji": "😢",
+    "sub": "sedih"
+   },
+   "options": [
+    {
+     "text": "gembira"
+    },
+    {
+     "text": "besar"
+    }
+   ],
+   "answer": 0,
+   "say": "sedih",
+   "optionSay": [
+    "gembira",
+    "besar"
+   ],
+   "optionAspect": 2.4
+  },
+  {
+   "prompt": {
+    "emoji": "🐆",
+    "sub": "laju"
+   },
+   "options": [
+    {
+     "text": "lambat"
+    },
+    {
+     "text": "kecil"
+    }
+   ],
+   "answer": 0,
+   "say": "laju",
+   "optionSay": [
+    "lambat",
+    "kecil"
+   ],
+   "optionAspect": 2.4
+  },
+  {
+   "prompt": {
+    "emoji": "🐢",
+    "sub": "lambat"
+   },
+   "options": [
+    {
+     "text": "laju"
+    },
+    {
+     "text": "tua"
+    }
+   ],
+   "answer": 0,
+   "say": "lambat",
+   "optionSay": [
+    "laju",
+    "tua"
+   ],
+   "optionAspect": 2.4
+  },
+  {
+   "prompt": {
+    "emoji": "🦒",
+    "sub": "tinggi"
+   },
+   "options": [
+    {
+     "text": "rendah"
+    },
+    {
+     "text": "panas"
+    }
+   ],
+   "answer": 0,
+   "say": "tinggi",
+   "optionSay": [
+    "rendah",
+    "panas"
+   ],
+   "optionAspect": 2.4
+  },
+  {
+   "prompt": {
+    "emoji": "☀️",
+    "sub": "siang"
+   },
+   "options": [
+    {
+     "text": "malam"
+    },
+    {
+     "text": "atas"
+    }
+   ],
+   "answer": 0,
+   "say": "siang",
+   "optionSay": [
+    "malam",
+    "atas"
+   ],
+   "optionAspect": 2.4
+  },
+  {
+   "prompt": {
+    "emoji": "🌙",
+    "sub": "malam"
+   },
+   "options": [
+    {
+     "text": "siang"
+    },
+    {
+     "text": "bawah"
+    }
+   ],
+   "answer": 0,
+   "say": "malam",
+   "optionSay": [
+    "siang",
+    "bawah"
+   ],
+   "optionAspect": 2.4
+  },
+  {
+   "prompt": {
+    "emoji": "⬆️",
+    "sub": "atas"
+   },
+   "options": [
+    {
+     "text": "bawah"
+    },
+    {
+     "text": "masuk"
+    }
+   ],
+   "answer": 0,
+   "say": "atas",
+   "optionSay": [
+    "bawah",
+    "masuk"
+   ],
+   "optionAspect": 2.4
+  },
+  {
+   "prompt": {
+    "emoji": "⬇️",
+    "sub": "bawah"
+   },
+   "options": [
+    {
+     "text": "atas"
+    },
+    {
+     "text": "keluar"
+    }
+   ],
+   "answer": 0,
+   "say": "bawah",
+   "optionSay": [
+    "atas",
+    "keluar"
+   ],
+   "optionAspect": 2.4
+  },
+  {
+   "prompt": {
+    "emoji": "🥛",
+    "sub": "penuh"
+   },
+   "options": [
+    {
+     "text": "kosong"
+    },
+    {
+     "text": "basah"
+    }
+   ],
+   "answer": 0,
+   "say": "penuh",
+   "optionSay": [
+    "kosong",
+    "basah"
+   ],
+   "optionAspect": 2.4
+  },
+  {
+   "prompt": {
+    "emoji": "🌧️",
+    "sub": "basah"
+   },
+   "options": [
+    {
+     "text": "kering"
+    },
+    {
+     "text": "besar"
+    }
+   ],
+   "answer": 0,
+   "say": "basah",
+   "optionSay": [
+    "kering",
+    "besar"
+   ],
+   "optionAspect": 2.4
+  },
+  {
+   "prompt": {
+    "emoji": "🪶",
+    "sub": "ringan"
+   },
+   "options": [
+    {
+     "text": "berat"
+    },
+    {
+     "text": "laju"
+    }
+   ],
+   "answer": 0,
+   "say": "ringan",
+   "optionSay": [
+    "berat",
+    "laju"
+   ],
+   "optionAspect": 2.4
+  },
+  {
+   "prompt": {
+    "emoji": "🏋️",
+    "sub": "berat"
+   },
+   "options": [
+    {
+     "text": "ringan"
+    },
+    {
+     "text": "lambat"
+    }
+   ],
+   "answer": 0,
+   "say": "berat",
+   "optionSay": [
+    "ringan",
+    "lambat"
+   ],
+   "optionAspect": 2.4
+  },
+  {
+   "prompt": {
+    "emoji": "🚪",
+    "sub": "buka"
+   },
+   "options": [
+    {
+     "text": "tutup"
+    },
+    {
+     "text": "bising"
+    }
+   ],
+   "answer": 0,
+   "say": "buka",
+   "optionSay": [
+    "tutup",
+    "bising"
+   ],
+   "optionAspect": 2.4
+  },
+  {
+   "prompt": {
+    "emoji": "👴",
+    "sub": "tua"
+   },
+   "options": [
+    {
+     "text": "muda"
+    },
+    {
+     "text": "panas"
+    }
+   ],
+   "answer": 0,
+   "say": "tua",
+   "optionSay": [
+    "muda",
+    "panas"
+   ],
+   "optionAspect": 2.4
+  },
+  {
+   "prompt": {
+    "emoji": "💡",
+    "sub": "terang"
+   },
+   "options": [
+    {
+     "text": "gelap"
+    },
+    {
+     "text": "berat"
+    }
+   ],
+   "answer": 0,
+   "say": "terang",
+   "optionSay": [
+    "gelap",
+    "berat"
+   ],
+   "optionAspect": 2.4
+  },
+  {
+   "prompt": {
+    "emoji": "🐍",
+    "sub": "panjang"
+   },
+   "options": [
+    {
+     "text": "pendek"
+    },
+    {
+     "text": "kosong"
+    }
+   ],
+   "answer": 0,
+   "say": "panjang",
+   "optionSay": [
+    "pendek",
+    "kosong"
+   ],
+   "optionAspect": 2.4
+  }
+ ],
+ "rounds": 12
+}

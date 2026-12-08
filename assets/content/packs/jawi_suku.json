@@ -1,0 +1,956 @@
+{
+ "id": "jawi_suku",
+ "template": "pick",
+ "lang": "ms",
+ "title": {
+  "ms": "Suku Kata Jawi",
+  "en": "Jawi Syllables",
+  "zh": "爪夷文音节"
+ },
+ "icon": "ب",
+ "sticker": "🕌",
+ "instruction": {
+  "ms": "Baca suku kata Jawi. Pilih bacaan rumi!",
+  "en": "Read the Jawi syllable. Pick how it sounds!",
+  "zh": "读爪夷文音节,选正确读音!"
+ },
+ "items": [
+  {
+   "prompt": {
+    "text": "با"
+   },
+   "options": [
+    {
+     "text": "ba"
+    },
+    {
+     "text": "bi"
+    },
+    {
+     "text": "bu"
+    }
+   ],
+   "answer": 0,
+   "say": "ba",
+   "sayAfter": "ba",
+   "optionSay": [
+    "ba",
+    "bi",
+    "bu"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "سي"
+   },
+   "options": [
+    {
+     "text": "si"
+    },
+    {
+     "text": "sa"
+    },
+    {
+     "text": "su"
+    }
+   ],
+   "answer": 0,
+   "say": "si",
+   "sayAfter": "si",
+   "optionSay": [
+    "si",
+    "sa",
+    "su"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "كو"
+   },
+   "options": [
+    {
+     "text": "ku"
+    },
+    {
+     "text": "ka"
+    },
+    {
+     "text": "ki"
+    }
+   ],
+   "answer": 0,
+   "say": "ku",
+   "sayAfter": "ku",
+   "optionSay": [
+    "ku",
+    "ka",
+    "ki"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "ما"
+   },
+   "options": [
+    {
+     "text": "ma"
+    },
+    {
+     "text": "mi"
+    },
+    {
+     "text": "mu"
+    }
+   ],
+   "answer": 0,
+   "say": "ma",
+   "sayAfter": "ma",
+   "optionSay": [
+    "ma",
+    "mi",
+    "mu"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "تي"
+   },
+   "options": [
+    {
+     "text": "ti"
+    },
+    {
+     "text": "ta"
+    },
+    {
+     "text": "tu"
+    }
+   ],
+   "answer": 0,
+   "say": "ti",
+   "sayAfter": "ti",
+   "optionSay": [
+    "ti",
+    "ta",
+    "tu"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "لو"
+   },
+   "options": [
+    {
+     "text": "lu"
+    },
+    {
+     "text": "la"
+    },
+    {
+     "text": "li"
+    }
+   ],
+   "answer": 0,
+   "say": "lu",
+   "sayAfter": "lu",
+   "optionSay": [
+    "lu",
+    "la",
+    "li"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "بي"
+   },
+   "options": [
+    {
+     "text": "bi"
+    },
+    {
+     "text": "ba"
+    },
+    {
+     "text": "bu"
+    }
+   ],
+   "answer": 0,
+   "say": "bi",
+   "sayAfter": "bi",
+   "optionSay": [
+    "bi",
+    "ba",
+    "bu"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "بو"
+   },
+   "options": [
+    {
+     "text": "bu"
+    },
+    {
+     "text": "ba"
+    },
+    {
+     "text": "bi"
+    }
+   ],
+   "answer": 0,
+   "say": "bu",
+   "sayAfter": "bu",
+   "optionSay": [
+    "bu",
+    "ba",
+    "bi"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "تا"
+   },
+   "options": [
+    {
+     "text": "ta"
+    },
+    {
+     "text": "ti"
+    },
+    {
+     "text": "tu"
+    }
+   ],
+   "answer": 0,
+   "say": "ta",
+   "sayAfter": "ta",
+   "optionSay": [
+    "ta",
+    "ti",
+    "tu"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "تو"
+   },
+   "options": [
+    {
+     "text": "tu"
+    },
+    {
+     "text": "ta"
+    },
+    {
+     "text": "ti"
+    }
+   ],
+   "answer": 0,
+   "say": "tu",
+   "sayAfter": "tu",
+   "optionSay": [
+    "tu",
+    "ta",
+    "ti"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "سا"
+   },
+   "options": [
+    {
+     "text": "sa"
+    },
+    {
+     "text": "si"
+    },
+    {
+     "text": "su"
+    }
+   ],
+   "answer": 0,
+   "say": "sa",
+   "sayAfter": "sa",
+   "optionSay": [
+    "sa",
+    "si",
+    "su"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "سو"
+   },
+   "options": [
+    {
+     "text": "su"
+    },
+    {
+     "text": "sa"
+    },
+    {
+     "text": "si"
+    }
+   ],
+   "answer": 0,
+   "say": "su",
+   "sayAfter": "su",
+   "optionSay": [
+    "su",
+    "sa",
+    "si"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "كا"
+   },
+   "options": [
+    {
+     "text": "ka"
+    },
+    {
+     "text": "ki"
+    },
+    {
+     "text": "ku"
+    }
+   ],
+   "answer": 0,
+   "say": "ka",
+   "sayAfter": "ka",
+   "optionSay": [
+    "ka",
+    "ki",
+    "ku"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "كي"
+   },
+   "options": [
+    {
+     "text": "ki"
+    },
+    {
+     "text": "ka"
+    },
+    {
+     "text": "ku"
+    }
+   ],
+   "answer": 0,
+   "say": "ki",
+   "sayAfter": "ki",
+   "optionSay": [
+    "ki",
+    "ka",
+    "ku"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "مي"
+   },
+   "options": [
+    {
+     "text": "mi"
+    },
+    {
+     "text": "ma"
+    },
+    {
+     "text": "mu"
+    }
+   ],
+   "answer": 0,
+   "say": "mi",
+   "sayAfter": "mi",
+   "optionSay": [
+    "mi",
+    "ma",
+    "mu"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "مو"
+   },
+   "options": [
+    {
+     "text": "mu"
+    },
+    {
+     "text": "ma"
+    },
+    {
+     "text": "mi"
+    }
+   ],
+   "answer": 0,
+   "say": "mu",
+   "sayAfter": "mu",
+   "optionSay": [
+    "mu",
+    "ma",
+    "mi"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "لا"
+   },
+   "options": [
+    {
+     "text": "la"
+    },
+    {
+     "text": "li"
+    },
+    {
+     "text": "lu"
+    }
+   ],
+   "answer": 0,
+   "say": "la",
+   "sayAfter": "la",
+   "optionSay": [
+    "la",
+    "li",
+    "lu"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "لي"
+   },
+   "options": [
+    {
+     "text": "li"
+    },
+    {
+     "text": "la"
+    },
+    {
+     "text": "lu"
+    }
+   ],
+   "answer": 0,
+   "say": "li",
+   "sayAfter": "li",
+   "optionSay": [
+    "li",
+    "la",
+    "lu"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "دا"
+   },
+   "options": [
+    {
+     "text": "da"
+    },
+    {
+     "text": "di"
+    },
+    {
+     "text": "du"
+    }
+   ],
+   "answer": 0,
+   "say": "da",
+   "sayAfter": "da",
+   "optionSay": [
+    "da",
+    "di",
+    "du"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "دي"
+   },
+   "options": [
+    {
+     "text": "di"
+    },
+    {
+     "text": "da"
+    },
+    {
+     "text": "du"
+    }
+   ],
+   "answer": 0,
+   "say": "di",
+   "sayAfter": "di",
+   "optionSay": [
+    "di",
+    "da",
+    "du"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "دو"
+   },
+   "options": [
+    {
+     "text": "du"
+    },
+    {
+     "text": "da"
+    },
+    {
+     "text": "di"
+    }
+   ],
+   "answer": 0,
+   "say": "du",
+   "sayAfter": "du",
+   "optionSay": [
+    "du",
+    "da",
+    "di"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "را"
+   },
+   "options": [
+    {
+     "text": "ra"
+    },
+    {
+     "text": "ri"
+    },
+    {
+     "text": "ru"
+    }
+   ],
+   "answer": 0,
+   "say": "ra",
+   "sayAfter": "ra",
+   "optionSay": [
+    "ra",
+    "ri",
+    "ru"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "ري"
+   },
+   "options": [
+    {
+     "text": "ri"
+    },
+    {
+     "text": "ra"
+    },
+    {
+     "text": "ru"
+    }
+   ],
+   "answer": 0,
+   "say": "ri",
+   "sayAfter": "ri",
+   "optionSay": [
+    "ri",
+    "ra",
+    "ru"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "رو"
+   },
+   "options": [
+    {
+     "text": "ru"
+    },
+    {
+     "text": "ra"
+    },
+    {
+     "text": "ri"
+    }
+   ],
+   "answer": 0,
+   "say": "ru",
+   "sayAfter": "ru",
+   "optionSay": [
+    "ru",
+    "ra",
+    "ri"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "نا"
+   },
+   "options": [
+    {
+     "text": "na"
+    },
+    {
+     "text": "ni"
+    },
+    {
+     "text": "nu"
+    }
+   ],
+   "answer": 0,
+   "say": "na",
+   "sayAfter": "na",
+   "optionSay": [
+    "na",
+    "ni",
+    "nu"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "ني"
+   },
+   "options": [
+    {
+     "text": "ni"
+    },
+    {
+     "text": "na"
+    },
+    {
+     "text": "nu"
+    }
+   ],
+   "answer": 0,
+   "say": "ni",
+   "sayAfter": "ni",
+   "optionSay": [
+    "ni",
+    "na",
+    "nu"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "نو"
+   },
+   "options": [
+    {
+     "text": "nu"
+    },
+    {
+     "text": "na"
+    },
+    {
+     "text": "ni"
+    }
+   ],
+   "answer": 0,
+   "say": "nu",
+   "sayAfter": "nu",
+   "optionSay": [
+    "nu",
+    "na",
+    "ni"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "جا"
+   },
+   "options": [
+    {
+     "text": "ja"
+    },
+    {
+     "text": "ji"
+    },
+    {
+     "text": "ju"
+    }
+   ],
+   "answer": 0,
+   "say": "ja",
+   "sayAfter": "ja",
+   "optionSay": [
+    "ja",
+    "ji",
+    "ju"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "جي"
+   },
+   "options": [
+    {
+     "text": "ji"
+    },
+    {
+     "text": "ja"
+    },
+    {
+     "text": "ju"
+    }
+   ],
+   "answer": 0,
+   "say": "ji",
+   "sayAfter": "ji",
+   "optionSay": [
+    "ji",
+    "ja",
+    "ju"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "جو"
+   },
+   "options": [
+    {
+     "text": "ju"
+    },
+    {
+     "text": "ja"
+    },
+    {
+     "text": "ji"
+    }
+   ],
+   "answer": 0,
+   "say": "ju",
+   "sayAfter": "ju",
+   "optionSay": [
+    "ju",
+    "ja",
+    "ji"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "ڤا"
+   },
+   "options": [
+    {
+     "text": "pa"
+    },
+    {
+     "text": "pi"
+    },
+    {
+     "text": "pu"
+    }
+   ],
+   "answer": 0,
+   "say": "pa",
+   "sayAfter": "pa",
+   "optionSay": [
+    "pa",
+    "pi",
+    "pu"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "ڤي"
+   },
+   "options": [
+    {
+     "text": "pi"
+    },
+    {
+     "text": "pa"
+    },
+    {
+     "text": "pu"
+    }
+   ],
+   "answer": 0,
+   "say": "pi",
+   "sayAfter": "pi",
+   "optionSay": [
+    "pi",
+    "pa",
+    "pu"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "ڤو"
+   },
+   "options": [
+    {
+     "text": "pu"
+    },
+    {
+     "text": "pa"
+    },
+    {
+     "text": "pi"
+    }
+   ],
+   "answer": 0,
+   "say": "pu",
+   "sayAfter": "pu",
+   "optionSay": [
+    "pu",
+    "pa",
+    "pi"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "ݢا"
+   },
+   "options": [
+    {
+     "text": "ga"
+    },
+    {
+     "text": "gi"
+    },
+    {
+     "text": "gu"
+    }
+   ],
+   "answer": 0,
+   "say": "ga",
+   "sayAfter": "ga",
+   "optionSay": [
+    "ga",
+    "gi",
+    "gu"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "ݢي"
+   },
+   "options": [
+    {
+     "text": "gi"
+    },
+    {
+     "text": "ga"
+    },
+    {
+     "text": "gu"
+    }
+   ],
+   "answer": 0,
+   "say": "gi",
+   "sayAfter": "gi",
+   "optionSay": [
+    "gi",
+    "ga",
+    "gu"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "ݢو"
+   },
+   "options": [
+    {
+     "text": "gu"
+    },
+    {
+     "text": "ga"
+    },
+    {
+     "text": "gi"
+    }
+   ],
+   "answer": 0,
+   "say": "gu",
+   "sayAfter": "gu",
+   "optionSay": [
+    "gu",
+    "ga",
+    "gi"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "ها"
+   },
+   "options": [
+    {
+     "text": "ha"
+    },
+    {
+     "text": "hi"
+    },
+    {
+     "text": "hu"
+    }
+   ],
+   "answer": 0,
+   "say": "ha",
+   "sayAfter": "ha",
+   "optionSay": [
+    "ha",
+    "hi",
+    "hu"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "هي"
+   },
+   "options": [
+    {
+     "text": "hi"
+    },
+    {
+     "text": "ha"
+    },
+    {
+     "text": "hu"
+    }
+   ],
+   "answer": 0,
+   "say": "hi",
+   "sayAfter": "hi",
+   "optionSay": [
+    "hi",
+    "ha",
+    "hu"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "هو"
+   },
+   "options": [
+    {
+     "text": "hu"
+    },
+    {
+     "text": "ha"
+    },
+    {
+     "text": "hi"
+    }
+   ],
+   "answer": 0,
+   "say": "hu",
+   "sayAfter": "hu",
+   "optionSay": [
+    "hu",
+    "ha",
+    "hi"
+   ]
+  }
+ ],
+ "rounds": 12
+}

@@ -64,7 +64,7 @@ class _PickGameState extends State<PickGame> {
     return GameLayout(
       prompt: Bouncy(
         sound: false,
-        onTap: () => ctx.speak([ctx.speech(ctx.item['say'])]),
+        onTap: () => ctx.speak([ctx.speech(ctx.item['readAloud'] ?? ctx.item['say'])]),
         child: CardBox(
           color: Palette.cream,
           child: Center(child: VisualView(prompt)),

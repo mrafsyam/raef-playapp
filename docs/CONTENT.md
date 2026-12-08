@@ -70,3 +70,16 @@ Any visual can show coins/notes: `{"money": ["s50", "s20", "RM1", "RM5", "RM10"]
 
 Worksheet-style packs (bm_suku_hilang, bm_ayat, bm_cari_huruf, en_sentence, en_find_letter, duit,
 ujian_diagnostik) come from `tools/gen_worksheet.py`; run it after `tools/gen_content.py`.
+
+## v1.1 content and gifts
+Run the generators in order: `tools/gen_content.py`, `tools/gen_worksheet.py`, `tools/gen_v11.py`
+(the last one writes the 13 places in adventure.json). Drawings: `tools/draw_pics.py`.
+
+- Visual `{"clock": 3}` shows an analogue clock at 3 o'clock.
+- build_word item `"rtl": true` fills boxes right to left (Jawi).
+- pick item `"readAloud"` is spoken when the prompt card is tapped (used for stories).
+
+Gifts live in `assets/content/gifts.json`: `rank` (common/rare/epic/legendary), `from` (first pick number it can
+appear at), `emoji` or `image`, and either `wear` (on Raef, fractions of his 424x1100 picture; `shoes`/`cape` are
+special) or `place` (in the collection scene: x, y, size, `back`). One gift pick per place won by stars, plus one
+for finishing every game at the final stop.

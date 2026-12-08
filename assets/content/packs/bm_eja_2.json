@@ -1,0 +1,386 @@
+{
+ "id": "bm_eja_2",
+ "template": "build_word",
+ "lang": "ms",
+ "title": {
+  "ms": "Eja Haiwan",
+  "en": "Spell Animals (BM)",
+  "zh": "拼动物(马来语)"
+ },
+ "icon": "🐾",
+ "sticker": "🐒",
+ "instruction": {
+  "ms": "Eja ikut suku kata! Tekan dari mula.",
+  "en": "Spell the Malay word, syllable by syllable!",
+  "zh": "按音节拼马来语单词!"
+ },
+ "items": [
+  {
+   "visual": {
+    "emoji": "🐯"
+   },
+   "parts": [
+    "HA",
+    "RI",
+    "MAU"
+   ],
+   "given": [],
+   "extra": [
+    "BE",
+    "TA"
+   ],
+   "say": "harimau"
+  },
+  {
+   "visual": {
+    "emoji": "🐒"
+   },
+   "parts": [
+    "MO",
+    "NYET"
+   ],
+   "given": [],
+   "extra": [
+    "HA",
+    "LEM"
+   ],
+   "say": "monyet"
+  },
+  {
+   "visual": {
+    "emoji": "🦒"
+   },
+   "parts": [
+    "ZI",
+    "RA",
+    "FAH"
+   ],
+   "given": [],
+   "extra": [
+    "DANG",
+    "LEM"
+   ],
+   "say": "zirafah"
+  },
+  {
+   "visual": {
+    "emoji": "🐊"
+   },
+   "parts": [
+    "BU",
+    "A",
+    "YA"
+   ],
+   "given": [],
+   "extra": [
+    "SE",
+    "BAU"
+   ],
+   "say": "buaya"
+  },
+  {
+   "visual": {
+    "emoji": "🐢"
+   },
+   "parts": [
+    "PE",
+    "NYU"
+   ],
+   "given": [],
+   "extra": [
+    "RA",
+    "KAM"
+   ],
+   "say": "penyu"
+  },
+  {
+   "visual": {
+    "emoji": "🐰"
+   },
+   "parts": [
+    "AR",
+    "NAB"
+   ],
+   "given": [],
+   "extra": [
+    "ANG",
+    "TAM"
+   ],
+   "say": "arnab"
+  },
+  {
+   "visual": {
+    "emoji": "🐭"
+   },
+   "parts": [
+    "TI",
+    "KUS"
+   ],
+   "given": [],
+   "extra": [
+    "KA",
+    "SI"
+   ],
+   "say": "tikus"
+  },
+  {
+   "visual": {
+    "emoji": "🐐"
+   },
+   "parts": [
+    "KAM",
+    "BING"
+   ],
+   "given": [],
+   "extra": [
+    "BAU",
+    "ZI"
+   ],
+   "say": "kambing"
+  },
+  {
+   "visual": {
+    "emoji": "🐃"
+   },
+   "parts": [
+    "KER",
+    "BAU"
+   ],
+   "given": [],
+   "extra": [
+    "TA",
+    "ANG"
+   ],
+   "say": "kerbau"
+  },
+  {
+   "visual": {
+    "emoji": "🐸"
+   },
+   "parts": [
+    "KA",
+    "TAK"
+   ],
+   "given": [],
+   "extra": [
+    "MAU",
+    "JAH"
+   ],
+   "say": "katak"
+  },
+  {
+   "visual": {
+    "emoji": "🦀"
+   },
+   "parts": [
+    "KE",
+    "TAM"
+   ],
+   "given": [],
+   "extra": [
+    "KA",
+    "MUT"
+   ],
+   "say": "ketam"
+  },
+  {
+   "visual": {
+    "emoji": "🦐"
+   },
+   "parts": [
+    "U",
+    "DANG"
+   ],
+   "given": [],
+   "extra": [
+    "KU",
+    "RA"
+   ],
+   "say": "udang"
+  },
+  {
+   "visual": {
+    "emoji": "🦑"
+   },
+   "parts": [
+    "SO",
+    "TONG"
+   ],
+   "given": [],
+   "extra": [
+    "BU",
+    "MO"
+   ],
+   "say": "sotong"
+  },
+  {
+   "visual": {
+    "emoji": "🐦"
+   },
+   "parts": [
+    "BU",
+    "RUNG"
+   ],
+   "given": [],
+   "extra": [
+    "SE",
+    "TI"
+   ],
+   "say": "burung"
+  },
+  {
+   "visual": {
+    "emoji": "🐜"
+   },
+   "parts": [
+    "SE",
+    "MUT"
+   ],
+   "given": [],
+   "extra": [
+    "TAK",
+    "DA"
+   ],
+   "say": "semut"
+  },
+  {
+   "visual": {
+    "emoji": "🐄"
+   },
+   "parts": [
+    "LEM",
+    "BU"
+   ],
+   "given": [],
+   "extra": [
+    "KE",
+    "U"
+   ],
+   "say": "lembu"
+  },
+  {
+   "visual": {
+    "emoji": "🐴"
+   },
+   "parts": [
+    "KU",
+    "DA"
+   ],
+   "given": [],
+   "extra": [
+    "SE",
+    "RU"
+   ],
+   "say": "kuda"
+  },
+  {
+   "visual": {
+    "emoji": "🐍"
+   },
+   "parts": [
+    "U",
+    "LAR"
+   ],
+   "given": [],
+   "extra": [
+    "TI",
+    "YA"
+   ],
+   "say": "ular"
+  },
+  {
+   "visual": {
+    "emoji": "🐘"
+   },
+   "parts": [
+    "GA",
+    "JAH"
+   ],
+   "given": [],
+   "extra": [
+    "IN",
+    "DANG"
+   ],
+   "say": "gajah"
+  },
+  {
+   "visual": {
+    "emoji": "🦁"
+   },
+   "parts": [
+    "SI",
+    "NGA"
+   ],
+   "given": [],
+   "extra": [
+    "UN",
+    "A"
+   ],
+   "say": "singa"
+  },
+  {
+   "visual": {
+    "emoji": "🐻"
+   },
+   "parts": [
+    "BE",
+    "RU",
+    "ANG"
+   ],
+   "given": [],
+   "extra": [
+    "MAU",
+    "RUNG"
+   ],
+   "say": "beruang"
+  },
+  {
+   "visual": {
+    "emoji": "🐫"
+   },
+   "parts": [
+    "UN",
+    "TA"
+   ],
+   "given": [],
+   "extra": [
+    "SE",
+    "KER"
+   ],
+   "say": "unta"
+  },
+  {
+   "visual": {
+    "emoji": "🦇"
+   },
+   "parts": [
+    "KE",
+    "LA",
+    "WAR"
+   ],
+   "given": [],
+   "extra": [
+    "UN",
+    "SE"
+   ],
+   "say": "kelawar"
+  },
+  {
+   "visual": {
+    "emoji": "🐧"
+   },
+   "parts": [
+    "PI",
+    "NGU",
+    "IN"
+   ],
+   "given": [],
+   "extra": [
+    "LAR",
+    "A"
+   ],
+   "say": "pinguin"
+  }
+ ],
+ "rounds": 12
+}

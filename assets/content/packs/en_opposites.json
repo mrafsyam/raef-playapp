@@ -1,0 +1,440 @@
+{
+ "id": "en_opposites",
+ "template": "pick",
+ "lang": "en",
+ "title": {
+  "ms": "Lawan Kata (English)",
+  "en": "Opposites",
+  "zh": "反义词(英语)"
+ },
+ "icon": "↔️",
+ "sticker": "🐢",
+ "instruction": {
+  "ms": "Apakah lawan kata ini?",
+  "en": "What is the opposite?",
+  "zh": "它的反义词是什么?"
+ },
+ "items": [
+  {
+   "prompt": {
+    "emoji": "🐘",
+    "sub": "big"
+   },
+   "options": [
+    {
+     "text": "small"
+    },
+    {
+     "text": "tall"
+    }
+   ],
+   "answer": 0,
+   "say": "big",
+   "optionSay": [
+    "small",
+    "tall"
+   ],
+   "optionAspect": 2.4
+  },
+  {
+   "prompt": {
+    "emoji": "🐜",
+    "sub": "small"
+   },
+   "options": [
+    {
+     "text": "big"
+    },
+    {
+     "text": "fast"
+    }
+   ],
+   "answer": 0,
+   "say": "small",
+   "optionSay": [
+    "big",
+    "fast"
+   ],
+   "optionAspect": 2.4
+  },
+  {
+   "prompt": {
+    "emoji": "🔥",
+    "sub": "hot"
+   },
+   "options": [
+    {
+     "text": "cold"
+    },
+    {
+     "text": "wet"
+    }
+   ],
+   "answer": 0,
+   "say": "hot",
+   "optionSay": [
+    "cold",
+    "wet"
+   ],
+   "optionAspect": 2.4
+  },
+  {
+   "prompt": {
+    "emoji": "🧊",
+    "sub": "cold"
+   },
+   "options": [
+    {
+     "text": "hot"
+    },
+    {
+     "text": "happy"
+    }
+   ],
+   "answer": 0,
+   "say": "cold",
+   "optionSay": [
+    "hot",
+    "happy"
+   ],
+   "optionAspect": 2.4
+  },
+  {
+   "prompt": {
+    "emoji": "😀",
+    "sub": "happy"
+   },
+   "options": [
+    {
+     "text": "sad"
+    },
+    {
+     "text": "slow"
+    }
+   ],
+   "answer": 0,
+   "say": "happy",
+   "optionSay": [
+    "sad",
+    "slow"
+   ],
+   "optionAspect": 2.4
+  },
+  {
+   "prompt": {
+    "emoji": "😢",
+    "sub": "sad"
+   },
+   "options": [
+    {
+     "text": "happy"
+    },
+    {
+     "text": "big"
+    }
+   ],
+   "answer": 0,
+   "say": "sad",
+   "optionSay": [
+    "happy",
+    "big"
+   ],
+   "optionAspect": 2.4
+  },
+  {
+   "prompt": {
+    "emoji": "🐆",
+    "sub": "fast"
+   },
+   "options": [
+    {
+     "text": "slow"
+    },
+    {
+     "text": "small"
+    }
+   ],
+   "answer": 0,
+   "say": "fast",
+   "optionSay": [
+    "slow",
+    "small"
+   ],
+   "optionAspect": 2.4
+  },
+  {
+   "prompt": {
+    "emoji": "🐢",
+    "sub": "slow"
+   },
+   "options": [
+    {
+     "text": "fast"
+    },
+    {
+     "text": "old"
+    }
+   ],
+   "answer": 0,
+   "say": "slow",
+   "optionSay": [
+    "fast",
+    "old"
+   ],
+   "optionAspect": 2.4
+  },
+  {
+   "prompt": {
+    "emoji": "🦒",
+    "sub": "tall"
+   },
+   "options": [
+    {
+     "text": "short"
+    },
+    {
+     "text": "hot"
+    }
+   ],
+   "answer": 0,
+   "say": "tall",
+   "optionSay": [
+    "short",
+    "hot"
+   ],
+   "optionAspect": 2.4
+  },
+  {
+   "prompt": {
+    "emoji": "☀️",
+    "sub": "day"
+   },
+   "options": [
+    {
+     "text": "night"
+    },
+    {
+     "text": "up"
+    }
+   ],
+   "answer": 0,
+   "say": "day",
+   "optionSay": [
+    "night",
+    "up"
+   ],
+   "optionAspect": 2.4
+  },
+  {
+   "prompt": {
+    "emoji": "🌙",
+    "sub": "night"
+   },
+   "options": [
+    {
+     "text": "day"
+    },
+    {
+     "text": "down"
+    }
+   ],
+   "answer": 0,
+   "say": "night",
+   "optionSay": [
+    "day",
+    "down"
+   ],
+   "optionAspect": 2.4
+  },
+  {
+   "prompt": {
+    "emoji": "⬆️",
+    "sub": "up"
+   },
+   "options": [
+    {
+     "text": "down"
+    },
+    {
+     "text": "in"
+    }
+   ],
+   "answer": 0,
+   "say": "up",
+   "optionSay": [
+    "down",
+    "in"
+   ],
+   "optionAspect": 2.4
+  },
+  {
+   "prompt": {
+    "emoji": "⬇️",
+    "sub": "down"
+   },
+   "options": [
+    {
+     "text": "up"
+    },
+    {
+     "text": "out"
+    }
+   ],
+   "answer": 0,
+   "say": "down",
+   "optionSay": [
+    "up",
+    "out"
+   ],
+   "optionAspect": 2.4
+  },
+  {
+   "prompt": {
+    "emoji": "🥛",
+    "sub": "full"
+   },
+   "options": [
+    {
+     "text": "empty"
+    },
+    {
+     "text": "wet"
+    }
+   ],
+   "answer": 0,
+   "say": "full",
+   "optionSay": [
+    "empty",
+    "wet"
+   ],
+   "optionAspect": 2.4
+  },
+  {
+   "prompt": {
+    "emoji": "🌧️",
+    "sub": "wet"
+   },
+   "options": [
+    {
+     "text": "dry"
+    },
+    {
+     "text": "big"
+    }
+   ],
+   "answer": 0,
+   "say": "wet",
+   "optionSay": [
+    "dry",
+    "big"
+   ],
+   "optionAspect": 2.4
+  },
+  {
+   "prompt": {
+    "emoji": "🔊",
+    "sub": "loud"
+   },
+   "options": [
+    {
+     "text": "quiet"
+    },
+    {
+     "text": "tall"
+    }
+   ],
+   "answer": 0,
+   "say": "loud",
+   "optionSay": [
+    "quiet",
+    "tall"
+   ],
+   "optionAspect": 2.4
+  },
+  {
+   "prompt": {
+    "emoji": "🪶",
+    "sub": "light"
+   },
+   "options": [
+    {
+     "text": "heavy"
+    },
+    {
+     "text": "fast"
+    }
+   ],
+   "answer": 0,
+   "say": "light",
+   "optionSay": [
+    "heavy",
+    "fast"
+   ],
+   "optionAspect": 2.4
+  },
+  {
+   "prompt": {
+    "emoji": "🏋️",
+    "sub": "heavy"
+   },
+   "options": [
+    {
+     "text": "light"
+    },
+    {
+     "text": "slow"
+    }
+   ],
+   "answer": 0,
+   "say": "heavy",
+   "optionSay": [
+    "light",
+    "slow"
+   ],
+   "optionAspect": 2.4
+  },
+  {
+   "prompt": {
+    "emoji": "🚪",
+    "sub": "open"
+   },
+   "options": [
+    {
+     "text": "closed"
+    },
+    {
+     "text": "loud"
+    }
+   ],
+   "answer": 0,
+   "say": "open",
+   "optionSay": [
+    "closed",
+    "loud"
+   ],
+   "optionAspect": 2.4
+  },
+  {
+   "prompt": {
+    "emoji": "👴",
+    "sub": "old"
+   },
+   "options": [
+    {
+     "text": "young"
+    },
+    {
+     "text": "hot"
+    }
+   ],
+   "answer": 0,
+   "say": "old",
+   "optionSay": [
+    "young",
+    "hot"
+   ],
+   "optionAspect": 2.4
+  }
+ ],
+ "rounds": 12
+}

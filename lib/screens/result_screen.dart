@@ -11,6 +11,7 @@ import '../core/theme.dart';
 import '../widgets/common.dart';
 import '../widgets/raef.dart';
 import 'game_screen.dart';
+import 'gift_screens.dart';
 
 class ResultScreen extends StatefulWidget {
   const ResultScreen({super.key, required this.pack, required this.stars, required this.score, required this.total});
@@ -143,6 +144,27 @@ class _ResultScreenState extends State<ResultScreen> {
                             ],
                           ),
                         ),
+                        if (AppScope.of(context).giftsPending > 0) ...[
+                          SizedBox(height: 16 * sc),
+                          Bouncy(
+                            onTap: () => Navigator.of(
+                              context,
+                            ).pushReplacement(MaterialPageRoute(builder: (_) => const GiftPickScreen())),
+                            child: Container(
+                              padding: EdgeInsets.symmetric(horizontal: 26 * sc, vertical: 14 * sc),
+                              decoration: BoxDecoration(
+                                gradient: const LinearGradient(colors: [Color(0xFFFF80AB), Color(0xFFD81B60)]),
+                                borderRadius: BorderRadius.circular(40),
+                                border: Border.all(color: Colors.white, width: 4),
+                                boxShadow: const [BoxShadow(color: Color(0x55D81B60), blurRadius: 16)],
+                              ),
+                              child: Text(
+                                lang == 'ms' ? '🎁  Pilih hadiah!' : (lang == 'zh' ? '🎁  选礼物!' : '🎁  Pick a gift!'),
+                                style: txt(28 * sc, color: Colors.white),
+                              ),
+                            ),
+                          ),
+                        ],
                         SizedBox(height: 20 * sc),
                         Row(
                           mainAxisAlignment: MainAxisAlignment.center,

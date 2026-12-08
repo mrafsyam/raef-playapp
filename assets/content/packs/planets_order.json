@@ -1,0 +1,723 @@
+{
+ "id": "planets_order",
+ "template": "pick",
+ "title": {
+  "ms": "Susunan Planet",
+  "en": "Planet Order",
+  "zh": "行星顺序"
+ },
+ "icon": "☀️",
+ "sticker": "🌍",
+ "instruction": {
+  "ms": "Planet ini nombor berapa dari Matahari?",
+  "en": "Which number is this planet from the Sun?",
+  "zh": "这颗行星离太阳第几?"
+ },
+ "items": [
+  {
+   "prompt": {
+    "image": "images/pics/planet_mercury.png",
+    "sub": {
+     "ms": "Utarid",
+     "en": "Mercury",
+     "zh": "水星"
+    }
+   },
+   "options": [
+    {
+     "text": "1"
+    },
+    {
+     "text": "3"
+    },
+    {
+     "text": "5"
+    }
+   ],
+   "answer": 0,
+   "say": {
+    "ms": "Utarid",
+    "en": "Mercury",
+    "zh": "水星"
+   },
+   "optionSay": [
+    {
+     "ms": "satu",
+     "en": "one",
+     "zh": "一"
+    },
+    {
+     "ms": "tiga",
+     "en": "three",
+     "zh": "三"
+    },
+    {
+     "ms": "lima",
+     "en": "five",
+     "zh": "五"
+    }
+   ]
+  },
+  {
+   "prompt": {
+    "image": "images/pics/planet_mercury.png",
+    "sub": {
+     "ms": "Utarid",
+     "en": "Mercury",
+     "zh": "水星"
+    }
+   },
+   "options": [
+    {
+     "text": "1"
+    },
+    {
+     "text": "3"
+    },
+    {
+     "text": "5"
+    }
+   ],
+   "answer": 0,
+   "say": {
+    "ms": "Utarid",
+    "en": "Mercury",
+    "zh": "水星"
+   },
+   "optionSay": [
+    {
+     "ms": "satu",
+     "en": "one",
+     "zh": "一"
+    },
+    {
+     "ms": "tiga",
+     "en": "three",
+     "zh": "三"
+    },
+    {
+     "ms": "lima",
+     "en": "five",
+     "zh": "五"
+    }
+   ]
+  },
+  {
+   "prompt": {
+    "image": "images/pics/planet_venus.png",
+    "sub": {
+     "ms": "Zuhrah",
+     "en": "Venus",
+     "zh": "金星"
+    }
+   },
+   "options": [
+    {
+     "text": "2"
+    },
+    {
+     "text": "1"
+    },
+    {
+     "text": "8"
+    }
+   ],
+   "answer": 0,
+   "say": {
+    "ms": "Zuhrah",
+    "en": "Venus",
+    "zh": "金星"
+   },
+   "optionSay": [
+    {
+     "ms": "dua",
+     "en": "two",
+     "zh": "二"
+    },
+    {
+     "ms": "satu",
+     "en": "one",
+     "zh": "一"
+    },
+    {
+     "ms": "lapan",
+     "en": "eight",
+     "zh": "八"
+    }
+   ]
+  },
+  {
+   "prompt": {
+    "image": "images/pics/planet_venus.png",
+    "sub": {
+     "ms": "Zuhrah",
+     "en": "Venus",
+     "zh": "金星"
+    }
+   },
+   "options": [
+    {
+     "text": "2"
+    },
+    {
+     "text": "1"
+    },
+    {
+     "text": "8"
+    }
+   ],
+   "answer": 0,
+   "say": {
+    "ms": "Zuhrah",
+    "en": "Venus",
+    "zh": "金星"
+   },
+   "optionSay": [
+    {
+     "ms": "dua",
+     "en": "two",
+     "zh": "二"
+    },
+    {
+     "ms": "satu",
+     "en": "one",
+     "zh": "一"
+    },
+    {
+     "ms": "lapan",
+     "en": "eight",
+     "zh": "八"
+    }
+   ]
+  },
+  {
+   "prompt": {
+    "image": "images/pics/planet_earth.png",
+    "sub": {
+     "ms": "Bumi",
+     "en": "Earth",
+     "zh": "地球"
+    }
+   },
+   "options": [
+    {
+     "text": "3"
+    },
+    {
+     "text": "1"
+    },
+    {
+     "text": "4"
+    }
+   ],
+   "answer": 0,
+   "say": {
+    "ms": "Bumi",
+    "en": "Earth",
+    "zh": "地球"
+   },
+   "optionSay": [
+    {
+     "ms": "tiga",
+     "en": "three",
+     "zh": "三"
+    },
+    {
+     "ms": "satu",
+     "en": "one",
+     "zh": "一"
+    },
+    {
+     "ms": "empat",
+     "en": "four",
+     "zh": "四"
+    }
+   ]
+  },
+  {
+   "prompt": {
+    "image": "images/pics/planet_earth.png",
+    "sub": {
+     "ms": "Bumi",
+     "en": "Earth",
+     "zh": "地球"
+    }
+   },
+   "options": [
+    {
+     "text": "3"
+    },
+    {
+     "text": "5"
+    },
+    {
+     "text": "2"
+    }
+   ],
+   "answer": 0,
+   "say": {
+    "ms": "Bumi",
+    "en": "Earth",
+    "zh": "地球"
+   },
+   "optionSay": [
+    {
+     "ms": "tiga",
+     "en": "three",
+     "zh": "三"
+    },
+    {
+     "ms": "lima",
+     "en": "five",
+     "zh": "五"
+    },
+    {
+     "ms": "dua",
+     "en": "two",
+     "zh": "二"
+    }
+   ]
+  },
+  {
+   "prompt": {
+    "image": "images/pics/planet_mars.png",
+    "sub": {
+     "ms": "Marikh",
+     "en": "Mars",
+     "zh": "火星"
+    }
+   },
+   "options": [
+    {
+     "text": "4"
+    },
+    {
+     "text": "7"
+    },
+    {
+     "text": "6"
+    }
+   ],
+   "answer": 0,
+   "say": {
+    "ms": "Marikh",
+    "en": "Mars",
+    "zh": "火星"
+   },
+   "optionSay": [
+    {
+     "ms": "empat",
+     "en": "four",
+     "zh": "四"
+    },
+    {
+     "ms": "tujuh",
+     "en": "seven",
+     "zh": "七"
+    },
+    {
+     "ms": "enam",
+     "en": "six",
+     "zh": "六"
+    }
+   ]
+  },
+  {
+   "prompt": {
+    "image": "images/pics/planet_mars.png",
+    "sub": {
+     "ms": "Marikh",
+     "en": "Mars",
+     "zh": "火星"
+    }
+   },
+   "options": [
+    {
+     "text": "4"
+    },
+    {
+     "text": "5"
+    },
+    {
+     "text": "1"
+    }
+   ],
+   "answer": 0,
+   "say": {
+    "ms": "Marikh",
+    "en": "Mars",
+    "zh": "火星"
+   },
+   "optionSay": [
+    {
+     "ms": "empat",
+     "en": "four",
+     "zh": "四"
+    },
+    {
+     "ms": "lima",
+     "en": "five",
+     "zh": "五"
+    },
+    {
+     "ms": "satu",
+     "en": "one",
+     "zh": "一"
+    }
+   ]
+  },
+  {
+   "prompt": {
+    "image": "images/pics/planet_jupiter.png",
+    "sub": {
+     "ms": "Musytari",
+     "en": "Jupiter",
+     "zh": "木星"
+    }
+   },
+   "options": [
+    {
+     "text": "5"
+    },
+    {
+     "text": "7"
+    },
+    {
+     "text": "3"
+    }
+   ],
+   "answer": 0,
+   "say": {
+    "ms": "Musytari",
+    "en": "Jupiter",
+    "zh": "木星"
+   },
+   "optionSay": [
+    {
+     "ms": "lima",
+     "en": "five",
+     "zh": "五"
+    },
+    {
+     "ms": "tujuh",
+     "en": "seven",
+     "zh": "七"
+    },
+    {
+     "ms": "tiga",
+     "en": "three",
+     "zh": "三"
+    }
+   ]
+  },
+  {
+   "prompt": {
+    "image": "images/pics/planet_jupiter.png",
+    "sub": {
+     "ms": "Musytari",
+     "en": "Jupiter",
+     "zh": "木星"
+    }
+   },
+   "options": [
+    {
+     "text": "5"
+    },
+    {
+     "text": "7"
+    },
+    {
+     "text": "3"
+    }
+   ],
+   "answer": 0,
+   "say": {
+    "ms": "Musytari",
+    "en": "Jupiter",
+    "zh": "木星"
+   },
+   "optionSay": [
+    {
+     "ms": "lima",
+     "en": "five",
+     "zh": "五"
+    },
+    {
+     "ms": "tujuh",
+     "en": "seven",
+     "zh": "七"
+    },
+    {
+     "ms": "tiga",
+     "en": "three",
+     "zh": "三"
+    }
+   ]
+  },
+  {
+   "prompt": {
+    "image": "images/pics/planet_saturn.png",
+    "sub": {
+     "ms": "Zuhal",
+     "en": "Saturn",
+     "zh": "土星"
+    }
+   },
+   "options": [
+    {
+     "text": "6"
+    },
+    {
+     "text": "2"
+    },
+    {
+     "text": "3"
+    }
+   ],
+   "answer": 0,
+   "say": {
+    "ms": "Zuhal",
+    "en": "Saturn",
+    "zh": "土星"
+   },
+   "optionSay": [
+    {
+     "ms": "enam",
+     "en": "six",
+     "zh": "六"
+    },
+    {
+     "ms": "dua",
+     "en": "two",
+     "zh": "二"
+    },
+    {
+     "ms": "tiga",
+     "en": "three",
+     "zh": "三"
+    }
+   ]
+  },
+  {
+   "prompt": {
+    "image": "images/pics/planet_saturn.png",
+    "sub": {
+     "ms": "Zuhal",
+     "en": "Saturn",
+     "zh": "土星"
+    }
+   },
+   "options": [
+    {
+     "text": "6"
+    },
+    {
+     "text": "7"
+    },
+    {
+     "text": "8"
+    }
+   ],
+   "answer": 0,
+   "say": {
+    "ms": "Zuhal",
+    "en": "Saturn",
+    "zh": "土星"
+   },
+   "optionSay": [
+    {
+     "ms": "enam",
+     "en": "six",
+     "zh": "六"
+    },
+    {
+     "ms": "tujuh",
+     "en": "seven",
+     "zh": "七"
+    },
+    {
+     "ms": "lapan",
+     "en": "eight",
+     "zh": "八"
+    }
+   ]
+  },
+  {
+   "prompt": {
+    "image": "images/pics/planet_uranus.png",
+    "sub": {
+     "ms": "Uranus",
+     "en": "Uranus",
+     "zh": "天王星"
+    }
+   },
+   "options": [
+    {
+     "text": "7"
+    },
+    {
+     "text": "2"
+    },
+    {
+     "text": "1"
+    }
+   ],
+   "answer": 0,
+   "say": {
+    "ms": "Uranus",
+    "en": "Uranus",
+    "zh": "天王星"
+   },
+   "optionSay": [
+    {
+     "ms": "tujuh",
+     "en": "seven",
+     "zh": "七"
+    },
+    {
+     "ms": "dua",
+     "en": "two",
+     "zh": "二"
+    },
+    {
+     "ms": "satu",
+     "en": "one",
+     "zh": "一"
+    }
+   ]
+  },
+  {
+   "prompt": {
+    "image": "images/pics/planet_uranus.png",
+    "sub": {
+     "ms": "Uranus",
+     "en": "Uranus",
+     "zh": "天王星"
+    }
+   },
+   "options": [
+    {
+     "text": "7"
+    },
+    {
+     "text": "2"
+    },
+    {
+     "text": "1"
+    }
+   ],
+   "answer": 0,
+   "say": {
+    "ms": "Uranus",
+    "en": "Uranus",
+    "zh": "天王星"
+   },
+   "optionSay": [
+    {
+     "ms": "tujuh",
+     "en": "seven",
+     "zh": "七"
+    },
+    {
+     "ms": "dua",
+     "en": "two",
+     "zh": "二"
+    },
+    {
+     "ms": "satu",
+     "en": "one",
+     "zh": "一"
+    }
+   ]
+  },
+  {
+   "prompt": {
+    "image": "images/pics/planet_neptune.png",
+    "sub": {
+     "ms": "Neptun",
+     "en": "Neptune",
+     "zh": "海王星"
+    }
+   },
+   "options": [
+    {
+     "text": "8"
+    },
+    {
+     "text": "3"
+    },
+    {
+     "text": "2"
+    }
+   ],
+   "answer": 0,
+   "say": {
+    "ms": "Neptun",
+    "en": "Neptune",
+    "zh": "海王星"
+   },
+   "optionSay": [
+    {
+     "ms": "lapan",
+     "en": "eight",
+     "zh": "八"
+    },
+    {
+     "ms": "tiga",
+     "en": "three",
+     "zh": "三"
+    },
+    {
+     "ms": "dua",
+     "en": "two",
+     "zh": "二"
+    }
+   ]
+  },
+  {
+   "prompt": {
+    "image": "images/pics/planet_neptune.png",
+    "sub": {
+     "ms": "Neptun",
+     "en": "Neptune",
+     "zh": "海王星"
+    }
+   },
+   "options": [
+    {
+     "text": "8"
+    },
+    {
+     "text": "3"
+    },
+    {
+     "text": "2"
+    }
+   ],
+   "answer": 0,
+   "say": {
+    "ms": "Neptun",
+    "en": "Neptune",
+    "zh": "海王星"
+   },
+   "optionSay": [
+    {
+     "ms": "lapan",
+     "en": "eight",
+     "zh": "八"
+    },
+    {
+     "ms": "tiga",
+     "en": "three",
+     "zh": "三"
+    },
+    {
+     "ms": "dua",
+     "en": "two",
+     "zh": "二"
+    }
+   ]
+  }
+ ],
+ "rounds": 12
+}

@@ -1,0 +1,40 @@
+{
+ "id": "ujian_jawi",
+ "template": "test",
+ "title": {
+  "ms": "Ujian Jawi",
+  "en": "Jawi Test",
+  "zh": "爪夷文测验"
+ },
+ "icon": "📗",
+ "sticker": "🌙",
+ "instruction": {
+  "ms": "Jawab 12 soalan!",
+  "en": "Answer 12 questions!",
+  "zh": "回答12道题!"
+ },
+ "sources": [
+  {
+   "pack": "jawi_suku",
+   "n": 3
+  },
+  {
+   "pack": "jawi_ba",
+   "n": 2
+  },
+  {
+   "pack": "jawi_tertutup",
+   "n": 2
+  },
+  {
+   "pack": "jawi_baca",
+   "n": 3
+  },
+  {
+   "pack": "jawi_eja",
+   "n": 2
+  }
+ ],
+ "items": [],
+ "rounds": 12
+}

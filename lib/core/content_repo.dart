@@ -28,6 +28,11 @@ class ContentRepo {
         }
       }
     }
-    return Adventure(stops, packs);
+    var gifts = <Gift>[];
+    try {
+      final g = jsonDecode(await b.loadString('assets/content/gifts.json')) as Map<String, dynamic>;
+      gifts = (g['gifts'] as List).map((e) => Gift.fromJson((e as Map).cast<String, dynamic>())).toList();
+    } catch (_) {}
+    return Adventure(stops, packs, gifts);
   }
 }

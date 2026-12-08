@@ -1,0 +1,420 @@
+{
+ "id": "zh_listen",
+ "template": "pick",
+ "lang": "zh",
+ "title": {
+  "ms": "Dengar & Pilih (Cina)",
+  "en": "Listen & Tap (Chinese)",
+  "zh": "听一听"
+ },
+ "icon": "👂",
+ "sticker": "🎧",
+ "instruction": {
+  "ms": "Dengar. Tekan gambar yang betul!",
+  "en": "Listen. Tap the right picture!",
+  "zh": "听一听,点出正确的图片!"
+ },
+ "items": [
+  {
+   "prompt": {
+    "listen": true,
+    "sub": "shū"
+   },
+   "options": [
+    {
+     "emoji": "📖"
+    },
+    {
+     "emoji": "🪑"
+    },
+    {
+     "emoji": "🌳"
+    }
+   ],
+   "answer": 0,
+   "say": "书",
+   "sayAfter": "书",
+   "optionSay": [
+    "书",
+    "椅子",
+    "树"
+   ]
+  },
+  {
+   "prompt": {
+    "listen": true,
+    "sub": "fáng zi"
+   },
+   "options": [
+    {
+     "emoji": "🏠"
+    },
+    {
+     "emoji": "🐱"
+    },
+    {
+     "emoji": "📖"
+    }
+   ],
+   "answer": 0,
+   "say": "房子",
+   "sayAfter": "房子",
+   "optionSay": [
+    "房子",
+    "猫",
+    "书"
+   ]
+  },
+  {
+   "prompt": {
+    "listen": true,
+    "sub": "chē"
+   },
+   "options": [
+    {
+     "emoji": "🚗"
+    },
+    {
+     "emoji": "🌳"
+    },
+    {
+     "emoji": "🌸"
+    }
+   ],
+   "answer": 0,
+   "say": "车",
+   "sayAfter": "车",
+   "optionSay": [
+    "车",
+    "树",
+    "花"
+   ]
+  },
+  {
+   "prompt": {
+    "listen": true,
+    "sub": "qiú"
+   },
+   "options": [
+    {
+     "emoji": "⚽"
+    },
+    {
+     "emoji": "🍎"
+    },
+    {
+     "emoji": "🚗"
+    }
+   ],
+   "answer": 0,
+   "say": "球",
+   "sayAfter": "球",
+   "optionSay": [
+    "球",
+    "苹果",
+    "车"
+   ]
+  },
+  {
+   "prompt": {
+    "listen": true,
+    "sub": "qiān bǐ"
+   },
+   "options": [
+    {
+     "emoji": "✏️"
+    },
+    {
+     "emoji": "🌳"
+    },
+    {
+     "emoji": "📖"
+    }
+   ],
+   "answer": 0,
+   "say": "铅笔",
+   "sayAfter": "铅笔",
+   "optionSay": [
+    "铅笔",
+    "树",
+    "书"
+   ]
+  },
+  {
+   "prompt": {
+    "listen": true,
+    "sub": "shū bāo"
+   },
+   "options": [
+    {
+     "emoji": "🎒"
+    },
+    {
+     "emoji": "🏠"
+    },
+    {
+     "emoji": "🐱"
+    }
+   ],
+   "answer": 0,
+   "say": "书包",
+   "sayAfter": "书包",
+   "optionSay": [
+    "书包",
+    "房子",
+    "猫"
+   ]
+  },
+  {
+   "prompt": {
+    "listen": true,
+    "sub": "yǐ zi"
+   },
+   "options": [
+    {
+     "emoji": "🪑"
+    },
+    {
+     "emoji": "🐱"
+    },
+    {
+     "emoji": "🍎"
+    }
+   ],
+   "answer": 0,
+   "say": "椅子",
+   "sayAfter": "椅子",
+   "optionSay": [
+    "椅子",
+    "猫",
+    "苹果"
+   ]
+  },
+  {
+   "prompt": {
+    "listen": true,
+    "sub": "mén"
+   },
+   "options": [
+    {
+     "emoji": "🚪"
+    },
+    {
+     "emoji": "⚽"
+    },
+    {
+     "emoji": "✏️"
+    }
+   ],
+   "answer": 0,
+   "say": "门",
+   "sayAfter": "门",
+   "optionSay": [
+    "门",
+    "球",
+    "铅笔"
+   ]
+  },
+  {
+   "prompt": {
+    "listen": true,
+    "sub": "tài yáng"
+   },
+   "options": [
+    {
+     "emoji": "☀️"
+    },
+    {
+     "emoji": "🎒"
+    },
+    {
+     "emoji": "🍎"
+    }
+   ],
+   "answer": 0,
+   "say": "太阳",
+   "sayAfter": "太阳",
+   "optionSay": [
+    "太阳",
+    "书包",
+    "苹果"
+   ]
+  },
+  {
+   "prompt": {
+    "listen": true,
+    "sub": "yuè liang"
+   },
+   "options": [
+    {
+     "emoji": "🌙"
+    },
+    {
+     "emoji": "🐱"
+    },
+    {
+     "emoji": "👨"
+    }
+   ],
+   "answer": 0,
+   "say": "月亮",
+   "sayAfter": "月亮",
+   "optionSay": [
+    "月亮",
+    "猫",
+    "爸爸"
+   ]
+  },
+  {
+   "prompt": {
+    "listen": true,
+    "sub": "xīng xing"
+   },
+   "options": [
+    {
+     "emoji": "⭐"
+    },
+    {
+     "emoji": "🌙"
+    },
+    {
+     "emoji": "🚗"
+    }
+   ],
+   "answer": 0,
+   "say": "星星",
+   "sayAfter": "星星",
+   "optionSay": [
+    "星星",
+    "月亮",
+    "车"
+   ]
+  },
+  {
+   "prompt": {
+    "listen": true,
+    "sub": "shù"
+   },
+   "options": [
+    {
+     "emoji": "🌳"
+    },
+    {
+     "emoji": "🌙"
+    },
+    {
+     "emoji": "📖"
+    }
+   ],
+   "answer": 0,
+   "say": "树",
+   "sayAfter": "树",
+   "optionSay": [
+    "树",
+    "月亮",
+    "书"
+   ]
+  },
+  {
+   "prompt": {
+    "listen": true,
+    "sub": "huā"
+   },
+   "options": [
+    {
+     "emoji": "🌸"
+    },
+    {
+     "emoji": "👨"
+    },
+    {
+     "emoji": "🌳"
+    }
+   ],
+   "answer": 0,
+   "say": "花",
+   "sayAfter": "花",
+   "optionSay": [
+    "花",
+    "爸爸",
+    "树"
+   ]
+  },
+  {
+   "prompt": {
+    "listen": true,
+    "sub": "māo"
+   },
+   "options": [
+    {
+     "emoji": "🐱"
+    },
+    {
+     "emoji": "🍎"
+    },
+    {
+     "emoji": "📖"
+    }
+   ],
+   "answer": 0,
+   "say": "猫",
+   "sayAfter": "猫",
+   "optionSay": [
+    "猫",
+    "苹果",
+    "书"
+   ]
+  },
+  {
+   "prompt": {
+    "listen": true,
+    "sub": "píng guǒ"
+   },
+   "options": [
+    {
+     "emoji": "🍎"
+    },
+    {
+     "emoji": "🪑"
+    },
+    {
+     "emoji": "🚪"
+    }
+   ],
+   "answer": 0,
+   "say": "苹果",
+   "sayAfter": "苹果",
+   "optionSay": [
+    "苹果",
+    "椅子",
+    "门"
+   ]
+  },
+  {
+   "prompt": {
+    "listen": true,
+    "sub": "bà ba"
+   },
+   "options": [
+    {
+     "emoji": "👨"
+    },
+    {
+     "emoji": "🌳"
+    },
+    {
+     "emoji": "🎒"
+    }
+   ],
+   "answer": 0,
+   "say": "爸爸",
+   "sayAfter": "爸爸",
+   "optionSay": [
+    "爸爸",
+    "树",
+    "书包"
+   ]
+  }
+ ],
+ "rounds": 12
+}

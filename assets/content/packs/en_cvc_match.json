@@ -1,0 +1,944 @@
+{
+ "id": "en_cvc_match",
+ "template": "match",
+ "lang": "en",
+ "title": {
+  "ms": "Padan Perkataan (English)",
+  "en": "Word to Picture",
+  "zh": "单词配图"
+ },
+ "icon": "🧷",
+ "sticker": "🦊",
+ "instruction": {
+  "ms": "Baca perkataan. Padankan dengan gambar!",
+  "en": "Read the words. Match each word to the picture!",
+  "zh": "读单词,连到正确的图片!"
+ },
+ "items": [
+  {
+   "pairs": [
+    [
+     {
+      "text": "dog"
+     },
+     {
+      "emoji": "🐶"
+     }
+    ],
+    [
+     {
+      "text": "pig"
+     },
+     {
+      "emoji": "🐷"
+     }
+    ],
+    [
+     {
+      "text": "fox"
+     },
+     {
+      "emoji": "🦊"
+     }
+    ],
+    [
+     {
+      "text": "cup"
+     },
+     {
+      "emoji": "☕"
+     }
+    ]
+   ],
+   "say": [
+    "dog",
+    "pig",
+    "fox",
+    "cup"
+   ]
+  },
+  {
+   "pairs": [
+    [
+     {
+      "text": "fox"
+     },
+     {
+      "emoji": "🦊"
+     }
+    ],
+    [
+     {
+      "text": "cup"
+     },
+     {
+      "emoji": "☕"
+     }
+    ],
+    [
+     {
+      "text": "net"
+     },
+     {
+      "emoji": "🥅"
+     }
+    ],
+    [
+     {
+      "text": "van"
+     },
+     {
+      "emoji": "🚐"
+     }
+    ]
+   ],
+   "say": [
+    "fox",
+    "cup",
+    "net",
+    "van"
+   ]
+  },
+  {
+   "pairs": [
+    [
+     {
+      "text": "six"
+     },
+     {
+      "emoji": "6️⃣"
+     }
+    ],
+    [
+     {
+      "text": "hat"
+     },
+     {
+      "emoji": "👒"
+     }
+    ],
+    [
+     {
+      "text": "cat"
+     },
+     {
+      "emoji": "🐱"
+     }
+    ],
+    [
+     {
+      "text": "leg"
+     },
+     {
+      "emoji": "🦵"
+     }
+    ]
+   ],
+   "say": [
+    "six",
+    "hat",
+    "cat",
+    "leg"
+   ]
+  },
+  {
+   "pairs": [
+    [
+     {
+      "text": "pig"
+     },
+     {
+      "emoji": "🐷"
+     }
+    ],
+    [
+     {
+      "text": "log"
+     },
+     {
+      "emoji": "🪵"
+     }
+    ],
+    [
+     {
+      "text": "dog"
+     },
+     {
+      "emoji": "🐶"
+     }
+    ],
+    [
+     {
+      "text": "six"
+     },
+     {
+      "emoji": "6️⃣"
+     }
+    ]
+   ],
+   "say": [
+    "pig",
+    "log",
+    "dog",
+    "six"
+   ]
+  },
+  {
+   "pairs": [
+    [
+     {
+      "text": "sun"
+     },
+     {
+      "emoji": "☀️"
+     }
+    ],
+    [
+     {
+      "text": "cap"
+     },
+     {
+      "emoji": "🧢"
+     }
+    ],
+    [
+     {
+      "text": "wig"
+     },
+     {
+      "image": "images/pics/wig.png"
+     }
+    ],
+    [
+     {
+      "text": "leg"
+     },
+     {
+      "emoji": "🦵"
+     }
+    ]
+   ],
+   "say": [
+    "sun",
+    "cap",
+    "wig",
+    "leg"
+   ]
+  },
+  {
+   "pairs": [
+    [
+     {
+      "text": "bat"
+     },
+     {
+      "emoji": "🦇"
+     }
+    ],
+    [
+     {
+      "text": "pan"
+     },
+     {
+      "emoji": "🍳"
+     }
+    ],
+    [
+     {
+      "text": "pen"
+     },
+     {
+      "emoji": "🖊️"
+     }
+    ],
+    [
+     {
+      "text": "six"
+     },
+     {
+      "emoji": "6️⃣"
+     }
+    ]
+   ],
+   "say": [
+    "bat",
+    "pan",
+    "pen",
+    "six"
+   ]
+  },
+  {
+   "pairs": [
+    [
+     {
+      "text": "bed"
+     },
+     {
+      "emoji": "🛏️"
+     }
+    ],
+    [
+     {
+      "text": "jug"
+     },
+     {
+      "image": "images/pics/jug.png"
+     }
+    ],
+    [
+     {
+      "text": "hat"
+     },
+     {
+      "emoji": "👒"
+     }
+    ],
+    [
+     {
+      "text": "pig"
+     },
+     {
+      "emoji": "🐷"
+     }
+    ]
+   ],
+   "say": [
+    "bed",
+    "jug",
+    "hat",
+    "pig"
+   ]
+  },
+  {
+   "pairs": [
+    [
+     {
+      "text": "kid"
+     },
+     {
+      "emoji": "🧒"
+     }
+    ],
+    [
+     {
+      "text": "pen"
+     },
+     {
+      "emoji": "🖊️"
+     }
+    ],
+    [
+     {
+      "text": "bin"
+     },
+     {
+      "emoji": "🗑️"
+     }
+    ],
+    [
+     {
+      "text": "log"
+     },
+     {
+      "emoji": "🪵"
+     }
+    ]
+   ],
+   "say": [
+    "kid",
+    "pen",
+    "bin",
+    "log"
+   ]
+  },
+  {
+   "pairs": [
+    [
+     {
+      "text": "bin"
+     },
+     {
+      "emoji": "🗑️"
+     }
+    ],
+    [
+     {
+      "text": "six"
+     },
+     {
+      "emoji": "6️⃣"
+     }
+    ],
+    [
+     {
+      "text": "log"
+     },
+     {
+      "emoji": "🪵"
+     }
+    ],
+    [
+     {
+      "text": "bug"
+     },
+     {
+      "emoji": "🐛"
+     }
+    ]
+   ],
+   "say": [
+    "bin",
+    "six",
+    "log",
+    "bug"
+   ]
+  },
+  {
+   "pairs": [
+    [
+     {
+      "text": "map"
+     },
+     {
+      "emoji": "🗺️"
+     }
+    ],
+    [
+     {
+      "text": "pig"
+     },
+     {
+      "emoji": "🐷"
+     }
+    ],
+    [
+     {
+      "text": "fox"
+     },
+     {
+      "emoji": "🦊"
+     }
+    ],
+    [
+     {
+      "text": "sun"
+     },
+     {
+      "emoji": "☀️"
+     }
+    ]
+   ],
+   "say": [
+    "map",
+    "pig",
+    "fox",
+    "sun"
+   ]
+  },
+  {
+   "pairs": [
+    [
+     {
+      "text": "sun"
+     },
+     {
+      "emoji": "☀️"
+     }
+    ],
+    [
+     {
+      "text": "bin"
+     },
+     {
+      "emoji": "🗑️"
+     }
+    ],
+    [
+     {
+      "text": "box"
+     },
+     {
+      "emoji": "📦"
+     }
+    ],
+    [
+     {
+      "text": "rat"
+     },
+     {
+      "emoji": "🐀"
+     }
+    ]
+   ],
+   "say": [
+    "sun",
+    "bin",
+    "box",
+    "rat"
+   ]
+  },
+  {
+   "pairs": [
+    [
+     {
+      "text": "cup"
+     },
+     {
+      "emoji": "☕"
+     }
+    ],
+    [
+     {
+      "text": "bin"
+     },
+     {
+      "emoji": "🗑️"
+     }
+    ],
+    [
+     {
+      "text": "pan"
+     },
+     {
+      "emoji": "🍳"
+     }
+    ],
+    [
+     {
+      "text": "six"
+     },
+     {
+      "emoji": "6️⃣"
+     }
+    ]
+   ],
+   "say": [
+    "cup",
+    "bin",
+    "pan",
+    "six"
+   ]
+  },
+  {
+   "pairs": [
+    [
+     {
+      "text": "log"
+     },
+     {
+      "emoji": "🪵"
+     }
+    ],
+    [
+     {
+      "text": "cat"
+     },
+     {
+      "emoji": "🐱"
+     }
+    ],
+    [
+     {
+      "text": "dog"
+     },
+     {
+      "emoji": "🐶"
+     }
+    ],
+    [
+     {
+      "text": "six"
+     },
+     {
+      "emoji": "6️⃣"
+     }
+    ]
+   ],
+   "say": [
+    "log",
+    "cat",
+    "dog",
+    "six"
+   ]
+  },
+  {
+   "pairs": [
+    [
+     {
+      "text": "pen"
+     },
+     {
+      "emoji": "🖊️"
+     }
+    ],
+    [
+     {
+      "text": "pig"
+     },
+     {
+      "emoji": "🐷"
+     }
+    ],
+    [
+     {
+      "text": "dog"
+     },
+     {
+      "emoji": "🐶"
+     }
+    ],
+    [
+     {
+      "text": "log"
+     },
+     {
+      "emoji": "🪵"
+     }
+    ]
+   ],
+   "say": [
+    "pen",
+    "pig",
+    "dog",
+    "log"
+   ]
+  },
+  {
+   "pairs": [
+    [
+     {
+      "text": "net"
+     },
+     {
+      "emoji": "🥅"
+     }
+    ],
+    [
+     {
+      "text": "cat"
+     },
+     {
+      "emoji": "🐱"
+     }
+    ],
+    [
+     {
+      "text": "nut"
+     },
+     {
+      "emoji": "🥜"
+     }
+    ],
+    [
+     {
+      "text": "bat"
+     },
+     {
+      "emoji": "🦇"
+     }
+    ]
+   ],
+   "say": [
+    "net",
+    "cat",
+    "nut",
+    "bat"
+   ]
+  },
+  {
+   "pairs": [
+    [
+     {
+      "text": "map"
+     },
+     {
+      "emoji": "🗺️"
+     }
+    ],
+    [
+     {
+      "text": "bus"
+     },
+     {
+      "emoji": "🚌"
+     }
+    ],
+    [
+     {
+      "text": "web"
+     },
+     {
+      "emoji": "🕸️"
+     }
+    ],
+    [
+     {
+      "text": "rat"
+     },
+     {
+      "emoji": "🐀"
+     }
+    ]
+   ],
+   "say": [
+    "map",
+    "bus",
+    "web",
+    "rat"
+   ]
+  },
+  {
+   "pairs": [
+    [
+     {
+      "text": "wig"
+     },
+     {
+      "image": "images/pics/wig.png"
+     }
+    ],
+    [
+     {
+      "text": "nut"
+     },
+     {
+      "emoji": "🥜"
+     }
+    ],
+    [
+     {
+      "text": "net"
+     },
+     {
+      "emoji": "🥅"
+     }
+    ],
+    [
+     {
+      "text": "bag"
+     },
+     {
+      "emoji": "👜"
+     }
+    ]
+   ],
+   "say": [
+    "wig",
+    "nut",
+    "net",
+    "bag"
+   ]
+  },
+  {
+   "pairs": [
+    [
+     {
+      "text": "leg"
+     },
+     {
+      "emoji": "🦵"
+     }
+    ],
+    [
+     {
+      "text": "pen"
+     },
+     {
+      "emoji": "🖊️"
+     }
+    ],
+    [
+     {
+      "text": "fox"
+     },
+     {
+      "emoji": "🦊"
+     }
+    ],
+    [
+     {
+      "text": "bug"
+     },
+     {
+      "emoji": "🐛"
+     }
+    ]
+   ],
+   "say": [
+    "leg",
+    "pen",
+    "fox",
+    "bug"
+   ]
+  },
+  {
+   "pairs": [
+    [
+     {
+      "text": "nut"
+     },
+     {
+      "emoji": "🥜"
+     }
+    ],
+    [
+     {
+      "text": "pig"
+     },
+     {
+      "emoji": "🐷"
+     }
+    ],
+    [
+     {
+      "text": "jug"
+     },
+     {
+      "image": "images/pics/jug.png"
+     }
+    ],
+    [
+     {
+      "text": "bin"
+     },
+     {
+      "emoji": "🗑️"
+     }
+    ]
+   ],
+   "say": [
+    "nut",
+    "pig",
+    "jug",
+    "bin"
+   ]
+  },
+  {
+   "pairs": [
+    [
+     {
+      "text": "leg"
+     },
+     {
+      "emoji": "🦵"
+     }
+    ],
+    [
+     {
+      "text": "bin"
+     },
+     {
+      "emoji": "🗑️"
+     }
+    ],
+    [
+     {
+      "text": "nut"
+     },
+     {
+      "emoji": "🥜"
+     }
+    ],
+    [
+     {
+      "text": "bug"
+     },
+     {
+      "emoji": "🐛"
+     }
+    ]
+   ],
+   "say": [
+    "leg",
+    "bin",
+    "nut",
+    "bug"
+   ]
+  },
+  {
+   "pairs": [
+    [
+     {
+      "text": "jug"
+     },
+     {
+      "image": "images/pics/jug.png"
+     }
+    ],
+    [
+     {
+      "text": "sun"
+     },
+     {
+      "emoji": "☀️"
+     }
+    ],
+    [
+     {
+      "text": "map"
+     },
+     {
+      "emoji": "🗺️"
+     }
+    ],
+    [
+     {
+      "text": "log"
+     },
+     {
+      "emoji": "🪵"
+     }
+    ]
+   ],
+   "say": [
+    "jug",
+    "sun",
+    "map",
+    "log"
+   ]
+  },
+  {
+   "pairs": [
+    [
+     {
+      "text": "pot"
+     },
+     {
+      "emoji": "🍲"
+     }
+    ],
+    [
+     {
+      "text": "pig"
+     },
+     {
+      "emoji": "🐷"
+     }
+    ],
+    [
+     {
+      "text": "six"
+     },
+     {
+      "emoji": "6️⃣"
+     }
+    ],
+    [
+     {
+      "text": "wig"
+     },
+     {
+      "image": "images/pics/wig.png"
+     }
+    ]
+   ],
+   "say": [
+    "pot",
+    "pig",
+    "six",
+    "wig"
+   ]
+  }
+ ],
+ "rounds": 12
+}

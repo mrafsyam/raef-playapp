@@ -1,0 +1,350 @@
+{
+ "id": "sea_map",
+ "template": "map",
+ "title": {
+  "ms": "Peta Asia Tenggara",
+  "en": "Southeast Asia Map",
+  "zh": "东南亚地图"
+ },
+ "icon": "🗺️",
+ "sticker": "🧭",
+ "instruction": {
+  "ms": "Tekan {label}!",
+  "en": "Tap {label}!",
+  "zh": "点{label}!"
+ },
+ "map": "maps/sea_countries.json",
+ "regions": {
+  "malaysia": {
+   "ms": "Malaysia",
+   "en": "Malaysia",
+   "zh": "马来西亚"
+  },
+  "indonesia": {
+   "ms": "Indonesia",
+   "en": "Indonesia",
+   "zh": "印度尼西亚"
+  },
+  "thailand": {
+   "ms": "Thailand",
+   "en": "Thailand",
+   "zh": "泰国"
+  },
+  "singapore": {
+   "ms": "Singapura",
+   "en": "Singapore",
+   "zh": "新加坡"
+  },
+  "philippines": {
+   "ms": "Filipina",
+   "en": "Philippines",
+   "zh": "菲律宾"
+  },
+  "vietnam": {
+   "ms": "Vietnam",
+   "en": "Vietnam",
+   "zh": "越南"
+  },
+  "cambodia": {
+   "ms": "Kemboja",
+   "en": "Cambodia",
+   "zh": "柬埔寨"
+  },
+  "laos": {
+   "ms": "Laos",
+   "en": "Laos",
+   "zh": "老挝"
+  },
+  "myanmar": {
+   "ms": "Myanmar",
+   "en": "Myanmar",
+   "zh": "缅甸"
+  },
+  "brunei": {
+   "ms": "Brunei",
+   "en": "Brunei",
+   "zh": "文莱"
+  },
+  "timor-leste": {
+   "ms": "Timor-Leste",
+   "en": "Timor-Leste",
+   "zh": "东帝汶"
+  }
+ },
+ "markers": [
+  "singapore",
+  "brunei"
+ ],
+ "colors": {
+  "malaysia": "#FFD54F",
+  "indonesia": "#EF5350",
+  "thailand": "#9575CD",
+  "singapore": "#F06292",
+  "philippines": "#FFB74D",
+  "vietnam": "#4DB6AC",
+  "cambodia": "#F48FB1",
+  "laos": "#AED581",
+  "myanmar": "#81C784",
+  "brunei": "#4FC3F7",
+  "timor-leste": "#A1887F"
+ },
+ "items": [
+  {
+   "target": "malaysia",
+   "label": {
+    "ms": "Malaysia",
+    "en": "Malaysia",
+    "zh": "马来西亚"
+   },
+   "hint": {
+    "svg": "flags/world/my.svg"
+   },
+   "say": {
+    "ms": "Malaysia",
+    "en": "Malaysia",
+    "zh": "马来西亚"
+   }
+  },
+  {
+   "target": "malaysia",
+   "label": {
+    "ms": "Malaysia",
+    "en": "Malaysia",
+    "zh": "马来西亚"
+   },
+   "hint": {
+    "svg": "flags/world/my.svg"
+   },
+   "say": {
+    "ms": "Malaysia",
+    "en": "Malaysia",
+    "zh": "马来西亚"
+   }
+  },
+  {
+   "target": "indonesia",
+   "label": {
+    "ms": "Indonesia",
+    "en": "Indonesia",
+    "zh": "印度尼西亚"
+   },
+   "hint": {
+    "svg": "flags/world/id.svg"
+   },
+   "say": {
+    "ms": "Indonesia",
+    "en": "Indonesia",
+    "zh": "印度尼西亚"
+   }
+  },
+  {
+   "target": "indonesia",
+   "label": {
+    "ms": "Indonesia",
+    "en": "Indonesia",
+    "zh": "印度尼西亚"
+   },
+   "hint": {
+    "svg": "flags/world/id.svg"
+   },
+   "say": {
+    "ms": "Indonesia",
+    "en": "Indonesia",
+    "zh": "印度尼西亚"
+   }
+  },
+  {
+   "target": "thailand",
+   "label": {
+    "ms": "Thailand",
+    "en": "Thailand",
+    "zh": "泰国"
+   },
+   "hint": {
+    "svg": "flags/world/th.svg"
+   },
+   "say": {
+    "ms": "Thailand",
+    "en": "Thailand",
+    "zh": "泰国"
+   }
+  },
+  {
+   "target": "thailand",
+   "label": {
+    "ms": "Thailand",
+    "en": "Thailand",
+    "zh": "泰国"
+   },
+   "hint": {
+    "svg": "flags/world/th.svg"
+   },
+   "say": {
+    "ms": "Thailand",
+    "en": "Thailand",
+    "zh": "泰国"
+   }
+  },
+  {
+   "target": "singapore",
+   "label": {
+    "ms": "Singapura",
+    "en": "Singapore",
+    "zh": "新加坡"
+   },
+   "hint": {
+    "svg": "flags/world/sg.svg"
+   },
+   "say": {
+    "ms": "Singapura",
+    "en": "Singapore",
+    "zh": "新加坡"
+   }
+  },
+  {
+   "target": "singapore",
+   "label": {
+    "ms": "Singapura",
+    "en": "Singapore",
+    "zh": "新加坡"
+   },
+   "hint": {
+    "svg": "flags/world/sg.svg"
+   },
+   "say": {
+    "ms": "Singapura",
+    "en": "Singapore",
+    "zh": "新加坡"
+   }
+  },
+  {
+   "target": "philippines",
+   "label": {
+    "ms": "Filipina",
+    "en": "Philippines",
+    "zh": "菲律宾"
+   },
+   "hint": {
+    "svg": "flags/world/ph.svg"
+   },
+   "say": {
+    "ms": "Filipina",
+    "en": "Philippines",
+    "zh": "菲律宾"
+   }
+  },
+  {
+   "target": "philippines",
+   "label": {
+    "ms": "Filipina",
+    "en": "Philippines",
+    "zh": "菲律宾"
+   },
+   "hint": {
+    "svg": "flags/world/ph.svg"
+   },
+   "say": {
+    "ms": "Filipina",
+    "en": "Philippines",
+    "zh": "菲律宾"
+   }
+  },
+  {
+   "target": "vietnam",
+   "label": {
+    "ms": "Vietnam",
+    "en": "Vietnam",
+    "zh": "越南"
+   },
+   "hint": {
+    "svg": "flags/world/vn.svg"
+   },
+   "say": {
+    "ms": "Vietnam",
+    "en": "Vietnam",
+    "zh": "越南"
+   }
+  },
+  {
+   "target": "cambodia",
+   "label": {
+    "ms": "Kemboja",
+    "en": "Cambodia",
+    "zh": "柬埔寨"
+   },
+   "hint": {
+    "svg": "flags/world/kh.svg"
+   },
+   "say": {
+    "ms": "Kemboja",
+    "en": "Cambodia",
+    "zh": "柬埔寨"
+   }
+  },
+  {
+   "target": "laos",
+   "label": {
+    "ms": "Laos",
+    "en": "Laos",
+    "zh": "老挝"
+   },
+   "hint": {
+    "svg": "flags/world/la.svg"
+   },
+   "say": {
+    "ms": "Laos",
+    "en": "Laos",
+    "zh": "老挝"
+   }
+  },
+  {
+   "target": "myanmar",
+   "label": {
+    "ms": "Myanmar",
+    "en": "Myanmar",
+    "zh": "缅甸"
+   },
+   "hint": {
+    "svg": "flags/world/mm.svg"
+   },
+   "say": {
+    "ms": "Myanmar",
+    "en": "Myanmar",
+    "zh": "缅甸"
+   }
+  },
+  {
+   "target": "brunei",
+   "label": {
+    "ms": "Brunei",
+    "en": "Brunei",
+    "zh": "文莱"
+   },
+   "hint": {
+    "svg": "flags/world/bn.svg"
+   },
+   "say": {
+    "ms": "Brunei",
+    "en": "Brunei",
+    "zh": "文莱"
+   }
+  },
+  {
+   "target": "timor-leste",
+   "label": {
+    "ms": "Timor-Leste",
+    "en": "Timor-Leste",
+    "zh": "东帝汶"
+   },
+   "hint": {
+    "svg": "flags/world/tl.svg"
+   },
+   "say": {
+    "ms": "Timor-Leste",
+    "en": "Timor-Leste",
+    "zh": "东帝汶"
+   }
+  }
+ ],
+ "rounds": 12
+}

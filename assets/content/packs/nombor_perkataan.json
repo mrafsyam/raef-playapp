@@ -1,0 +1,692 @@
+{
+ "id": "nombor_perkataan",
+ "template": "pick",
+ "lang": "ms",
+ "title": {
+  "ms": "Nombor & Perkataan",
+  "en": "Number Words",
+  "zh": "数字和文字"
+ },
+ "icon": "🔠",
+ "sticker": "🔟",
+ "instruction": {
+  "ms": "Padankan nombor dan perkataan!",
+  "en": "Match numbers and Malay number words!",
+  "zh": "数字配文字!"
+ },
+ "items": [
+  {
+   "prompt": {
+    "text": "3"
+   },
+   "options": [
+    {
+     "text": "tiga"
+    },
+    {
+     "text": "enam"
+    },
+    {
+     "text": "sebelas"
+    }
+   ],
+   "answer": 0,
+   "instruction": {
+    "ms": "Tulis dalam perkataan. Pilih!",
+    "en": "Which Malay word is this number?",
+    "zh": "这个数字的马来语是?"
+   },
+   "optionSay": [
+    "tiga",
+    "enam",
+    "sebelas"
+   ],
+   "optionAspect": 2.6
+  },
+  {
+   "prompt": {
+    "text": "8"
+   },
+   "options": [
+    {
+     "text": "lapan"
+    },
+    {
+     "text": "enam"
+    },
+    {
+     "text": "tiga"
+    }
+   ],
+   "answer": 0,
+   "instruction": {
+    "ms": "Tulis dalam perkataan. Pilih!",
+    "en": "Which Malay word is this number?",
+    "zh": "这个数字的马来语是?"
+   },
+   "optionSay": [
+    "lapan",
+    "enam",
+    "tiga"
+   ],
+   "optionAspect": 2.6
+  },
+  {
+   "prompt": {
+    "text": "17"
+   },
+   "options": [
+    {
+     "text": "tujuh belas"
+    },
+    {
+     "text": "sebelas"
+    },
+    {
+     "text": "tujuh"
+    }
+   ],
+   "answer": 0,
+   "instruction": {
+    "ms": "Tulis dalam perkataan. Pilih!",
+    "en": "Which Malay word is this number?",
+    "zh": "这个数字的马来语是?"
+   },
+   "optionSay": [
+    "tujuh belas",
+    "sebelas",
+    "tujuh"
+   ],
+   "optionAspect": 2.6
+  },
+  {
+   "prompt": {
+    "text": "sembilan"
+   },
+   "options": [
+    {
+     "text": "9"
+    },
+    {
+     "text": "15"
+    },
+    {
+     "text": "13"
+    }
+   ],
+   "answer": 0,
+   "say": "sembilan",
+   "instruction": {
+    "ms": "Tulis dalam angka. Pilih!",
+    "en": "Which number is this Malay word?",
+    "zh": "这个马来语是几?"
+   },
+   "optionSay": [
+    "sembilan",
+    "lima belas",
+    "tiga belas"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "lima belas"
+   },
+   "options": [
+    {
+     "text": "15"
+    },
+    {
+     "text": "14"
+    },
+    {
+     "text": "17"
+    }
+   ],
+   "answer": 0,
+   "say": "lima belas",
+   "instruction": {
+    "ms": "Tulis dalam angka. Pilih!",
+    "en": "Which number is this Malay word?",
+    "zh": "这个马来语是几?"
+   },
+   "optionSay": [
+    "lima belas",
+    "empat belas",
+    "tujuh belas"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "dua puluh"
+   },
+   "options": [
+    {
+     "text": "20"
+    },
+    {
+     "text": "7"
+    },
+    {
+     "text": "18"
+    }
+   ],
+   "answer": 0,
+   "say": "dua puluh",
+   "instruction": {
+    "ms": "Tulis dalam angka. Pilih!",
+    "en": "Which number is this Malay word?",
+    "zh": "这个马来语是几?"
+   },
+   "optionSay": [
+    "dua puluh",
+    "tujuh",
+    "lapan belas"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "tiga belas"
+   },
+   "options": [
+    {
+     "text": "13"
+    },
+    {
+     "text": "15"
+    },
+    {
+     "text": "12"
+    }
+   ],
+   "answer": 0,
+   "say": "tiga belas",
+   "instruction": {
+    "ms": "Tulis dalam angka. Pilih!",
+    "en": "Which number is this Malay word?",
+    "zh": "这个马来语是几?"
+   },
+   "optionSay": [
+    "tiga belas",
+    "lima belas",
+    "dua belas"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "sembilan"
+   },
+   "options": [
+    {
+     "text": "9"
+    },
+    {
+     "text": "13"
+    },
+    {
+     "text": "12"
+    }
+   ],
+   "answer": 0,
+   "say": "sembilan",
+   "instruction": {
+    "ms": "Tulis dalam angka. Pilih!",
+    "en": "Which number is this Malay word?",
+    "zh": "这个马来语是几?"
+   },
+   "optionSay": [
+    "sembilan",
+    "tiga belas",
+    "dua belas"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "11"
+   },
+   "options": [
+    {
+     "text": "sebelas"
+    },
+    {
+     "text": "lapan"
+    },
+    {
+     "text": "sembilan"
+    }
+   ],
+   "answer": 0,
+   "instruction": {
+    "ms": "Tulis dalam perkataan. Pilih!",
+    "en": "Which Malay word is this number?",
+    "zh": "这个数字的马来语是?"
+   },
+   "optionSay": [
+    "sebelas",
+    "lapan",
+    "sembilan"
+   ],
+   "optionAspect": 2.6
+  },
+  {
+   "prompt": {
+    "text": "tiga belas"
+   },
+   "options": [
+    {
+     "text": "13"
+    },
+    {
+     "text": "10"
+    },
+    {
+     "text": "9"
+    }
+   ],
+   "answer": 0,
+   "say": "tiga belas",
+   "instruction": {
+    "ms": "Tulis dalam angka. Pilih!",
+    "en": "Which number is this Malay word?",
+    "zh": "这个马来语是几?"
+   },
+   "optionSay": [
+    "tiga belas",
+    "sepuluh",
+    "sembilan"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "dua belas"
+   },
+   "options": [
+    {
+     "text": "12"
+    },
+    {
+     "text": "13"
+    },
+    {
+     "text": "10"
+    }
+   ],
+   "answer": 0,
+   "say": "dua belas",
+   "instruction": {
+    "ms": "Tulis dalam angka. Pilih!",
+    "en": "Which number is this Malay word?",
+    "zh": "这个马来语是几?"
+   },
+   "optionSay": [
+    "dua belas",
+    "tiga belas",
+    "sepuluh"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "11"
+   },
+   "options": [
+    {
+     "text": "sebelas"
+    },
+    {
+     "text": "dua belas"
+    },
+    {
+     "text": "lapan"
+    }
+   ],
+   "answer": 0,
+   "instruction": {
+    "ms": "Tulis dalam perkataan. Pilih!",
+    "en": "Which Malay word is this number?",
+    "zh": "这个数字的马来语是?"
+   },
+   "optionSay": [
+    "sebelas",
+    "dua belas",
+    "lapan"
+   ],
+   "optionAspect": 2.6
+  },
+  {
+   "prompt": {
+    "text": "tujuh belas"
+   },
+   "options": [
+    {
+     "text": "17"
+    },
+    {
+     "text": "13"
+    },
+    {
+     "text": "14"
+    }
+   ],
+   "answer": 0,
+   "say": "tujuh belas",
+   "instruction": {
+    "ms": "Tulis dalam angka. Pilih!",
+    "en": "Which number is this Malay word?",
+    "zh": "这个马来语是几?"
+   },
+   "optionSay": [
+    "tujuh belas",
+    "tiga belas",
+    "empat belas"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "9"
+   },
+   "options": [
+    {
+     "text": "sembilan"
+    },
+    {
+     "text": "enam"
+    },
+    {
+     "text": "tiga belas"
+    }
+   ],
+   "answer": 0,
+   "instruction": {
+    "ms": "Tulis dalam perkataan. Pilih!",
+    "en": "Which Malay word is this number?",
+    "zh": "这个数字的马来语是?"
+   },
+   "optionSay": [
+    "sembilan",
+    "enam",
+    "tiga belas"
+   ],
+   "optionAspect": 2.6
+  },
+  {
+   "prompt": {
+    "text": "tujuh"
+   },
+   "options": [
+    {
+     "text": "7"
+    },
+    {
+     "text": "5"
+    },
+    {
+     "text": "10"
+    }
+   ],
+   "answer": 0,
+   "say": "tujuh",
+   "instruction": {
+    "ms": "Tulis dalam angka. Pilih!",
+    "en": "Which number is this Malay word?",
+    "zh": "这个马来语是几?"
+   },
+   "optionSay": [
+    "tujuh",
+    "lima",
+    "sepuluh"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "enam belas"
+   },
+   "options": [
+    {
+     "text": "16"
+    },
+    {
+     "text": "14"
+    },
+    {
+     "text": "12"
+    }
+   ],
+   "answer": 0,
+   "say": "enam belas",
+   "instruction": {
+    "ms": "Tulis dalam angka. Pilih!",
+    "en": "Which number is this Malay word?",
+    "zh": "这个马来语是几?"
+   },
+   "optionSay": [
+    "enam belas",
+    "empat belas",
+    "dua belas"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "satu"
+   },
+   "options": [
+    {
+     "text": "1"
+    },
+    {
+     "text": "5"
+    },
+    {
+     "text": "3"
+    }
+   ],
+   "answer": 0,
+   "say": "satu",
+   "instruction": {
+    "ms": "Tulis dalam angka. Pilih!",
+    "en": "Which number is this Malay word?",
+    "zh": "这个马来语是几?"
+   },
+   "optionSay": [
+    "satu",
+    "lima",
+    "tiga"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "satu"
+   },
+   "options": [
+    {
+     "text": "1"
+    },
+    {
+     "text": "4"
+    },
+    {
+     "text": "5"
+    }
+   ],
+   "answer": 0,
+   "say": "satu",
+   "instruction": {
+    "ms": "Tulis dalam angka. Pilih!",
+    "en": "Which number is this Malay word?",
+    "zh": "这个马来语是几?"
+   },
+   "optionSay": [
+    "satu",
+    "empat",
+    "lima"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "20"
+   },
+   "options": [
+    {
+     "text": "dua puluh"
+    },
+    {
+     "text": "sembilan belas"
+    },
+    {
+     "text": "tujuh belas"
+    }
+   ],
+   "answer": 0,
+   "instruction": {
+    "ms": "Tulis dalam perkataan. Pilih!",
+    "en": "Which Malay word is this number?",
+    "zh": "这个数字的马来语是?"
+   },
+   "optionSay": [
+    "dua puluh",
+    "sembilan belas",
+    "tujuh belas"
+   ],
+   "optionAspect": 2.6
+  },
+  {
+   "prompt": {
+    "text": "empat belas"
+   },
+   "options": [
+    {
+     "text": "14"
+    },
+    {
+     "text": "18"
+    },
+    {
+     "text": "17"
+    }
+   ],
+   "answer": 0,
+   "say": "empat belas",
+   "instruction": {
+    "ms": "Tulis dalam angka. Pilih!",
+    "en": "Which number is this Malay word?",
+    "zh": "这个马来语是几?"
+   },
+   "optionSay": [
+    "empat belas",
+    "lapan belas",
+    "tujuh belas"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "12"
+   },
+   "options": [
+    {
+     "text": "dua belas"
+    },
+    {
+     "text": "empat belas"
+    },
+    {
+     "text": "tiga belas"
+    }
+   ],
+   "answer": 0,
+   "instruction": {
+    "ms": "Tulis dalam perkataan. Pilih!",
+    "en": "Which Malay word is this number?",
+    "zh": "这个数字的马来语是?"
+   },
+   "optionSay": [
+    "dua belas",
+    "empat belas",
+    "tiga belas"
+   ],
+   "optionAspect": 2.6
+  },
+  {
+   "prompt": {
+    "text": "satu"
+   },
+   "options": [
+    {
+     "text": "1"
+    },
+    {
+     "text": "4"
+    },
+    {
+     "text": "3"
+    }
+   ],
+   "answer": 0,
+   "say": "satu",
+   "instruction": {
+    "ms": "Tulis dalam angka. Pilih!",
+    "en": "Which number is this Malay word?",
+    "zh": "这个马来语是几?"
+   },
+   "optionSay": [
+    "satu",
+    "empat",
+    "tiga"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "tujuh"
+   },
+   "options": [
+    {
+     "text": "7"
+    },
+    {
+     "text": "3"
+    },
+    {
+     "text": "11"
+    }
+   ],
+   "answer": 0,
+   "say": "tujuh",
+   "instruction": {
+    "ms": "Tulis dalam angka. Pilih!",
+    "en": "Which number is this Malay word?",
+    "zh": "这个马来语是几?"
+   },
+   "optionSay": [
+    "tujuh",
+    "tiga",
+    "sebelas"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "7"
+   },
+   "options": [
+    {
+     "text": "tujuh"
+    },
+    {
+     "text": "lapan"
+    },
+    {
+     "text": "sembilan"
+    }
+   ],
+   "answer": 0,
+   "instruction": {
+    "ms": "Tulis dalam perkataan. Pilih!",
+    "en": "Which Malay word is this number?",
+    "zh": "这个数字的马来语是?"
+   },
+   "optionSay": [
+    "tujuh",
+    "lapan",
+    "sembilan"
+   ],
+   "optionAspect": 2.6
+  }
+ ],
+ "rounds": 12
+}

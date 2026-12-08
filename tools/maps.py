@@ -51,6 +51,12 @@ if __name__ == '__main__':
         ids = {'KDH':'kedah','KTN':'kelantan','PRK':'perak','PNG':'penang','KUL':'kuala-lumpur','NSN':'negeri-sembilan','MLK':'malacca','PLS':'perlis','PHG':'pahang','TRG':'terengganu','PJY':'putrajaya','LBN':'labuan','SGR':'selangor','SBH':'sabah','JHR':'johor','SWK':'sarawak'}
         b = (-10.5, -7.0)
         m = build(d['features'], lambda f: ids[f['properties']['state_code']], 1.2, 1000, 4, shift={'sabah': b, 'sarawak': b, 'labuan': b}, lat0=4)
+    elif mode == 'sea':  # Southeast Asia countries (Natural Earth admin 0, 50m)
+        ids = {'VNM': 'vietnam', 'TLS': 'timor-leste', 'THA': 'thailand', 'SGP': 'singapore', 'PHL': 'philippines',
+               'MYS': 'malaysia', 'LAO': 'laos', 'IDN': 'indonesia', 'KHM': 'cambodia', 'MMR': 'myanmar', 'BRN': 'brunei'}
+        def idf(f):
+            return ids.get(f['properties']['ADM0_A3'])
+        m = build(d['features'], idf, 1.0, 1000, 3, bbox=(92 * math.cos(math.radians(8)), -29, 142 * math.cos(math.radians(8)), 11), lat0=8)
     else:
         cont = {'Asia':'asia','Europe':'europe','Africa':'africa','North America':'north-america','South America':'south-america','Oceania':'oceania','Antarctica':None,'Seven seas (open ocean)':None}
         def idf(f):

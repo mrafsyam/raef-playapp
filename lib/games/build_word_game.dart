@@ -96,6 +96,7 @@ class _BuildWordGameState extends State<BuildWordGame> {
               flex: 2,
               child: FittedBox(
                 child: Row(
+                  textDirection: ctx.item['rtl'] == true ? TextDirection.rtl : TextDirection.ltr,
                   mainAxisSize: MainAxisSize.min,
                   children: [
                     for (var i = 0; i < parts.length; i++)

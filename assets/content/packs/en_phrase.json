@@ -1,0 +1,428 @@
+{
+ "id": "en_phrase",
+ "template": "pick",
+ "lang": "en",
+ "title": {
+  "ms": "Satu atau Dua? (English)",
+  "en": "A, An or Two?",
+  "zh": "一个还是两个?"
+ },
+ "icon": "✌️",
+ "sticker": "🥚",
+ "instruction": {
+  "ms": "Lihat gambar. Pilih frasa yang betul!",
+  "en": "Look at the picture. Pick the right words!",
+  "zh": "看图,选正确的词组!"
+ },
+ "items": [
+  {
+   "prompt": {
+    "emoji": "🐱",
+    "count": 1
+   },
+   "options": [
+    {
+     "text": "a cat"
+    },
+    {
+     "text": "two cats"
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    "a cat",
+    "two cats"
+   ],
+   "optionAspect": 2.6
+  },
+  {
+   "prompt": {
+    "emoji": "☕",
+    "count": 2
+   },
+   "options": [
+    {
+     "text": "two cups"
+    },
+    {
+     "text": "a cup"
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    "two cups",
+    "a cup"
+   ],
+   "optionAspect": 2.6
+  },
+  {
+   "prompt": {
+    "emoji": "🥚",
+    "count": 1
+   },
+   "options": [
+    {
+     "text": "an egg"
+    },
+    {
+     "text": "two eggs"
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    "an egg",
+    "two eggs"
+   ],
+   "optionAspect": 2.6
+  },
+  {
+   "prompt": {
+    "emoji": "👒",
+    "count": 2
+   },
+   "options": [
+    {
+     "text": "two hats"
+    },
+    {
+     "text": "a hat"
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    "two hats",
+    "a hat"
+   ],
+   "optionAspect": 2.6
+  },
+  {
+   "prompt": {
+    "emoji": "🍊",
+    "count": 1
+   },
+   "options": [
+    {
+     "text": "an orange"
+    },
+    {
+     "text": "two oranges"
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    "an orange",
+    "two oranges"
+   ],
+   "optionAspect": 2.6
+  },
+  {
+   "prompt": {
+    "emoji": "🍎",
+    "count": 2
+   },
+   "options": [
+    {
+     "text": "two apples"
+    },
+    {
+     "text": "three apples"
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    "two apples",
+    "three apples"
+   ],
+   "optionAspect": 2.6
+  },
+  {
+   "prompt": {
+    "emoji": "⚽",
+    "count": 2
+   },
+   "options": [
+    {
+     "text": "two balls"
+    },
+    {
+     "text": "three balls"
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    "two balls",
+    "three balls"
+   ],
+   "optionAspect": 2.6
+  },
+  {
+   "prompt": {
+    "emoji": "🐶",
+    "count": 1
+   },
+   "options": [
+    {
+     "text": "a dog"
+    },
+    {
+     "text": "three dogs"
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    "a dog",
+    "three dogs"
+   ],
+   "optionAspect": 2.6
+  },
+  {
+   "prompt": {
+    "emoji": "🐜",
+    "count": 3
+   },
+   "options": [
+    {
+     "text": "three ants"
+    },
+    {
+     "text": "two ants"
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    "three ants",
+    "two ants"
+   ],
+   "optionAspect": 2.6
+  },
+  {
+   "prompt": {
+    "emoji": "☂️",
+    "count": 2
+   },
+   "options": [
+    {
+     "text": "two umbrellas"
+    },
+    {
+     "text": "three umbrellas"
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    "two umbrellas",
+    "three umbrellas"
+   ],
+   "optionAspect": 2.6
+  },
+  {
+   "prompt": {
+    "emoji": "🦉",
+    "count": 2
+   },
+   "options": [
+    {
+     "text": "two owls"
+    },
+    {
+     "text": "three owls"
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    "two owls",
+    "three owls"
+   ],
+   "optionAspect": 2.6
+  },
+  {
+   "prompt": {
+    "emoji": "📖",
+    "count": 1
+   },
+   "options": [
+    {
+     "text": "a book"
+    },
+    {
+     "text": "two books"
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    "a book",
+    "two books"
+   ],
+   "optionAspect": 2.6
+  },
+  {
+   "prompt": {
+    "emoji": "🚗",
+    "count": 2
+   },
+   "options": [
+    {
+     "text": "two cars"
+    },
+    {
+     "text": "three cars"
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    "two cars",
+    "three cars"
+   ],
+   "optionAspect": 2.6
+  },
+  {
+   "prompt": {
+    "emoji": "🐦",
+    "count": 3
+   },
+   "options": [
+    {
+     "text": "three birds"
+    },
+    {
+     "text": "a bird"
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    "three birds",
+    "a bird"
+   ],
+   "optionAspect": 2.6
+  },
+  {
+   "prompt": {
+    "emoji": "⭐",
+    "count": 2
+   },
+   "options": [
+    {
+     "text": "two stars"
+    },
+    {
+     "text": "a star"
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    "two stars",
+    "a star"
+   ],
+   "optionAspect": 2.6
+  },
+  {
+   "prompt": {
+    "emoji": "🦆",
+    "count": 3
+   },
+   "options": [
+    {
+     "text": "three ducks"
+    },
+    {
+     "text": "two ducks"
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    "three ducks",
+    "two ducks"
+   ],
+   "optionAspect": 2.6
+  },
+  {
+   "prompt": {
+    "emoji": "🍦",
+    "count": 1
+   },
+   "options": [
+    {
+     "text": "an ice cream"
+    },
+    {
+     "text": "two ice creams"
+    },
+    {
+     "text": "a ice cream"
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    "an ice cream",
+    "two ice creams",
+    "a ice cream"
+   ],
+   "optionAspect": 2.6
+  },
+  {
+   "prompt": {
+    "emoji": "✏️",
+    "count": 1
+   },
+   "options": [
+    {
+     "text": "a pencil"
+    },
+    {
+     "text": "two pencils"
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    "a pencil",
+    "two pencils"
+   ],
+   "optionAspect": 2.6
+  },
+  {
+   "prompt": {
+    "emoji": "🍌",
+    "count": 3
+   },
+   "options": [
+    {
+     "text": "three bananas"
+    },
+    {
+     "text": "a banana"
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    "three bananas",
+    "a banana"
+   ],
+   "optionAspect": 2.6
+  },
+  {
+   "prompt": {
+    "emoji": "🐘",
+    "count": 1
+   },
+   "options": [
+    {
+     "text": "an elephant"
+    },
+    {
+     "text": "two elephants"
+    },
+    {
+     "text": "a elephant"
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    "an elephant",
+    "two elephants",
+    "a elephant"
+   ],
+   "optionAspect": 2.6
+  }
+ ],
+ "rounds": 12
+}

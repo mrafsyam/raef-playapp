@@ -1,0 +1,1004 @@
+{
+ "id": "jawi_padan",
+ "template": "match",
+ "lang": "ms",
+ "title": {
+  "ms": "Padan Rumi & Jawi",
+  "en": "Rumi & Jawi",
+  "zh": "罗马字配爪夷文"
+ },
+ "icon": "🔁",
+ "sticker": "🌸",
+ "instruction": {
+  "ms": "Padankan perkataan rumi dengan Jawi!",
+  "en": "Match the Malay word to its Jawi spelling!",
+  "zh": "把罗马字和爪夷文配对!"
+ },
+ "items": [
+  {
+   "pairs": [
+    [
+     {
+      "text": "bunga"
+     },
+     {
+      "text": "بوڠا"
+     }
+    ],
+    [
+     {
+      "text": "jala"
+     },
+     {
+      "text": "جالا"
+     }
+    ],
+    [
+     {
+      "text": "jari"
+     },
+     {
+      "text": "جاري"
+     }
+    ],
+    [
+     {
+      "text": "arnab"
+     },
+     {
+      "text": "ارنب"
+     }
+    ]
+   ],
+   "say": [
+    "bunga",
+    "jala",
+    "jari",
+    "arnab"
+   ]
+  },
+  {
+   "pairs": [
+    [
+     {
+      "text": "bulan"
+     },
+     {
+      "text": "بولن"
+     }
+    ],
+    [
+     {
+      "text": "botol"
+     },
+     {
+      "text": "بوتول"
+     }
+    ],
+    [
+     {
+      "text": "sayang"
+     },
+     {
+      "text": "سايڠ"
+     }
+    ],
+    [
+     {
+      "text": "cawan"
+     },
+     {
+      "text": "چاون"
+     }
+    ]
+   ],
+   "say": [
+    "bulan",
+    "botol",
+    "sayang",
+    "cawan"
+   ]
+  },
+  {
+   "pairs": [
+    [
+     {
+      "text": "sayang"
+     },
+     {
+      "text": "سايڠ"
+     }
+    ],
+    [
+     {
+      "text": "cawan"
+     },
+     {
+      "text": "چاون"
+     }
+    ],
+    [
+     {
+      "text": "ratu"
+     },
+     {
+      "text": "راتو"
+     }
+    ],
+    [
+     {
+      "text": "durian"
+     },
+     {
+      "text": "دورين"
+     }
+    ],
+    [
+     {
+      "text": "bunga"
+     },
+     {
+      "text": "بوڠا"
+     }
+    ],
+    [
+     {
+      "text": "jala"
+     },
+     {
+      "text": "جالا"
+     }
+    ]
+   ],
+   "say": [
+    "sayang",
+    "cawan",
+    "ratu",
+    "durian",
+    "bunga",
+    "jala"
+   ]
+  },
+  {
+   "pairs": [
+    [
+     {
+      "text": "batu"
+     },
+     {
+      "text": "باتو"
+     }
+    ],
+    [
+     {
+      "text": "botol"
+     },
+     {
+      "text": "بوتول"
+     }
+    ],
+    [
+     {
+      "text": "susu"
+     },
+     {
+      "text": "سوسو"
+     }
+    ],
+    [
+     {
+      "text": "roda"
+     },
+     {
+      "text": "رودا"
+     }
+    ]
+   ],
+   "say": [
+    "batu",
+    "botol",
+    "susu",
+    "roda"
+   ]
+  },
+  {
+   "pairs": [
+    [
+     {
+      "text": "kopi"
+     },
+     {
+      "text": "كوڤي"
+     }
+    ],
+    [
+     {
+      "text": "bunga"
+     },
+     {
+      "text": "بوڠا"
+     }
+    ],
+    [
+     {
+      "text": "bayi"
+     },
+     {
+      "text": "بايي"
+     }
+    ],
+    [
+     {
+      "text": "rusa"
+     },
+     {
+      "text": "روسا"
+     }
+    ]
+   ],
+   "say": [
+    "kopi",
+    "bunga",
+    "bayi",
+    "rusa"
+   ]
+  },
+  {
+   "pairs": [
+    [
+     {
+      "text": "gigi"
+     },
+     {
+      "text": "ݢيݢي"
+     }
+    ],
+    [
+     {
+      "text": "bunga"
+     },
+     {
+      "text": "بوڠا"
+     }
+    ],
+    [
+     {
+      "text": "botol"
+     },
+     {
+      "text": "بوتول"
+     }
+    ],
+    [
+     {
+      "text": "cawan"
+     },
+     {
+      "text": "چاون"
+     }
+    ]
+   ],
+   "say": [
+    "gigi",
+    "bunga",
+    "botol",
+    "cawan"
+   ]
+  },
+  {
+   "pairs": [
+    [
+     {
+      "text": "kayu"
+     },
+     {
+      "text": "كايو"
+     }
+    ],
+    [
+     {
+      "text": "nasi"
+     },
+     {
+      "text": "ناسي"
+     }
+    ],
+    [
+     {
+      "text": "kucing"
+     },
+     {
+      "text": "كوچيڠ"
+     }
+    ],
+    [
+     {
+      "text": "rumah"
+     },
+     {
+      "text": "رومه"
+     }
+    ]
+   ],
+   "say": [
+    "kayu",
+    "nasi",
+    "kucing",
+    "rumah"
+   ]
+  },
+  {
+   "pairs": [
+    [
+     {
+      "text": "arnab"
+     },
+     {
+      "text": "ارنب"
+     }
+    ],
+    [
+     {
+      "text": "madu"
+     },
+     {
+      "text": "مادو"
+     }
+    ],
+    [
+     {
+      "text": "buku"
+     },
+     {
+      "text": "بوكو"
+     }
+    ],
+    [
+     {
+      "text": "labu"
+     },
+     {
+      "text": "لابو"
+     }
+    ]
+   ],
+   "say": [
+    "arnab",
+    "madu",
+    "buku",
+    "labu"
+   ]
+  },
+  {
+   "pairs": [
+    [
+     {
+      "text": "kuda"
+     },
+     {
+      "text": "كودا"
+     }
+    ],
+    [
+     {
+      "text": "bayi"
+     },
+     {
+      "text": "بايي"
+     }
+    ],
+    [
+     {
+      "text": "buku"
+     },
+     {
+      "text": "بوكو"
+     }
+    ],
+    [
+     {
+      "text": "batu"
+     },
+     {
+      "text": "باتو"
+     }
+    ]
+   ],
+   "say": [
+    "kuda",
+    "bayi",
+    "buku",
+    "batu"
+   ]
+  },
+  {
+   "pairs": [
+    [
+     {
+      "text": "sudu"
+     },
+     {
+      "text": "سودو"
+     }
+    ],
+    [
+     {
+      "text": "ayam"
+     },
+     {
+      "text": "ايم"
+     }
+    ],
+    [
+     {
+      "text": "satu"
+     },
+     {
+      "text": "ساتو"
+     }
+    ],
+    [
+     {
+      "text": "baju"
+     },
+     {
+      "text": "باجو"
+     }
+    ]
+   ],
+   "say": [
+    "sudu",
+    "ayam",
+    "satu",
+    "baju"
+   ]
+  },
+  {
+   "pairs": [
+    [
+     {
+      "text": "buku"
+     },
+     {
+      "text": "بوكو"
+     }
+    ],
+    [
+     {
+      "text": "kapal"
+     },
+     {
+      "text": "كاڤل"
+     }
+    ],
+    [
+     {
+      "text": "jala"
+     },
+     {
+      "text": "جالا"
+     }
+    ],
+    [
+     {
+      "text": "rusa"
+     },
+     {
+      "text": "روسا"
+     }
+    ]
+   ],
+   "say": [
+    "buku",
+    "kapal",
+    "jala",
+    "rusa"
+   ]
+  },
+  {
+   "pairs": [
+    [
+     {
+      "text": "kopi"
+     },
+     {
+      "text": "كوڤي"
+     }
+    ],
+    [
+     {
+      "text": "lada"
+     },
+     {
+      "text": "لادا"
+     }
+    ],
+    [
+     {
+      "text": "batu"
+     },
+     {
+      "text": "باتو"
+     }
+    ],
+    [
+     {
+      "text": "jari"
+     },
+     {
+      "text": "جاري"
+     }
+    ]
+   ],
+   "say": [
+    "kopi",
+    "lada",
+    "batu",
+    "jari"
+   ]
+  },
+  {
+   "pairs": [
+    [
+     {
+      "text": "kopi"
+     },
+     {
+      "text": "كوڤي"
+     }
+    ],
+    [
+     {
+      "text": "kayu"
+     },
+     {
+      "text": "كايو"
+     }
+    ],
+    [
+     {
+      "text": "kapal"
+     },
+     {
+      "text": "كاڤل"
+     }
+    ],
+    [
+     {
+      "text": "cawan"
+     },
+     {
+      "text": "چاون"
+     }
+    ]
+   ],
+   "say": [
+    "kopi",
+    "kayu",
+    "kapal",
+    "cawan"
+   ]
+  },
+  {
+   "pairs": [
+    [
+     {
+      "text": "jala"
+     },
+     {
+      "text": "جالا"
+     }
+    ],
+    [
+     {
+      "text": "topi"
+     },
+     {
+      "text": "توڤي"
+     }
+    ],
+    [
+     {
+      "text": "cawan"
+     },
+     {
+      "text": "چاون"
+     }
+    ],
+    [
+     {
+      "text": "madu"
+     },
+     {
+      "text": "مادو"
+     }
+    ]
+   ],
+   "say": [
+    "jala",
+    "topi",
+    "cawan",
+    "madu"
+   ]
+  },
+  {
+   "pairs": [
+    [
+     {
+      "text": "sayang"
+     },
+     {
+      "text": "سايڠ"
+     }
+    ],
+    [
+     {
+      "text": "kaki"
+     },
+     {
+      "text": "كاكي"
+     }
+    ],
+    [
+     {
+      "text": "bulu"
+     },
+     {
+      "text": "بولو"
+     }
+    ],
+    [
+     {
+      "text": "labu"
+     },
+     {
+      "text": "لابو"
+     }
+    ]
+   ],
+   "say": [
+    "sayang",
+    "kaki",
+    "bulu",
+    "labu"
+   ]
+  },
+  {
+   "pairs": [
+    [
+     {
+      "text": "dadu"
+     },
+     {
+      "text": "دادو"
+     }
+    ],
+    [
+     {
+      "text": "batu"
+     },
+     {
+      "text": "باتو"
+     }
+    ],
+    [
+     {
+      "text": "ikan"
+     },
+     {
+      "text": "ايكن"
+     }
+    ],
+    [
+     {
+      "text": "bulu"
+     },
+     {
+      "text": "بولو"
+     }
+    ]
+   ],
+   "say": [
+    "dadu",
+    "batu",
+    "ikan",
+    "bulu"
+   ]
+  },
+  {
+   "pairs": [
+    [
+     {
+      "text": "bulan"
+     },
+     {
+      "text": "بولن"
+     }
+    ],
+    [
+     {
+      "text": "roti"
+     },
+     {
+      "text": "روتي"
+     }
+    ],
+    [
+     {
+      "text": "rusa"
+     },
+     {
+      "text": "روسا"
+     }
+    ],
+    [
+     {
+      "text": "botol"
+     },
+     {
+      "text": "بوتول"
+     }
+    ]
+   ],
+   "say": [
+    "bulan",
+    "roti",
+    "rusa",
+    "botol"
+   ]
+  },
+  {
+   "pairs": [
+    [
+     {
+      "text": "roti"
+     },
+     {
+      "text": "روتي"
+     }
+    ],
+    [
+     {
+      "text": "ikan"
+     },
+     {
+      "text": "ايكن"
+     }
+    ],
+    [
+     {
+      "text": "jari"
+     },
+     {
+      "text": "جاري"
+     }
+    ],
+    [
+     {
+      "text": "bayi"
+     },
+     {
+      "text": "بايي"
+     }
+    ]
+   ],
+   "say": [
+    "roti",
+    "ikan",
+    "jari",
+    "bayi"
+   ]
+  },
+  {
+   "pairs": [
+    [
+     {
+      "text": "bayi"
+     },
+     {
+      "text": "بايي"
+     }
+    ],
+    [
+     {
+      "text": "tali"
+     },
+     {
+      "text": "تالي"
+     }
+    ],
+    [
+     {
+      "text": "madu"
+     },
+     {
+      "text": "مادو"
+     }
+    ],
+    [
+     {
+      "text": "arnab"
+     },
+     {
+      "text": "ارنب"
+     }
+    ]
+   ],
+   "say": [
+    "bayi",
+    "tali",
+    "madu",
+    "arnab"
+   ]
+  },
+  {
+   "pairs": [
+    [
+     {
+      "text": "kaki"
+     },
+     {
+      "text": "كاكي"
+     }
+    ],
+    [
+     {
+      "text": "bulu"
+     },
+     {
+      "text": "بولو"
+     }
+    ],
+    [
+     {
+      "text": "kayu"
+     },
+     {
+      "text": "كايو"
+     }
+    ],
+    [
+     {
+      "text": "rumah"
+     },
+     {
+      "text": "رومه"
+     }
+    ]
+   ],
+   "say": [
+    "kaki",
+    "bulu",
+    "kayu",
+    "rumah"
+   ]
+  },
+  {
+   "pairs": [
+    [
+     {
+      "text": "kaki"
+     },
+     {
+      "text": "كاكي"
+     }
+    ],
+    [
+     {
+      "text": "keju"
+     },
+     {
+      "text": "كيجو"
+     }
+    ],
+    [
+     {
+      "text": "durian"
+     },
+     {
+      "text": "دورين"
+     }
+    ],
+    [
+     {
+      "text": "madu"
+     },
+     {
+      "text": "مادو"
+     }
+    ]
+   ],
+   "say": [
+    "kaki",
+    "keju",
+    "durian",
+    "madu"
+   ]
+  },
+  {
+   "pairs": [
+    [
+     {
+      "text": "madu"
+     },
+     {
+      "text": "مادو"
+     }
+    ],
+    [
+     {
+      "text": "rumah"
+     },
+     {
+      "text": "رومه"
+     }
+    ],
+    [
+     {
+      "text": "bintang"
+     },
+     {
+      "text": "بينتڠ"
+     }
+    ],
+    [
+     {
+      "text": "tali"
+     },
+     {
+      "text": "تالي"
+     }
+    ]
+   ],
+   "say": [
+    "madu",
+    "rumah",
+    "bintang",
+    "tali"
+   ]
+  },
+  {
+   "pairs": [
+    [
+     {
+      "text": "susu"
+     },
+     {
+      "text": "سوسو"
+     }
+    ],
+    [
+     {
+      "text": "botol"
+     },
+     {
+      "text": "بوتول"
+     }
+    ],
+    [
+     {
+      "text": "nasi"
+     },
+     {
+      "text": "ناسي"
+     }
+    ],
+    [
+     {
+      "text": "bas"
+     },
+     {
+      "text": "بس"
+     }
+    ]
+   ],
+   "say": [
+    "susu",
+    "botol",
+    "nasi",
+    "bas"
+   ]
+  }
+ ],
+ "rounds": 12
+}

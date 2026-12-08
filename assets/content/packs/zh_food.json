@@ -1,0 +1,656 @@
+{
+ "id": "zh_food",
+ "template": "pick",
+ "lang": "zh",
+ "title": {
+  "ms": "Makanan (Cina)",
+  "en": "Food (Chinese)",
+  "zh": "食物"
+ },
+ "icon": "🍜",
+ "sticker": "🍉",
+ "instruction": {
+  "ms": "Lihat gambar. Pilih perkataan Cina!",
+  "en": "Look at the picture. Pick the Chinese word!",
+  "zh": "看图,选出正确的字!"
+ },
+ "items": [
+  {
+   "prompt": {
+    "emoji": "🍎"
+   },
+   "options": [
+    {
+     "text": "苹果",
+     "sub": "píng guǒ"
+    },
+    {
+     "text": "蛋糕",
+     "sub": "dàn gāo"
+    },
+    {
+     "text": "面包",
+     "sub": "miàn bāo"
+    }
+   ],
+   "answer": 0,
+   "say": "苹果",
+   "sayAfter": "苹果",
+   "optionSay": [
+    "苹果",
+    "蛋糕",
+    "面包"
+   ],
+   "optionAspect": 1.3
+  },
+  {
+   "prompt": {
+    "emoji": "🍌"
+   },
+   "options": [
+    {
+     "text": "香蕉",
+     "sub": "xiāng jiāo"
+    },
+    {
+     "text": "面",
+     "sub": "miàn"
+    },
+    {
+     "text": "苹果",
+     "sub": "píng guǒ"
+    }
+   ],
+   "answer": 0,
+   "say": "香蕉",
+   "sayAfter": "香蕉",
+   "optionSay": [
+    "香蕉",
+    "面",
+    "苹果"
+   ],
+   "optionAspect": 1.3
+  },
+  {
+   "prompt": {
+    "emoji": "🍚"
+   },
+   "options": [
+    {
+     "text": "米饭",
+     "sub": "mǐ fàn"
+    },
+    {
+     "text": "面包",
+     "sub": "miàn bāo"
+    },
+    {
+     "text": "苹果",
+     "sub": "píng guǒ"
+    }
+   ],
+   "answer": 0,
+   "say": "米饭",
+   "sayAfter": "米饭",
+   "optionSay": [
+    "米饭",
+    "面包",
+    "苹果"
+   ],
+   "optionAspect": 1.3
+  },
+  {
+   "prompt": {
+    "emoji": "🍞"
+   },
+   "options": [
+    {
+     "text": "面包",
+     "sub": "miàn bāo"
+    },
+    {
+     "text": "橙子",
+     "sub": "chéng zi"
+    },
+    {
+     "text": "面",
+     "sub": "miàn"
+    }
+   ],
+   "answer": 0,
+   "say": "面包",
+   "sayAfter": "面包",
+   "optionSay": [
+    "面包",
+    "橙子",
+    "面"
+   ],
+   "optionAspect": 1.3
+  },
+  {
+   "prompt": {
+    "emoji": "🥛"
+   },
+   "options": [
+    {
+     "text": "牛奶",
+     "sub": "niú nǎi"
+    },
+    {
+     "text": "鸡蛋",
+     "sub": "jī dàn"
+    },
+    {
+     "text": "橙子",
+     "sub": "chéng zi"
+    }
+   ],
+   "answer": 0,
+   "say": "牛奶",
+   "sayAfter": "牛奶",
+   "optionSay": [
+    "牛奶",
+    "鸡蛋",
+    "橙子"
+   ],
+   "optionAspect": 1.3
+  },
+  {
+   "prompt": {
+    "emoji": "🥚"
+   },
+   "options": [
+    {
+     "text": "鸡蛋",
+     "sub": "jī dàn"
+    },
+    {
+     "text": "面包",
+     "sub": "miàn bāo"
+    },
+    {
+     "text": "牛奶",
+     "sub": "niú nǎi"
+    }
+   ],
+   "answer": 0,
+   "say": "鸡蛋",
+   "sayAfter": "鸡蛋",
+   "optionSay": [
+    "鸡蛋",
+    "面包",
+    "牛奶"
+   ],
+   "optionAspect": 1.3
+  },
+  {
+   "prompt": {
+    "emoji": "🍉"
+   },
+   "options": [
+    {
+     "text": "西瓜",
+     "sub": "xī guā"
+    },
+    {
+     "text": "面包",
+     "sub": "miàn bāo"
+    },
+    {
+     "text": "鸡蛋",
+     "sub": "jī dàn"
+    }
+   ],
+   "answer": 0,
+   "say": "西瓜",
+   "sayAfter": "西瓜",
+   "optionSay": [
+    "西瓜",
+    "面包",
+    "鸡蛋"
+   ],
+   "optionAspect": 1.3
+  },
+  {
+   "prompt": {
+    "emoji": "🍊"
+   },
+   "options": [
+    {
+     "text": "橙子",
+     "sub": "chéng zi"
+    },
+    {
+     "text": "蛋糕",
+     "sub": "dàn gāo"
+    },
+    {
+     "text": "西瓜",
+     "sub": "xī guā"
+    }
+   ],
+   "answer": 0,
+   "say": "橙子",
+   "sayAfter": "橙子",
+   "optionSay": [
+    "橙子",
+    "蛋糕",
+    "西瓜"
+   ],
+   "optionAspect": 1.3
+  },
+  {
+   "prompt": {
+    "emoji": "🍜"
+   },
+   "options": [
+    {
+     "text": "面",
+     "sub": "miàn"
+    },
+    {
+     "text": "牛奶",
+     "sub": "niú nǎi"
+    },
+    {
+     "text": "苹果",
+     "sub": "píng guǒ"
+    }
+   ],
+   "answer": 0,
+   "say": "面",
+   "sayAfter": "面",
+   "optionSay": [
+    "面",
+    "牛奶",
+    "苹果"
+   ],
+   "optionAspect": 1.3
+  },
+  {
+   "prompt": {
+    "emoji": "🍰"
+   },
+   "options": [
+    {
+     "text": "蛋糕",
+     "sub": "dàn gāo"
+    },
+    {
+     "text": "香蕉",
+     "sub": "xiāng jiāo"
+    },
+    {
+     "text": "橙子",
+     "sub": "chéng zi"
+    }
+   ],
+   "answer": 0,
+   "say": "蛋糕",
+   "sayAfter": "蛋糕",
+   "optionSay": [
+    "蛋糕",
+    "香蕉",
+    "橙子"
+   ],
+   "optionAspect": 1.3
+  },
+  {
+   "prompt": {
+    "emoji": "💧"
+   },
+   "options": [
+    {
+     "text": "水",
+     "sub": "shuǐ"
+    },
+    {
+     "text": "面包",
+     "sub": "miàn bāo"
+    },
+    {
+     "text": "蛋糕",
+     "sub": "dàn gāo"
+    }
+   ],
+   "answer": 0,
+   "say": "水",
+   "sayAfter": "水",
+   "optionSay": [
+    "水",
+    "面包",
+    "蛋糕"
+   ],
+   "optionAspect": 1.3
+  },
+  {
+   "prompt": {
+    "emoji": "🍇"
+   },
+   "options": [
+    {
+     "text": "葡萄",
+     "sub": "pú tao"
+    },
+    {
+     "text": "水",
+     "sub": "shuǐ"
+    },
+    {
+     "text": "面",
+     "sub": "miàn"
+    }
+   ],
+   "answer": 0,
+   "say": "葡萄",
+   "sayAfter": "葡萄",
+   "optionSay": [
+    "葡萄",
+    "水",
+    "面"
+   ],
+   "optionAspect": 1.3
+  },
+  {
+   "prompt": {
+    "listen": true,
+    "sub": "píng guǒ"
+   },
+   "options": [
+    {
+     "emoji": "🍎"
+    },
+    {
+     "emoji": "🍜"
+    },
+    {
+     "emoji": "🍌"
+    }
+   ],
+   "answer": 0,
+   "say": "苹果",
+   "sayAfter": "苹果",
+   "optionSay": [
+    "苹果",
+    "面",
+    "香蕉"
+   ]
+  },
+  {
+   "prompt": {
+    "listen": true,
+    "sub": "xiāng jiāo"
+   },
+   "options": [
+    {
+     "emoji": "🍌"
+    },
+    {
+     "emoji": "🍎"
+    },
+    {
+     "emoji": "🍜"
+    }
+   ],
+   "answer": 0,
+   "say": "香蕉",
+   "sayAfter": "香蕉",
+   "optionSay": [
+    "香蕉",
+    "苹果",
+    "面"
+   ]
+  },
+  {
+   "prompt": {
+    "listen": true,
+    "sub": "mǐ fàn"
+   },
+   "options": [
+    {
+     "emoji": "🍚"
+    },
+    {
+     "emoji": "🥚"
+    },
+    {
+     "emoji": "🍉"
+    }
+   ],
+   "answer": 0,
+   "say": "米饭",
+   "sayAfter": "米饭",
+   "optionSay": [
+    "米饭",
+    "鸡蛋",
+    "西瓜"
+   ]
+  },
+  {
+   "prompt": {
+    "listen": true,
+    "sub": "miàn bāo"
+   },
+   "options": [
+    {
+     "emoji": "🍞"
+    },
+    {
+     "emoji": "🍊"
+    },
+    {
+     "emoji": "🍎"
+    }
+   ],
+   "answer": 0,
+   "say": "面包",
+   "sayAfter": "面包",
+   "optionSay": [
+    "面包",
+    "橙子",
+    "苹果"
+   ]
+  },
+  {
+   "prompt": {
+    "listen": true,
+    "sub": "niú nǎi"
+   },
+   "options": [
+    {
+     "emoji": "🥛"
+    },
+    {
+     "emoji": "🍜"
+    },
+    {
+     "emoji": "🍉"
+    }
+   ],
+   "answer": 0,
+   "say": "牛奶",
+   "sayAfter": "牛奶",
+   "optionSay": [
+    "牛奶",
+    "面",
+    "西瓜"
+   ]
+  },
+  {
+   "prompt": {
+    "listen": true,
+    "sub": "jī dàn"
+   },
+   "options": [
+    {
+     "emoji": "🥚"
+    },
+    {
+     "emoji": "🍚"
+    },
+    {
+     "emoji": "💧"
+    }
+   ],
+   "answer": 0,
+   "say": "鸡蛋",
+   "sayAfter": "鸡蛋",
+   "optionSay": [
+    "鸡蛋",
+    "米饭",
+    "水"
+   ]
+  },
+  {
+   "prompt": {
+    "listen": true,
+    "sub": "xī guā"
+   },
+   "options": [
+    {
+     "emoji": "🍉"
+    },
+    {
+     "emoji": "🍰"
+    },
+    {
+     "emoji": "💧"
+    }
+   ],
+   "answer": 0,
+   "say": "西瓜",
+   "sayAfter": "西瓜",
+   "optionSay": [
+    "西瓜",
+    "蛋糕",
+    "水"
+   ]
+  },
+  {
+   "prompt": {
+    "listen": true,
+    "sub": "chéng zi"
+   },
+   "options": [
+    {
+     "emoji": "🍊"
+    },
+    {
+     "emoji": "💧"
+    },
+    {
+     "emoji": "🍰"
+    }
+   ],
+   "answer": 0,
+   "say": "橙子",
+   "sayAfter": "橙子",
+   "optionSay": [
+    "橙子",
+    "水",
+    "蛋糕"
+   ]
+  },
+  {
+   "prompt": {
+    "listen": true,
+    "sub": "miàn"
+   },
+   "options": [
+    {
+     "emoji": "🍜"
+    },
+    {
+     "emoji": "🍊"
+    },
+    {
+     "emoji": "🍰"
+    }
+   ],
+   "answer": 0,
+   "say": "面",
+   "sayAfter": "面",
+   "optionSay": [
+    "面",
+    "橙子",
+    "蛋糕"
+   ]
+  },
+  {
+   "prompt": {
+    "listen": true,
+    "sub": "dàn gāo"
+   },
+   "options": [
+    {
+     "emoji": "🍰"
+    },
+    {
+     "emoji": "🍊"
+    },
+    {
+     "emoji": "🍜"
+    }
+   ],
+   "answer": 0,
+   "say": "蛋糕",
+   "sayAfter": "蛋糕",
+   "optionSay": [
+    "蛋糕",
+    "橙子",
+    "面"
+   ]
+  },
+  {
+   "prompt": {
+    "listen": true,
+    "sub": "shuǐ"
+   },
+   "options": [
+    {
+     "emoji": "💧"
+    },
+    {
+     "emoji": "🍚"
+    },
+    {
+     "emoji": "🍉"
+    }
+   ],
+   "answer": 0,
+   "say": "水",
+   "sayAfter": "水",
+   "optionSay": [
+    "水",
+    "米饭",
+    "西瓜"
+   ]
+  },
+  {
+   "prompt": {
+    "listen": true,
+    "sub": "pú tao"
+   },
+   "options": [
+    {
+     "emoji": "🍇"
+    },
+    {
+     "emoji": "💧"
+    },
+    {
+     "emoji": "🍚"
+    }
+   ],
+   "answer": 0,
+   "say": "葡萄",
+   "sayAfter": "葡萄",
+   "optionSay": [
+    "葡萄",
+    "水",
+    "米饭"
+   ]
+  }
+ ],
+ "rounds": 12
+}

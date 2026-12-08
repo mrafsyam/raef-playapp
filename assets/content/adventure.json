@@ -1,11 +1,35 @@
 {
- "version": 2,
+ "version": 3,
  "stops": [
+  {
+   "id": "setia_eco_garden",
+   "icon": "🌳",
+   "color": "#2E7D32",
+   "unlockStars": 0,
+   "title": {
+    "ms": "Setia Eco Garden",
+    "en": "Setia Eco Garden",
+    "zh": "Setia Eco Garden"
+   },
+   "story": {
+    "ms": "Pengembaraan bermula di rumah Raef di Setia Eco Garden. Jom kenal alam sekeliling!",
+    "en": "The adventure starts at Raef's home in Setia Eco Garden. Let's explore nature around us!",
+    "zh": "冒险从Raef在Setia Eco Garden的家开始。我们来认识大自然!"
+   },
+   "games": [
+    "warna_bentuk",
+    "benda_hidup",
+    "deria",
+    "kira",
+    "bm_huruf_awal",
+    "en_first_letter"
+   ]
+  },
   {
    "id": "kampung",
    "icon": "🏡",
    "color": "#4CAF50",
-   "unlockStars": 0,
+   "unlockStars": 4,
    "title": {
     "ms": "Gelang Patah",
     "en": "Gelang Patah",
@@ -18,12 +42,11 @@
    },
    "games": [
     "bm_eja",
+    "bm_suku_awal",
     "bm_suku_kata",
     "bm_cantum",
-    "bm_huruf_awal",
-    "warna_bentuk",
     "bm_suku_hilang",
-    "bm_ayat",
+    "bm_suku_tertutup",
     "bm_cari_huruf"
    ]
   },
@@ -31,7 +54,7 @@
    "id": "kota_nombor",
    "icon": "🍍",
    "color": "#FF9800",
-   "unlockStars": 3,
+   "unlockStars": 8,
    "title": {
     "ms": "Pekan Nanas",
     "en": "Pekan Nanas",
@@ -43,17 +66,19 @@
     "zh": "在北干那那,黄梨农夫需要帮忙数黄梨。我们来数一数!"
    },
    "games": [
-    "kira",
+    "kira_12",
     "besar_kecil",
+    "nombor_perkataan",
     "tambah_tolak",
-    "duit"
+    "duit",
+    "jam"
    ]
   },
   {
    "id": "english_island",
    "icon": "🎣",
    "color": "#03A9F4",
-   "unlockStars": 6,
+   "unlockStars": 12,
    "title": {
     "ms": "Pontian",
     "en": "Pontian",
@@ -66,10 +91,10 @@
    },
    "games": [
     "en_everyday",
-    "en_first_letter",
     "en_spell",
     "en_words",
-    "en_sentence",
+    "en_cvc_match",
+    "en_vowel",
     "en_find_letter"
    ]
   },
@@ -77,7 +102,7 @@
    "id": "taman_panda",
    "icon": "🏮",
    "color": "#E53935",
-   "unlockStars": 10,
+   "unlockStars": 16,
    "title": {
     "ms": "Batu Pahat",
     "en": "Batu Pahat",
@@ -90,70 +115,209 @@
    },
    "games": [
     "zh_hanzi",
+    "zh_words",
     "zh_numbers",
-    "zh_words"
+    "zh_animals",
+    "zh_colours",
+    "zh_listen"
    ]
   },
   {
    "id": "jelajah_malaysia",
    "icon": "🌉",
    "color": "#3F51B5",
-   "unlockStars": 14,
+   "unlockStars": 20,
    "title": {
     "ms": "Muar",
     "en": "Muar",
     "zh": "麻坡"
    },
    "story": {
-    "ms": "Di Bandar Diraja Muar, Raef buka peta Malaysia. Jom kenal semua negeri dan benderanya!",
-    "en": "In the royal town of Muar, Raef opens a map of Malaysia. Let's learn every state and its flag!",
-    "zh": "在皇城麻坡,Raef打开马来西亚地图。我们来认识每个州和州旗!"
+    "ms": "Di Bandar Diraja Muar, Raef buka peta Malaysia dan baca ayat. Jom!",
+    "en": "In the royal town of Muar, Raef opens a map of Malaysia and reads sentences. Let's go!",
+    "zh": "在皇城麻坡,Raef打开马来西亚地图,还要读句子!"
    },
    "games": [
     "my_map",
     "my_state_flags",
-    "my_flag_match"
+    "my_flag_match",
+    "bm_ayat",
+    "bm_ayat_betul",
+    "bm_eja_2"
    ]
   },
   {
    "id": "world_tour",
    "icon": "🚢",
    "color": "#9C27B0",
-   "unlockStars": 18,
+   "unlockStars": 24,
    "title": {
     "ms": "Melaka",
     "en": "Melaka",
     "zh": "马六甲"
    },
    "story": {
-    "ms": "Dulu kapal dari seluruh dunia datang ke pelabuhan Melaka. Jom kenal benua dan bendera dunia!",
-    "en": "Long ago, ships from all over the world came to Melaka's port. Let's learn the continents and world flags!",
-    "zh": "很久以前,世界各地的船都来到马六甲港口。我们来认识大洲和世界国旗!"
+    "ms": "Dulu kapal dari seluruh dunia datang ke pelabuhan Melaka. Jom kenal dunia!",
+    "en": "Long ago, ships from all over the world came to Melaka's port. Let's learn about the world!",
+    "zh": "很久以前,世界各地的船都来到马六甲港口。我们来认识世界!"
    },
    "games": [
     "world_map",
     "world_flags",
-    "ujian_geografi"
+    "sea_map",
+    "sea_flags",
+    "sea_quiz",
+    "ujian_geografi",
+    "en_sentence",
+    "en_phrase",
+    "en_spell_2"
+   ]
+  },
+  {
+   "id": "port_dickson",
+   "icon": "🏖️",
+   "color": "#00897B",
+   "unlockStars": 28,
+   "title": {
+    "ms": "Port Dickson",
+    "en": "Port Dickson",
+    "zh": "波德申"
+   },
+   "story": {
+    "ms": "Di pantai Port Dickson, Raef jumpa ustaz yang ajar tulisan Jawi di tepi laut. Jom baca Jawi!",
+    "en": "On the beach at Port Dickson, a teacher shows Raef Jawi writing. Let's read Jawi!",
+    "zh": "在波德申海边,老师教Raef爪夷文。我们来读爪夷文!"
+   },
+   "games": [
+    "jawi_suku",
+    "jawi_ba",
+    "jawi_tertutup",
+    "jawi_gambar",
+    "jawi_padan",
+    "jawi_eja"
+   ]
+  },
+  {
+   "id": "seremban",
+   "icon": "🌺",
+   "color": "#D81B60",
+   "unlockStars": 32,
+   "title": {
+    "ms": "Seremban",
+    "en": "Seremban",
+    "zh": "芙蓉"
+   },
+   "story": {
+    "ms": "Di Seremban, Raef ke perpustakaan dan baca buku cerita. Jom baca!",
+    "en": "In Seremban, Raef visits the library and reads story books. Let's read!",
+    "zh": "在芙蓉,Raef去图书馆看故事书。我们来读书!"
+   },
+   "games": [
+    "en_sentence_parts",
+    "en_story",
+    "en_opposites",
+    "bm_lawan",
+    "bm_eja_3",
+    "en_verbs"
+   ]
+  },
+  {
+   "id": "nilai",
+   "icon": "🛍️",
+   "color": "#6D4C41",
+   "unlockStars": 36,
+   "title": {
+    "ms": "Nilai",
+    "en": "Nilai",
+    "zh": "汝来"
+   },
+   "story": {
+    "ms": "Di Nilai, Raef ikut Ibu membeli-belah. Jom kira duit dan nombor!",
+    "en": "In Nilai, Raef goes shopping with Mum. Let's count money and numbers!",
+    "zh": "在汝来,Raef和妈妈去购物。我们来算钱和数字!"
+   },
+   "games": [
+    "tambah_20",
+    "tolak_10",
+    "pola",
+    "sebelum_selepas",
+    "susun_nombor",
+    "duit_2"
+   ]
+  },
+  {
+   "id": "putrajaya",
+   "icon": "🕌",
+   "color": "#5E35B1",
+   "unlockStars": 40,
+   "title": {
+    "ms": "Putrajaya",
+    "en": "Putrajaya",
+    "zh": "布城"
+   },
+   "story": {
+    "ms": "Di Putrajaya, Raef melawat masjid merah jambu dan tasik. Jom belajar lagi!",
+    "en": "In Putrajaya, Raef visits the pink mosque and the lake. Let's learn more!",
+    "zh": "在布城,Raef参观粉红清真寺和湖。我们继续学习!"
+   },
+   "games": [
+    "bm_kata_kerja",
+    "jawi_baca",
+    "zh_food",
+    "zh_body",
+    "zh_family",
+    "en_story_2"
+   ]
+  },
+  {
+   "id": "cyberjaya",
+   "icon": "🤖",
+   "color": "#1565C0",
+   "unlockStars": 44,
+   "title": {
+    "ms": "Cyberjaya",
+    "en": "Cyberjaya",
+    "zh": "赛城"
+   },
+   "story": {
+    "ms": "Di Cyberjaya, Raef jumpa robot pintar! Jom eja dan buat ujian latihan.",
+    "en": "In Cyberjaya, Raef meets a smart robot! Let's spell and do practice tests.",
+    "zh": "在赛城,Raef遇到聪明的机器人!我们来拼字和做练习!"
+   },
+   "games": [
+    "planets_match",
+    "planets_order",
+    "planets_quiz",
+    "bm_eja_4",
+    "en_spell_3",
+    "en_everyday_2",
+    "ujian_jawi",
+    "ujian_cina",
+    "ujian_mini"
    ]
   },
   {
    "id": "hari_pertama",
-   "icon": "🎒",
+   "icon": "🏙️",
    "color": "#795548",
-   "unlockStars": 22,
+   "unlockStars": 48,
    "title": {
-    "ms": "Tahun Pertama Tadika",
-    "en": "First Year Kindergarten",
-    "zh": "幼儿园第一年"
+    "ms": "Kuala Lumpur",
+    "en": "Kuala Lumpur",
+    "zh": "吉隆坡"
    },
    "story": {
-    "ms": "Hari besar di tadika! Jawab ujian mini dan dapatkan sijil.",
-    "en": "A big day at kindergarten! Do the mini test and earn your certificate.",
-    "zh": "幼儿园的大日子!完成小测验,获得证书。"
+    "ms": "Destinasi akhir: Kuala Lumpur! Jawab ujian dan dapatkan sijil Tahun Pertama Tadika.",
+    "en": "Final stop: Kuala Lumpur! Do the tests and earn your First Year Kindergarten certificate.",
+    "zh": "终点站:吉隆坡!完成测验,获得幼儿园第一年证书。"
    },
    "games": [
-    "ujian_mini",
-    "ujian_diagnostik"
+    "ujian_bm",
+    "ujian_en",
+    "ujian_matematik",
+    "ujian_diagnostik",
+    "ujian_geografi",
+    "ujian_akhir"
    ]
   }
  ]

@@ -1,0 +1,552 @@
+{
+ "id": "en_spell_2",
+ "template": "build_word",
+ "lang": "en",
+ "title": {
+  "ms": "Eja Haiwan (English)",
+  "en": "Spell Animals",
+  "zh": "拼动物(英语)"
+ },
+ "icon": "🦁",
+ "sticker": "🦓",
+ "instruction": {
+  "ms": "Eja perkataan English!",
+  "en": "Spell the word!",
+  "zh": "拼英语单词!"
+ },
+ "items": [
+  {
+   "visual": {
+    "emoji": "🐱"
+   },
+   "parts": [
+    "C",
+    "A",
+    "T"
+   ],
+   "given": [],
+   "extra": [
+    "P",
+    "H"
+   ],
+   "say": "cat"
+  },
+  {
+   "visual": {
+    "emoji": "🐶"
+   },
+   "parts": [
+    "D",
+    "O",
+    "G"
+   ],
+   "given": [],
+   "extra": [
+    "T",
+    "J"
+   ],
+   "say": "dog"
+  },
+  {
+   "visual": {
+    "emoji": "🐄"
+   },
+   "parts": [
+    "C",
+    "O",
+    "W"
+   ],
+   "given": [],
+   "extra": [
+    "P",
+    "E"
+   ],
+   "say": "cow"
+  },
+  {
+   "visual": {
+    "emoji": "🐷"
+   },
+   "parts": [
+    "P",
+    "I",
+    "G"
+   ],
+   "given": [],
+   "extra": [
+    "K",
+    "W"
+   ],
+   "say": "pig"
+  },
+  {
+   "visual": {
+    "emoji": "🐔"
+   },
+   "parts": [
+    "H",
+    "E",
+    "N"
+   ],
+   "given": [],
+   "extra": [
+    "P",
+    "K"
+   ],
+   "say": "hen"
+  },
+  {
+   "visual": {
+    "emoji": "🦉"
+   },
+   "parts": [
+    "O",
+    "W",
+    "L"
+   ],
+   "given": [],
+   "extra": [
+    "D",
+    "J"
+   ],
+   "say": "owl"
+  },
+  {
+   "visual": {
+    "emoji": "🐝"
+   },
+   "parts": [
+    "B",
+    "E",
+    "E"
+   ],
+   "given": [],
+   "extra": [
+    "F",
+    "O"
+   ],
+   "say": "bee"
+  },
+  {
+   "visual": {
+    "emoji": "🐜"
+   },
+   "parts": [
+    "A",
+    "N",
+    "T"
+   ],
+   "given": [],
+   "extra": [
+    "S",
+    "K"
+   ],
+   "say": "ant"
+  },
+  {
+   "visual": {
+    "emoji": "🦇"
+   },
+   "parts": [
+    "B",
+    "A",
+    "T"
+   ],
+   "given": [],
+   "extra": [
+    "K",
+    "U"
+   ],
+   "say": "bat"
+  },
+  {
+   "visual": {
+    "emoji": "🦊"
+   },
+   "parts": [
+    "F",
+    "O",
+    "X"
+   ],
+   "given": [],
+   "extra": [
+    "B",
+    "S"
+   ],
+   "say": "fox"
+  },
+  {
+   "visual": {
+    "emoji": "🐀"
+   },
+   "parts": [
+    "R",
+    "A",
+    "T"
+   ],
+   "given": [],
+   "extra": [
+    "G",
+    "I"
+   ],
+   "say": "rat"
+  },
+  {
+   "visual": {
+    "emoji": "🐃"
+   },
+   "parts": [
+    "Y",
+    "A",
+    "K"
+   ],
+   "given": [],
+   "extra": [
+    "M",
+    "T"
+   ],
+   "say": "yak"
+  },
+  {
+   "visual": {
+    "emoji": "🦆"
+   },
+   "parts": [
+    "D",
+    "U",
+    "C",
+    "K"
+   ],
+   "given": [],
+   "extra": [
+    "P",
+    "J"
+   ],
+   "say": "duck"
+  },
+  {
+   "visual": {
+    "emoji": "🐸"
+   },
+   "parts": [
+    "F",
+    "R",
+    "O",
+    "G"
+   ],
+   "given": [],
+   "extra": [
+    "K",
+    "U"
+   ],
+   "say": "frog"
+  },
+  {
+   "visual": {
+    "emoji": "🐟"
+   },
+   "parts": [
+    "F",
+    "I",
+    "S",
+    "H"
+   ],
+   "given": [],
+   "extra": [
+    "J",
+    "U"
+   ],
+   "say": "fish"
+  },
+  {
+   "visual": {
+    "emoji": "🐦"
+   },
+   "parts": [
+    "B",
+    "I",
+    "R",
+    "D"
+   ],
+   "given": [],
+   "extra": [
+    "N",
+    "S"
+   ],
+   "say": "bird"
+  },
+  {
+   "visual": {
+    "emoji": "🦀"
+   },
+   "parts": [
+    "C",
+    "R",
+    "A",
+    "B"
+   ],
+   "given": [],
+   "extra": [
+    "N",
+    "G"
+   ],
+   "say": "crab"
+  },
+  {
+   "visual": {
+    "emoji": "🐐"
+   },
+   "parts": [
+    "G",
+    "O",
+    "A",
+    "T"
+   ],
+   "given": [],
+   "extra": [
+    "B",
+    "W"
+   ],
+   "say": "goat"
+  },
+  {
+   "visual": {
+    "emoji": "🦁"
+   },
+   "parts": [
+    "L",
+    "I",
+    "O",
+    "N"
+   ],
+   "given": [],
+   "extra": [
+    "F",
+    "A"
+   ],
+   "say": "lion"
+  },
+  {
+   "visual": {
+    "emoji": "🐻"
+   },
+   "parts": [
+    "B",
+    "E",
+    "A",
+    "R"
+   ],
+   "given": [],
+   "extra": [
+    "H",
+    "L"
+   ],
+   "say": "bear"
+  },
+  {
+   "visual": {
+    "emoji": "🦌"
+   },
+   "parts": [
+    "D",
+    "E",
+    "E",
+    "R"
+   ],
+   "given": [],
+   "extra": [
+    "H",
+    "B"
+   ],
+   "say": "deer"
+  },
+  {
+   "visual": {
+    "emoji": "🦭"
+   },
+   "parts": [
+    "S",
+    "E",
+    "A",
+    "L"
+   ],
+   "given": [],
+   "extra": [
+    "B",
+    "G"
+   ],
+   "say": "seal"
+  },
+  {
+   "visual": {
+    "emoji": "🐺"
+   },
+   "parts": [
+    "W",
+    "O",
+    "L",
+    "F"
+   ],
+   "given": [],
+   "extra": [
+    "R",
+    "T"
+   ],
+   "say": "wolf"
+  },
+  {
+   "visual": {
+    "emoji": "🐌"
+   },
+   "parts": [
+    "S",
+    "N",
+    "A",
+    "I",
+    "L"
+   ],
+   "given": [],
+   "extra": [
+    "B"
+   ],
+   "say": "snail"
+  },
+  {
+   "visual": {
+    "emoji": "🐴"
+   },
+   "parts": [
+    "H",
+    "O",
+    "R",
+    "S",
+    "E"
+   ],
+   "given": [],
+   "extra": [
+    "I"
+   ],
+   "say": "horse"
+  },
+  {
+   "visual": {
+    "emoji": "🐑"
+   },
+   "parts": [
+    "S",
+    "H",
+    "E",
+    "E",
+    "P"
+   ],
+   "given": [],
+   "extra": [
+    "T"
+   ],
+   "say": "sheep"
+  },
+  {
+   "visual": {
+    "emoji": "🦓"
+   },
+   "parts": [
+    "Z",
+    "E",
+    "B",
+    "R",
+    "A"
+   ],
+   "given": [],
+   "extra": [
+    "P"
+   ],
+   "say": "zebra"
+  },
+  {
+   "visual": {
+    "emoji": "🐯"
+   },
+   "parts": [
+    "T",
+    "I",
+    "G",
+    "E",
+    "R"
+   ],
+   "given": [],
+   "extra": [
+    "O"
+   ],
+   "say": "tiger"
+  },
+  {
+   "visual": {
+    "emoji": "🐼"
+   },
+   "parts": [
+    "P",
+    "A",
+    "N",
+    "D",
+    "A"
+   ],
+   "given": [],
+   "extra": [
+    "M"
+   ],
+   "say": "panda"
+  },
+  {
+   "visual": {
+    "emoji": "🦈"
+   },
+   "parts": [
+    "S",
+    "H",
+    "A",
+    "R",
+    "K"
+   ],
+   "given": [],
+   "extra": [
+    "D"
+   ],
+   "say": "shark"
+  },
+  {
+   "visual": {
+    "emoji": "🐳"
+   },
+   "parts": [
+    "W",
+    "H",
+    "A",
+    "L",
+    "E"
+   ],
+   "given": [],
+   "extra": [
+    "O"
+   ],
+   "say": "whale"
+  },
+  {
+   "visual": {
+    "emoji": "🐍"
+   },
+   "parts": [
+    "S",
+    "N",
+    "A",
+    "K",
+    "E"
+   ],
+   "given": [],
+   "extra": [
+    "C"
+   ],
+   "say": "snake"
+  }
+ ],
+ "rounds": 12
+}

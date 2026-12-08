@@ -1,0 +1,1147 @@
+{
+ "id": "jam",
+ "template": "pick",
+ "title": {
+  "ms": "Lihat Jam",
+  "en": "What's the Time?",
+  "zh": "几点了?"
+ },
+ "icon": "🕒",
+ "sticker": "⏰",
+ "instruction": {
+  "ms": "Lihat jam. Pukul berapa?",
+  "en": "Look at the clock. What time is it?",
+  "zh": "看钟,现在几点?"
+ },
+ "items": [
+  {
+   "prompt": {
+    "clock": 3
+   },
+   "options": [
+    {
+     "text": {
+      "ms": "Pukul 3",
+      "en": "3 o'clock",
+      "zh": "3点"
+     }
+    },
+    {
+     "text": {
+      "ms": "Pukul 12",
+      "en": "12 o'clock",
+      "zh": "12点"
+     }
+    },
+    {
+     "text": {
+      "ms": "Pukul 5",
+      "en": "5 o'clock",
+      "zh": "5点"
+     }
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    {
+     "ms": "pukul tiga",
+     "en": "three o'clock",
+     "zh": "三点"
+    },
+    {
+     "ms": "pukul dua belas",
+     "en": "twelve o'clock",
+     "zh": "十二点"
+    },
+    {
+     "ms": "pukul lima",
+     "en": "five o'clock",
+     "zh": "五点"
+    }
+   ],
+   "optionAspect": 2.4
+  },
+  {
+   "prompt": {
+    "clock": 7
+   },
+   "options": [
+    {
+     "text": {
+      "ms": "Pukul 7",
+      "en": "7 o'clock",
+      "zh": "7点"
+     }
+    },
+    {
+     "text": {
+      "ms": "Pukul 8",
+      "en": "8 o'clock",
+      "zh": "8点"
+     }
+    },
+    {
+     "text": {
+      "ms": "Pukul 3",
+      "en": "3 o'clock",
+      "zh": "3点"
+     }
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    {
+     "ms": "pukul tujuh",
+     "en": "seven o'clock",
+     "zh": "七点"
+    },
+    {
+     "ms": "pukul lapan",
+     "en": "eight o'clock",
+     "zh": "八点"
+    },
+    {
+     "ms": "pukul tiga",
+     "en": "three o'clock",
+     "zh": "三点"
+    }
+   ],
+   "optionAspect": 2.4
+  },
+  {
+   "prompt": {
+    "clock": 10
+   },
+   "options": [
+    {
+     "text": {
+      "ms": "Pukul 10",
+      "en": "10 o'clock",
+      "zh": "10点"
+     }
+    },
+    {
+     "text": {
+      "ms": "Pukul 6",
+      "en": "6 o'clock",
+      "zh": "6点"
+     }
+    },
+    {
+     "text": {
+      "ms": "Pukul 9",
+      "en": "9 o'clock",
+      "zh": "9点"
+     }
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    {
+     "ms": "pukul sepuluh",
+     "en": "ten o'clock",
+     "zh": "十点"
+    },
+    {
+     "ms": "pukul enam",
+     "en": "six o'clock",
+     "zh": "六点"
+    },
+    {
+     "ms": "pukul sembilan",
+     "en": "nine o'clock",
+     "zh": "九点"
+    }
+   ],
+   "optionAspect": 2.4
+  },
+  {
+   "prompt": {
+    "clock": 5
+   },
+   "options": [
+    {
+     "text": {
+      "ms": "Pukul 5",
+      "en": "5 o'clock",
+      "zh": "5点"
+     }
+    },
+    {
+     "text": {
+      "ms": "Pukul 8",
+      "en": "8 o'clock",
+      "zh": "8点"
+     }
+    },
+    {
+     "text": {
+      "ms": "Pukul 1",
+      "en": "1 o'clock",
+      "zh": "1点"
+     }
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    {
+     "ms": "pukul lima",
+     "en": "five o'clock",
+     "zh": "五点"
+    },
+    {
+     "ms": "pukul lapan",
+     "en": "eight o'clock",
+     "zh": "八点"
+    },
+    {
+     "ms": "pukul satu",
+     "en": "one o'clock",
+     "zh": "一点"
+    }
+   ],
+   "optionAspect": 2.4
+  },
+  {
+   "prompt": {
+    "clock": 9
+   },
+   "options": [
+    {
+     "text": {
+      "ms": "Pukul 9",
+      "en": "9 o'clock",
+      "zh": "9点"
+     }
+    },
+    {
+     "text": {
+      "ms": "Pukul 2",
+      "en": "2 o'clock",
+      "zh": "2点"
+     }
+    },
+    {
+     "text": {
+      "ms": "Pukul 7",
+      "en": "7 o'clock",
+      "zh": "7点"
+     }
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    {
+     "ms": "pukul sembilan",
+     "en": "nine o'clock",
+     "zh": "九点"
+    },
+    {
+     "ms": "pukul dua",
+     "en": "two o'clock",
+     "zh": "二点"
+    },
+    {
+     "ms": "pukul tujuh",
+     "en": "seven o'clock",
+     "zh": "七点"
+    }
+   ],
+   "optionAspect": 2.4
+  },
+  {
+   "prompt": {
+    "clock": 1
+   },
+   "options": [
+    {
+     "text": {
+      "ms": "Pukul 1",
+      "en": "1 o'clock",
+      "zh": "1点"
+     }
+    },
+    {
+     "text": {
+      "ms": "Pukul 6",
+      "en": "6 o'clock",
+      "zh": "6点"
+     }
+    },
+    {
+     "text": {
+      "ms": "Pukul 9",
+      "en": "9 o'clock",
+      "zh": "9点"
+     }
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    {
+     "ms": "pukul satu",
+     "en": "one o'clock",
+     "zh": "一点"
+    },
+    {
+     "ms": "pukul enam",
+     "en": "six o'clock",
+     "zh": "六点"
+    },
+    {
+     "ms": "pukul sembilan",
+     "en": "nine o'clock",
+     "zh": "九点"
+    }
+   ],
+   "optionAspect": 2.4
+  },
+  {
+   "prompt": {
+    "clock": 2
+   },
+   "options": [
+    {
+     "text": {
+      "ms": "Pukul 2",
+      "en": "2 o'clock",
+      "zh": "2点"
+     }
+    },
+    {
+     "text": {
+      "ms": "Pukul 9",
+      "en": "9 o'clock",
+      "zh": "9点"
+     }
+    },
+    {
+     "text": {
+      "ms": "Pukul 12",
+      "en": "12 o'clock",
+      "zh": "12点"
+     }
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    {
+     "ms": "pukul dua",
+     "en": "two o'clock",
+     "zh": "二点"
+    },
+    {
+     "ms": "pukul sembilan",
+     "en": "nine o'clock",
+     "zh": "九点"
+    },
+    {
+     "ms": "pukul dua belas",
+     "en": "twelve o'clock",
+     "zh": "十二点"
+    }
+   ],
+   "optionAspect": 2.4
+  },
+  {
+   "prompt": {
+    "clock": 3
+   },
+   "options": [
+    {
+     "text": {
+      "ms": "Pukul 3",
+      "en": "3 o'clock",
+      "zh": "3点"
+     }
+    },
+    {
+     "text": {
+      "ms": "Pukul 1",
+      "en": "1 o'clock",
+      "zh": "1点"
+     }
+    },
+    {
+     "text": {
+      "ms": "Pukul 7",
+      "en": "7 o'clock",
+      "zh": "7点"
+     }
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    {
+     "ms": "pukul tiga",
+     "en": "three o'clock",
+     "zh": "三点"
+    },
+    {
+     "ms": "pukul satu",
+     "en": "one o'clock",
+     "zh": "一点"
+    },
+    {
+     "ms": "pukul tujuh",
+     "en": "seven o'clock",
+     "zh": "七点"
+    }
+   ],
+   "optionAspect": 2.4
+  },
+  {
+   "prompt": {
+    "clock": 4
+   },
+   "options": [
+    {
+     "text": {
+      "ms": "Pukul 4",
+      "en": "4 o'clock",
+      "zh": "4点"
+     }
+    },
+    {
+     "text": {
+      "ms": "Pukul 3",
+      "en": "3 o'clock",
+      "zh": "3点"
+     }
+    },
+    {
+     "text": {
+      "ms": "Pukul 9",
+      "en": "9 o'clock",
+      "zh": "9点"
+     }
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    {
+     "ms": "pukul empat",
+     "en": "four o'clock",
+     "zh": "四点"
+    },
+    {
+     "ms": "pukul tiga",
+     "en": "three o'clock",
+     "zh": "三点"
+    },
+    {
+     "ms": "pukul sembilan",
+     "en": "nine o'clock",
+     "zh": "九点"
+    }
+   ],
+   "optionAspect": 2.4
+  },
+  {
+   "prompt": {
+    "clock": 5
+   },
+   "options": [
+    {
+     "text": {
+      "ms": "Pukul 5",
+      "en": "5 o'clock",
+      "zh": "5点"
+     }
+    },
+    {
+     "text": {
+      "ms": "Pukul 11",
+      "en": "11 o'clock",
+      "zh": "11点"
+     }
+    },
+    {
+     "text": {
+      "ms": "Pukul 4",
+      "en": "4 o'clock",
+      "zh": "4点"
+     }
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    {
+     "ms": "pukul lima",
+     "en": "five o'clock",
+     "zh": "五点"
+    },
+    {
+     "ms": "pukul sebelas",
+     "en": "eleven o'clock",
+     "zh": "十一点"
+    },
+    {
+     "ms": "pukul empat",
+     "en": "four o'clock",
+     "zh": "四点"
+    }
+   ],
+   "optionAspect": 2.4
+  },
+  {
+   "prompt": {
+    "clock": 6
+   },
+   "options": [
+    {
+     "text": {
+      "ms": "Pukul 6",
+      "en": "6 o'clock",
+      "zh": "6点"
+     }
+    },
+    {
+     "text": {
+      "ms": "Pukul 11",
+      "en": "11 o'clock",
+      "zh": "11点"
+     }
+    },
+    {
+     "text": {
+      "ms": "Pukul 9",
+      "en": "9 o'clock",
+      "zh": "9点"
+     }
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    {
+     "ms": "pukul enam",
+     "en": "six o'clock",
+     "zh": "六点"
+    },
+    {
+     "ms": "pukul sebelas",
+     "en": "eleven o'clock",
+     "zh": "十一点"
+    },
+    {
+     "ms": "pukul sembilan",
+     "en": "nine o'clock",
+     "zh": "九点"
+    }
+   ],
+   "optionAspect": 2.4
+  },
+  {
+   "prompt": {
+    "clock": 7
+   },
+   "options": [
+    {
+     "text": {
+      "ms": "Pukul 7",
+      "en": "7 o'clock",
+      "zh": "7点"
+     }
+    },
+    {
+     "text": {
+      "ms": "Pukul 9",
+      "en": "9 o'clock",
+      "zh": "9点"
+     }
+    },
+    {
+     "text": {
+      "ms": "Pukul 8",
+      "en": "8 o'clock",
+      "zh": "8点"
+     }
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    {
+     "ms": "pukul tujuh",
+     "en": "seven o'clock",
+     "zh": "七点"
+    },
+    {
+     "ms": "pukul sembilan",
+     "en": "nine o'clock",
+     "zh": "九点"
+    },
+    {
+     "ms": "pukul lapan",
+     "en": "eight o'clock",
+     "zh": "八点"
+    }
+   ],
+   "optionAspect": 2.4
+  },
+  {
+   "prompt": {
+    "clock": 8
+   },
+   "options": [
+    {
+     "text": {
+      "ms": "Pukul 8",
+      "en": "8 o'clock",
+      "zh": "8点"
+     }
+    },
+    {
+     "text": {
+      "ms": "Pukul 10",
+      "en": "10 o'clock",
+      "zh": "10点"
+     }
+    },
+    {
+     "text": {
+      "ms": "Pukul 12",
+      "en": "12 o'clock",
+      "zh": "12点"
+     }
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    {
+     "ms": "pukul lapan",
+     "en": "eight o'clock",
+     "zh": "八点"
+    },
+    {
+     "ms": "pukul sepuluh",
+     "en": "ten o'clock",
+     "zh": "十点"
+    },
+    {
+     "ms": "pukul dua belas",
+     "en": "twelve o'clock",
+     "zh": "十二点"
+    }
+   ],
+   "optionAspect": 2.4
+  },
+  {
+   "prompt": {
+    "clock": 9
+   },
+   "options": [
+    {
+     "text": {
+      "ms": "Pukul 9",
+      "en": "9 o'clock",
+      "zh": "9点"
+     }
+    },
+    {
+     "text": {
+      "ms": "Pukul 6",
+      "en": "6 o'clock",
+      "zh": "6点"
+     }
+    },
+    {
+     "text": {
+      "ms": "Pukul 7",
+      "en": "7 o'clock",
+      "zh": "7点"
+     }
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    {
+     "ms": "pukul sembilan",
+     "en": "nine o'clock",
+     "zh": "九点"
+    },
+    {
+     "ms": "pukul enam",
+     "en": "six o'clock",
+     "zh": "六点"
+    },
+    {
+     "ms": "pukul tujuh",
+     "en": "seven o'clock",
+     "zh": "七点"
+    }
+   ],
+   "optionAspect": 2.4
+  },
+  {
+   "prompt": {
+    "clock": 10
+   },
+   "options": [
+    {
+     "text": {
+      "ms": "Pukul 10",
+      "en": "10 o'clock",
+      "zh": "10点"
+     }
+    },
+    {
+     "text": {
+      "ms": "Pukul 7",
+      "en": "7 o'clock",
+      "zh": "7点"
+     }
+    },
+    {
+     "text": {
+      "ms": "Pukul 3",
+      "en": "3 o'clock",
+      "zh": "3点"
+     }
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    {
+     "ms": "pukul sepuluh",
+     "en": "ten o'clock",
+     "zh": "十点"
+    },
+    {
+     "ms": "pukul tujuh",
+     "en": "seven o'clock",
+     "zh": "七点"
+    },
+    {
+     "ms": "pukul tiga",
+     "en": "three o'clock",
+     "zh": "三点"
+    }
+   ],
+   "optionAspect": 2.4
+  },
+  {
+   "prompt": {
+    "clock": 11
+   },
+   "options": [
+    {
+     "text": {
+      "ms": "Pukul 11",
+      "en": "11 o'clock",
+      "zh": "11点"
+     }
+    },
+    {
+     "text": {
+      "ms": "Pukul 3",
+      "en": "3 o'clock",
+      "zh": "3点"
+     }
+    },
+    {
+     "text": {
+      "ms": "Pukul 2",
+      "en": "2 o'clock",
+      "zh": "2点"
+     }
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    {
+     "ms": "pukul sebelas",
+     "en": "eleven o'clock",
+     "zh": "十一点"
+    },
+    {
+     "ms": "pukul tiga",
+     "en": "three o'clock",
+     "zh": "三点"
+    },
+    {
+     "ms": "pukul dua",
+     "en": "two o'clock",
+     "zh": "二点"
+    }
+   ],
+   "optionAspect": 2.4
+  },
+  {
+   "prompt": {
+    "clock": 12
+   },
+   "options": [
+    {
+     "text": {
+      "ms": "Pukul 12",
+      "en": "12 o'clock",
+      "zh": "12点"
+     }
+    },
+    {
+     "text": {
+      "ms": "Pukul 2",
+      "en": "2 o'clock",
+      "zh": "2点"
+     }
+    },
+    {
+     "text": {
+      "ms": "Pukul 11",
+      "en": "11 o'clock",
+      "zh": "11点"
+     }
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    {
+     "ms": "pukul dua belas",
+     "en": "twelve o'clock",
+     "zh": "十二点"
+    },
+    {
+     "ms": "pukul dua",
+     "en": "two o'clock",
+     "zh": "二点"
+    },
+    {
+     "ms": "pukul sebelas",
+     "en": "eleven o'clock",
+     "zh": "十一点"
+    }
+   ],
+   "optionAspect": 2.4
+  },
+  {
+   "prompt": {
+    "clock": 3
+   },
+   "options": [
+    {
+     "text": {
+      "ms": "Pukul 3",
+      "en": "3 o'clock",
+      "zh": "3点"
+     }
+    },
+    {
+     "text": {
+      "ms": "Pukul 10",
+      "en": "10 o'clock",
+      "zh": "10点"
+     }
+    },
+    {
+     "text": {
+      "ms": "Pukul 12",
+      "en": "12 o'clock",
+      "zh": "12点"
+     }
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    {
+     "ms": "pukul tiga",
+     "en": "three o'clock",
+     "zh": "三点"
+    },
+    {
+     "ms": "pukul sepuluh",
+     "en": "ten o'clock",
+     "zh": "十点"
+    },
+    {
+     "ms": "pukul dua belas",
+     "en": "twelve o'clock",
+     "zh": "十二点"
+    }
+   ],
+   "optionAspect": 2.4
+  },
+  {
+   "prompt": {
+    "clock": 5
+   },
+   "options": [
+    {
+     "text": {
+      "ms": "Pukul 5",
+      "en": "5 o'clock",
+      "zh": "5点"
+     }
+    },
+    {
+     "text": {
+      "ms": "Pukul 2",
+      "en": "2 o'clock",
+      "zh": "2点"
+     }
+    },
+    {
+     "text": {
+      "ms": "Pukul 11",
+      "en": "11 o'clock",
+      "zh": "11点"
+     }
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    {
+     "ms": "pukul lima",
+     "en": "five o'clock",
+     "zh": "五点"
+    },
+    {
+     "ms": "pukul dua",
+     "en": "two o'clock",
+     "zh": "二点"
+    },
+    {
+     "ms": "pukul sebelas",
+     "en": "eleven o'clock",
+     "zh": "十一点"
+    }
+   ],
+   "optionAspect": 2.4
+  },
+  {
+   "prompt": {
+    "clock": 8
+   },
+   "options": [
+    {
+     "text": {
+      "ms": "Pukul 8",
+      "en": "8 o'clock",
+      "zh": "8点"
+     }
+    },
+    {
+     "text": {
+      "ms": "Pukul 5",
+      "en": "5 o'clock",
+      "zh": "5点"
+     }
+    },
+    {
+     "text": {
+      "ms": "Pukul 10",
+      "en": "10 o'clock",
+      "zh": "10点"
+     }
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    {
+     "ms": "pukul lapan",
+     "en": "eight o'clock",
+     "zh": "八点"
+    },
+    {
+     "ms": "pukul lima",
+     "en": "five o'clock",
+     "zh": "五点"
+    },
+    {
+     "ms": "pukul sepuluh",
+     "en": "ten o'clock",
+     "zh": "十点"
+    }
+   ],
+   "optionAspect": 2.4
+  },
+  {
+   "prompt": {
+    "clock": 12
+   },
+   "options": [
+    {
+     "text": {
+      "ms": "Pukul 12",
+      "en": "12 o'clock",
+      "zh": "12点"
+     }
+    },
+    {
+     "text": {
+      "ms": "Pukul 8",
+      "en": "8 o'clock",
+      "zh": "8点"
+     }
+    },
+    {
+     "text": {
+      "ms": "Pukul 1",
+      "en": "1 o'clock",
+      "zh": "1点"
+     }
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    {
+     "ms": "pukul dua belas",
+     "en": "twelve o'clock",
+     "zh": "十二点"
+    },
+    {
+     "ms": "pukul lapan",
+     "en": "eight o'clock",
+     "zh": "八点"
+    },
+    {
+     "ms": "pukul satu",
+     "en": "one o'clock",
+     "zh": "一点"
+    }
+   ],
+   "optionAspect": 2.4
+  },
+  {
+   "prompt": {
+    "clock": 10
+   },
+   "options": [
+    {
+     "text": {
+      "ms": "Pukul 10",
+      "en": "10 o'clock",
+      "zh": "10点"
+     }
+    },
+    {
+     "text": {
+      "ms": "Pukul 3",
+      "en": "3 o'clock",
+      "zh": "3点"
+     }
+    },
+    {
+     "text": {
+      "ms": "Pukul 11",
+      "en": "11 o'clock",
+      "zh": "11点"
+     }
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    {
+     "ms": "pukul sepuluh",
+     "en": "ten o'clock",
+     "zh": "十点"
+    },
+    {
+     "ms": "pukul tiga",
+     "en": "three o'clock",
+     "zh": "三点"
+    },
+    {
+     "ms": "pukul sebelas",
+     "en": "eleven o'clock",
+     "zh": "十一点"
+    }
+   ],
+   "optionAspect": 2.4
+  },
+  {
+   "prompt": {
+    "clock": 9
+   },
+   "options": [
+    {
+     "text": {
+      "ms": "Pukul 9",
+      "en": "9 o'clock",
+      "zh": "9点"
+     }
+    },
+    {
+     "text": {
+      "ms": "Pukul 4",
+      "en": "4 o'clock",
+      "zh": "4点"
+     }
+    },
+    {
+     "text": {
+      "ms": "Pukul 6",
+      "en": "6 o'clock",
+      "zh": "6点"
+     }
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    {
+     "ms": "pukul sembilan",
+     "en": "nine o'clock",
+     "zh": "九点"
+    },
+    {
+     "ms": "pukul empat",
+     "en": "four o'clock",
+     "zh": "四点"
+    },
+    {
+     "ms": "pukul enam",
+     "en": "six o'clock",
+     "zh": "六点"
+    }
+   ],
+   "optionAspect": 2.4
+  },
+  {
+   "prompt": {
+    "clock": 6
+   },
+   "options": [
+    {
+     "text": {
+      "ms": "Pukul 6",
+      "en": "6 o'clock",
+      "zh": "6点"
+     }
+    },
+    {
+     "text": {
+      "ms": "Pukul 11",
+      "en": "11 o'clock",
+      "zh": "11点"
+     }
+    },
+    {
+     "text": {
+      "ms": "Pukul 5",
+      "en": "5 o'clock",
+      "zh": "5点"
+     }
+    }
+   ],
+   "answer": 0,
+   "optionSay": [
+    {
+     "ms": "pukul enam",
+     "en": "six o'clock",
+     "zh": "六点"
+    },
+    {
+     "ms": "pukul sebelas",
+     "en": "eleven o'clock",
+     "zh": "十一点"
+    },
+    {
+     "ms": "pukul lima",
+     "en": "five o'clock",
+     "zh": "五点"
+    }
+   ],
+   "optionAspect": 2.4
+  }
+ ],
+ "rounds": 12
+}

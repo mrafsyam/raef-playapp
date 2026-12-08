@@ -1,0 +1,1134 @@
+{
+ "id": "en_sentence_parts",
+ "template": "match",
+ "lang": "en",
+ "title": {
+  "ms": "Sambung Ayat (English)",
+  "en": "Sentence Parts",
+  "zh": "连接句子"
+ },
+ "icon": "🔗",
+ "sticker": "🐦",
+ "instruction": {
+  "ms": "Sambungkan bahagian ayat ikut gambar!",
+  "en": "Look at the pictures. Match the sentence parts!",
+  "zh": "看图,把句子连起来!"
+ },
+ "items": [
+  {
+   "pairs": [
+    [
+     {
+      "emoji": "🏊",
+      "text": "The boy"
+     },
+     {
+      "text": "is swimming."
+     }
+    ],
+    [
+     {
+      "emoji": "🐦",
+      "text": "The bird"
+     },
+     {
+      "text": "is flying."
+     }
+    ],
+    [
+     {
+      "emoji": "👧👦⚽",
+      "text": "The children"
+     },
+     {
+      "text": "are playing."
+     }
+    ],
+    [
+     {
+      "emoji": "🐱🥛",
+      "text": "The cat"
+     },
+     {
+      "text": "is drinking."
+     }
+    ],
+    [
+     {
+      "emoji": "👧🎨",
+      "text": "The girl"
+     },
+     {
+      "text": "is painting."
+     }
+    ]
+   ],
+   "say": [
+    "The boy is swimming.",
+    "The bird is flying.",
+    "The children are playing.",
+    "The cat is drinking.",
+    "The girl is painting."
+   ]
+  },
+  {
+   "pairs": [
+    [
+     {
+      "emoji": "👶😴",
+      "text": "The baby"
+     },
+     {
+      "text": "is sleeping."
+     }
+    ],
+    [
+     {
+      "emoji": "🐟🐟",
+      "text": "The fish"
+     },
+     {
+      "text": "are swimming."
+     }
+    ],
+    [
+     {
+      "emoji": "🐄🐄",
+      "text": "The cows"
+     },
+     {
+      "text": "are eating grass."
+     }
+    ],
+    [
+     {
+      "emoji": "🐒🍌",
+      "text": "The monkey"
+     },
+     {
+      "text": "is eating a banana."
+     }
+    ]
+   ],
+   "say": [
+    "The baby is sleeping.",
+    "The fish are swimming.",
+    "The cows are eating grass.",
+    "The monkey is eating a banana."
+   ]
+  },
+  {
+   "pairs": [
+    [
+     {
+      "emoji": "👶😴",
+      "text": "The baby"
+     },
+     {
+      "text": "is sleeping."
+     }
+    ],
+    [
+     {
+      "emoji": "👧🎨",
+      "text": "The girl"
+     },
+     {
+      "text": "is painting."
+     }
+    ],
+    [
+     {
+      "emoji": "👧👦⚽",
+      "text": "The children"
+     },
+     {
+      "text": "are playing."
+     }
+    ],
+    [
+     {
+      "emoji": "👩📖",
+      "text": "The woman"
+     },
+     {
+      "text": "is reading."
+     }
+    ]
+   ],
+   "say": [
+    "The baby is sleeping.",
+    "The girl is painting.",
+    "The children are playing.",
+    "The woman is reading."
+   ]
+  },
+  {
+   "pairs": [
+    [
+     {
+      "emoji": "🐶🦴",
+      "text": "The dog"
+     },
+     {
+      "text": "is eating."
+     }
+    ],
+    [
+     {
+      "emoji": "🐄🐄",
+      "text": "The cows"
+     },
+     {
+      "text": "are eating grass."
+     }
+    ],
+    [
+     {
+      "emoji": "🏃",
+      "text": "The runner"
+     },
+     {
+      "text": "is running."
+     }
+    ],
+    [
+     {
+      "emoji": "👶😴",
+      "text": "The baby"
+     },
+     {
+      "text": "is sleeping."
+     }
+    ]
+   ],
+   "say": [
+    "The dog is eating.",
+    "The cows are eating grass.",
+    "The runner is running.",
+    "The baby is sleeping."
+   ]
+  },
+  {
+   "pairs": [
+    [
+     {
+      "emoji": "👧🎨",
+      "text": "The girl"
+     },
+     {
+      "text": "is painting."
+     }
+    ],
+    [
+     {
+      "emoji": "🐦",
+      "text": "The bird"
+     },
+     {
+      "text": "is flying."
+     }
+    ],
+    [
+     {
+      "emoji": "🐶🦴",
+      "text": "The dog"
+     },
+     {
+      "text": "is eating."
+     }
+    ],
+    [
+     {
+      "emoji": "🏊",
+      "text": "The boy"
+     },
+     {
+      "text": "is swimming."
+     }
+    ]
+   ],
+   "say": [
+    "The girl is painting.",
+    "The bird is flying.",
+    "The dog is eating.",
+    "The boy is swimming."
+   ]
+  },
+  {
+   "pairs": [
+    [
+     {
+      "emoji": "👵🧶",
+      "text": "Grandma"
+     },
+     {
+      "text": "is knitting."
+     }
+    ],
+    [
+     {
+      "emoji": "👦✍️",
+      "text": "Ali"
+     },
+     {
+      "text": "is writing."
+     }
+    ],
+    [
+     {
+      "emoji": "🐄🐄",
+      "text": "The cows"
+     },
+     {
+      "text": "are eating grass."
+     }
+    ],
+    [
+     {
+      "emoji": "🐱🥛",
+      "text": "The cat"
+     },
+     {
+      "text": "is drinking."
+     }
+    ]
+   ],
+   "say": [
+    "Grandma is knitting.",
+    "Ali is writing.",
+    "The cows are eating grass.",
+    "The cat is drinking."
+   ]
+  },
+  {
+   "pairs": [
+    [
+     {
+      "emoji": "🐶🦴",
+      "text": "The dog"
+     },
+     {
+      "text": "is eating."
+     }
+    ],
+    [
+     {
+      "emoji": "👩📖",
+      "text": "The woman"
+     },
+     {
+      "text": "is reading."
+     }
+    ],
+    [
+     {
+      "emoji": "🐱🥛",
+      "text": "The cat"
+     },
+     {
+      "text": "is drinking."
+     }
+    ],
+    [
+     {
+      "emoji": "🐒🍌",
+      "text": "The monkey"
+     },
+     {
+      "text": "is eating a banana."
+     }
+    ]
+   ],
+   "say": [
+    "The dog is eating.",
+    "The woman is reading.",
+    "The cat is drinking.",
+    "The monkey is eating a banana."
+   ]
+  },
+  {
+   "pairs": [
+    [
+     {
+      "emoji": "👵🧶",
+      "text": "Grandma"
+     },
+     {
+      "text": "is knitting."
+     }
+    ],
+    [
+     {
+      "emoji": "👶😴",
+      "text": "The baby"
+     },
+     {
+      "text": "is sleeping."
+     }
+    ],
+    [
+     {
+      "emoji": "🐸",
+      "text": "The frog"
+     },
+     {
+      "text": "is jumping."
+     }
+    ],
+    [
+     {
+      "emoji": "🐦",
+      "text": "The bird"
+     },
+     {
+      "text": "is flying."
+     }
+    ]
+   ],
+   "say": [
+    "Grandma is knitting.",
+    "The baby is sleeping.",
+    "The frog is jumping.",
+    "The bird is flying."
+   ]
+  },
+  {
+   "pairs": [
+    [
+     {
+      "emoji": "🐄🐄",
+      "text": "The cows"
+     },
+     {
+      "text": "are eating grass."
+     }
+    ],
+    [
+     {
+      "emoji": "👶😴",
+      "text": "The baby"
+     },
+     {
+      "text": "is sleeping."
+     }
+    ],
+    [
+     {
+      "emoji": "🐱🥛",
+      "text": "The cat"
+     },
+     {
+      "text": "is drinking."
+     }
+    ],
+    [
+     {
+      "emoji": "👧👦⚽",
+      "text": "The children"
+     },
+     {
+      "text": "are playing."
+     }
+    ]
+   ],
+   "say": [
+    "The cows are eating grass.",
+    "The baby is sleeping.",
+    "The cat is drinking.",
+    "The children are playing."
+   ]
+  },
+  {
+   "pairs": [
+    [
+     {
+      "emoji": "🐒🍌",
+      "text": "The monkey"
+     },
+     {
+      "text": "is eating a banana."
+     }
+    ],
+    [
+     {
+      "emoji": "👧🎨",
+      "text": "The girl"
+     },
+     {
+      "text": "is painting."
+     }
+    ],
+    [
+     {
+      "emoji": "👦✍️",
+      "text": "Ali"
+     },
+     {
+      "text": "is writing."
+     }
+    ],
+    [
+     {
+      "emoji": "🐸",
+      "text": "The frog"
+     },
+     {
+      "text": "is jumping."
+     }
+    ]
+   ],
+   "say": [
+    "The monkey is eating a banana.",
+    "The girl is painting.",
+    "Ali is writing.",
+    "The frog is jumping."
+   ]
+  },
+  {
+   "pairs": [
+    [
+     {
+      "emoji": "👧👦⚽",
+      "text": "The children"
+     },
+     {
+      "text": "are playing."
+     }
+    ],
+    [
+     {
+      "emoji": "🐟🐟",
+      "text": "The fish"
+     },
+     {
+      "text": "are swimming."
+     }
+    ],
+    [
+     {
+      "emoji": "🐸",
+      "text": "The frog"
+     },
+     {
+      "text": "is jumping."
+     }
+    ],
+    [
+     {
+      "emoji": "👵🧶",
+      "text": "Grandma"
+     },
+     {
+      "text": "is knitting."
+     }
+    ]
+   ],
+   "say": [
+    "The children are playing.",
+    "The fish are swimming.",
+    "The frog is jumping.",
+    "Grandma is knitting."
+   ]
+  },
+  {
+   "pairs": [
+    [
+     {
+      "emoji": "👦✍️",
+      "text": "Ali"
+     },
+     {
+      "text": "is writing."
+     }
+    ],
+    [
+     {
+      "emoji": "🐦",
+      "text": "The bird"
+     },
+     {
+      "text": "is flying."
+     }
+    ],
+    [
+     {
+      "emoji": "👵🧶",
+      "text": "Grandma"
+     },
+     {
+      "text": "is knitting."
+     }
+    ],
+    [
+     {
+      "emoji": "🐒🍌",
+      "text": "The monkey"
+     },
+     {
+      "text": "is eating a banana."
+     }
+    ]
+   ],
+   "say": [
+    "Ali is writing.",
+    "The bird is flying.",
+    "Grandma is knitting.",
+    "The monkey is eating a banana."
+   ]
+  },
+  {
+   "pairs": [
+    [
+     {
+      "emoji": "👧🎨",
+      "text": "The girl"
+     },
+     {
+      "text": "is painting."
+     }
+    ],
+    [
+     {
+      "emoji": "🐶🦴",
+      "text": "The dog"
+     },
+     {
+      "text": "is eating."
+     }
+    ],
+    [
+     {
+      "emoji": "👵🧶",
+      "text": "Grandma"
+     },
+     {
+      "text": "is knitting."
+     }
+    ],
+    [
+     {
+      "emoji": "🐸",
+      "text": "The frog"
+     },
+     {
+      "text": "is jumping."
+     }
+    ]
+   ],
+   "say": [
+    "The girl is painting.",
+    "The dog is eating.",
+    "Grandma is knitting.",
+    "The frog is jumping."
+   ]
+  },
+  {
+   "pairs": [
+    [
+     {
+      "emoji": "👶😴",
+      "text": "The baby"
+     },
+     {
+      "text": "is sleeping."
+     }
+    ],
+    [
+     {
+      "emoji": "👧👦⚽",
+      "text": "The children"
+     },
+     {
+      "text": "are playing."
+     }
+    ],
+    [
+     {
+      "emoji": "👨🚗",
+      "text": "Dad"
+     },
+     {
+      "text": "is driving."
+     }
+    ],
+    [
+     {
+      "emoji": "🎤",
+      "text": "The singer"
+     },
+     {
+      "text": "is singing."
+     }
+    ]
+   ],
+   "say": [
+    "The baby is sleeping.",
+    "The children are playing.",
+    "Dad is driving.",
+    "The singer is singing."
+   ]
+  },
+  {
+   "pairs": [
+    [
+     {
+      "emoji": "👩📖",
+      "text": "The woman"
+     },
+     {
+      "text": "is reading."
+     }
+    ],
+    [
+     {
+      "emoji": "👦✍️",
+      "text": "Ali"
+     },
+     {
+      "text": "is writing."
+     }
+    ],
+    [
+     {
+      "emoji": "👧👦⚽",
+      "text": "The children"
+     },
+     {
+      "text": "are playing."
+     }
+    ],
+    [
+     {
+      "emoji": "🐱🥛",
+      "text": "The cat"
+     },
+     {
+      "text": "is drinking."
+     }
+    ]
+   ],
+   "say": [
+    "The woman is reading.",
+    "Ali is writing.",
+    "The children are playing.",
+    "The cat is drinking."
+   ]
+  },
+  {
+   "pairs": [
+    [
+     {
+      "emoji": "👶😴",
+      "text": "The baby"
+     },
+     {
+      "text": "is sleeping."
+     }
+    ],
+    [
+     {
+      "emoji": "👵🧶",
+      "text": "Grandma"
+     },
+     {
+      "text": "is knitting."
+     }
+    ],
+    [
+     {
+      "emoji": "🏊",
+      "text": "The boy"
+     },
+     {
+      "text": "is swimming."
+     }
+    ],
+    [
+     {
+      "emoji": "🏃",
+      "text": "The runner"
+     },
+     {
+      "text": "is running."
+     }
+    ]
+   ],
+   "say": [
+    "The baby is sleeping.",
+    "Grandma is knitting.",
+    "The boy is swimming.",
+    "The runner is running."
+   ]
+  },
+  {
+   "pairs": [
+    [
+     {
+      "emoji": "🐶🦴",
+      "text": "The dog"
+     },
+     {
+      "text": "is eating."
+     }
+    ],
+    [
+     {
+      "emoji": "🐟🐟",
+      "text": "The fish"
+     },
+     {
+      "text": "are swimming."
+     }
+    ],
+    [
+     {
+      "emoji": "👩📖",
+      "text": "The woman"
+     },
+     {
+      "text": "is reading."
+     }
+    ],
+    [
+     {
+      "emoji": "🐸",
+      "text": "The frog"
+     },
+     {
+      "text": "is jumping."
+     }
+    ]
+   ],
+   "say": [
+    "The dog is eating.",
+    "The fish are swimming.",
+    "The woman is reading.",
+    "The frog is jumping."
+   ]
+  },
+  {
+   "pairs": [
+    [
+     {
+      "emoji": "🐦",
+      "text": "The bird"
+     },
+     {
+      "text": "is flying."
+     }
+    ],
+    [
+     {
+      "emoji": "👶😴",
+      "text": "The baby"
+     },
+     {
+      "text": "is sleeping."
+     }
+    ],
+    [
+     {
+      "emoji": "🐟🐟",
+      "text": "The fish"
+     },
+     {
+      "text": "are swimming."
+     }
+    ],
+    [
+     {
+      "emoji": "🐄🐄",
+      "text": "The cows"
+     },
+     {
+      "text": "are eating grass."
+     }
+    ]
+   ],
+   "say": [
+    "The bird is flying.",
+    "The baby is sleeping.",
+    "The fish are swimming.",
+    "The cows are eating grass."
+   ]
+  },
+  {
+   "pairs": [
+    [
+     {
+      "emoji": "🐶🦴",
+      "text": "The dog"
+     },
+     {
+      "text": "is eating."
+     }
+    ],
+    [
+     {
+      "emoji": "👶😴",
+      "text": "The baby"
+     },
+     {
+      "text": "is sleeping."
+     }
+    ],
+    [
+     {
+      "emoji": "👨‍🍳",
+      "text": "The man"
+     },
+     {
+      "text": "is cooking."
+     }
+    ],
+    [
+     {
+      "emoji": "🐦",
+      "text": "The bird"
+     },
+     {
+      "text": "is flying."
+     }
+    ]
+   ],
+   "say": [
+    "The dog is eating.",
+    "The baby is sleeping.",
+    "The man is cooking.",
+    "The bird is flying."
+   ]
+  },
+  {
+   "pairs": [
+    [
+     {
+      "emoji": "👨‍🍳",
+      "text": "The man"
+     },
+     {
+      "text": "is cooking."
+     }
+    ],
+    [
+     {
+      "emoji": "🐦",
+      "text": "The bird"
+     },
+     {
+      "text": "is flying."
+     }
+    ],
+    [
+     {
+      "emoji": "🏃",
+      "text": "The runner"
+     },
+     {
+      "text": "is running."
+     }
+    ],
+    [
+     {
+      "emoji": "👧👦⚽",
+      "text": "The children"
+     },
+     {
+      "text": "are playing."
+     }
+    ]
+   ],
+   "say": [
+    "The man is cooking.",
+    "The bird is flying.",
+    "The runner is running.",
+    "The children are playing."
+   ]
+  },
+  {
+   "pairs": [
+    [
+     {
+      "emoji": "👨‍🍳",
+      "text": "The man"
+     },
+     {
+      "text": "is cooking."
+     }
+    ],
+    [
+     {
+      "emoji": "👨🚗",
+      "text": "Dad"
+     },
+     {
+      "text": "is driving."
+     }
+    ],
+    [
+     {
+      "emoji": "🏃",
+      "text": "The runner"
+     },
+     {
+      "text": "is running."
+     }
+    ],
+    [
+     {
+      "emoji": "🐄🐄",
+      "text": "The cows"
+     },
+     {
+      "text": "are eating grass."
+     }
+    ]
+   ],
+   "say": [
+    "The man is cooking.",
+    "Dad is driving.",
+    "The runner is running.",
+    "The cows are eating grass."
+   ]
+  },
+  {
+   "pairs": [
+    [
+     {
+      "emoji": "🐒🍌",
+      "text": "The monkey"
+     },
+     {
+      "text": "is eating a banana."
+     }
+    ],
+    [
+     {
+      "emoji": "👩📖",
+      "text": "The woman"
+     },
+     {
+      "text": "is reading."
+     }
+    ],
+    [
+     {
+      "emoji": "👧🎨",
+      "text": "The girl"
+     },
+     {
+      "text": "is painting."
+     }
+    ],
+    [
+     {
+      "emoji": "👧👦⚽",
+      "text": "The children"
+     },
+     {
+      "text": "are playing."
+     }
+    ]
+   ],
+   "say": [
+    "The monkey is eating a banana.",
+    "The woman is reading.",
+    "The girl is painting.",
+    "The children are playing."
+   ]
+  },
+  {
+   "pairs": [
+    [
+     {
+      "emoji": "👧🎨",
+      "text": "The girl"
+     },
+     {
+      "text": "is painting."
+     }
+    ],
+    [
+     {
+      "emoji": "🏊",
+      "text": "The boy"
+     },
+     {
+      "text": "is swimming."
+     }
+    ],
+    [
+     {
+      "emoji": "🐦",
+      "text": "The bird"
+     },
+     {
+      "text": "is flying."
+     }
+    ],
+    [
+     {
+      "emoji": "👦✍️",
+      "text": "Ali"
+     },
+     {
+      "text": "is writing."
+     }
+    ]
+   ],
+   "say": [
+    "The girl is painting.",
+    "The boy is swimming.",
+    "The bird is flying.",
+    "Ali is writing."
+   ]
+  },
+  {
+   "pairs": [
+    [
+     {
+      "emoji": "🐶🦴",
+      "text": "The dog"
+     },
+     {
+      "text": "is eating."
+     }
+    ],
+    [
+     {
+      "emoji": "👦✍️",
+      "text": "Ali"
+     },
+     {
+      "text": "is writing."
+     }
+    ],
+    [
+     {
+      "emoji": "🐱🥛",
+      "text": "The cat"
+     },
+     {
+      "text": "is drinking."
+     }
+    ],
+    [
+     {
+      "emoji": "👨‍🍳",
+      "text": "The man"
+     },
+     {
+      "text": "is cooking."
+     }
+    ]
+   ],
+   "say": [
+    "The dog is eating.",
+    "Ali is writing.",
+    "The cat is drinking.",
+    "The man is cooking."
+   ]
+  }
+ ],
+ "rounds": 12
+}

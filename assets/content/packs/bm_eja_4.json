@@ -1,0 +1,394 @@
+{
+ "id": "bm_eja_4",
+ "template": "build_word",
+ "lang": "ms",
+ "title": {
+  "ms": "Eja Kenderaan & Teknologi",
+  "en": "Spell Vehicles & Tech (BM)",
+  "zh": "拼交通和科技(马来语)"
+ },
+ "icon": "🤖",
+ "sticker": "🚀",
+ "instruction": {
+  "ms": "Eja ikut suku kata! Tekan dari mula.",
+  "en": "Spell the Malay word, syllable by syllable!",
+  "zh": "按音节拼马来语单词!"
+ },
+ "items": [
+  {
+   "visual": {
+    "emoji": "🤖"
+   },
+   "parts": [
+    "RO",
+    "BOT"
+   ],
+   "given": [],
+   "extra": [
+    "LE",
+    "SAM"
+   ],
+   "say": "robot"
+  },
+  {
+   "visual": {
+    "emoji": "💻"
+   },
+   "parts": [
+    "KOM",
+    "PU",
+    "TER"
+   ],
+   "given": [],
+   "extra": [
+    "MO",
+    "BU"
+   ],
+   "say": "komputer"
+  },
+  {
+   "visual": {
+    "emoji": "🚀"
+   },
+   "parts": [
+    "RO",
+    "KET"
+   ],
+   "given": [],
+   "extra": [
+    "DI",
+    "LE"
+   ],
+   "say": "roket"
+  },
+  {
+   "visual": {
+    "emoji": "🚁"
+   },
+   "parts": [
+    "HE",
+    "LI",
+    "KOP",
+    "TER"
+   ],
+   "given": [],
+   "extra": [
+    "LIT"
+   ],
+   "say": "helikopter"
+  },
+  {
+   "visual": {
+    "emoji": "🏍️"
+   },
+   "parts": [
+    "MO",
+    "TO",
+    "SI",
+    "KAL"
+   ],
+   "given": [],
+   "extra": [
+    "RO"
+   ],
+   "say": "motosikal"
+  },
+  {
+   "visual": {
+    "emoji": "🔋"
+   },
+   "parts": [
+    "BA",
+    "TE",
+    "RI"
+   ],
+   "given": [],
+   "extra": [
+    "LO",
+    "KET"
+   ],
+   "say": "bateri"
+  },
+  {
+   "visual": {
+    "emoji": "🛰️"
+   },
+   "parts": [
+    "SA",
+    "TE",
+    "LIT"
+   ],
+   "given": [],
+   "extra": [
+    "ME",
+    "RE"
+   ],
+   "say": "satelit"
+  },
+  {
+   "visual": {
+    "emoji": "🚕"
+   },
+   "parts": [
+    "TEK",
+    "SI"
+   ],
+   "given": [],
+   "extra": [
+    "PAL",
+    "RE"
+   ],
+   "say": "teksi"
+  },
+  {
+   "visual": {
+    "emoji": "🚜"
+   },
+   "parts": [
+    "TRAK",
+    "TOR"
+   ],
+   "given": [],
+   "extra": [
+    "O",
+    "TOL"
+   ],
+   "say": "traktor"
+  },
+  {
+   "visual": {
+    "emoji": "🚑"
+   },
+   "parts": [
+    "AM",
+    "BU",
+    "LANS"
+   ],
+   "given": [],
+   "extra": [
+    "PU",
+    "TE"
+   ],
+   "say": "ambulans"
+  },
+  {
+   "visual": {
+    "emoji": "🚒"
+   },
+   "parts": [
+    "BOM",
+    "BA"
+   ],
+   "given": [],
+   "extra": [
+    "KA",
+    "PA"
+   ],
+   "say": "bomba"
+  },
+  {
+   "visual": {
+    "emoji": "🚓"
+   },
+   "parts": [
+    "PO",
+    "LIS"
+   ],
+   "given": [],
+   "extra": [
+    "RE",
+    "LIT"
+   ],
+   "say": "polis"
+  },
+  {
+   "visual": {
+    "emoji": "🛶"
+   },
+   "parts": [
+    "SAM",
+    "PAN"
+   ],
+   "given": [],
+   "extra": [
+    "TO",
+    "KET"
+   ],
+   "say": "sampan"
+  },
+  {
+   "visual": {
+    "emoji": "🧲"
+   },
+   "parts": [
+    "MAG",
+    "NET"
+   ],
+   "given": [],
+   "extra": [
+    "TRAK",
+    "RA"
+   ],
+   "say": "magnet"
+  },
+  {
+   "visual": {
+    "emoji": "🔭"
+   },
+   "parts": [
+    "TE",
+    "LES",
+    "KOP"
+   ],
+   "given": [],
+   "extra": [
+    "DI",
+    "TOR"
+   ],
+   "say": "teleskop"
+  },
+  {
+   "visual": {
+    "emoji": "📷"
+   },
+   "parts": [
+    "KA",
+    "ME",
+    "RA"
+   ],
+   "given": [],
+   "extra": [
+    "LANS",
+    "LES"
+   ],
+   "say": "kamera"
+  },
+  {
+   "visual": {
+    "emoji": "📻"
+   },
+   "parts": [
+    "RA",
+    "DI",
+    "O"
+   ],
+   "given": [],
+   "extra": [
+    "TRAK",
+    "RI"
+   ],
+   "say": "radio"
+  },
+  {
+   "visual": {
+    "emoji": "🚚"
+   },
+   "parts": [
+    "LO",
+    "RI"
+   ],
+   "given": [],
+   "extra": [
+    "SAM",
+    "KE"
+   ],
+   "say": "lori"
+  },
+  {
+   "visual": {
+    "emoji": "🚢"
+   },
+   "parts": [
+    "KA",
+    "PAL"
+   ],
+   "given": [],
+   "extra": [
+    "MAG",
+    "PU"
+   ],
+   "say": "kapal"
+  },
+  {
+   "visual": {
+    "emoji": "📱"
+   },
+   "parts": [
+    "TE",
+    "LE",
+    "FON"
+   ],
+   "given": [],
+   "extra": [
+    "CI",
+    "LIS"
+   ],
+   "say": "telefon"
+  },
+  {
+   "visual": {
+    "emoji": "🚲"
+   },
+   "parts": [
+    "BA",
+    "SI",
+    "KAL"
+   ],
+   "given": [],
+   "extra": [
+    "TRAK",
+    "LES"
+   ],
+   "say": "basikal"
+  },
+  {
+   "visual": {
+    "emoji": "🚗"
+   },
+   "parts": [
+    "KE",
+    "RE",
+    "TA"
+   ],
+   "given": [],
+   "extra": [
+    "FON",
+    "CI"
+   ],
+   "say": "kereta"
+  },
+  {
+   "visual": {
+    "emoji": "💡"
+   },
+   "parts": [
+    "MEN",
+    "TOL"
+   ],
+   "given": [],
+   "extra": [
+    "FON",
+    "RA"
+   ],
+   "say": "mentol"
+  },
+  {
+   "visual": {
+    "emoji": "⌨️"
+   },
+   "parts": [
+    "PA",
+    "PAN",
+    "KE",
+    "KUN",
+    "CI"
+   ],
+   "given": [],
+   "extra": [
+    "TA"
+   ],
+   "say": "papan kekunci"
+  }
+ ],
+ "rounds": 12
+}
