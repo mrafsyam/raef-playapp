@@ -1,7 +1,7 @@
 {
  "id": "world_flags",
  "template": "pick",
- "rounds": 6,
+ "rounds": 20,
  "title": {
   "ms": "Bendera Dunia",
   "en": "World Flags",

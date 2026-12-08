@@ -2,7 +2,7 @@
  "id": "en_spell",
  "template": "build_word",
  "lang": "en",
- "rounds": 5,
+ "rounds": 20,
  "title": {
   "ms": "Eja Perkataan",
   "en": "Spell It",

@@ -2,7 +2,7 @@
  "id": "en_first_letter",
  "template": "pick",
  "lang": "en",
- "rounds": 6,
+ "rounds": 20,
  "title": {
   "ms": "First Letter",
   "en": "First Letter",

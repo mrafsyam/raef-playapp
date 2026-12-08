@@ -17,7 +17,7 @@ Finishing games earns stars (1–3 per game), and stars unlock the next place:
 | 🏮 Batu Pahat | Simple Hanzi, 一–十 numbers, Listen & Pick | 10 ⭐ |
 | 🌉 Muar | Map of Malaysia, State Flags, Match the Flags | 14 ⭐ |
 | 🚢 Melaka | World Map, World Flags, Explorer Quiz | 18 ⭐ |
-| 🎒 First Year Kindergarten | Mini Test (10 mixed questions + certificate) | 22 ⭐ |
+| 🎒 First Year Kindergarten | Mini Test (20 mixed questions + certificate) | 22 ⭐ |
 
 Every sticker earned goes into Raef's backpack (sticker album).
 

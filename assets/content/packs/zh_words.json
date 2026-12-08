@@ -2,7 +2,7 @@
  "id": "zh_words",
  "template": "pick",
  "lang": "zh",
- "rounds": 6,
+ "rounds": 20,
  "title": {
   "ms": "Dengar & Pilih",
   "en": "Listen & Pick",

@@ -56,7 +56,7 @@ for word, syl, emo in SYL_WORDS:
     extra = others(ALL_SYL, 2, syl[missing].lower())
     suku.append({'visual': {'emoji': emo}, 'parts': syl, 'given': list(range(missing)), 'extra': extra, 'say': word})
 write_pack({
-    'id': 'bm_suku_kata', 'template': 'build_word', 'lang': 'ms', 'rounds': 6,
+    'id': 'bm_suku_kata', 'template': 'build_word', 'lang': 'ms', 'rounds': 20,
     'title': L('Suku Kata', 'Syllables (BM)', '马来语音节'), 'icon': '🧩', 'sticker': '🦌',
     'instruction': L('Lengkapkan perkataan ikut gambar!', 'Finish the Malay word for the picture!', '看图完成马来语单词!'),
     'items': suku,
@@ -72,7 +72,7 @@ for word, syl, emo in two:
                             [w for w, _ in opts_w].index(word),
                             say=f'{syl[0]}, {syl[1]}', sayAfter=word))
 write_pack({
-    'id': 'bm_cantum', 'template': 'pick', 'lang': 'ms', 'rounds': 6,
+    'id': 'bm_cantum', 'template': 'pick', 'lang': 'ms', 'rounds': 20,
     'title': L('Cantum Suku Kata', 'Join Syllables', '拼音节'), 'icon': '➕', 'sticker': '🧸',
     'instruction': L('Cantumkan suku kata. Pilih perkataan yang betul!', 'Join the syllables. Pick the right word!', '把音节拼起来,选出正确的词!'),
     'items': cantum,
@@ -99,7 +99,7 @@ for word, split, emo in EJA_BM:
     extra = others([x for x in EJA_SYL if x not in parts], 3 if len(parts) <= 2 else 2, None)
     eja.append({'visual': {'emoji': emo}, 'parts': parts, 'given': [], 'extra': extra, 'say': word})
 write_pack({
-    'id': 'bm_eja', 'template': 'build_word', 'lang': 'ms', 'rounds': 6,
+    'id': 'bm_eja', 'template': 'build_word', 'lang': 'ms', 'rounds': 20,
     'title': L('Eja Suku Kata', 'Spell by Syllables (BM)', '马来语拼读'), 'icon': '🔤', 'sticker': '🚲',
     'instruction': L('Dengar, kemudian eja ikut suku kata!', 'Listen, then spell the Malay word by syllables!', '听一听,按音节拼出马来语单词!'),
     'items': eja,
@@ -118,7 +118,7 @@ for word, syl, emo in BM_WORDS:
     awal.append(pick_item({'text': ch + ch.lower()}, [{'emoji': e} for _, e in opts],
                           [w for w, _ in opts].index(word), say=ch, optionSay=[w for w, _ in opts]))
 write_pack({
-    'id': 'bm_huruf_awal', 'template': 'pick', 'lang': 'ms', 'rounds': 6,
+    'id': 'bm_huruf_awal', 'template': 'pick', 'lang': 'ms', 'rounds': 20,
     'title': L('Huruf Awal', 'First Letter (BM)', '首字母(马来语)'), 'icon': '🅱️', 'sticker': '🐝',
     'instruction': L('Gambar mana bermula dengan huruf ini?', 'Which picture starts with this letter in Malay?', '哪个图片的马来语以这个字母开头?'),
     'items': awal,
@@ -153,7 +153,7 @@ for s, name in SHAPES:
                         instruction=L('Tekan bentuk {label}!', 'Tap the {label}!', '点一点{label}!'),
                         label=name, say=name, optionSay=[o[1] for o in opts]))
 write_pack({
-    'id': 'warna_bentuk', 'template': 'pick', 'rounds': 6,
+    'id': 'warna_bentuk', 'template': 'pick', 'rounds': 20,
     'title': L('Warna & Bentuk', 'Colours & Shapes', '颜色和形状'), 'icon': '🎨', 'sticker': '🌈',
     'instruction': L('Tekan yang betul!', 'Tap the right one!', '点正确的!'),
     'items': wb,
@@ -172,7 +172,7 @@ for n in range(1, 11):
         kira.append(pick_item({'emoji': e, 'count': n}, [{'text': str(o)} for o in opts], opts.index(n),
                               optionSay=[NUM_WORDS[o] for o in opts]))
 write_pack({
-    'id': 'kira', 'template': 'pick', 'rounds': 6,
+    'id': 'kira', 'template': 'pick', 'rounds': 20,
     'title': L('Jom Kira', "Let's Count", '数一数'), 'icon': '🔢', 'sticker': '🎈',
     'instruction': L('Ada berapa? Kira dan tekan nombornya.', 'How many? Count and tap the number.', '有几个?数一数,点出数字。'),
     'items': kira,
@@ -193,7 +193,7 @@ for i in range(30):
                                       '点出最大的数字!' if big else '点出最小的数字!'),
                         optionSay=[str(n) for n in nums], shuffle=False))
 write_pack({
-    'id': 'besar_kecil', 'template': 'pick', 'rounds': 6,
+    'id': 'besar_kecil', 'template': 'pick', 'rounds': 20,
     'title': L('Besar & Kecil', 'Big & Small', '大和小'), 'icon': '🐘', 'sticker': '🐭',
     'instruction': L('Bandingkan nombor!', 'Compare the numbers!', '比一比数字!'),
     'items': bk,
@@ -214,7 +214,7 @@ for i in range(30):
     random.shuffle(opts)
     tt.append(pick_item(prompt, [{'text': str(o)} for o in opts], opts.index(ans), say=say, optionSay=[str(o) for o in opts]))
 write_pack({
-    'id': 'tambah_tolak', 'template': 'pick', 'rounds': 6,
+    'id': 'tambah_tolak', 'template': 'pick', 'rounds': 20,
     'title': L('Tambah & Tolak', 'Add & Take Away', '加法和减法'), 'icon': '➕', 'sticker': '🧮',
     'instruction': L('Berapa jawapannya?', "What's the answer?", '答案是多少?'),
     'items': tt,
@@ -234,7 +234,7 @@ for word, emo in EN_EVERYDAY:
     extra = others([c for c in ALPHA if c not in letters], 1 if len(letters) >= 5 else 2, None)
     ev.append({'visual': {'emoji': emo}, 'parts': letters, 'given': [0] if len(letters) >= 6 else [], 'extra': extra, 'say': word})
 write_pack({
-    'id': 'en_everyday', 'template': 'build_word', 'lang': 'en', 'rounds': 6,
+    'id': 'en_everyday', 'template': 'build_word', 'lang': 'en', 'rounds': 20,
     'title': L('Eja Perkataan Harian', 'Spell Everyday Words', '拼日常单词'), 'icon': '🛋️', 'sticker': '🦜',
     'instruction': L('Dengar, kemudian eja perkataan (English).', 'Listen, then spell the word.', '听一听,拼出英文单词。'),
     'items': ev,
@@ -258,7 +258,7 @@ for word, emo in EN_WORDS:
     fl.append(pick_item({'text': ch + ch.lower()}, [{'emoji': e} for _, e in opts], [w for w, _ in opts].index(word),
                         say=ch, optionSay=[w for w, _ in opts]))
 write_pack({
-    'id': 'en_first_letter', 'template': 'pick', 'lang': 'en', 'rounds': 6,
+    'id': 'en_first_letter', 'template': 'pick', 'lang': 'en', 'rounds': 20,
     'title': L('First Letter', 'First Letter', '首字母'), 'icon': '🅲', 'sticker': '🐱',
     'instruction': L('Gambar mana bermula dengan huruf ini (English)?', 'Which picture begins with this letter?', '哪个图片的英文以这个字母开头?'),
     'items': fl,
@@ -272,7 +272,7 @@ for word, emo in EN_WORDS:
     given = [0] if len(letters) >= 5 else []
     spell.append({'visual': {'emoji': emo}, 'parts': letters, 'given': given, 'extra': [], 'say': word})
 write_pack({
-    'id': 'en_spell', 'template': 'build_word', 'lang': 'en', 'rounds': 5,
+    'id': 'en_spell', 'template': 'build_word', 'lang': 'en', 'rounds': 20,
     'title': L('Eja Perkataan', 'Spell It', '拼单词'), 'icon': '✏️', 'sticker': '🐯',
     'instruction': L('Susun huruf untuk eja perkataan (English).', 'Put the letters in order to spell the word.', '排好字母拼出英文单词。'),
     'items': spell,
@@ -286,7 +286,7 @@ for word, emo in cvc:
     words.append(pick_item({'text': word}, [{'emoji': e} for _, e in opts], [w for w, _ in opts].index(word),
                            say=word, optionSay=[w for w, _ in opts]))
 write_pack({
-    'id': 'en_words', 'template': 'pick', 'lang': 'en', 'rounds': 6,
+    'id': 'en_words', 'template': 'pick', 'lang': 'en', 'rounds': 20,
     'title': L('Baca & Padan', 'Read & Match', '读一读'), 'icon': '📖', 'sticker': '🐸',
     'instruction': L('Baca perkataan. Tekan gambar yang betul.', 'Read the word. Tap the right picture.', '读单词,点正确的图片。'),
     'items': words,
@@ -306,7 +306,7 @@ for h, py, emo in HANZI:
     random.shuffle(opts)
     hz.append(pick_item({'text': h, 'sub': py}, [{'emoji': e} for _, e in opts], [x for x, _ in opts].index(h), say=h, optionSay=[x for x, _ in opts]))
 write_pack({
-    'id': 'zh_hanzi', 'template': 'pick', 'lang': 'zh', 'rounds': 6,
+    'id': 'zh_hanzi', 'template': 'pick', 'lang': 'zh', 'rounds': 20,
     'title': L('Hanzi Mudah', 'Simple Hanzi', '简单汉字'), 'icon': '🀄', 'sticker': '🐼',
     'instruction': L('Apa maksud huruf Cina ini? Tekan gambarnya.', 'What does this Chinese character mean? Tap the picture.', '这个字是什么意思?点图片。'),
     'items': hz,
@@ -318,7 +318,7 @@ for i in range(10):
     ns = random.sample(range(1, 11), 4)
     zn.append({'pairs': [[{'text': ZH_NUM[n - 1]}, {'text': str(n)}] for n in ns], 'say': [ZH_NUM[n - 1] for n in ns]})
 write_pack({
-    'id': 'zh_numbers', 'template': 'match', 'lang': 'zh', 'rounds': 4,
+    'id': 'zh_numbers', 'template': 'match', 'lang': 'zh', 'rounds': 20,
     'title': L('Nombor Cina 一 - 十', 'Chinese Numbers 一 - 十', '数字 一 至 十'), 'icon': '🧧', 'sticker': '🏮',
     'instruction': L('Padankan nombor Cina dengan nombor.', 'Match the Chinese number with the number.', '把汉字数字和数字配对。'),
     'items': zn,
@@ -336,7 +336,7 @@ for w, py, emo in ZH_WORDS:
     zw.append(pick_item({'listen': True}, [{'emoji': e} for _, e in opts], [x for x, _ in opts].index(w), say=w,
                         optionSay=[x for x, _ in opts], sayAfter=w))
 write_pack({
-    'id': 'zh_words', 'template': 'pick', 'lang': 'zh', 'rounds': 6,
+    'id': 'zh_words', 'template': 'pick', 'lang': 'zh', 'rounds': 20,
     'title': L('Dengar & Pilih', 'Listen & Pick', '听一听'), 'icon': '👂', 'sticker': '🐉',
     'instruction': L('Dengar perkataan Cina. Tekan gambar yang betul.', 'Listen to the Chinese word. Tap the right picture.', '听词语,点正确的图片。'),
     'items': zw,
@@ -362,7 +362,7 @@ for sid, *_ in STATES:
     sf.append(pick_item({'text': sname[sid]}, [flag(o) for o in opts], opts.index(sid), label=sname[sid], say=sname[sid],
                         optionSay=[sname[o] for o in opts]))
 write_pack({
-    'id': 'my_state_flags', 'template': 'pick', 'rounds': 6,
+    'id': 'my_state_flags', 'template': 'pick', 'rounds': 20,
     'title': L('Bendera Negeri', 'State Flags', '州旗'), 'icon': '🚩', 'sticker': '🎌',
     'instruction': L('Mana bendera {label}?', 'Which is the flag of {label}?', '哪一个是{label}的州旗?'),
     'items': sf,
@@ -372,7 +372,7 @@ mp = []
 for sid, *_ in STATES:
     mp.append({'target': sid, 'label': sname[sid], 'hint': flag(sid), 'say': sname[sid]})
 write_pack({
-    'id': 'my_map', 'template': 'map', 'rounds': 6,
+    'id': 'my_map', 'template': 'map', 'rounds': 20,
     'title': L('Peta Malaysia', 'Map of Malaysia', '马来西亚地图'), 'icon': '🗺️', 'sticker': '🚂',
     'instruction': L('Tekan negeri {label} pada peta!', 'Tap {label} on the map!', '在地图上点{label}!'),
     'map': 'maps/malaysia_states.json', 'mapPortrait': 'maps/malaysia_states_portrait.json', 'regions': sname,
@@ -386,7 +386,7 @@ for i in range(8):
     pick4 = random.sample(ids, 4)
     mf.append({'pairs': [[{'text': sname[s]}, flag(s)] for s in pick4], 'say': [sname[s] for s in pick4]})
 write_pack({
-    'id': 'my_flag_match', 'template': 'match', 'rounds': 3,
+    'id': 'my_flag_match', 'template': 'match', 'rounds': 20,
     'title': L('Padan Bendera', 'Match the Flags', '州旗配对'), 'icon': '🧷', 'sticker': '🏳️',
     'instruction': L('Padankan nama negeri dengan benderanya.', 'Match each state with its flag.', '把州名和州旗配对。'),
     'items': mf,
@@ -416,7 +416,7 @@ for code in codes:
     wf.append(pick_item({'text': cname[code]}, [{'svg': f'flags/world/{o}.svg'} for o in opts], opts.index(code),
                         label=cname[code], say=cname[code], optionSay=[cname[o] for o in opts], optionAspect=1.2))
 write_pack({
-    'id': 'world_flags', 'template': 'pick', 'rounds': 6,
+    'id': 'world_flags', 'template': 'pick', 'rounds': 20,
     'title': L('Bendera Dunia', 'World Flags', '世界国旗'), 'icon': '🏳️', 'sticker': '✈️',
     'instruction': L('Mana bendera {label}?', 'Which is the flag of {label}?', '哪一个是{label}的国旗?'),
     'items': wf,
@@ -432,7 +432,7 @@ for cid, nm, animal in CONT:
     wm.append({'target': cid, 'label': nm, 'hint': {'emoji': animal}, 'say': nm})
     wm.append({'target': cid, 'label': nm, 'hint': {'emoji': animal}, 'say': nm})
 write_pack({
-    'id': 'world_map', 'template': 'map', 'rounds': 6,
+    'id': 'world_map', 'template': 'map', 'rounds': 20,
     'title': L('Peta Dunia', 'World Map', '世界地图'), 'icon': '🌍', 'sticker': '🌏',
     'instruction': L('Tekan benua {label}!', 'Tap {label}!', '点{label}!'),
     'map': 'maps/world_continents.json', 'regions': {c[0]: c[1] for c in CONT}, 'colors': CONT_COLORS,
@@ -443,17 +443,17 @@ write_pack({
 write_pack({
     'id': 'ujian_mini', 'template': 'test',
     'title': L('Ujian Mini', 'Mini Test', '小测验'), 'icon': '📝', 'sticker': '🏅',
-    'instruction': L('Jawab 10 soalan!', 'Answer 10 questions!', '回答10道题!'),
-    'sources': [{'pack': 'bm_eja', 'n': 2}, {'pack': 'bm_cantum', 'n': 1}, {'pack': 'en_first_letter', 'n': 2},
-                {'pack': 'en_everyday', 'n': 1}, {'pack': 'besar_kecil', 'n': 2}, {'pack': 'tambah_tolak', 'n': 1},
-                {'pack': 'zh_hanzi', 'n': 1}],
+    'instruction': L('Jawab 20 soalan!', 'Answer 20 questions!', '回答20道题!'),
+    'sources': [{'pack': 'bm_eja', 'n': 4}, {'pack': 'bm_cantum', 'n': 2}, {'pack': 'en_first_letter', 'n': 4},
+                {'pack': 'en_everyday', 'n': 2}, {'pack': 'besar_kecil', 'n': 4}, {'pack': 'tambah_tolak', 'n': 2},
+                {'pack': 'zh_hanzi', 'n': 2}],
     'items': [],
 })
 write_pack({
     'id': 'ujian_geografi', 'template': 'test',
     'title': L('Kuiz Pengembara', 'Explorer Quiz', '探险家小测验'), 'icon': '🧭', 'sticker': '🧭',
     'instruction': L('Jawab soalan!', 'Answer the questions!', '回答问题!'),
-    'sources': [{'pack': 'my_state_flags', 'n': 3}, {'pack': 'my_map', 'n': 2}, {'pack': 'world_flags', 'n': 3}, {'pack': 'world_map', 'n': 2}],
+    'sources': [{'pack': 'my_state_flags', 'n': 6}, {'pack': 'my_map', 'n': 4}, {'pack': 'world_flags', 'n': 6}, {'pack': 'world_map', 'n': 4}],
     'items': [],
 })
 
