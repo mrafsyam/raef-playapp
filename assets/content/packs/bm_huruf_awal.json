@@ -22,21 +22,21 @@
    },
    "options": [
     {
+     "emoji": "🔑"
+    },
+    {
      "emoji": "🦌"
     },
     {
-     "emoji": "🚌"
-    },
-    {
-     "emoji": "🚢"
+     "emoji": "✋"
     }
    ],
-   "answer": 0,
+   "answer": 1,
    "say": "R",
    "optionSay": [
+    "Kunci",
     "Rusa",
-    "Bas",
-    "Kapal"
+    "Tangan"
    ]
   },
   {
@@ -45,21 +45,21 @@
    },
    "options": [
     {
-     "emoji": "✋"
-    },
-    {
-     "emoji": "🎂"
-    },
-    {
      "emoji": "🚚"
+    },
+    {
+     "emoji": "🐯"
+    },
+    {
+     "emoji": "🍍"
     }
    ],
-   "answer": 2,
+   "answer": 0,
    "say": "L",
    "optionSay": [
-    "Tangan",
-    "Kek",
-    "Lori"
+    "Lori",
+    "Harimau",
+    "Nanas"
    ]
   },
   {
@@ -71,18 +71,18 @@
      "emoji": "👕"
     },
     {
-     "emoji": "🥄"
+     "emoji": "🦆"
     },
     {
-     "emoji": "☂️"
+     "emoji": "👟"
     }
    ],
    "answer": 0,
    "say": "B",
    "optionSay": [
     "Baju",
-    "Sudu",
-    "Payung"
+    "Itik",
+    "Kasut"
    ]
   },
   {
@@ -91,21 +91,21 @@
    },
    "options": [
     {
-     "emoji": "🐔"
-    },
-    {
-     "emoji": "🪁"
+     "emoji": "🚚"
     },
     {
      "emoji": "🧀"
+    },
+    {
+     "emoji": "🪁"
     }
    ],
-   "answer": 2,
+   "answer": 1,
    "say": "K",
    "optionSay": [
-    "Ayam",
-    "Wau",
-    "Keju"
+    "Lori",
+    "Keju",
+    "Wau"
    ]
   },
   {
@@ -114,21 +114,21 @@
    },
    "options": [
     {
-     "emoji": "⏰"
+     "emoji": "🎂"
     },
     {
      "emoji": "🦷"
     },
     {
-     "emoji": "📖"
+     "emoji": "🪁"
     }
    ],
    "answer": 1,
    "say": "G",
    "optionSay": [
-    "Jam",
+    "Kek",
     "Gigi",
-    "Buku"
+    "Wau"
    ]
   },
   {
@@ -137,44 +137,44 @@
    },
    "options": [
     {
+     "emoji": "🐔"
+    },
+    {
+     "emoji": "🍌"
+    },
+    {
      "emoji": "⚽"
+    }
+   ],
+   "answer": 2,
+   "say": "B",
+   "optionSay": [
+    "Ayam",
+    "Pisang",
+    "Bola"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "Bb"
+   },
+   "options": [
+    {
+     "emoji": "📖"
     },
     {
-     "emoji": "🥛"
+     "emoji": "🐔"
     },
     {
-     "emoji": "⏰"
+     "emoji": "🐴"
     }
    ],
    "answer": 0,
    "say": "B",
    "optionSay": [
-    "Bola",
-    "Susu",
-    "Jam"
-   ]
-  },
-  {
-   "prompt": {
-    "text": "Bb"
-   },
-   "options": [
-    {
-     "emoji": "🚚"
-    },
-    {
-     "emoji": "📖"
-    },
-    {
-     "emoji": "☂️"
-    }
-   ],
-   "answer": 1,
-   "say": "B",
-   "optionSay": [
-    "Lori",
     "Buku",
-    "Payung"
+    "Ayam",
+    "Kuda"
    ]
   },
   {
@@ -183,21 +183,21 @@
    },
    "options": [
     {
-     "emoji": "🐴"
+     "emoji": "🏠"
     },
     {
      "emoji": "🍞"
     },
     {
-     "emoji": "🐘"
+     "emoji": "🐴"
     }
    ],
-   "answer": 0,
+   "answer": 2,
    "say": "K",
    "optionSay": [
-    "Kuda",
+    "Rumah",
     "Roti",
-    "Gajah"
+    "Kuda"
    ]
   },
   {
@@ -206,21 +206,21 @@
    },
    "options": [
     {
-     "emoji": "💡"
+     "emoji": "🥛"
     },
     {
      "emoji": "🧢"
     },
     {
-     "emoji": "🍎"
+     "emoji": "🐟"
     }
    ],
    "answer": 1,
    "say": "T",
    "optionSay": [
-    "Lampu",
+    "Susu",
     "Topi",
-    "Epal"
+    "Ikan"
    ]
   },
   {
@@ -232,18 +232,18 @@
      "emoji": "🍞"
     },
     {
-     "emoji": "🚌"
+     "emoji": "🍍"
     },
     {
-     "emoji": "📖"
+     "emoji": "🐍"
     }
    ],
    "answer": 0,
    "say": "R",
    "optionSay": [
     "Roti",
-    "Bas",
-    "Buku"
+    "Nanas",
+    "Ular"
    ]
   },
   {
@@ -255,18 +255,18 @@
      "emoji": "🥛"
     },
     {
-     "emoji": "✋"
+     "emoji": "🐱"
     },
     {
-     "emoji": "⭐"
+     "emoji": "🦆"
     }
    ],
    "answer": 0,
    "say": "S",
    "optionSay": [
     "Susu",
-    "Tangan",
-    "Bintang"
+    "Kucing",
+    "Itik"
    ]
   },
   {
@@ -275,21 +275,21 @@
    },
    "options": [
     {
-     "emoji": "🐔"
+     "emoji": "🥛"
     },
     {
      "emoji": "🦶"
     },
     {
-     "emoji": "🦆"
+     "emoji": "⏰"
     }
    ],
    "answer": 1,
    "say": "K",
    "optionSay": [
-    "Ayam",
+    "Susu",
     "Kaki",
-    "Itik"
+    "Jam"
    ]
   },
   {
@@ -298,21 +298,21 @@
    },
    "options": [
     {
-     "emoji": "👟"
+     "emoji": "🐱"
     },
     {
      "emoji": "👁️"
     },
     {
-     "emoji": "🐘"
+     "emoji": "👕"
     }
    ],
    "answer": 1,
    "say": "M",
    "optionSay": [
-    "Kasut",
+    "Kucing",
     "Mata",
-    "Gajah"
+    "Baju"
    ]
   },
   {
@@ -321,21 +321,21 @@
    },
    "options": [
     {
-     "emoji": "🦶"
-    },
-    {
-     "emoji": "🚗"
+     "emoji": "🐝"
     },
     {
      "emoji": "🌸"
+    },
+    {
+     "emoji": "🥛"
     }
    ],
-   "answer": 2,
+   "answer": 1,
    "say": "B",
    "optionSay": [
-    "Kaki",
-    "Kereta",
-    "Bunga"
+    "Lebah",
+    "Bunga",
+    "Susu"
    ]
   },
   {
@@ -344,21 +344,21 @@
    },
    "options": [
     {
-     "emoji": "🍎"
+     "emoji": "⭐"
+    },
+    {
+     "emoji": "🌸"
     },
     {
      "emoji": "🍌"
-    },
-    {
-     "emoji": "🐘"
     }
    ],
-   "answer": 1,
+   "answer": 2,
    "say": "P",
    "optionSay": [
-    "Epal",
-    "Pisang",
-    "Gajah"
+    "Bintang",
+    "Bunga",
+    "Pisang"
    ]
   },
   {
@@ -367,21 +367,21 @@
    },
    "options": [
     {
+     "emoji": "🐝"
+    },
+    {
      "emoji": "🚗"
     },
     {
-     "emoji": "⭐"
-    },
-    {
-     "emoji": "🐟"
+     "emoji": "🌙"
     }
    ],
-   "answer": 0,
+   "answer": 1,
    "say": "K",
    "optionSay": [
+    "Lebah",
     "Kereta",
-    "Bintang",
-    "Ikan"
+    "Bulan"
    ]
   },
   {
@@ -390,21 +390,21 @@
    },
    "options": [
     {
-     "emoji": "🐘"
+     "emoji": "⚽"
+    },
+    {
+     "emoji": "🦶"
     },
     {
      "emoji": "🏠"
-    },
-    {
-     "emoji": "⚽"
     }
    ],
-   "answer": 1,
+   "answer": 2,
    "say": "R",
    "optionSay": [
-    "Gajah",
-    "Rumah",
-    "Bola"
+    "Bola",
+    "Kaki",
+    "Rumah"
    ]
   },
   {
@@ -413,21 +413,21 @@
    },
    "options": [
     {
-     "emoji": "🎂"
-    },
-    {
      "emoji": "🐟"
     },
     {
-     "emoji": "👟"
+     "emoji": "⭐"
+    },
+    {
+     "emoji": "⚽"
     }
    ],
-   "answer": 1,
+   "answer": 0,
    "say": "I",
    "optionSay": [
-    "Kek",
     "Ikan",
-    "Kasut"
+    "Bintang",
+    "Bola"
    ]
   },
   {
@@ -436,21 +436,21 @@
    },
    "options": [
     {
+     "emoji": "🐝"
+    },
+    {
      "emoji": "🐔"
     },
     {
-     "emoji": "🧢"
-    },
-    {
-     "emoji": "☂️"
+     "emoji": "⏰"
     }
    ],
-   "answer": 0,
+   "answer": 1,
    "say": "A",
    "optionSay": [
+    "Lebah",
     "Ayam",
-    "Topi",
-    "Payung"
+    "Jam"
    ]
   },
   {
@@ -462,18 +462,18 @@
      "emoji": "🐱"
     },
     {
-     "emoji": "👁️"
+     "emoji": "🍎"
     },
     {
-     "emoji": "🦷"
+     "emoji": "🥛"
     }
    ],
    "answer": 0,
    "say": "K",
    "optionSay": [
     "Kucing",
-    "Mata",
-    "Gigi"
+    "Epal",
+    "Susu"
    ]
   },
   {
@@ -482,21 +482,21 @@
    },
    "options": [
     {
+     "emoji": "🍌"
+    },
+    {
+     "emoji": "🧀"
+    },
+    {
      "emoji": "💡"
-    },
-    {
-     "emoji": "🐴"
-    },
-    {
-     "emoji": "🏠"
     }
    ],
-   "answer": 0,
+   "answer": 2,
    "say": "L",
    "optionSay": [
-    "Lampu",
-    "Kuda",
-    "Rumah"
+    "Pisang",
+    "Keju",
+    "Lampu"
    ]
   },
   {
@@ -505,21 +505,21 @@
    },
    "options": [
     {
-     "emoji": "🧢"
-    },
-    {
-     "emoji": "🐔"
-    },
-    {
      "emoji": "☂️"
+    },
+    {
+     "emoji": "🥚"
+    },
+    {
+     "emoji": "🐍"
     }
    ],
-   "answer": 2,
+   "answer": 0,
    "say": "P",
    "optionSay": [
-    "Topi",
-    "Ayam",
-    "Payung"
+    "Payung",
+    "Telur",
+    "Ular"
    ]
   },
   {
@@ -531,18 +531,18 @@
      "emoji": "🌙"
     },
     {
-     "emoji": "🐘"
+     "emoji": "🚚"
     },
     {
-     "emoji": "🚢"
+     "emoji": "🧀"
     }
    ],
    "answer": 0,
    "say": "B",
    "optionSay": [
     "Bulan",
-    "Gajah",
-    "Kapal"
+    "Lori",
+    "Keju"
    ]
   },
   {
@@ -554,18 +554,18 @@
      "emoji": "👟"
     },
     {
-     "emoji": "🚚"
+     "emoji": "☂️"
     },
     {
-     "emoji": "🦷"
+     "emoji": "📖"
     }
    ],
    "answer": 0,
    "say": "K",
    "optionSay": [
     "Kasut",
-    "Lori",
-    "Gigi"
+    "Payung",
+    "Buku"
    ]
   },
   {
@@ -574,21 +574,21 @@
    },
    "options": [
     {
-     "emoji": "🧀"
-    },
-    {
-     "emoji": "🔑"
-    },
-    {
      "emoji": "🍎"
+    },
+    {
+     "emoji": "🐟"
+    },
+    {
+     "emoji": "✋"
     }
    ],
-   "answer": 2,
+   "answer": 0,
    "say": "E",
    "optionSay": [
-    "Keju",
-    "Kunci",
-    "Epal"
+    "Epal",
+    "Ikan",
+    "Tangan"
    ]
   },
   {
@@ -597,21 +597,21 @@
    },
    "options": [
     {
-     "emoji": "☂️"
+     "emoji": "🥄"
+    },
+    {
+     "emoji": "🚌"
     },
     {
      "emoji": "🐘"
-    },
-    {
-     "emoji": "🐍"
     }
    ],
-   "answer": 1,
+   "answer": 2,
    "say": "G",
    "optionSay": [
-    "Payung",
-    "Gajah",
-    "Ular"
+    "Sudu",
+    "Bas",
+    "Gajah"
    ]
   },
   {
@@ -620,21 +620,21 @@
    },
    "options": [
     {
-     "emoji": "🍎"
+     "emoji": "🐘"
     },
     {
      "emoji": "🦆"
     },
     {
-     "emoji": "🚗"
+     "emoji": "🍎"
     }
    ],
    "answer": 1,
    "say": "I",
    "optionSay": [
-    "Epal",
+    "Gajah",
     "Itik",
-    "Kereta"
+    "Epal"
    ]
   },
   {
@@ -643,21 +643,21 @@
    },
    "options": [
     {
-     "emoji": "🦆"
+     "emoji": "🍍"
     },
     {
      "emoji": "🔑"
     },
     {
-     "emoji": "🐔"
+     "emoji": "✋"
     }
    ],
    "answer": 1,
    "say": "K",
    "optionSay": [
-    "Itik",
+    "Nanas",
     "Kunci",
-    "Ayam"
+    "Tangan"
    ]
   },
   {
@@ -666,21 +666,21 @@
    },
    "options": [
     {
-     "emoji": "🍌"
+     "emoji": "🔑"
     },
     {
      "emoji": "⭐"
     },
     {
-     "emoji": "🐝"
+     "emoji": "🏠"
     }
    ],
    "answer": 1,
    "say": "B",
    "optionSay": [
-    "Pisang",
+    "Kunci",
     "Bintang",
-    "Lebah"
+    "Rumah"
    ]
   },
   {
@@ -689,21 +689,21 @@
    },
    "options": [
     {
-     "emoji": "🐯"
-    },
-    {
      "emoji": "🚢"
     },
     {
-     "emoji": "👁️"
+     "emoji": "🐟"
+    },
+    {
+     "emoji": "🦆"
     }
    ],
-   "answer": 1,
+   "answer": 0,
    "say": "K",
    "optionSay": [
-    "Harimau",
     "Kapal",
-    "Mata"
+    "Ikan",
+    "Itik"
    ]
   },
   {
@@ -712,21 +712,21 @@
    },
    "options": [
     {
-     "emoji": "🚢"
+     "emoji": "🦷"
     },
     {
      "emoji": "🥚"
     },
     {
-     "emoji": "👟"
+     "emoji": "🥄"
     }
    ],
    "answer": 1,
    "say": "T",
    "optionSay": [
-    "Kapal",
+    "Gigi",
     "Telur",
-    "Kasut"
+    "Sudu"
    ]
   },
   {
@@ -735,21 +735,21 @@
    },
    "options": [
     {
-     "emoji": "🌸"
-    },
-    {
-     "emoji": "🧀"
-    },
-    {
      "emoji": "⏰"
+    },
+    {
+     "emoji": "🚚"
+    },
+    {
+     "emoji": "🐝"
     }
    ],
-   "answer": 2,
+   "answer": 0,
    "say": "J",
    "optionSay": [
-    "Bunga",
-    "Keju",
-    "Jam"
+    "Jam",
+    "Lori",
+    "Lebah"
    ]
   },
   {
@@ -758,21 +758,21 @@
    },
    "options": [
     {
-     "emoji": "🐘"
-    },
-    {
-     "emoji": "🐯"
-    },
-    {
      "emoji": "🐝"
+    },
+    {
+     "emoji": "⏰"
+    },
+    {
+     "emoji": "🐍"
     }
    ],
-   "answer": 2,
+   "answer": 0,
    "say": "L",
    "optionSay": [
-    "Gajah",
-    "Harimau",
-    "Lebah"
+    "Lebah",
+    "Jam",
+    "Ular"
    ]
   },
   {
@@ -781,21 +781,21 @@
    },
    "options": [
     {
-     "emoji": "🧢"
+     "emoji": "⚽"
+    },
+    {
+     "emoji": "🥛"
     },
     {
      "emoji": "🐍"
-    },
-    {
-     "emoji": "👟"
     }
    ],
-   "answer": 1,
+   "answer": 2,
    "say": "U",
    "optionSay": [
-    "Topi",
-    "Ular",
-    "Kasut"
+    "Bola",
+    "Susu",
+    "Ular"
    ]
   },
   {
@@ -804,21 +804,21 @@
    },
    "options": [
     {
-     "emoji": "🌸"
-    },
-    {
-     "emoji": "🐍"
+     "emoji": "🦆"
     },
     {
      "emoji": "🍍"
+    },
+    {
+     "emoji": "🦌"
     }
    ],
-   "answer": 2,
+   "answer": 1,
    "say": "N",
    "optionSay": [
-    "Bunga",
-    "Ular",
-    "Nanas"
+    "Itik",
+    "Nanas",
+    "Rusa"
    ]
   },
   {
@@ -827,21 +827,21 @@
    },
    "options": [
     {
+     "emoji": "🥛"
+    },
+    {
+     "emoji": "🐔"
+    },
+    {
      "emoji": "✋"
-    },
-    {
-     "emoji": "⚽"
-    },
-    {
-     "emoji": "🚗"
     }
    ],
-   "answer": 0,
+   "answer": 2,
    "say": "T",
    "optionSay": [
-    "Tangan",
-    "Bola",
-    "Kereta"
+    "Susu",
+    "Ayam",
+    "Tangan"
    ]
   },
   {
@@ -850,21 +850,21 @@
    },
    "options": [
     {
-     "emoji": "🥄"
-    },
-    {
-     "emoji": "🍌"
-    },
-    {
      "emoji": "🐯"
+    },
+    {
+     "emoji": "🪁"
+    },
+    {
+     "emoji": "🐝"
     }
    ],
-   "answer": 2,
+   "answer": 0,
    "say": "H",
    "optionSay": [
-    "Sudu",
-    "Pisang",
-    "Harimau"
+    "Harimau",
+    "Wau",
+    "Lebah"
    ]
   },
   {
@@ -873,49 +873,26 @@
    },
    "options": [
     {
-     "emoji": "🎂"
-    },
-    {
-     "emoji": "🪁"
-    },
-    {
      "emoji": "🥄"
+    },
+    {
+     "emoji": "🌙"
+    },
+    {
+     "emoji": "🐝"
     }
    ],
-   "answer": 2,
+   "answer": 0,
    "say": "S",
    "optionSay": [
-    "Kek",
-    "Wau",
-    "Sudu"
+    "Sudu",
+    "Bulan",
+    "Lebah"
    ]
   },
   {
    "prompt": {
     "text": "Kk"
-   },
-   "options": [
-    {
-     "emoji": "⚽"
-    },
-    {
-     "emoji": "🍞"
-    },
-    {
-     "emoji": "🎂"
-    }
-   ],
-   "answer": 2,
-   "say": "K",
-   "optionSay": [
-    "Bola",
-    "Roti",
-    "Kek"
-   ]
-  },
-  {
-   "prompt": {
-    "text": "Bb"
    },
    "options": [
     {
@@ -925,15 +902,38 @@
      "emoji": "🦷"
     },
     {
-     "emoji": "🐔"
+     "emoji": "🎂"
     }
    ],
-   "answer": 0,
-   "say": "B",
+   "answer": 2,
+   "say": "K",
    "optionSay": [
     "Bas",
     "Gigi",
-    "Ayam"
+    "Kek"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "Bb"
+   },
+   "options": [
+    {
+     "emoji": "🐯"
+    },
+    {
+     "emoji": "🐱"
+    },
+    {
+     "emoji": "🚌"
+    }
+   ],
+   "answer": 2,
+   "say": "B",
+   "optionSay": [
+    "Harimau",
+    "Kucing",
+    "Bas"
    ]
   },
   {
@@ -942,21 +942,21 @@
    },
    "options": [
     {
+     "emoji": "⏰"
+    },
+    {
      "emoji": "🪁"
     },
     {
-     "emoji": "🐍"
-    },
-    {
-     "emoji": "💡"
+     "emoji": "🐔"
     }
    ],
-   "answer": 0,
+   "answer": 1,
    "say": "W",
    "optionSay": [
+    "Jam",
     "Wau",
-    "Ular",
-    "Lampu"
+    "Ayam"
    ]
   }
  ]

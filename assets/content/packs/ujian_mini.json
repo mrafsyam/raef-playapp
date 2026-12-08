@@ -15,7 +15,7 @@
  },
  "sources": [
   {
-   "pack": "bm_suku_kata",
+   "pack": "bm_eja",
    "n": 2
   },
   {
@@ -27,7 +27,7 @@
    "n": 2
   },
   {
-   "pack": "en_spell",
+   "pack": "en_everyday",
    "n": 1
   },
   {

@@ -23,7 +23,7 @@
    },
    "options": [
     {
-     "emoji": "🐎"
+     "emoji": "📖"
     },
     {
      "emoji": "🧍"
@@ -35,7 +35,7 @@
    "answer": 1,
    "say": "人",
    "optionSay": [
-    "马",
+    "书",
     "人",
     "猫"
    ]
@@ -47,21 +47,21 @@
    },
    "options": [
     {
-     "emoji": "🐟"
+     "emoji": "🔥"
     },
     {
      "emoji": "👄"
     },
     {
-     "emoji": "🌧️"
+     "emoji": "🧍"
     }
    ],
    "answer": 1,
    "say": "口",
    "optionSay": [
-    "鱼",
+    "火",
     "口",
-    "雨"
+    "人"
    ]
   },
   {
@@ -71,21 +71,21 @@
    },
    "options": [
     {
+     "emoji": "🔥"
+    },
+    {
      "emoji": "⛰️"
     },
     {
-     "emoji": "✋"
-    },
-    {
-     "emoji": "🐱"
+     "emoji": "🐟"
     }
    ],
-   "answer": 0,
+   "answer": 1,
    "say": "山",
    "optionSay": [
+    "火",
     "山",
-    "手",
-    "猫"
+    "鱼"
    ]
   },
   {
@@ -95,21 +95,21 @@
    },
    "options": [
     {
-     "emoji": "☀️"
-    },
-    {
      "emoji": "💧"
     },
     {
-     "emoji": "📖"
+     "emoji": "🌳"
+    },
+    {
+     "emoji": "👁️"
     }
    ],
-   "answer": 1,
+   "answer": 0,
    "say": "水",
    "optionSay": [
-    "日",
     "水",
-    "书"
+    "木",
+    "目"
    ]
   },
   {
@@ -122,18 +122,18 @@
      "emoji": "🔥"
     },
     {
-     "emoji": "☀️"
+     "emoji": "🚗"
     },
     {
-     "emoji": "🐱"
+     "emoji": "🐄"
     }
    ],
    "answer": 0,
    "say": "火",
    "optionSay": [
     "火",
-    "日",
-    "猫"
+    "车",
+    "牛"
    ]
   },
   {
@@ -143,21 +143,21 @@
    },
    "options": [
     {
-     "emoji": "🔥"
+     "emoji": "🚗"
+    },
+    {
+     "emoji": "👁️"
     },
     {
      "emoji": "🌳"
-    },
-    {
-     "emoji": "🌧️"
     }
    ],
-   "answer": 1,
+   "answer": 2,
    "say": "木",
    "optionSay": [
-    "火",
-    "木",
-    "雨"
+    "车",
+    "目",
+    "木"
    ]
   },
   {
@@ -167,17 +167,21 @@
    },
    "options": [
     {
-     "emoji": "🐎"
+     "emoji": "🔥"
     },
     {
      "emoji": "☀️"
+    },
+    {
+     "emoji": "🐄"
     }
    ],
    "answer": 1,
    "say": "日",
    "optionSay": [
-    "马",
-    "日"
+    "火",
+    "日",
+    "牛"
    ]
   },
   {
@@ -187,21 +191,17 @@
    },
    "options": [
     {
-     "emoji": "⛰️"
-    },
-    {
      "emoji": "🌙"
     },
     {
-     "emoji": "🚪"
+     "emoji": "✋"
     }
    ],
-   "answer": 1,
+   "answer": 0,
    "say": "月",
    "optionSay": [
-    "山",
     "月",
-    "门"
+    "手"
    ]
   },
   {
@@ -214,13 +214,17 @@
      "emoji": "🐑"
     },
     {
+     "emoji": "⛰️"
+    },
+    {
      "emoji": "✋"
     }
    ],
-   "answer": 1,
+   "answer": 2,
    "say": "手",
    "optionSay": [
     "羊",
+    "山",
     "手"
    ]
   },
@@ -234,18 +238,18 @@
      "emoji": "👁️"
     },
     {
-     "emoji": "🐟"
+     "emoji": "🌧️"
     },
     {
-     "emoji": "🔥"
+     "emoji": "🌳"
     }
    ],
    "answer": 0,
    "say": "目",
    "optionSay": [
     "目",
-    "鱼",
-    "火"
+    "雨",
+    "木"
    ]
   },
   {
@@ -255,21 +259,17 @@
    },
    "options": [
     {
+     "emoji": "🧍"
+    },
+    {
      "emoji": "🐟"
-    },
-    {
-     "emoji": "🌧️"
-    },
-    {
-     "emoji": "🐦"
     }
    ],
-   "answer": 0,
+   "answer": 1,
    "say": "鱼",
    "optionSay": [
-    "鱼",
-    "雨",
-    "鸟"
+    "人",
+    "鱼"
    ]
   },
   {
@@ -279,21 +279,17 @@
    },
    "options": [
     {
+     "emoji": "🚗"
+    },
+    {
      "emoji": "🐦"
-    },
-    {
-     "emoji": "🌧️"
-    },
-    {
-     "emoji": "🐎"
     }
    ],
-   "answer": 0,
+   "answer": 1,
    "say": "鸟",
    "optionSay": [
-    "鸟",
-    "雨",
-    "马"
+    "车",
+    "鸟"
    ]
   },
   {
@@ -306,18 +302,18 @@
      "emoji": "🐎"
     },
     {
-     "emoji": "🧍"
+     "emoji": "💧"
     },
     {
-     "emoji": "📖"
+     "emoji": "🐦"
     }
    ],
    "answer": 0,
    "say": "马",
    "optionSay": [
     "马",
-    "人",
-    "书"
+    "水",
+    "鸟"
    ]
   },
   {
@@ -327,21 +323,21 @@
    },
    "options": [
     {
-     "emoji": "👁️"
-    },
-    {
-     "emoji": "🚪"
+     "emoji": "🐶"
     },
     {
      "emoji": "🐄"
+    },
+    {
+     "emoji": "💧"
     }
    ],
-   "answer": 2,
+   "answer": 1,
    "say": "牛",
    "optionSay": [
-    "目",
-    "门",
-    "牛"
+    "狗",
+    "牛",
+    "水"
    ]
   },
   {
@@ -354,18 +350,18 @@
      "emoji": "🐑"
     },
     {
-     "emoji": "🚗"
+     "emoji": "👁️"
     },
     {
-     "emoji": "📖"
+     "emoji": "👄"
     }
    ],
    "answer": 0,
    "say": "羊",
    "optionSay": [
     "羊",
-    "车",
-    "书"
+    "目",
+    "口"
    ]
   },
   {
@@ -375,17 +371,21 @@
    },
    "options": [
     {
+     "emoji": "🚪"
+    },
+    {
      "emoji": "🌧️"
     },
     {
-     "emoji": "💧"
+     "emoji": "⛰️"
     }
    ],
-   "answer": 0,
+   "answer": 1,
    "say": "雨",
    "optionSay": [
+    "门",
     "雨",
-    "水"
+    "山"
    ]
   },
   {
@@ -395,21 +395,21 @@
    },
    "options": [
     {
+     "emoji": "🐟"
+    },
+    {
+     "emoji": "☀️"
+    },
+    {
      "emoji": "🌸"
-    },
-    {
-     "emoji": "👁️"
-    },
-    {
-     "emoji": "🐑"
     }
    ],
-   "answer": 0,
+   "answer": 2,
    "say": "花",
    "optionSay": [
-    "花",
-    "目",
-    "羊"
+    "鱼",
+    "日",
+    "花"
    ]
   },
   {
@@ -419,21 +419,21 @@
    },
    "options": [
     {
-     "emoji": "💧"
+     "emoji": "🐑"
     },
     {
      "emoji": "🚗"
     },
     {
-     "emoji": "🌙"
+     "emoji": "🚪"
     }
    ],
    "answer": 1,
    "say": "车",
    "optionSay": [
-    "水",
+    "羊",
     "车",
-    "月"
+    "门"
    ]
   },
   {
@@ -443,21 +443,21 @@
    },
    "options": [
     {
-     "emoji": "🌸"
-    },
-    {
-     "emoji": "🧍"
-    },
-    {
      "emoji": "🚪"
+    },
+    {
+     "emoji": "🐄"
+    },
+    {
+     "emoji": "⛰️"
     }
    ],
-   "answer": 2,
+   "answer": 0,
    "say": "门",
    "optionSay": [
-    "花",
-    "人",
-    "门"
+    "门",
+    "牛",
+    "山"
    ]
   },
   {
@@ -467,10 +467,10 @@
    },
    "options": [
     {
-     "emoji": "🐟"
+     "emoji": "🌳"
     },
     {
-     "emoji": "🔥"
+     "emoji": "🌧️"
     },
     {
      "emoji": "📖"
@@ -479,8 +479,8 @@
    "answer": 2,
    "say": "书",
    "optionSay": [
-    "鱼",
-    "火",
+    "木",
+    "雨",
     "书"
    ]
   },
@@ -491,21 +491,21 @@
    },
    "options": [
     {
+     "emoji": "✋"
+    },
+    {
+     "emoji": "🌸"
+    },
+    {
      "emoji": "🐱"
-    },
-    {
-     "emoji": "🌧️"
-    },
-    {
-     "emoji": "🌙"
     }
    ],
-   "answer": 0,
+   "answer": 2,
    "say": "猫",
    "optionSay": [
-    "猫",
-    "雨",
-    "月"
+    "手",
+    "花",
+    "猫"
    ]
   },
   {
@@ -515,21 +515,17 @@
    },
    "options": [
     {
-     "emoji": "🌳"
-    },
-    {
-     "emoji": "📖"
-    },
-    {
      "emoji": "🐶"
+    },
+    {
+     "emoji": "👄"
     }
    ],
-   "answer": 2,
+   "answer": 0,
    "say": "狗",
    "optionSay": [
-    "木",
-    "书",
-    "狗"
+    "狗",
+    "口"
    ]
   }
  ]

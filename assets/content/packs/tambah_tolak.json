@@ -17,7 +17,91 @@
  "items": [
   {
    "prompt": {
-    "text": "⚽⚽⚽⚽⚽ + ⚽⚽",
+    "text": "🐤🐤🐤🐤 + 🐤🐤🐤🐤🐤",
+    "sub": "4 + 5 = ?"
+   },
+   "options": [
+    {
+     "text": "9"
+    },
+    {
+     "text": "7"
+    },
+    {
+     "text": "10"
+    }
+   ],
+   "answer": 0,
+   "say": {
+    "ms": "4 tambah 5",
+    "en": "4 plus 5",
+    "zh": "4加5"
+   },
+   "optionSay": [
+    "9",
+    "7",
+    "10"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "🐟 + 🐟",
+    "sub": "1 + 1 = ?"
+   },
+   "options": [
+    {
+     "text": "0"
+    },
+    {
+     "text": "2"
+    },
+    {
+     "text": "3"
+    }
+   ],
+   "answer": 1,
+   "say": {
+    "ms": "1 tambah 1",
+    "en": "1 plus 1",
+    "zh": "1加1"
+   },
+   "optionSay": [
+    "0",
+    "2",
+    "3"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "⚽⚽",
+    "sub": "2 − 1 = ?"
+   },
+   "options": [
+    {
+     "text": "0"
+    },
+    {
+     "text": "4"
+    },
+    {
+     "text": "1"
+    }
+   ],
+   "answer": 2,
+   "say": {
+    "ms": "2 tolak 1",
+    "en": "2 take away 1",
+    "zh": "2减1"
+   },
+   "optionSay": [
+    "0",
+    "4",
+    "1"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "🍪🍪🍪🍪🍪 + 🍪🍪",
     "sub": "5 + 2 = ?"
    },
    "options": [
@@ -28,7 +112,7 @@
      "text": "10"
     },
     {
-     "text": "5"
+     "text": "9"
     }
    ],
    "answer": 0,
@@ -40,157 +124,17 @@
    "optionSay": [
     "7",
     "10",
-    "5"
+    "9"
    ]
   },
   {
    "prompt": {
-    "text": "⭐⭐ + ⭐",
-    "sub": "2 + 1 = ?"
+    "text": "🚗🚗🚗 + 🚗🚗🚗",
+    "sub": "3 + 3 = ?"
    },
    "options": [
-    {
-     "text": "3"
-    },
-    {
-     "text": "4"
-    },
-    {
-     "text": "1"
-    }
-   ],
-   "answer": 0,
-   "say": {
-    "ms": "2 tambah 1",
-    "en": "2 plus 1",
-    "zh": "2加1"
-   },
-   "optionSay": [
-    "3",
-    "4",
-    "1"
-   ]
-  },
-  {
-   "prompt": {
-    "text": "🍌🍌🍌🍌",
-    "sub": "4 − 3 = ?"
-   },
-   "options": [
-    {
-     "text": "1"
-    },
-    {
-     "text": "3"
-    },
-    {
-     "text": "0"
-    }
-   ],
-   "answer": 0,
-   "say": {
-    "ms": "4 tolak 3",
-    "en": "4 take away 3",
-    "zh": "4减3"
-   },
-   "optionSay": [
-    "1",
-    "3",
-    "0"
-   ]
-  },
-  {
-   "prompt": {
-    "text": "🐟🐟🐟 + 🐟",
-    "sub": "3 + 1 = ?"
-   },
-   "options": [
-    {
-     "text": "3"
-    },
     {
      "text": "6"
-    },
-    {
-     "text": "4"
-    }
-   ],
-   "answer": 2,
-   "say": {
-    "ms": "3 tambah 1",
-    "en": "3 plus 1",
-    "zh": "3加1"
-   },
-   "optionSay": [
-    "3",
-    "6",
-    "4"
-   ]
-  },
-  {
-   "prompt": {
-    "text": "⭐⭐ + ⭐⭐⭐⭐",
-    "sub": "2 + 4 = ?"
-   },
-   "options": [
-    {
-     "text": "4"
-    },
-    {
-     "text": "6"
-    },
-    {
-     "text": "3"
-    }
-   ],
-   "answer": 1,
-   "say": {
-    "ms": "2 tambah 4",
-    "en": "2 plus 4",
-    "zh": "2加4"
-   },
-   "optionSay": [
-    "4",
-    "6",
-    "3"
-   ]
-  },
-  {
-   "prompt": {
-    "text": "🌸🌸🌸🌸🌸🌸",
-    "sub": "6 − 3 = ?"
-   },
-   "options": [
-    {
-     "text": "3"
-    },
-    {
-     "text": "6"
-    },
-    {
-     "text": "4"
-    }
-   ],
-   "answer": 0,
-   "say": {
-    "ms": "6 tolak 3",
-    "en": "6 take away 3",
-    "zh": "6减3"
-   },
-   "optionSay": [
-    "3",
-    "6",
-    "4"
-   ]
-  },
-  {
-   "prompt": {
-    "text": "🐟 + 🐟",
-    "sub": "1 + 1 = ?"
-   },
-   "options": [
-    {
-     "text": "2"
     },
     {
      "text": "4"
@@ -201,136 +145,24 @@
    ],
    "answer": 0,
    "say": {
-    "ms": "1 tambah 1",
-    "en": "1 plus 1",
-    "zh": "1加1"
+    "ms": "3 tambah 3",
+    "en": "3 plus 3",
+    "zh": "3加3"
    },
    "optionSay": [
-    "2",
+    "6",
     "4",
     "5"
    ]
   },
   {
    "prompt": {
-    "text": "🐟🐟🐟 + 🐟🐟🐟🐟🐟",
-    "sub": "3 + 5 = ?"
+    "text": "⭐⭐⭐⭐⭐",
+    "sub": "5 − 3 = ?"
    },
    "options": [
-    {
-     "text": "8"
-    },
-    {
-     "text": "9"
-    },
-    {
-     "text": "6"
-    }
-   ],
-   "answer": 0,
-   "say": {
-    "ms": "3 tambah 5",
-    "en": "3 plus 5",
-    "zh": "3加5"
-   },
-   "optionSay": [
-    "8",
-    "9",
-    "6"
-   ]
-  },
-  {
-   "prompt": {
-    "text": "🍌🍌🍌🍌",
-    "sub": "4 − 3 = ?"
-   },
-   "options": [
-    {
-     "text": "3"
-    },
-    {
-     "text": "1"
-    },
     {
      "text": "4"
-    }
-   ],
-   "answer": 1,
-   "say": {
-    "ms": "4 tolak 3",
-    "en": "4 take away 3",
-    "zh": "4减3"
-   },
-   "optionSay": [
-    "3",
-    "1",
-    "4"
-   ]
-  },
-  {
-   "prompt": {
-    "text": "🐟🐟🐟🐟 + 🐟",
-    "sub": "4 + 1 = ?"
-   },
-   "options": [
-    {
-     "text": "8"
-    },
-    {
-     "text": "4"
-    },
-    {
-     "text": "5"
-    }
-   ],
-   "answer": 2,
-   "say": {
-    "ms": "4 tambah 1",
-    "en": "4 plus 1",
-    "zh": "4加1"
-   },
-   "optionSay": [
-    "8",
-    "4",
-    "5"
-   ]
-  },
-  {
-   "prompt": {
-    "text": "🌸🌸 + 🌸",
-    "sub": "2 + 1 = ?"
-   },
-   "options": [
-    {
-     "text": "5"
-    },
-    {
-     "text": "4"
-    },
-    {
-     "text": "3"
-    }
-   ],
-   "answer": 2,
-   "say": {
-    "ms": "2 tambah 1",
-    "en": "2 plus 1",
-    "zh": "2加1"
-   },
-   "optionSay": [
-    "5",
-    "4",
-    "3"
-   ]
-  },
-  {
-   "prompt": {
-    "text": "🐟🐟🐟🐟",
-    "sub": "4 − 2 = ?"
-   },
-   "options": [
-    {
-     "text": "0"
     },
     {
      "text": "5"
@@ -341,75 +173,75 @@
    ],
    "answer": 2,
    "say": {
-    "ms": "4 tolak 2",
-    "en": "4 take away 2",
-    "zh": "4减2"
+    "ms": "5 tolak 3",
+    "en": "5 take away 3",
+    "zh": "5减3"
    },
    "optionSay": [
-    "0",
+    "4",
     "5",
     "2"
    ]
   },
   {
    "prompt": {
-    "text": "🐟 + 🐟",
-    "sub": "1 + 1 = ?"
+    "text": "🚗🚗🚗🚗🚗 + 🚗🚗",
+    "sub": "5 + 2 = ?"
    },
    "options": [
     {
-     "text": "3"
+     "text": "7"
     },
-    {
-     "text": "2"
-    },
-    {
-     "text": "1"
-    }
-   ],
-   "answer": 1,
-   "say": {
-    "ms": "1 tambah 1",
-    "en": "1 plus 1",
-    "zh": "1加1"
-   },
-   "optionSay": [
-    "3",
-    "2",
-    "1"
-   ]
-  },
-  {
-   "prompt": {
-    "text": "🐟🐟🐟 + 🐟🐟",
-    "sub": "3 + 2 = ?"
-   },
-   "options": [
     {
      "text": "8"
     },
     {
-     "text": "5"
+     "text": "6"
+    }
+   ],
+   "answer": 0,
+   "say": {
+    "ms": "5 tambah 2",
+    "en": "5 plus 2",
+    "zh": "5加2"
+   },
+   "optionSay": [
+    "7",
+    "8",
+    "6"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "🍎🍎🍎🍎🍎 + 🍎🍎",
+    "sub": "5 + 2 = ?"
+   },
+   "options": [
+    {
+     "text": "4"
+    },
+    {
+     "text": "10"
     },
     {
      "text": "7"
     }
    ],
-   "answer": 1,
+   "answer": 2,
    "say": {
-    "ms": "3 tambah 2",
-    "en": "3 plus 2",
-    "zh": "3加2"
+    "ms": "5 tambah 2",
+    "en": "5 plus 2",
+    "zh": "5加2"
    },
    "optionSay": [
-    "8",
-    "5",
+    "4",
+    "10",
     "7"
    ]
   },
   {
    "prompt": {
-    "text": "🚗🚗🚗",
+    "text": "🍎🍎🍎",
     "sub": "3 − 2 = ?"
    },
    "options": [
@@ -417,10 +249,10 @@
      "text": "1"
     },
     {
-     "text": "3"
+     "text": "2"
     },
     {
-     "text": "4"
+     "text": "0"
     }
    ],
    "answer": 0,
@@ -431,21 +263,385 @@
    },
    "optionSay": [
     "1",
-    "3",
-    "4"
+    "2",
+    "0"
    ]
   },
   {
    "prompt": {
-    "text": "🐟🐟 + 🐟🐟🐟🐟",
-    "sub": "2 + 4 = ?"
+    "text": "🐤🐤🐤🐤 + 🐤🐤",
+    "sub": "4 + 2 = ?"
    },
    "options": [
     {
      "text": "3"
     },
     {
+     "text": "6"
+    },
+    {
+     "text": "7"
+    }
+   ],
+   "answer": 1,
+   "say": {
+    "ms": "4 tambah 2",
+    "en": "4 plus 2",
+    "zh": "4加2"
+   },
+   "optionSay": [
+    "3",
+    "6",
+    "7"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "🐤🐤 + 🐤🐤🐤🐤",
+    "sub": "2 + 4 = ?"
+   },
+   "options": [
+    {
+     "text": "6"
+    },
+    {
+     "text": "9"
+    },
+    {
+     "text": "5"
+    }
+   ],
+   "answer": 0,
+   "say": {
+    "ms": "2 tambah 4",
+    "en": "2 plus 4",
+    "zh": "2加4"
+   },
+   "optionSay": [
+    "6",
+    "9",
+    "5"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "⭐⭐",
+    "sub": "2 − 1 = ?"
+   },
+   "options": [
+    {
+     "text": "4"
+    },
+    {
+     "text": "3"
+    },
+    {
+     "text": "1"
+    }
+   ],
+   "answer": 2,
+   "say": {
+    "ms": "2 tolak 1",
+    "en": "2 take away 1",
+    "zh": "2减1"
+   },
+   "optionSay": [
+    "4",
+    "3",
+    "1"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "🐟🐟🐟🐟 + 🐟🐟🐟🐟",
+    "sub": "4 + 4 = ?"
+   },
+   "options": [
+    {
+     "text": "6"
+    },
+    {
+     "text": "9"
+    },
+    {
      "text": "8"
+    }
+   ],
+   "answer": 2,
+   "say": {
+    "ms": "4 tambah 4",
+    "en": "4 plus 4",
+    "zh": "4加4"
+   },
+   "optionSay": [
+    "6",
+    "9",
+    "8"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "🌸🌸🌸🌸 + 🌸🌸🌸🌸🌸",
+    "sub": "4 + 5 = ?"
+   },
+   "options": [
+    {
+     "text": "10"
+    },
+    {
+     "text": "9"
+    },
+    {
+     "text": "6"
+    }
+   ],
+   "answer": 1,
+   "say": {
+    "ms": "4 tambah 5",
+    "en": "4 plus 5",
+    "zh": "4加5"
+   },
+   "optionSay": [
+    "10",
+    "9",
+    "6"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "🍪🍪🍪🍪🍪🍪",
+    "sub": "6 − 2 = ?"
+   },
+   "options": [
+    {
+     "text": "4"
+    },
+    {
+     "text": "7"
+    },
+    {
+     "text": "6"
+    }
+   ],
+   "answer": 0,
+   "say": {
+    "ms": "6 tolak 2",
+    "en": "6 take away 2",
+    "zh": "6减2"
+   },
+   "optionSay": [
+    "4",
+    "7",
+    "6"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "🌸 + 🌸",
+    "sub": "1 + 1 = ?"
+   },
+   "options": [
+    {
+     "text": "1"
+    },
+    {
+     "text": "3"
+    },
+    {
+     "text": "2"
+    }
+   ],
+   "answer": 2,
+   "say": {
+    "ms": "1 tambah 1",
+    "en": "1 plus 1",
+    "zh": "1加1"
+   },
+   "optionSay": [
+    "1",
+    "3",
+    "2"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "⭐⭐⭐⭐ + ⭐⭐⭐",
+    "sub": "4 + 3 = ?"
+   },
+   "options": [
+    {
+     "text": "7"
+    },
+    {
+     "text": "4"
+    },
+    {
+     "text": "5"
+    }
+   ],
+   "answer": 0,
+   "say": {
+    "ms": "4 tambah 3",
+    "en": "4 plus 3",
+    "zh": "4加3"
+   },
+   "optionSay": [
+    "7",
+    "4",
+    "5"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "🎈🎈🎈",
+    "sub": "3 − 2 = ?"
+   },
+   "options": [
+    {
+     "text": "3"
+    },
+    {
+     "text": "4"
+    },
+    {
+     "text": "1"
+    }
+   ],
+   "answer": 2,
+   "say": {
+    "ms": "3 tolak 2",
+    "en": "3 take away 2",
+    "zh": "3减2"
+   },
+   "optionSay": [
+    "3",
+    "4",
+    "1"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "🚗🚗🚗 + 🚗🚗🚗🚗",
+    "sub": "3 + 4 = ?"
+   },
+   "options": [
+    {
+     "text": "4"
+    },
+    {
+     "text": "7"
+    },
+    {
+     "text": "8"
+    }
+   ],
+   "answer": 1,
+   "say": {
+    "ms": "3 tambah 4",
+    "en": "3 plus 4",
+    "zh": "3加4"
+   },
+   "optionSay": [
+    "4",
+    "7",
+    "8"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "⭐⭐ + ⭐⭐⭐",
+    "sub": "2 + 3 = ?"
+   },
+   "options": [
+    {
+     "text": "3"
+    },
+    {
+     "text": "5"
+    },
+    {
+     "text": "8"
+    }
+   ],
+   "answer": 1,
+   "say": {
+    "ms": "2 tambah 3",
+    "en": "2 plus 3",
+    "zh": "2加3"
+   },
+   "optionSay": [
+    "3",
+    "5",
+    "8"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "⚽⚽⚽⚽⚽⚽",
+    "sub": "6 − 2 = ?"
+   },
+   "options": [
+    {
+     "text": "2"
+    },
+    {
+     "text": "7"
+    },
+    {
+     "text": "4"
+    }
+   ],
+   "answer": 2,
+   "say": {
+    "ms": "6 tolak 2",
+    "en": "6 take away 2",
+    "zh": "6减2"
+   },
+   "optionSay": [
+    "2",
+    "7",
+    "4"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "🍌 + 🍌🍌🍌🍌",
+    "sub": "1 + 4 = ?"
+   },
+   "options": [
+    {
+     "text": "4"
+    },
+    {
+     "text": "5"
+    },
+    {
+     "text": "8"
+    }
+   ],
+   "answer": 1,
+   "say": {
+    "ms": "1 tambah 4",
+    "en": "1 plus 4",
+    "zh": "1加4"
+   },
+   "optionSay": [
+    "4",
+    "5",
+    "8"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "🚗 + 🚗🚗🚗🚗🚗",
+    "sub": "1 + 5 = ?"
+   },
+   "options": [
+    {
+     "text": "8"
+    },
+    {
+     "text": "3"
     },
     {
      "text": "6"
@@ -453,14 +649,126 @@
    ],
    "answer": 2,
    "say": {
-    "ms": "2 tambah 4",
-    "en": "2 plus 4",
-    "zh": "2加4"
+    "ms": "1 tambah 5",
+    "en": "1 plus 5",
+    "zh": "1加5"
    },
    "optionSay": [
-    "3",
     "8",
+    "3",
     "6"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "🍪🍪🍪🍪🍪🍪",
+    "sub": "6 − 5 = ?"
+   },
+   "options": [
+    {
+     "text": "4"
+    },
+    {
+     "text": "1"
+    },
+    {
+     "text": "0"
+    }
+   ],
+   "answer": 1,
+   "say": {
+    "ms": "6 tolak 5",
+    "en": "6 take away 5",
+    "zh": "6减5"
+   },
+   "optionSay": [
+    "4",
+    "1",
+    "0"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "🍪🍪🍪🍪 + 🍪🍪🍪🍪🍪",
+    "sub": "4 + 5 = ?"
+   },
+   "options": [
+    {
+     "text": "9"
+    },
+    {
+     "text": "8"
+    },
+    {
+     "text": "7"
+    }
+   ],
+   "answer": 0,
+   "say": {
+    "ms": "4 tambah 5",
+    "en": "4 plus 5",
+    "zh": "4加5"
+   },
+   "optionSay": [
+    "9",
+    "8",
+    "7"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "🍪🍪🍪🍪 + 🍪🍪🍪🍪🍪",
+    "sub": "4 + 5 = ?"
+   },
+   "options": [
+    {
+     "text": "7"
+    },
+    {
+     "text": "9"
+    },
+    {
+     "text": "8"
+    }
+   ],
+   "answer": 1,
+   "say": {
+    "ms": "4 tambah 5",
+    "en": "4 plus 5",
+    "zh": "4加5"
+   },
+   "optionSay": [
+    "7",
+    "9",
+    "8"
+   ]
+  },
+  {
+   "prompt": {
+    "text": "🎈🎈🎈",
+    "sub": "3 − 1 = ?"
+   },
+   "options": [
+    {
+     "text": "4"
+    },
+    {
+     "text": "2"
+    },
+    {
+     "text": "1"
+    }
+   ],
+   "answer": 1,
+   "say": {
+    "ms": "3 tolak 1",
+    "en": "3 take away 1",
+    "zh": "3减1"
+   },
+   "optionSay": [
+    "4",
+    "2",
+    "1"
    ]
   },
   {
@@ -473,10 +781,10 @@
      "text": "6"
     },
     {
-     "text": "8"
+     "text": "3"
     },
     {
-     "text": "4"
+     "text": "9"
     }
    ],
    "answer": 0,
@@ -487,357 +795,49 @@
    },
    "optionSay": [
     "6",
-    "8",
-    "4"
-   ]
-  },
-  {
-   "prompt": {
-    "text": "🍌🍌🍌",
-    "sub": "3 − 1 = ?"
-   },
-   "options": [
-    {
-     "text": "4"
-    },
-    {
-     "text": "1"
-    },
-    {
-     "text": "2"
-    }
-   ],
-   "answer": 2,
-   "say": {
-    "ms": "3 tolak 1",
-    "en": "3 take away 1",
-    "zh": "3减1"
-   },
-   "optionSay": [
-    "4",
-    "1",
-    "2"
-   ]
-  },
-  {
-   "prompt": {
-    "text": "🚗 + 🚗🚗🚗",
-    "sub": "1 + 3 = ?"
-   },
-   "options": [
-    {
-     "text": "6"
-    },
-    {
-     "text": "4"
-    },
-    {
-     "text": "5"
-    }
-   ],
-   "answer": 1,
-   "say": {
-    "ms": "1 tambah 3",
-    "en": "1 plus 3",
-    "zh": "1加3"
-   },
-   "optionSay": [
-    "6",
-    "4",
-    "5"
-   ]
-  },
-  {
-   "prompt": {
-    "text": "🍪🍪🍪 + 🍪🍪🍪",
-    "sub": "3 + 3 = ?"
-   },
-   "options": [
-    {
-     "text": "4"
-    },
-    {
-     "text": "6"
-    },
-    {
-     "text": "5"
-    }
-   ],
-   "answer": 1,
-   "say": {
-    "ms": "3 tambah 3",
-    "en": "3 plus 3",
-    "zh": "3加3"
-   },
-   "optionSay": [
-    "4",
-    "6",
-    "5"
-   ]
-  },
-  {
-   "prompt": {
-    "text": "🍌🍌",
-    "sub": "2 − 1 = ?"
-   },
-   "options": [
-    {
-     "text": "3"
-    },
-    {
-     "text": "1"
-    },
-    {
-     "text": "2"
-    }
-   ],
-   "answer": 1,
-   "say": {
-    "ms": "2 tolak 1",
-    "en": "2 take away 1",
-    "zh": "2减1"
-   },
-   "optionSay": [
     "3",
-    "1",
-    "2"
-   ]
-  },
-  {
-   "prompt": {
-    "text": "🎈🎈🎈🎈🎈 + 🎈",
-    "sub": "5 + 1 = ?"
-   },
-   "options": [
-    {
-     "text": "5"
-    },
-    {
-     "text": "3"
-    },
-    {
-     "text": "6"
-    }
-   ],
-   "answer": 2,
-   "say": {
-    "ms": "5 tambah 1",
-    "en": "5 plus 1",
-    "zh": "5加1"
-   },
-   "optionSay": [
-    "5",
-    "3",
-    "6"
-   ]
-  },
-  {
-   "prompt": {
-    "text": "🎈🎈🎈 + 🎈🎈🎈",
-    "sub": "3 + 3 = ?"
-   },
-   "options": [
-    {
-     "text": "6"
-    },
-    {
-     "text": "8"
-    },
-    {
-     "text": "5"
-    }
-   ],
-   "answer": 0,
-   "say": {
-    "ms": "3 tambah 3",
-    "en": "3 plus 3",
-    "zh": "3加3"
-   },
-   "optionSay": [
-    "6",
-    "8",
-    "5"
-   ]
-  },
-  {
-   "prompt": {
-    "text": "🍌🍌🍌🍌",
-    "sub": "4 − 1 = ?"
-   },
-   "options": [
-    {
-     "text": "3"
-    },
-    {
-     "text": "1"
-    },
-    {
-     "text": "0"
-    }
-   ],
-   "answer": 0,
-   "say": {
-    "ms": "4 tolak 1",
-    "en": "4 take away 1",
-    "zh": "4减1"
-   },
-   "optionSay": [
-    "3",
-    "1",
-    "0"
-   ]
-  },
-  {
-   "prompt": {
-    "text": "🍪🍪 + 🍪",
-    "sub": "2 + 1 = ?"
-   },
-   "options": [
-    {
-     "text": "1"
-    },
-    {
-     "text": "6"
-    },
-    {
-     "text": "3"
-    }
-   ],
-   "answer": 2,
-   "say": {
-    "ms": "2 tambah 1",
-    "en": "2 plus 1",
-    "zh": "2加1"
-   },
-   "optionSay": [
-    "1",
-    "6",
-    "3"
-   ]
-  },
-  {
-   "prompt": {
-    "text": "🎈🎈🎈🎈🎈 + 🎈🎈🎈",
-    "sub": "5 + 3 = ?"
-   },
-   "options": [
-    {
-     "text": "10"
-    },
-    {
-     "text": "8"
-    },
-    {
-     "text": "9"
-    }
-   ],
-   "answer": 1,
-   "say": {
-    "ms": "5 tambah 3",
-    "en": "5 plus 3",
-    "zh": "5加3"
-   },
-   "optionSay": [
-    "10",
-    "8",
     "9"
    ]
   },
   {
    "prompt": {
-    "text": "🚗🚗🚗🚗🚗🚗",
-    "sub": "6 − 3 = ?"
+    "text": "🍌🍌🍌 + 🍌🍌🍌",
+    "sub": "3 + 3 = ?"
    },
    "options": [
-    {
-     "text": "0"
-    },
-    {
-     "text": "3"
-    },
     {
      "text": "6"
-    }
-   ],
-   "answer": 1,
-   "say": {
-    "ms": "6 tolak 3",
-    "en": "6 take away 3",
-    "zh": "6减3"
-   },
-   "optionSay": [
-    "0",
-    "3",
-    "6"
-   ]
-  },
-  {
-   "prompt": {
-    "text": "🐤🐤 + 🐤🐤🐤🐤🐤",
-    "sub": "2 + 5 = ?"
-   },
-   "options": [
+    },
     {
      "text": "7"
     },
     {
-     "text": "10"
-    },
-    {
-     "text": "4"
+     "text": "5"
     }
    ],
    "answer": 0,
    "say": {
-    "ms": "2 tambah 5",
-    "en": "2 plus 5",
-    "zh": "2加5"
+    "ms": "3 tambah 3",
+    "en": "3 plus 3",
+    "zh": "3加3"
    },
    "optionSay": [
+    "6",
     "7",
-    "10",
-    "4"
+    "5"
    ]
   },
   {
    "prompt": {
-    "text": "🐤🐤🐤🐤 + 🐤🐤🐤🐤",
-    "sub": "4 + 4 = ?"
+    "text": "🍎🍎🍎🍎🍎",
+    "sub": "5 − 4 = ?"
    },
    "options": [
     {
-     "text": "7"
+     "text": "4"
     },
-    {
-     "text": "8"
-    },
-    {
-     "text": "6"
-    }
-   ],
-   "answer": 1,
-   "say": {
-    "ms": "4 tambah 4",
-    "en": "4 plus 4",
-    "zh": "4加4"
-   },
-   "optionSay": [
-    "7",
-    "8",
-    "6"
-   ]
-  },
-  {
-   "prompt": {
-    "text": "🐟🐟",
-    "sub": "2 − 1 = ?"
-   },
-   "options": [
     {
      "text": "3"
-    },
-    {
-     "text": "0"
     },
     {
      "text": "1"
@@ -845,13 +845,13 @@
    ],
    "answer": 2,
    "say": {
-    "ms": "2 tolak 1",
-    "en": "2 take away 1",
-    "zh": "2减1"
+    "ms": "5 tolak 4",
+    "en": "5 take away 4",
+    "zh": "5减4"
    },
    "optionSay": [
+    "4",
     "3",
-    "0",
     "1"
    ]
   }
