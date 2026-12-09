@@ -276,7 +276,7 @@ class _Progress extends StatelessWidget {
                 builder: (_, v, __) => LinearProgressIndicator(
                   value: v,
                   minHeight: 16 * sc,
-                  color: Palette.yellow,
+                  color: Palette.orange,
                   backgroundColor: Colors.black.withValues(alpha: 0.08),
                 ),
               ),

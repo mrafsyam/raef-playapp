@@ -5,6 +5,7 @@ import 'package:flutter/material.dart';
 import '../core/app_state.dart';
 import '../core/strings.dart';
 import '../core/theme.dart';
+import '../core/version.dart';
 import '../widgets/common.dart';
 
 /// Gear button that opens parent settings only after a long press,
@@ -111,58 +112,94 @@ class SettingsScreen extends StatelessWidget {
       value: v,
       onChanged: f,
     );
+    Widget group(String? title, List<Widget> children) => Padding(
+      padding: EdgeInsets.only(bottom: 14 * sc),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          if (title != null)
+            Padding(
+              padding: EdgeInsets.fromLTRB(8 * sc, 0, 8 * sc, 6 * sc),
+              child: Text(title, style: txt(15 * sc, color: Palette.ink.withValues(alpha: 0.6))),
+            ),
+          Container(
+            decoration: BoxDecoration(
+              color: Colors.white,
+              borderRadius: BorderRadius.circular(20 * sc),
+              boxShadow: const [BoxShadow(color: Color(0x14000000), blurRadius: 8, offset: Offset(0, 3))],
+            ),
+            clipBehavior: Clip.antiAlias,
+            child: Material(
+              type: MaterialType.transparency,
+              child: Column(children: children),
+            ),
+          ),
+        ],
+      ),
+    );
     return Scaffold(
       backgroundColor: Palette.cream,
       appBar: AppBar(
         backgroundColor: Palette.cream,
+        surfaceTintColor: Colors.transparent,
         title: Text(tr('settings', l), style: txt(22 * sc)),
       ),
       body: Center(
         child: ConstrainedBox(
-          constraints: const BoxConstraints(maxWidth: 640),
+          constraints: BoxConstraints(maxWidth: 560 * sc),
           child: ListView(
-            padding: const EdgeInsets.all(12),
+            padding: EdgeInsets.fromLTRB(16 * sc, 8 * sc, 16 * sc, 24 * sc),
             children: [
-              ListTile(
-                title: Text(tr('language', l), style: style),
-                trailing: const LangSwitch(),
-              ),
-              sw('music', st.music, st.setMusic),
-              sw('sfx', st.sfx, st.setSfx),
-              sw('voice', st.voice, st.setVoice),
-              ListTile(
-                title: Text(tr('speechRate', l), style: style),
-                subtitle: Slider(value: st.speechRate, min: 0.25, max: 0.65, divisions: 8, onChanged: st.setSpeechRate),
-              ),
-              sw('unlockAll', st.unlockAll, st.setUnlockAll),
-              const Divider(),
-              ListTile(
-                title: Text(tr('progress', l), style: style),
-                trailing: Text('⭐ ${st.totalStars}', style: style),
-              ),
-              ListTile(
-                leading: const Icon(Icons.delete_outline_rounded, color: Palette.red),
-                title: Text(tr('reset', l), style: style.copyWith(color: Palette.red)),
-                onTap: () async {
-                  final ok = await showDialog<bool>(
-                    context: context,
-                    builder: (c) => AlertDialog(
-                      content: Text(tr('resetConfirm', l), style: style),
-                      actions: [
-                        TextButton(onPressed: () => Navigator.pop(c, false), child: Text(tr('cancel', l))),
-                        TextButton(onPressed: () => Navigator.pop(c, true), child: Text(tr('yes', l))),
-                      ],
-                    ),
-                  );
-                  if (ok == true) st.resetProgress();
-                },
-              ),
-              const Divider(),
+              group(null, [
+                ListTile(
+                  title: Text(tr('language', l), style: style),
+                  trailing: const LangSwitch(),
+                ),
+              ]),
+              group(tr('soundGroup', l), [
+                sw('music', st.music, st.setMusic),
+                sw('sfx', st.sfx, st.setSfx),
+                sw('voice', st.voice, st.setVoice),
+                ListTile(
+                  title: Text(tr('speechRate', l), style: style),
+                  subtitle: Slider(
+                    value: st.speechRate,
+                    min: 0.25,
+                    max: 0.65,
+                    divisions: 8,
+                    onChanged: st.setSpeechRate,
+                  ),
+                ),
+              ]),
+              group(tr('playGroup', l), [
+                sw('unlockAll', st.unlockAll, st.setUnlockAll),
+                ListTile(
+                  title: Text(tr('progress', l), style: style),
+                  trailing: Text('⭐ ${st.totalStars}', style: style),
+                ),
+                ListTile(
+                  leading: const Icon(Icons.delete_outline_rounded, color: Palette.red),
+                  title: Text(tr('reset', l), style: style.copyWith(color: Palette.red)),
+                  onTap: () async {
+                    final ok = await showDialog<bool>(
+                      context: context,
+                      builder: (c) => AlertDialog(
+                        content: Text(tr('resetConfirm', l), style: style),
+                        actions: [
+                          TextButton(onPressed: () => Navigator.pop(c, false), child: Text(tr('cancel', l))),
+                          TextButton(onPressed: () => Navigator.pop(c, true), child: Text(tr('yes', l))),
+                        ],
+                      ),
+                    );
+                    if (ok == true) st.resetProgress();
+                  },
+                ),
+              ]),
               Padding(
-                padding: const EdgeInsets.all(12),
+                padding: EdgeInsets.symmetric(horizontal: 8 * sc),
                 child: Text(
-                  "Raef's Adventure Backpack v1.0\nVoice uses the phone's text-to-speech. For the best Bahasa Melayu and 中文 voices, install Google Speech Services and its language packs.",
-                  style: txt(13, weight: 400, color: Colors.black54),
+                  "Raef's Adventure Backpack v$kAppVersion\nVoice uses the phone's text-to-speech. For the best Bahasa Melayu and 中文 voices, install Google Speech Services and its language packs.",
+                  style: txt(13 * sc, weight: 400, color: Colors.black54, height: 1.4),
                 ),
               ),
             ],

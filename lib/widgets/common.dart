@@ -239,12 +239,24 @@ class VisualView extends StatelessWidget {
       );
     }
     if (v.image != null) {
-      return Padding(
-        padding: const EdgeInsets.all(4),
-        child: ClipRRect(
-          borderRadius: BorderRadius.circular(10),
-          child: Image.asset('assets/${v.image}', fit: BoxFit.contain),
-        ),
+      final flag = v.image!.startsWith('flags/');
+      final img = Image.asset('assets/${v.image}', fit: BoxFit.contain);
+      // Flags get a thin frame and a shadow so white or pale flags never melt
+      // into a light card.
+      return _Fill(
+        pad: flag ? 0.08 : 0.04,
+        child: flag
+            ? FittedBox(
+                child: Container(
+                  decoration: BoxDecoration(
+                    borderRadius: BorderRadius.circular(6),
+                    border: Border.all(color: const Color(0x55000000), width: 1.5),
+                    boxShadow: const [BoxShadow(color: Color(0x33000000), blurRadius: 6, offset: Offset(0, 3))],
+                  ),
+                  child: ClipRRect(borderRadius: BorderRadius.circular(5), child: img),
+                ),
+              )
+            : ClipRRect(borderRadius: BorderRadius.circular(10), child: img),
       );
     }
     if (v.svg != null) {
@@ -297,22 +309,25 @@ class VisualView extends StatelessWidget {
       final n = v.count!;
       final perRow = n <= 3 ? n : (n <= 4 ? 2 : (n <= 6 ? 3 : (n <= 8 ? 4 : 5)));
       final rows = (n / perRow).ceil();
-      return FittedBox(
-        child: Column(
-          mainAxisSize: MainAxisSize.min,
-          children: [
-            for (var r = 0; r < rows; r++)
-              Row(
-                mainAxisSize: MainAxisSize.min,
-                children: [
-                  for (var i = r * perRow; i < min(n, (r + 1) * perRow); i++)
-                    Padding(
-                      padding: const EdgeInsets.all(4),
-                      child: Text(v.emoji!, style: const TextStyle(fontSize: 60)),
-                    ),
-                ],
-              ),
-          ],
+      return _Fill(
+        pad: 0.05,
+        child: FittedBox(
+          child: Column(
+            mainAxisSize: MainAxisSize.min,
+            children: [
+              for (var r = 0; r < rows; r++)
+                Row(
+                  mainAxisSize: MainAxisSize.min,
+                  children: [
+                    for (var i = r * perRow; i < min(n, (r + 1) * perRow); i++)
+                      Padding(
+                        padding: const EdgeInsets.all(4),
+                        child: Text(v.emoji!, style: _emojiStyle(60)),
+                      ),
+                  ],
+                ),
+            ],
+          ),
         ),
       );
     }
@@ -323,7 +338,10 @@ class VisualView extends StatelessWidget {
         children: [
           Flexible(
             flex: 3,
-            child: FittedBox(child: Text(v.emoji!, style: const TextStyle(fontSize: 90))),
+            child: _Fill(
+              pad: 0.04,
+              child: FittedBox(child: Text(v.emoji!, style: _emojiStyle(90))),
+            ),
           ),
           Flexible(
             flex: 2,
@@ -338,22 +356,73 @@ class VisualView extends StatelessWidget {
       );
     }
     if (v.emoji != null) {
-      return FittedBox(
-        child: Padding(
-          padding: const EdgeInsets.all(4),
-          child: Text(v.emoji!, style: const TextStyle(fontSize: 100)),
-        ),
+      return _Fill(
+        pad: 0.1,
+        child: FittedBox(child: Text(v.emoji!, style: _emojiStyle(100))),
       );
     }
-    return FittedBox(
+    Widget fitted(String t) => FittedBox(
       child: Padding(
         padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 2),
         child: Text(
-          text,
+          t,
           textAlign: TextAlign.center,
           style: txt(80, color: textColor, height: 1.1),
         ),
       ),
+    );
+    // Long phrases on narrow cards go on two lines so the letters stay big.
+    if (text.length >= 12 && text.contains(' ') && !text.contains('\n')) {
+      return LayoutBuilder(
+        builder: (context, c) {
+          if (!c.hasBoundedWidth || !c.hasBoundedHeight || c.maxWidth / c.maxHeight > 3.2) return fitted(text);
+          return fitted(_twoLines(text));
+        },
+      );
+    }
+    return fitted(text);
+  }
+}
+
+/// Splits [t] at the space closest to its middle.
+String _twoLines(String t) {
+  var best = -1;
+  for (var i = 0; i < t.length; i++) {
+    if (t[i] == ' ' && (best < 0 || (i - t.length / 2).abs() < (best - t.length / 2).abs())) best = i;
+  }
+  return best < 0 ? t : '${t.substring(0, best)}\n${t.substring(best + 1)}';
+}
+
+/// Emoji with a soft shadow, so pale pictures (plate, milk, web) still stand
+/// out on cream and pastel cards.
+TextStyle _emojiStyle(double size) => TextStyle(
+  fontSize: size,
+  height: 1.15,
+  shadows: [
+    Shadow(color: const Color(0x40000000), blurRadius: size * 0.02, offset: Offset(0, size * 0.01)),
+    Shadow(color: const Color(0x26000000), blurRadius: size * 0.08, offset: Offset(0, size * 0.04)),
+  ],
+);
+
+/// Makes a picture fill the space it is given (minus [pad] of the shortest
+/// side). Without it a FittedBox inside a Center stays at its natural size,
+/// which made pictures small on big cards and tablets.
+class _Fill extends StatelessWidget {
+  const _Fill({required this.child, this.pad = 0.06});
+  final Widget child;
+  final double pad;
+  @override
+  Widget build(BuildContext context) {
+    return LayoutBuilder(
+      builder: (context, c) {
+        if (!c.hasBoundedWidth || !c.hasBoundedHeight) return child;
+        final p = min(c.maxWidth, c.maxHeight) * pad;
+        return SizedBox(
+          width: c.maxWidth,
+          height: c.maxHeight,
+          child: Padding(padding: EdgeInsets.all(p), child: child),
+        );
+      },
     );
   }
 }

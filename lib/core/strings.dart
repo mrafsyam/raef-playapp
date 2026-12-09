@@ -10,6 +10,10 @@ const Map<String, Map<String, String>> _s = {
   },
   'newPlace': {'ms': 'Tempat baru dibuka!', 'en': 'New place unlocked!', 'zh': '新地方开放了!'},
   'wellDone': {'ms': 'Syabas!', 'en': 'Well done!', 'zh': '做得好!'},
+  'goodTry': {'ms': 'Bagus!', 'en': 'Good job!', 'zh': '很好!'},
+  'playFor3': {'ms': 'Main lagi untuk 3 bintang', 'en': 'Play again for 3 stars', 'zh': '再玩一次拿3颗星'},
+  'soundGroup': {'ms': 'Bunyi & suara', 'en': 'Sound & voice', 'zh': '声音'},
+  'playGroup': {'ms': 'Permainan', 'en': 'Play', 'zh': '游戏'},
   'playAgain': {'ms': 'Main lagi', 'en': 'Play again', 'zh': '再玩一次'},
   'backpack': {'ms': 'Beg Ajaib Raef', 'en': "Raef's Magic Backpack", 'zh': 'Raef的魔法书包'},
   'backpackHint': {
