@@ -344,7 +344,7 @@ class _RaefCelebrateState extends State<RaefCelebrate> with SingleTickerProvider
 const celebratePoses = [
   ('assets/images/raef_celebrate.png', 639 / 1000),
   ('assets/images/raef_celebrate_2.png', 675 / 1000),
-  ('assets/images/raef_celebrate_3.png', 403 / 1000),
+  ('assets/images/raef_celebrate_3.png', 522 / 1000),
   ('assets/images/raef_celebrate_4.png', 614 / 1000),
   ('assets/images/raef_celebrate_5.png', 574 / 1000),
   ('assets/images/raef_celebrate_6.png', 631 / 1000),
