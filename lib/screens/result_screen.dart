@@ -103,7 +103,7 @@ class _ResultScreenState extends State<ResultScreen> {
                               if (isTest)
                                 Text('🏅 ${tr('certificate', lang)} 🏅', style: txt(30 * sc, color: Palette.orange)),
                               Text(
-                                isTest ? tr('certText', lang) : tr('wellDone', lang),
+                                isTest ? tr('certText', lang) : tr(widget.stars >= 2 ? 'wellDone' : 'goodTry', lang),
                                 textAlign: TextAlign.center,
                                 style: txt(isTest ? 24 * sc : 38 * sc),
                               ),
@@ -126,6 +126,12 @@ class _ResultScreenState extends State<ResultScreen> {
                               ),
                               if (isTest)
                                 Text('${tr('score', lang)}: ${widget.score} / ${widget.total}', style: txt(26 * sc)),
+                              if (!isTest && widget.stars < 3)
+                                Text(
+                                  tr('playFor3', lang),
+                                  textAlign: TextAlign.center,
+                                  style: txt(17 * sc, weight: 500, color: Palette.ink.withValues(alpha: 0.7)),
+                                ),
                               if (unlocked.isNotEmpty) ...[
                                 SizedBox(height: 10 * sc),
                                 Container(

@@ -57,30 +57,33 @@ class RegionMap extends StatelessWidget {
   final List<String> markers; // small regions get a round tap target
   final double markerRadius; // in map units
 
-  String? hitTest(Offset p, double markerR) {
+  /// [p] is in map units, [px] is one screen pixel in map units.
+  String? hitTest(Offset p, double markerR, double px) {
     // Markers first: they are small and easy to miss.
     for (final id in markers) {
       final b = data.bounds[id];
-      if (b != null && (b.center - p).distance <= markerR * 1.3) return id;
+      if (b != null && (b.center - p).distance <= markerR * 1.6) return id;
     }
-    final ids = data.regions.keys.toList().reversed;
-    for (final id in ids) {
-      if (data.bounds[id]!.inflate(2).contains(p) && data.regions[id]!.contains(p)) return id;
+    final ids = data.regions.keys.toList().reversed.toList();
+    String? at(Offset q) {
+      for (final id in ids) {
+        if (data.bounds[id]!.inflate(1).contains(q) && data.regions[id]!.contains(q)) return id;
+      }
+      return null;
     }
-    // Forgiving: nearest region within a small distance.
-    String? best;
-    var bestD = 18.0;
-    for (final id in ids) {
-      final b = data.bounds[id]!;
-      final dx = (p.dx < b.left) ? b.left - p.dx : (p.dx > b.right ? p.dx - b.right : 0.0);
-      final dy = (p.dy < b.top) ? b.top - p.dy : (p.dy > b.bottom ? p.dy - b.bottom : 0.0);
-      final d = dx + dy;
-      if (d < bestD) {
-        bestD = d;
-        best = id;
+
+    final direct = at(p);
+    if (direct != null) return direct;
+    // Forgiving for small fingers: look in growing rings around the tap
+    // (up to ~30 screen pixels) and take the closest land.
+    for (var r = 4.0; r <= 30; r += 4) {
+      for (var k = 0; k < 16; k++) {
+        final a = k * pi / 8;
+        final id = at(p + Offset(cos(a), sin(a)) * r * px);
+        if (id != null) return id;
       }
     }
-    return best;
+    return null;
   }
 
   @override
@@ -90,12 +93,12 @@ class RegionMap extends StatelessWidget {
       child: LayoutBuilder(
         builder: (context, c) {
           final scale = c.maxWidth / data.width;
-          final markerR = max(markerRadius, 13 / scale);
+          final markerR = max(markerRadius, 16 / scale);
           return GestureDetector(
             onTapUp: onTapRegion == null
                 ? null
                 : (d) {
-                    final id = hitTest(d.localPosition / scale, markerR);
+                    final id = hitTest(d.localPosition / scale, markerR, 1 / scale);
                     if (id != null) onTapRegion!(id);
                   },
             child: CustomPaint(
@@ -132,6 +135,14 @@ class _MapPainter extends CustomPainter {
       ..style = PaintingStyle.stroke
       ..strokeWidth = 1.6 / scale.clamp(0.3, 3) + 0.6
       ..strokeJoin = StrokeJoin.round;
+    final edge = Paint()
+      ..color = const Color(0x40000000)
+      ..style = PaintingStyle.stroke
+      ..strokeWidth = stroke.strokeWidth + 1.4 / scale.clamp(0.3, 3)
+      ..strokeJoin = StrokeJoin.round;
+    for (final p in d.regions.values) {
+      canvas.drawPath(p, edge);
+    }
     for (final e in d.regions.entries) {
       canvas.drawPath(e.value, Paint()..color = fills[e.key] ?? const Color(0xFFDDDDDD));
       canvas.drawPath(e.value, stroke);

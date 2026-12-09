@@ -1,4 +1,5 @@
 import 'dart:async';
+import 'dart:math';
 
 import 'package:flutter/material.dart';
 
@@ -87,7 +88,7 @@ class _MapGameState extends State<MapGame> {
     if (d != null) {
       var i = 0;
       for (final id in d.regions.keys) {
-        fills[id] = colors[id] != null ? hex(colors[id] as String) : Palette.tiles[i++ % Palette.tiles.length];
+        fills[id] = colors[id] != null ? hex(colors[id] as String) : Palette.mapTiles[i++ % Palette.mapTiles.length];
       }
       if (flash != null) fills[flash!] = Palette.red.withValues(alpha: 0.75);
       if (done) fills[target] = Palette.green;
@@ -117,8 +118,8 @@ class _MapGameState extends State<MapGame> {
       ),
     );
     final mapCard = CardBox(
-      color: const Color(0xFFBEE7FF),
-      padding: EdgeInsets.all(8 * sc),
+      color: Palette.sea,
+      padding: EdgeInsets.all(6 * sc),
       child: Center(
         child: d == null
             ? const CircularProgressIndicator()
@@ -131,23 +132,36 @@ class _MapGameState extends State<MapGame> {
               ),
       ),
     );
-    return Builder(
-      builder: (context) {
-        return wide
-            ? Row(
-                children: [
-                  Expanded(flex: 2, child: promptCard),
-                  SizedBox(width: 12 * sc),
-                  Expanded(flex: 6, child: mapCard),
-                ],
-              )
-            : Column(
-                children: [
-                  Expanded(flex: 2, child: promptCard),
-                  SizedBox(height: 12 * sc),
-                  Expanded(flex: 8, child: mapCard),
-                ],
-              );
+    // The map gets all the room it can use (it is the thing a finger has to
+    // hit); the prompt card takes what is left, within limits.
+    return LayoutBuilder(
+      builder: (context, c) {
+        final gap = 12 * sc;
+        final aspect = d == null ? 1.6 : d.width / d.height;
+        final pad = 12 * sc;
+        if (wide) {
+          final promptW = (c.maxWidth * 0.24).clamp(150.0 * sc, 280.0 * sc);
+          final mapW = min(c.maxWidth - promptW - gap, (c.maxHeight - pad) * aspect + pad);
+          return Row(
+            children: [
+              Expanded(child: promptCard),
+              SizedBox(width: gap),
+              SizedBox(width: mapW, child: mapCard),
+            ],
+          );
+        }
+        final minPrompt = 96.0 * sc;
+        final mapH = min(c.maxHeight - minPrompt - gap, (c.maxWidth - pad) / aspect + pad);
+        final promptH = min(c.maxHeight - mapH - gap, 190.0 * sc);
+        return Column(
+          children: [
+            const Spacer(),
+            SizedBox(height: promptH, child: promptCard),
+            SizedBox(height: gap),
+            SizedBox(height: mapH, child: mapCard),
+            const Spacer(),
+          ],
+        );
       },
     );
   }

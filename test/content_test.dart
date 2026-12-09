@@ -4,6 +4,7 @@ import 'dart:io';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:raef_playapp/core/content_repo.dart';
 import 'package:raef_playapp/core/models.dart';
+import 'package:raef_playapp/core/version.dart';
 import 'package:raef_playapp/games/registry.dart';
 
 void main() {
@@ -113,5 +114,10 @@ void main() {
         expect(File('assets/${l['img']}').existsSync(), isTrue, reason: g.id);
       }
     }
+  });
+
+  test('version shown in settings matches pubspec', () {
+    final m = RegExp(r'^version: ([0-9.]+)\+', multiLine: true).firstMatch(File('pubspec.yaml').readAsStringSync());
+    expect(m?.group(1), kAppVersion);
   });
 }

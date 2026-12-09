@@ -1,3 +1,5 @@
+import 'dart:math';
+
 import 'package:flutter/material.dart';
 
 import '../core/models.dart';
@@ -123,7 +125,8 @@ class _MatchGameState extends State<MatchGame> {
         final n = pairs.length;
         final gap = 10 * sc;
         final h = ((c.maxHeight - gap * (n - 1)) / n).clamp(40.0, 150.0 * sc);
-        final colW = (c.maxWidth * 0.36).clamp(100.0, 340.0 * sc);
+        final mid = (c.maxWidth * 0.1).clamp(28.0, 120.0 * sc);
+        final colW = ((c.maxWidth - mid) / 2).clamp(100.0, 340.0 * sc);
         Widget col(List<int> order, bool left) => SizedBox(
           width: colW,
           child: Column(
@@ -138,8 +141,12 @@ class _MatchGameState extends State<MatchGame> {
           children: [
             col(leftOrder, true),
             SizedBox(
-              width: (c.maxWidth - colW * 2).clamp(20.0, 160.0 * sc),
-              child: Icon(Icons.swap_horiz_rounded, color: Colors.white.withValues(alpha: 0.8), size: 48 * sc),
+              width: mid,
+              child: Icon(
+                Icons.swap_horiz_rounded,
+                color: Colors.white.withValues(alpha: 0.8),
+                size: min(48 * sc, mid),
+              ),
             ),
             col(rightOrder, false),
           ],

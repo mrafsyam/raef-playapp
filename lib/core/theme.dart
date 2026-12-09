@@ -47,4 +47,17 @@ class Palette {
     Color(0xFFE2D4FF),
     Color(0xFFFFD3B0),
   ];
+
+  /// Land colours for maps: stronger than [tiles] and never blue, so no
+  /// state or country looks like the sea.
+  static const mapTiles = [
+    Color(0xFFFFD54F),
+    Color(0xFFF48FB1),
+    Color(0xFF9CCC65),
+    Color(0xFFB39DDB),
+    Color(0xFFFFB74D),
+    Color(0xFF4DB6AC),
+    Color(0xFFE6EE9C),
+  ];
+  static const sea = Color(0xFFBEE7FF);
 }

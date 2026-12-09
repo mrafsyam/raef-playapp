@@ -162,7 +162,7 @@ class RaefGuide extends StatelessWidget {
                         key: ValueKey(message),
                         maxLines: maxLines,
                         overflow: TextOverflow.ellipsis,
-                        style: txt(20 * sc, height: 1.2),
+                        style: txt(22 * sc, height: 1.2),
                       ),
                     ),
                   ),
