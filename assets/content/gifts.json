@@ -28,10 +28,17 @@
    },
    "image": "images/gifts/hat.png",
    "wear": {
-    "x": 0.6,
-    "y": 0.11,
-    "w": 0.82,
-    "r": 0
+    "layers": [
+     {
+      "img": "images/gifts/hat_worn.png",
+      "fit": [
+       0.1547,
+       0.0,
+       0.8915,
+       0.1955
+      ]
+     }
+    ]
    }
   },
   {
@@ -45,10 +52,17 @@
    },
    "image": "images/gifts/sunglasses.png",
    "wear": {
-    "x": 0.62,
-    "y": 0.235,
-    "w": 0.68,
-    "r": -0.03
+    "layers": [
+     {
+      "img": "images/gifts/sunglasses_worn.png",
+      "fit": [
+       0.3939,
+       0.2,
+       0.5684,
+       0.0618
+      ]
+     }
+    ]
    }
   },
   {
@@ -62,17 +76,38 @@
    },
    "image": "images/gifts/flashlight.png",
    "wear": {
-    "x": 0.98,
-    "y": 0.68,
-    "w": 0.32,
-    "r": -1.6,
+    "layers": [
+     {
+      "img": "images/gifts/flashlight_beam.png",
+      "fit": [
+       0.3868,
+       0.6618,
+       0.3703,
+       0.1836
+      ]
+     },
+     {
+      "img": "images/gifts/flashlight_hand.png",
+      "fit": [
+       0.6946,
+       0.6041,
+       0.3019,
+       0.0836
+      ]
+     }
+    ],
     "busy": "trophy",
-    "alt": {
-     "x": 0.36,
-     "y": 0.33,
-     "w": 0.3,
-     "r": 0.2
-    }
+    "altLayers": [
+     {
+      "img": "images/gifts/flashlight_clip.png",
+      "fit": [
+       0.3939,
+       0.4736,
+       0.0802,
+       0.08
+      ]
+     }
+    ]
    }
   },
   {
@@ -118,7 +153,26 @@
    },
    "image": "images/gifts/shoes.png",
    "wear": {
-    "shoes": true
+    "layers": [
+     {
+      "img": "images/gifts/shoe_back_worn.png",
+      "fit": [
+       0.4088,
+       0.8092,
+       0.6061,
+       0.1527
+      ]
+     },
+     {
+      "img": "images/gifts/shoe_front_worn.png",
+      "fit": [
+       0.217,
+       0.8189,
+       0.566,
+       0.19
+      ]
+     }
+    ]
    }
   },
   {
@@ -132,10 +186,10 @@
    },
    "image": "images/gifts/watch.png",
    "wear": {
-    "x": 0.9,
-    "y": 0.605,
-    "w": 0.2,
-    "r": 0.2
+    "x": 0.285,
+    "y": 0.39,
+    "w": 0.15,
+    "r": 0.9
    }
   },
   {
@@ -183,12 +237,27 @@
    },
    "image": "images/gifts/cape.png",
    "wear": {
-    "x": 0.7,
-    "y": 0.58,
-    "w": 1.2,
-    "r": 0,
-    "flip": false,
-    "back": true
+    "layers": [
+     {
+      "img": "images/gifts/cape_back.png",
+      "fit": [
+       -0.0825,
+       0.3191,
+       1.1627,
+       0.4873
+      ],
+      "back": true
+     },
+     {
+      "img": "images/gifts/cape_knot.png",
+      "fit": [
+       0.4434,
+       0.3273,
+       0.3491,
+       0.0673
+      ]
+     }
+    ]
    }
   },
   {
@@ -314,10 +383,17 @@
    },
    "image": "images/gifts/trophy.png",
    "wear": {
-    "x": 0.97,
-    "y": 0.55,
-    "w": 0.44,
-    "r": 0.08
+    "layers": [
+     {
+      "img": "images/gifts/trophy_hand.png",
+      "fit": [
+       0.7559,
+       0.5055,
+       0.4175,
+       0.1964
+      ]
+     }
+    ]
    }
   }
  ]

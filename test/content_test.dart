@@ -109,6 +109,9 @@ void main() {
     for (final g in adv.gifts) {
       expect(g.place != null || g.wear != null, isTrue, reason: g.id);
       if (g.image != null) expect(File('assets/${g.image}').existsSync(), isTrue, reason: g.id);
+      for (final l in [...(g.wear?['layers'] as List? ?? const []), ...(g.wear?['altLayers'] as List? ?? const [])]) {
+        expect(File('assets/${l['img']}').existsSync(), isTrue, reason: g.id);
+      }
     }
   });
 }
