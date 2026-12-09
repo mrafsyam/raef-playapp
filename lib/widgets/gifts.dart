@@ -155,6 +155,9 @@ class _SparklePainter extends CustomPainter {
 /// box size `w` (fraction of his width) and turn `r`. `back` draws it behind
 /// him, `flip` mirrors it, `strap` adds a neck strap, and `busy`/`alt` move it
 /// somewhere else when the named gift is also worn (one hand, two things).
+/// `layers` are pictures drawn to fit Raef's body exactly (the cap shaped to
+/// his head, the cape behind him): each has `img`, `fit` [left, top, width,
+/// height] as fractions of his picture, and `back` to draw it behind him.
 class RaefDressed extends StatelessWidget {
   const RaefDressed({super.key, required this.height, required this.worn});
   final double height;
@@ -167,7 +170,6 @@ class RaefDressed extends StatelessWidget {
     final h = height;
     final w = h * aspect;
     final ids = worn.map((g) => g.id).toSet();
-    final hasShoes = worn.any((g) => g.wear?['shoes'] == true);
     Map<String, dynamic> spot(Gift g) {
       final m = g.wear!;
       if (m['busy'] != null && ids.contains(m['busy']) && m['alt'] is Map) {
@@ -200,7 +202,21 @@ class RaefDressed extends StatelessWidget {
       );
     }
 
-    final shoe = worn.where((g) => g.wear?['shoes'] == true).firstOrNull;
+    final layers = <(Map<String, dynamic>, bool)>[
+      for (final g in worn)
+        for (final l in (_layersOf(g, ids) ?? const [])) ((l as Map).cast<String, dynamic>(), l['back'] == true),
+    ];
+    Widget layer(Map<String, dynamic> l) {
+      final f = (l['fit'] as List).map((e) => (e as num).toDouble()).toList();
+      return Positioned(
+        left: f[0] * w,
+        top: f[1] * h,
+        width: f[2] * w,
+        height: f[3] * h,
+        child: Image.asset('assets/${l['img']}', fit: BoxFit.fill),
+      );
+    }
+
     final strap = items.where((g) => g.wear!['strap'] == true).firstOrNull;
     return SizedBox(
       width: w,
@@ -208,6 +224,7 @@ class RaefDressed extends StatelessWidget {
       child: Stack(
         clipBehavior: Clip.none,
         children: [
+          for (final l in layers.where((l) => l.$2)) layer(l.$1),
           for (final g in items.where((g) => g.wear!['back'] == true)) item(g),
           Positioned.fill(child: Image.asset('assets/images/raef_full.png', fit: BoxFit.contain)),
           if (strap != null)
@@ -218,15 +235,22 @@ class RaefDressed extends StatelessWidget {
                 ),
               ),
             ),
-          if (hasShoes && shoe != null) ...[
-            at(0.43, 0.945, w * 0.56, 0, false, GiftIcon(shoe, size: w * 0.56)),
-            at(0.8, 0.9, w * 0.5, 0, true, GiftIcon(shoe, size: w * 0.5)),
-          ],
+          // small worn items first, so hand-held pictures (trophy, flashlight) cover the wrist
           for (final g in items.where((g) => g.wear!['back'] != true)) item(g),
+          for (final l in layers.where((l) => !l.$2)) layer(l.$1),
         ],
       ),
     );
   }
+}
+
+/// The gift's fitted pictures; `altLayers` when the gift named in `busy` is
+/// also worn (e.g. the flashlight moves to his bag strap when he holds the trophy).
+List? _layersOf(Gift g, Set<String> ids) {
+  final w = g.wear;
+  if (w == null) return null;
+  if (w['busy'] != null && ids.contains(w['busy']) && w['altLayers'] is List) return w['altLayers'] as List;
+  return w['layers'] as List?;
 }
 
 /// A dark strap from Raef's neck down to the binoculars.

@@ -47,7 +47,7 @@ if __name__ == '__main__':
     if mode == 'my':
         ids = {'KDH':'kedah','KTN':'kelantan','PRK':'perak','PNG':'penang','KUL':'kuala-lumpur','NSN':'negeri-sembilan','MLK':'malacca','PLS':'perlis','PHG':'pahang','TRG':'terengganu','PJY':'putrajaya','LBN':'labuan','SGR':'selangor','SBH':'sabah','JHR':'johor','SWK':'sarawak'}
         m = build(d['features'], lambda f: ids[f['properties']['state_code']], 1.2, 1000, 4, shift={'sabah':-4,'sarawak':-4,'labuan':-4})
-    elif mode == 'myp':  # portrait: Borneo placed under the peninsula
+    elif mode == 'myp':  # old portrait layout; the app now uses tools/map_portrait.py instead
         ids = {'KDH':'kedah','KTN':'kelantan','PRK':'perak','PNG':'penang','KUL':'kuala-lumpur','NSN':'negeri-sembilan','MLK':'malacca','PLS':'perlis','PHG':'pahang','TRG':'terengganu','PJY':'putrajaya','LBN':'labuan','SGR':'selangor','SBH':'sabah','JHR':'johor','SWK':'sarawak'}
         b = (-10.5, -7.0)
         m = build(d['features'], lambda f: ids[f['properties']['state_code']], 1.2, 1000, 4, shift={'sabah': b, 'sarawak': b, 'labuan': b}, lat0=4)
