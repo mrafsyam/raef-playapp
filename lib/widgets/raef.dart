@@ -340,7 +340,23 @@ class _RaefCelebrateState extends State<RaefCelebrate> with SingleTickerProvider
   }
 }
 
-/// Celebrate pose that pops up from the bottom corner each time [tick] changes.
+/// Raef's celebrate poses (Raf's pictures). The first is also the win-screen pose.
+const celebratePoses = [
+  ('assets/images/raef_celebrate.png', 639 / 1000),
+  ('assets/images/raef_celebrate_2.png', 675 / 1000),
+  ('assets/images/raef_celebrate_3.png', 403 / 1000),
+  ('assets/images/raef_celebrate_4.png', 614 / 1000),
+  ('assets/images/raef_celebrate_5.png', 574 / 1000),
+  ('assets/images/raef_celebrate_6.png', 631 / 1000),
+];
+
+/// Where the pop-up comes from: bottom right, bottom left, side right,
+/// side left, or a bounce up in the bottom middle.
+enum _Entry { bottomRight, bottomLeft, sideRight, sideLeft, middle }
+
+/// Fills the screen (ignores taps). Each time [tick] changes, a random pose of
+/// Raef pops in from a random spot, so a right answer never looks the same
+/// twice in a row.
 class RaefCelebratePop extends StatefulWidget {
   final int tick;
   final double height;
@@ -352,11 +368,23 @@ class RaefCelebratePop extends StatefulWidget {
 
 class _RaefCelebratePopState extends State<RaefCelebratePop> with SingleTickerProviderStateMixin {
   late final AnimationController _c = AnimationController(vsync: this, duration: const Duration(milliseconds: 1700));
+  final _rnd = Random();
+  int _pose = 0;
+  _Entry _entry = _Entry.bottomRight;
 
   @override
   void didUpdateWidget(RaefCelebratePop old) {
     super.didUpdateWidget(old);
-    if (widget.tick != old.tick && widget.tick > 0) _c.forward(from: 0);
+    if (widget.tick != old.tick && widget.tick > 0) {
+      int pick(int n, int last) {
+        final v = _rnd.nextInt(n - 1);
+        return v >= last ? v + 1 : v;
+      }
+
+      _pose = pick(celebratePoses.length, _pose);
+      _entry = _Entry.values[pick(_Entry.values.length, _entry.index)];
+      _c.forward(from: 0);
+    }
   }
 
   @override
@@ -367,29 +395,70 @@ class _RaefCelebratePopState extends State<RaefCelebratePop> with SingleTickerPr
 
   @override
   Widget build(BuildContext context) {
-    final h = widget.height;
+    final (asset, aspect) = celebratePoses[_pose];
     return IgnorePointer(
-      child: AnimatedBuilder(
-        animation: _c,
-        builder: (context, child) {
-          final v = _c.value;
-          if (v == 0 || v == 1) return const SizedBox.shrink();
-          // in 0..0.22, hold with a little hop, out 0.8..1
-          double show;
-          if (v < 0.22) {
-            show = Curves.easeOutBack.transform(v / 0.22);
-          } else if (v > 0.8) {
-            show = 1 - Curves.easeIn.transform((v - 0.8) / 0.2);
-          } else {
-            show = 1;
-          }
-          final hop = v >= 0.22 && v <= 0.8 ? sin((v - 0.22) / 0.58 * 2 * pi).abs() * 0.06 : 0.0;
-          return Transform.translate(
-            offset: Offset(0, h * (1 - show) * 1.1 - h * hop),
-            child: Transform.rotate(angle: -0.08 * show, child: child),
+      child: LayoutBuilder(
+        builder: (context, box) {
+          final h = min(widget.height, box.maxHeight * 0.45);
+          final w = h * aspect;
+          return AnimatedBuilder(
+            animation: _c,
+            builder: (context, child) {
+              final v = _c.value;
+              if (v == 0 || v == 1) return const SizedBox.shrink();
+              // in 0..0.22, hold with a little hop, out 0.8..1
+              double show;
+              if (v < 0.22) {
+                show = Curves.easeOutBack.transform(v / 0.22);
+              } else if (v > 0.8) {
+                show = 1 - Curves.easeIn.transform((v - 0.8) / 0.2);
+              } else {
+                show = 1;
+              }
+              final hop = v >= 0.22 && v <= 0.8 ? sin((v - 0.22) / 0.58 * 2 * pi).abs() * 0.06 : 0.0;
+              final hidden = 1 - show;
+              double left, top, angle = 0, scale = 1;
+              final bottomY = box.maxHeight - h;
+              switch (_entry) {
+                case _Entry.bottomRight:
+                  left = box.maxWidth - w - 8;
+                  top = bottomY + h * hidden * 1.1 - h * hop;
+                  angle = -0.08 * show;
+                case _Entry.bottomLeft:
+                  left = 8;
+                  top = bottomY + h * hidden * 1.1 - h * hop;
+                  angle = 0.08 * show;
+                case _Entry.sideRight:
+                  left = box.maxWidth - w * 0.85 + w * hidden * 1.1;
+                  top = box.maxHeight * 0.42 - h / 2 - h * hop;
+                  angle = -0.22 * show;
+                case _Entry.sideLeft:
+                  left = -w * 0.15 - w * hidden * 1.1;
+                  top = box.maxHeight * 0.42 - h / 2 - h * hop;
+                  angle = 0.22 * show;
+                case _Entry.middle:
+                  left = (box.maxWidth - w) / 2;
+                  top = bottomY - h * hop;
+                  scale = show.clamp(0.0, 1.2);
+              }
+              return Stack(
+                children: [
+                  Positioned(
+                    left: left,
+                    top: top,
+                    width: w,
+                    height: h,
+                    child: Transform.rotate(
+                      angle: angle,
+                      child: Transform.scale(scale: scale, alignment: Alignment.bottomCenter, child: child),
+                    ),
+                  ),
+                ],
+              );
+            },
+            child: Image.asset(asset, height: h, width: w, fit: BoxFit.contain),
           );
         },
-        child: Image.asset(_celebrateAsset, height: h, width: h * _celebrateAspect, fit: BoxFit.contain),
       ),
     );
   }

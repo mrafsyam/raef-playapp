@@ -19,6 +19,13 @@ def save(name,buf):
         w.writeframes((buf*32767).astype('<i2').tobytes())
 N=lambda m:440*2**((m-69)/12)
 save('correct.wav',mix([(0,tone(N(72),.4,.2)),(.09,tone(N(76),.4,.2)),(.18,tone(N(79),.6,.3)),(.27,tone(N(84),.8,.4,(1,.2,.05)))],1.1))
+# Extra right-answer jingles so a correct answer doesn't always sound the same.
+save('correct2.wav',mix([(0,tone(N(79),.35,.15,(1,.1))),(.1,tone(N(84),.6,.3,(1,.1)))],0.9))  # ding-ding
+save('correct3.wav',mix([(i*.07,tone(N(m),.4,.15,(1,.4,.2),.4)) for i,m in enumerate([72,74,76,79,81,84])],1.0))  # xylophone run
+save('correct4.wav',mix([(0,tone(N(84),1.0,.5,(1,.6,.3,.15),.4)),(.0,tone(N(91),1.0,.4,(1,),.2)),(.15,tone(N(88),.9,.45,(1,.3),.3))],1.2))  # bell chime
+save('correct5.wav',mix([(0,tone(N(67),.25,.1)),(.12,tone(N(72),.25,.1)),(.24,tone(N(76),.25,.1)),(.36,tone(N(79),.25,.1)),(.48,tone(N(84),.7,.35)),(.48,tone(N(76),.7,.35,(1,),.25))],1.3))  # fanfare
+n=int(SR*.35); t=np.arange(n)/SR; f=500+2600*t/.35; sw=np.sin(2*np.pi*np.cumsum(f)/SR)*env(n,.005,.25)*.4
+save('correct6.wav',mix([(0,sw),(.3,tone(N(88),.5,.25,(1,.05),.35)),(.38,tone(N(91),.6,.3,(1,.05),.3))],1.0))  # whoop + sparkle
 save('wrong.wav',mix([(0,tone(N(64),.3,.12,(1,.5,.2),.4)),(.18,tone(N(60),.45,.18,(1,.5,.2),.4))],0.7))
 save('tap.wav',mix([(0,tone(N(84),.12,.04,(1,.1)))],0.15))
 # pop: quick pitch sweep

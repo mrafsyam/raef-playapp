@@ -137,7 +137,7 @@ class _GameScreenState extends State<GameScreen> {
     if (mistakes == 0) firstTry++;
     roundDone = true;
     celebrateTick++;
-    Sound.I.play(Sfx.correct);
+    Sound.I.playCorrect();
     final p = Sound.I.pickRandom(praise[lang] ?? praise['en']!);
     _setBubble(p, RaefMood.happy);
     Sound.I.say([said, Speech(p, lang)]);
@@ -238,9 +238,7 @@ class _GameScreenState extends State<GameScreen> {
                 ),
               ),
             ),
-            Positioned(
-              right: 8 * sc,
-              bottom: 0,
+            Positioned.fill(
               child: RaefCelebratePop(tick: celebrateTick, height: 200 * sc),
             ),
           ],

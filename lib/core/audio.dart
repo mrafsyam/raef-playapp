@@ -8,7 +8,10 @@ import 'package:flutter_tts/flutter_tts.dart';
 import 'app_state.dart';
 import 'models.dart';
 
-enum Sfx { correct, wrong, tap, pop, win, star, unlock }
+enum Sfx { correct, correct2, correct3, correct4, correct5, correct6, wrong, tap, pop, win, star, unlock }
+
+/// The different "right answer" jingles; one is picked at random each time.
+const correctSounds = [Sfx.correct, Sfx.correct2, Sfx.correct3, Sfx.correct4, Sfx.correct5, Sfx.correct6];
 
 /// Sound effects, background music and the spoken voice (text-to-speech).
 class Sound {
@@ -94,6 +97,16 @@ class Sound {
   void appResumed() {
     _paused = false;
     startMusic();
+  }
+
+  Sfx? _lastCorrect;
+
+  /// A random right-answer jingle, never the same one twice in a row.
+  Future<void> playCorrect() {
+    final options = correctSounds.where((s) => s != _lastCorrect).toList();
+    final s = options[Random().nextInt(options.length)];
+    _lastCorrect = s;
+    return play(s);
   }
 
   Future<void> play(Sfx s) async {
