@@ -3,15 +3,15 @@ import 'dart:async';
 
 import 'package:flutter/material.dart';
 
-import '../core/app_state.dart';
-import '../core/audio.dart';
-import '../core/models.dart';
-import '../core/strings.dart';
-import '../core/theme.dart';
-import '../widgets/common.dart';
-import '../widgets/raef.dart';
-import 'game_screen.dart';
-import 'gift_screens.dart';
+import 'package:raef_playapp/core/app_state.dart';
+import 'package:raef_playapp/core/audio.dart';
+import 'package:raef_playapp/core/models.dart';
+import 'package:raef_playapp/core/strings.dart';
+import 'package:raef_playapp/core/theme.dart';
+import 'package:raef_playapp/widgets/common.dart';
+import 'package:raef_playapp/widgets/raef.dart';
+import 'package:raef_playapp/screens/game_screen.dart';
+import 'package:raef_playapp/screens/gift_screens.dart';
 
 class ResultScreen extends StatefulWidget {
   const ResultScreen({super.key, required this.pack, required this.stars, required this.score, required this.total});

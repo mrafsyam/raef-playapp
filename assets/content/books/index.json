@@ -1,0 +1,9 @@
+{
+  "_comment": "Baca Buku shelf. Add a book: put books/<id>.json + pictures in assets/images/books/<id>/, then list the id here. level 1 = Mudah, 2 = Sederhana, 3 = Susah. Finishing every book of a level (in the current language) opens the next level.",
+  "levels": [
+    {"level": 1, "name": {"ms": "Mudah", "en": "Easy", "zh": "简单"}},
+    {"level": 2, "name": {"ms": "Sederhana", "en": "Medium", "zh": "中等"}},
+    {"level": 3, "name": {"ms": "Susah", "en": "Hard", "zh": "难"}}
+  ],
+  "books": ["sekolah", "taman"]
+}

@@ -8,6 +8,7 @@ import 'package:raef_playapp/core/version.dart';
 import 'package:raef_playapp/core/audio.dart';
 import 'package:raef_playapp/widgets/raef.dart';
 import 'package:raef_playapp/games/registry.dart';
+import 'package:raef_playapp/home_screen.dart';
 
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
@@ -129,6 +130,45 @@ void main() {
     }
     for (final s in correctSounds) {
       expect(File('assets/sounds/${s.name}.wav').existsSync(), isTrue, reason: s.name);
+    }
+  });
+
+  test('every Baca Buku book is valid', () async {
+    final lib = await ContentRepo.loadLibrary();
+    expect(lib.books, isNotEmpty);
+    final pubspec = File('pubspec.yaml').readAsStringSync();
+    for (final b in lib.books) {
+      expect(b.level, inInclusiveRange(1, 3), reason: b.id);
+      expect(b.pages, isNotEmpty, reason: b.id);
+      final langs = (b.title as Map).keys.cast<String>().toList();
+      expect(File('assets/${b.cover}').existsSync(), isTrue, reason: '${b.id} cover');
+      for (final (i, p) in b.pages.indexed) {
+        expect(File('assets/${p.image}').existsSync(), isTrue, reason: '${b.id} page ${i + 1}');
+        final dir = p.image!.substring(0, p.image!.lastIndexOf('/') + 1);
+        expect(pubspec.contains('assets/$dir'), isTrue, reason: 'pubspec lists assets/$dir');
+        for (final l in langs) {
+          final t = resolveText(p.text, l);
+          expect((p.text as Map).containsKey(l), isTrue, reason: '${b.id} page ${i + 1} has no $l text');
+          // Short and simple for a 5-year-old: 1-2 sentences.
+          expect(RegExp(r'[.!?]').allMatches(t).length, lessThanOrEqualTo(3), reason: '${b.id} p${i + 1}: $t');
+        }
+      }
+      for (final q in b.questions) {
+        final opts = q['options'] as List;
+        final prompt = Visual.fromJson(q['prompt']);
+        if (prompt.image != null) expect(File('assets/${prompt.image}').existsSync(), isTrue, reason: prompt.image);
+        expect((q['answer'] as num).toInt(), inInclusiveRange(0, opts.length - 1), reason: b.id);
+        for (final o in opts) {
+          final v = Visual.fromJson(o);
+          if (v.image != null) expect(File('assets/${v.image}').existsSync(), isTrue, reason: v.image);
+        }
+      }
+    }
+  });
+
+  test('home tile pictures exist', () {
+    for (final a in subApps) {
+      expect(File(a.image).existsSync(), isTrue, reason: a.image);
     }
   });
 }

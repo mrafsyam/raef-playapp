@@ -198,7 +198,7 @@ class SettingsScreen extends StatelessWidget {
               Padding(
                 padding: EdgeInsets.symmetric(horizontal: 8 * sc),
                 child: Text(
-                  "Raef's Adventure Backpack v$kAppVersion\nVoice uses the phone's text-to-speech. For the best Bahasa Melayu and 中文 voices, install Google Speech Services and its language packs.",
+                  "Learn&Play v$kAppVersion\nVoice uses the phone's text-to-speech. For the best Bahasa Melayu and 中文 voices, install Google Speech Services and its language packs.",
                   style: txt(13 * sc, weight: 400, color: Colors.black54, height: 1.4),
                 ),
               ),

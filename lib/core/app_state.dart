@@ -4,11 +4,12 @@ import 'dart:convert';
 import 'package:flutter/widgets.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
+import 'books.dart';
 import 'models.dart';
 
 /// Settings and progress, saved on the device.
 class AppState extends ChangeNotifier {
-  AppState(this._prefs, this.adventure) {
+  AppState(this._prefs, this.adventure, [this.library = Library.empty]) {
     lang = _prefs.getString('lang') ?? 'ms';
     music = _prefs.getBool('music') ?? true;
     sfx = _prefs.getBool('sfx') ?? true;
@@ -21,10 +22,18 @@ class AppState extends ChangeNotifier {
     if (s != null) {
       stars = (jsonDecode(s) as Map).map((k, v) => MapEntry(k as String, (v as num).toInt()));
     }
+    final b = _prefs.getString('bookStars');
+    if (b != null) {
+      bookStars = (jsonDecode(b) as Map).map((k, v) => MapEntry(k as String, (v as num).toInt()));
+    }
   }
 
   final SharedPreferences _prefs;
   final Adventure adventure;
+  final Library library;
+
+  /// Baca Buku: best stars per finished book (read + questions answered).
+  Map<String, int> bookStars = {};
 
   late String lang;
   late bool music;
@@ -47,7 +56,29 @@ class AppState extends ChangeNotifier {
     var n = stops.where((s) => s.unlockStars > 0 && totalStars >= s.unlockStars).length;
     final last = stops.isEmpty ? null : stops.last;
     if (last != null && totalStars >= last.unlockStars && last.games.every((g) => starsFor(g) > 0)) n++;
+    n += booksDone ~/ booksPerGift;
     return min(n, adventure.gifts.length);
+  }
+
+  /// Every [booksPerGift] finished books earn one gift pick too.
+  static const booksPerGift = 3;
+  int get booksDone => bookStars.length;
+  bool bookDone(String id) => bookStars.containsKey(id);
+
+  /// A level is open when every book of the levels below it (in this language) is done.
+  bool levelOpen(int level, String lang) =>
+      unlockAll || library.forLang(lang).where((b) => b.level < level).every((b) => bookDone(b.id));
+
+  /// Records a finished book. Returns the levels that opened because of it.
+  List<int> recordBook(String id, int value) {
+    final levels = {for (final b in library.forLang(lang)) b.level}.toList()..sort();
+    final before = levels.where((l) => levelOpen(l, lang)).toSet();
+    if (value > (bookStars[id] ?? 0)) {
+      bookStars[id] = value;
+      _prefs.setString('bookStars', jsonEncode(bookStars));
+      notifyListeners();
+    }
+    return levels.where((l) => levelOpen(l, lang) && !before.contains(l)).toList();
   }
 
   int get giftsPending => max(0, giftsEarned - gifts.length);
@@ -134,6 +165,8 @@ class AppState extends ChangeNotifier {
   void resetProgress() {
     stars = {};
     _prefs.remove('stars');
+    bookStars = {};
+    _prefs.remove('bookStars');
     notifyListeners();
   }
 }

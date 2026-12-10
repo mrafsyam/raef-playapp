@@ -2,13 +2,13 @@ import 'dart:math';
 
 import 'package:flutter/material.dart';
 
-import '../core/app_state.dart';
-import '../core/audio.dart';
-import '../core/models.dart';
-import '../core/theme.dart';
-import '../widgets/common.dart';
-import '../widgets/raef.dart';
-import 'game_screen.dart';
+import 'package:raef_playapp/core/app_state.dart';
+import 'package:raef_playapp/core/audio.dart';
+import 'package:raef_playapp/core/models.dart';
+import 'package:raef_playapp/core/theme.dart';
+import 'package:raef_playapp/widgets/common.dart';
+import 'package:raef_playapp/widgets/raef.dart';
+import 'package:raef_playapp/screens/game_screen.dart';
 
 /// A place on the adventure map: Raef tells the story, child picks a game.
 class StopScreen extends StatefulWidget {

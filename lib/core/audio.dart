@@ -142,6 +142,9 @@ class Sound {
 
   Future<void> stopSpeaking() async {
     _speakToken++;
+    try {
+      await _narrator?.stop();
+    } catch (_) {}
     if (_ttsInst == null) return;
     try {
       await _tts.stop();
@@ -153,6 +156,7 @@ class Sound {
     final token = ++_speakToken;
     if (_state?.voice != true) return;
     try {
+      await _narrator?.stop();
       await _tts.stop();
     } catch (_) {}
     for (final p in parts) {
@@ -169,6 +173,53 @@ class Sound {
       }
     }
   }
+
+  /// Read one page aloud. [onWord] gets the character range of the word being
+  /// spoken (when the phone's voice reports it) so the page can light it up.
+  /// A recorded file ([audioAsset], under assets/) is played instead when given.
+  /// Completes when reading ends or is interrupted.
+  Future<void> readAloud(
+    String text,
+    String lang, {
+    String? audioAsset,
+    void Function(int start, int end)? onWord,
+  }) async {
+    final token = ++_speakToken;
+    if (_state?.voice != true) return;
+    try {
+      await _tts.stop();
+    } catch (_) {}
+    if (audioAsset != null) {
+      final p = _narrator ??= AudioPlayer(playerId: 'narrator');
+      try {
+        await p.stop();
+        await p.play(AssetSource(audioAsset.replaceFirst('assets/', '')));
+        await p.onPlayerComplete.first.timeout(const Duration(seconds: 60));
+      } catch (e) {
+        debugPrint('narration failed: $e');
+      }
+      return;
+    }
+    try {
+      final l = await _pickVoiceLang(lang);
+      if (l != null) await _tts.setLanguage(l);
+      await _tts.setSpeechRate(_state?.speechRate ?? 0.42);
+      if (token != _speakToken) return;
+      _tts.setProgressHandler((t, start, end, word) {
+        if (token == _speakToken) onWord?.call(start, end);
+      });
+      // Keep the text the same length so the word positions line up.
+      await _tts.speak(text.replaceAll(RegExp(r'[_=]'), ' '));
+    } catch (e) {
+      debugPrint('tts failed: $e');
+    } finally {
+      try {
+        _tts.setProgressHandler((a, b, c, d) {});
+      } catch (_) {}
+    }
+  }
+
+  AudioPlayer? _narrator;
 
   String _clean(String t) => t.replaceAll(RegExp(r'[_?]+'), ' ').replaceAll('=', ' ').trim();
 

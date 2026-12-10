@@ -1,0 +1,343 @@
+import 'package:flutter/gestures.dart';
+import 'package:flutter/material.dart';
+import 'package:raef_playapp/core/app_state.dart';
+import 'package:raef_playapp/core/audio.dart';
+import 'package:raef_playapp/core/books.dart';
+import 'package:raef_playapp/core/models.dart';
+import 'package:raef_playapp/core/theme.dart';
+import 'package:raef_playapp/screens/game_screen.dart';
+import 'package:raef_playapp/widgets/common.dart';
+
+import 'book_done_screen.dart';
+
+/// Reads a book page by page. Each page reads itself aloud and lights up
+/// each word as it is spoken; tapping a word says just that word.
+class ReaderScreen extends StatefulWidget {
+  const ReaderScreen({super.key, required this.book});
+  final Book book;
+  @override
+  State<ReaderScreen> createState() => _ReaderScreenState();
+}
+
+class _ReaderScreenState extends State<ReaderScreen> {
+  int page = 0;
+  int? hlStart; // character range of the word being read
+  int? hlEnd;
+  bool readDone = false;
+  int _readToken = 0;
+
+  Book get book => widget.book;
+
+  @override
+  void initState() {
+    super.initState();
+    WidgetsBinding.instance.addPostFrameCallback((_) => _read());
+  }
+
+  String _text(String lang) => resolveText(book.pages[page].text, lang);
+
+  Future<void> _read() async {
+    if (!mounted) return;
+    final st = AppScope.read(context);
+    final token = ++_readToken;
+    setState(() {
+      readDone = false;
+      hlStart = hlEnd = null;
+    });
+    final audio = book.pages[page].audio;
+    await Sound.I.readAloud(
+      _text(st.lang),
+      st.lang,
+      audioAsset: audio == null ? null : resolveText(audio, st.lang),
+      onWord: (s, e) {
+        if (!mounted || token != _readToken) return;
+        setState(() {
+          hlStart = s;
+          hlEnd = e;
+        });
+      },
+    );
+    if (mounted && token == _readToken) {
+      setState(() {
+        readDone = true;
+        hlStart = hlEnd = null;
+      });
+    }
+  }
+
+  void _go(int delta) {
+    final n = page + delta;
+    if (n < 0) return;
+    if (n >= book.pages.length) {
+      _questions();
+      return;
+    }
+    Sound.I.play(Sfx.tap);
+    setState(() => page = n);
+    _read();
+  }
+
+  void _questions() {
+    final st = AppScope.read(context);
+    _readToken++;
+    Sound.I.stopSpeaking();
+    if (book.questions.isEmpty) {
+      Navigator.of(context).pushReplacement(MaterialPageRoute(builder: (_) => BookDoneScreen(book: book, stars: 3)));
+      return;
+    }
+    Navigator.of(context).pushReplacement(
+      MaterialPageRoute(
+        builder: (_) => GameScreen(
+          pack: book.questionPack(st.lang),
+          onFinish: (ctx, stars, firstTry, total) => Navigator.of(ctx).pushReplacement(
+            MaterialPageRoute(
+              builder: (_) => BookDoneScreen(book: book, stars: stars),
+            ),
+          ),
+        ),
+      ),
+    );
+  }
+
+  @override
+  void dispose() {
+    _readToken++;
+    Sound.I.stopSpeaking();
+    super.dispose();
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final st = AppScope.of(context);
+    final sc = uiScale(context);
+    final p = book.pages[page];
+    final last = page == book.pages.length - 1;
+    final picture = ClipRRect(
+      borderRadius: BorderRadius.circular(22 * sc),
+      child: Container(
+        color: Colors.white,
+        child: p.image == null ? const SizedBox() : Image.asset('assets/${p.image}', fit: BoxFit.contain),
+      ),
+    );
+    final words = _WordsCard(text: _text(st.lang), lang: st.lang, hlStart: hlStart, hlEnd: hlEnd);
+    return Scaffold(
+      body: SkyBackground(
+        top: const Color(0xFFFFE3B3),
+        bottom: const Color(0xFFFFF6E3),
+        child: SafeArea(
+          child: Padding(
+            padding: EdgeInsets.all(12 * sc),
+            child: Column(
+              children: [
+                Row(
+                  children: [
+                    RoundButton(
+                      icon: Icons.close_rounded,
+                      color: Palette.yellow,
+                      size: 52 * sc.clamp(1.0, 1.3),
+                      onTap: () => Navigator.of(context).pop(),
+                    ),
+                    SizedBox(width: 12 * sc),
+                    Expanded(
+                      child: _PageDots(total: book.pages.length, index: page),
+                    ),
+                    SizedBox(width: 12 * sc),
+                    SizedBox(width: 52 * sc.clamp(1.0, 1.3)),
+                  ],
+                ),
+                SizedBox(height: 10 * sc),
+                Expanded(
+                  child: LayoutBuilder(
+                    builder: (context, c) {
+                      final wide = c.maxWidth > c.maxHeight * 1.1;
+                      if (wide) {
+                        return Row(
+                          children: [
+                            Expanded(
+                              flex: 6,
+                              child: Center(
+                                child: AspectRatio(aspectRatio: 4 / 3, child: picture),
+                              ),
+                            ),
+                            SizedBox(width: 12 * sc),
+                            Expanded(flex: 4, child: words),
+                          ],
+                        );
+                      }
+                      return Column(
+                        children: [
+                          AspectRatio(aspectRatio: 4 / 3, child: picture),
+                          SizedBox(height: 12 * sc),
+                          Expanded(child: words),
+                        ],
+                      );
+                    },
+                  ),
+                ),
+                SizedBox(height: 12 * sc),
+                Row(
+                  mainAxisAlignment: MainAxisAlignment.center,
+                  children: [
+                    Opacity(
+                      opacity: page == 0 ? 0.35 : 1,
+                      child: RoundButton(
+                        icon: Icons.arrow_back_rounded,
+                        color: Palette.yellow,
+                        size: 72 * sc.clamp(1.0, 1.3),
+                        onTap: page == 0 ? null : () => _go(-1),
+                      ),
+                    ),
+                    SizedBox(width: 28 * sc),
+                    RoundButton(
+                      icon: Icons.volume_up_rounded,
+                      color: const Color(0xFFC8F0C0),
+                      size: 72 * sc.clamp(1.0, 1.3),
+                      onTap: _read,
+                    ),
+                    SizedBox(width: 28 * sc),
+                    _NextButton(glow: readDone, last: last, size: 72 * sc.clamp(1.0, 1.3), onTap: () => _go(1)),
+                  ],
+                ),
+              ],
+            ),
+          ),
+        ),
+      ),
+    );
+  }
+}
+
+/// The page's words. The word being read is highlighted; tap a word to hear it.
+class _WordsCard extends StatelessWidget {
+  const _WordsCard({required this.text, required this.lang, this.hlStart, this.hlEnd});
+  final String text;
+  final String lang;
+  final int? hlStart;
+  final int? hlEnd;
+
+  @override
+  Widget build(BuildContext context) {
+    final sc = uiScale(context);
+    final spans = <InlineSpan>[];
+    for (final m in RegExp(r'\S+|\s+').allMatches(text)) {
+      final w = m.group(0)!;
+      if (w.trim().isEmpty) {
+        spans.add(TextSpan(text: w));
+        continue;
+      }
+      final on = hlStart != null && hlEnd != null && m.start < hlEnd! && m.end > hlStart!;
+      final clean = w.replaceAll(RegExp(r'''[^\p{L}\p{N}'-]''', unicode: true), '');
+      spans.add(
+        TextSpan(
+          text: w,
+          style: on ? const TextStyle(backgroundColor: Color(0xFFFFE066)) : null,
+          recognizer: clean.isEmpty ? null : (TapGestureRecognizer()..onTap = () => Sound.I.say([Speech(clean, lang)])),
+        ),
+      );
+    }
+    return Container(
+      width: double.infinity,
+      padding: EdgeInsets.all(16 * sc),
+      decoration: BoxDecoration(
+        color: Colors.white,
+        borderRadius: BorderRadius.circular(22 * sc),
+        boxShadow: const [BoxShadow(color: Color(0x22000000), blurRadius: 8, offset: Offset(0, 4))],
+      ),
+      child: LayoutBuilder(
+        builder: (context, c) {
+          // Big, easy-to-read words: size follows the card, shrinks only if it would not fit.
+          final size = (c.maxWidth / 10).clamp(24.0, 52.0);
+          return Center(
+            child: FittedBox(
+              fit: BoxFit.scaleDown,
+              child: SizedBox(
+                width: c.maxWidth,
+                child: Text.rich(
+                  TextSpan(children: spans),
+                  textAlign: TextAlign.center,
+                  style: txt(size, weight: 600, height: 1.45),
+                ),
+              ),
+            ),
+          );
+        },
+      ),
+    );
+  }
+}
+
+class _PageDots extends StatelessWidget {
+  const _PageDots({required this.total, required this.index});
+  final int total;
+  final int index;
+  @override
+  Widget build(BuildContext context) {
+    final sc = uiScale(context).clamp(1.0, 1.3);
+    return FittedBox(
+      fit: BoxFit.scaleDown,
+      child: Container(
+        padding: EdgeInsets.symmetric(horizontal: 12 * sc, vertical: 8 * sc),
+        decoration: BoxDecoration(color: Colors.white.withValues(alpha: 0.85), borderRadius: BorderRadius.circular(20)),
+        child: Row(
+          mainAxisSize: MainAxisSize.min,
+          children: [
+            for (var i = 0; i < total; i++)
+              AnimatedContainer(
+                duration: const Duration(milliseconds: 250),
+                margin: EdgeInsets.symmetric(horizontal: 3 * sc),
+                width: (i == index ? 22 : 12) * sc,
+                height: 12 * sc,
+                decoration: BoxDecoration(
+                  color: i <= index ? Palette.orange : Colors.black12,
+                  borderRadius: BorderRadius.circular(8),
+                ),
+              ),
+          ],
+        ),
+      ),
+    );
+  }
+}
+
+/// Next page. Gently pulses once the page has been read.
+class _NextButton extends StatefulWidget {
+  const _NextButton({required this.glow, required this.last, required this.size, required this.onTap});
+  final bool glow;
+  final bool last;
+  final double size;
+  final VoidCallback onTap;
+  @override
+  State<_NextButton> createState() => _NextButtonState();
+}
+
+class _NextButtonState extends State<_NextButton> with SingleTickerProviderStateMixin {
+  late final AnimationController _c;
+  @override
+  void initState() {
+    super.initState();
+    _c = AnimationController(vsync: this, duration: const Duration(milliseconds: 700))..repeat(reverse: true);
+  }
+
+  @override
+  void dispose() {
+    _c.dispose();
+    super.dispose();
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final b = RoundButton(
+      icon: widget.last ? Icons.star_rounded : Icons.arrow_forward_rounded,
+      color: widget.glow ? Palette.green : Palette.yellow,
+      iconColor: widget.glow ? Colors.white : Palette.ink,
+      size: widget.size,
+      onTap: widget.onTap,
+    );
+    if (!widget.glow) return b;
+    return AnimatedBuilder(
+      animation: _c,
+      builder: (_, child) => Transform.scale(scale: 1 + 0.08 * _c.value, child: child),
+      child: RepaintBoundary(child: b),
+    );
+  }
+}

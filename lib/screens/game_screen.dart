@@ -12,7 +12,7 @@ import '../games/registry.dart';
 import '../games/round.dart';
 import '../widgets/common.dart';
 import '../widgets/raef.dart';
-import 'result_screen.dart';
+import '../apps/quick_game/result_screen.dart';
 
 class _Round {
   _Round(this.pack, this.item);
@@ -22,8 +22,11 @@ class _Round {
 
 /// Plays one content pack: a short series of rounds, then the result.
 class GameScreen extends StatefulWidget {
-  const GameScreen({super.key, required this.pack});
+  const GameScreen({super.key, required this.pack, this.onFinish});
   final Pack pack;
+
+  /// Called instead of opening the usual result screen (Baca Buku uses its own).
+  final void Function(BuildContext context, int stars, int firstTry, int total)? onFinish;
   @override
   State<GameScreen> createState() => _GameScreenState();
 }
@@ -167,6 +170,10 @@ class _GameScreenState extends State<GameScreen> {
     } else {
       // Wrong taps in the whole game: 0-3 = 3 stars, 4-6 = 2, more = 1.
       stars = totalMistakes <= 3 ? 3 : (totalMistakes <= 6 ? 2 : 1);
+    }
+    if (widget.onFinish != null) {
+      widget.onFinish!(context, stars, firstTry, n);
+      return;
     }
     Navigator.of(context).pushReplacement(
       MaterialPageRoute(

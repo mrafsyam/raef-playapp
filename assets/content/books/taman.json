@@ -1,0 +1,224 @@
+{
+  "id": "taman",
+  "level": 2,
+  "title": {
+    "ms": "Raef ke Taman Permainan",
+    "en": "Raef at the Playground"
+  },
+  "cover": "images/books/taman/cover.webp",
+  "pages": [
+    {
+      "image": "images/books/taman/p01.webp",
+      "text": {
+        "ms": "Hari ini hari cuti. Cuaca cerah.",
+        "en": "Today is a holiday. The sun is out."
+      }
+    },
+    {
+      "image": "images/books/taman/p02.webp",
+      "text": {
+        "ms": "\"Jom pergi ke taman!\" kata Raef.",
+        "en": "\"Let's go to the park!\" says Raef."
+      }
+    },
+    {
+      "image": "images/books/taman/p03.webp",
+      "text": {
+        "ms": "Raef jalan kaki ke taman.",
+        "en": "Raef walks to the park."
+      }
+    },
+    {
+      "image": "images/books/taman/p04.webp",
+      "text": {
+        "ms": "Raef main gelongsor. Wiii!",
+        "en": "Raef goes down the slide. Wheee!"
+      }
+    },
+    {
+      "image": "images/books/taman/p05.webp",
+      "text": {
+        "ms": "Raef main buaian. Tinggi, tinggi!",
+        "en": "Raef plays on the swing. Up, up high!"
+      }
+    },
+    {
+      "image": "images/books/taman/p06.webp",
+      "text": {
+        "ms": "Raef panjat jaring. Raef berani!",
+        "en": "Raef climbs the net. Raef is brave!"
+      }
+    },
+    {
+      "image": "images/books/taman/p07.webp",
+      "text": {
+        "ms": "Raef nampak rama-rama. Cantiknya!",
+        "en": "Raef sees a butterfly. How pretty!"
+      }
+    },
+    {
+      "image": "images/books/taman/p08.webp",
+      "text": {
+        "ms": "Raef penat. Dia minum air.",
+        "en": "Raef is tired. He drinks some water."
+      }
+    },
+    {
+      "image": "images/books/taman/p09.webp",
+      "text": {
+        "ms": "Raef sepak bola. Gol!",
+        "en": "Raef kicks the ball. Goal!"
+      }
+    },
+    {
+      "image": "images/books/taman/p10.webp",
+      "text": {
+        "ms": "Hari sudah petang. Raef pulang ke rumah.",
+        "en": "It is evening. Raef goes home."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "instruction": {
+        "ms": "Raef pergi ke mana?",
+        "en": "Where did Raef go?"
+      },
+      "prompt": {
+        "image": "images/books/taman/p02.webp"
+      },
+      "options": [
+        {
+          "image": "images/books/taman/p04.webp",
+          "sub": {
+            "ms": "taman",
+            "en": "park"
+          }
+        },
+        {
+          "image": "images/books/sekolah/p06.webp",
+          "sub": {
+            "ms": "sekolah",
+            "en": "school"
+          }
+        },
+        {
+          "image": "images/books/sekolah/p02.webp",
+          "sub": {
+            "ms": "bilik air",
+            "en": "bathroom"
+          }
+        }
+      ],
+      "optionSay": [
+        {
+          "ms": "taman",
+          "en": "park"
+        },
+        {
+          "ms": "sekolah",
+          "en": "school"
+        },
+        {
+          "ms": "bilik air",
+          "en": "bathroom"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "instruction": {
+        "ms": "Raef nampak apa?",
+        "en": "What did Raef see?"
+      },
+      "prompt": {
+        "image": "images/books/taman/p03.webp"
+      },
+      "options": [
+        {
+          "emoji": "🐘",
+          "sub": {
+            "ms": "gajah",
+            "en": "elephant"
+          }
+        },
+        {
+          "emoji": "🦋",
+          "sub": {
+            "ms": "rama-rama",
+            "en": "butterfly"
+          }
+        },
+        {
+          "emoji": "🐟",
+          "sub": {
+            "ms": "ikan",
+            "en": "fish"
+          }
+        }
+      ],
+      "optionSay": [
+        {
+          "ms": "gajah",
+          "en": "elephant"
+        },
+        {
+          "ms": "rama-rama",
+          "en": "butterfly"
+        },
+        {
+          "ms": "ikan",
+          "en": "fish"
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "instruction": {
+        "ms": "Raef minum apa bila penat?",
+        "en": "What does Raef drink when he is tired?"
+      },
+      "prompt": {
+        "image": "images/books/taman/p09.webp"
+      },
+      "options": [
+        {
+          "emoji": "☕",
+          "sub": {
+            "ms": "kopi",
+            "en": "coffee"
+          }
+        },
+        {
+          "emoji": "🥤",
+          "sub": {
+            "ms": "air soda",
+            "en": "soda"
+          }
+        },
+        {
+          "emoji": "💧",
+          "sub": {
+            "ms": "air",
+            "en": "water"
+          }
+        }
+      ],
+      "optionSay": [
+        {
+          "ms": "kopi",
+          "en": "coffee"
+        },
+        {
+          "ms": "air soda",
+          "en": "soda"
+        },
+        {
+          "ms": "air",
+          "en": "water"
+        }
+      ],
+      "answer": 2
+    }
+  ]
+}

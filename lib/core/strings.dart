@@ -27,7 +27,7 @@ const Map<String, Map<String, String>> _s = {
   'sfx': {'ms': 'Bunyi', 'en': 'Sound effects', 'zh': '音效'},
   'voice': {'ms': 'Suara (baca soalan)', 'en': 'Voice (reads questions)', 'zh': '语音(朗读题目)'},
   'speechRate': {'ms': 'Kelajuan suara', 'en': 'Voice speed', 'zh': '语速'},
-  'unlockAll': {'ms': 'Buka semua tempat', 'en': 'Unlock all places', 'zh': '解锁所有地方'},
+  'unlockAll': {'ms': 'Buka semua tempat & buku', 'en': 'Unlock all places & books', 'zh': '解锁所有地方和书'},
   'reset': {'ms': 'Padam semua bintang', 'en': 'Reset all stars', 'zh': '清除所有星星'},
   'resetConfirm': {
     'ms': 'Padam semua bintang dan mula semula?',
@@ -62,6 +62,31 @@ const Map<String, Map<String, String>> _s = {
     'zh': '玩游戏、收集星星、打开新地方。出发吧!',
   },
   'mapHello': {'ms': 'Nak ke mana hari ini?', 'en': 'Where shall we go today?', 'zh': '今天我们去哪里?'},
+  'appName': {'ms': 'Learn&Play', 'en': 'Learn&Play', 'zh': 'Learn&Play'},
+  'homeHello': {'ms': 'Nak main apa hari ini?', 'en': 'What shall we play today?', 'zh': '今天玩什么?'},
+  'quickGame': {'ms': 'Quick Game', 'en': 'Quick Game', 'zh': 'Quick Game'},
+  'bacaBuku': {'ms': 'Baca Buku', 'en': 'Read a Book', 'zh': '读书'},
+  'quickGameSay': {'ms': 'Quick Game! Jom main!', 'en': "Quick Game! Let's play!", 'zh': '小游戏!一起玩吧!'},
+  'bacaBukuSay': {'ms': 'Baca Buku! Jom membaca!', 'en': "Let's read a book!", 'zh': '一起读书吧!'},
+  'shelfHello': {'ms': 'Pilih satu buku!', 'en': 'Pick a book!', 'zh': '选一本书!'},
+  'level': {'ms': 'Tahap {n}', 'en': 'Level {n}', 'zh': '第{n}级'},
+  'levelLocked': {
+    'ms': 'Habiskan semua buku Tahap {n} dulu! Lagi {m} buku.',
+    'en': 'Finish all the Level {n} books first! {m} more to go.',
+    'zh': '先读完第{n}级的书!还有{m}本。',
+  },
+  'levelOpened': {'ms': 'Tahap baru dibuka!', 'en': 'New level unlocked!', 'zh': '新的级别开放了!'},
+  'noBooks': {
+    'ms': 'Buku dalam bahasa ini akan datang!',
+    'en': 'Books in this language are coming soon!',
+    'zh': '中文书快来了!',
+  },
+  'booksRead': {'ms': '{n} buku', 'en': '{n} books', 'zh': '{n}本书'},
+  'bookDone': {'ms': 'Hebat! Kamu habis baca buku ini!', 'en': 'Great! You finished this book!', 'zh': '太棒了!你读完了这本书!'},
+  'giftReady': {'ms': 'Pilih hadiah!', 'en': 'Pick a gift!', 'zh': '选一个礼物!'},
+  'giftBooks': {'ms': 'Lagi {n} buku untuk dapat hadiah!', 'en': '{n} more books to get a gift!', 'zh': '再读{n}本书就有礼物!'},
+  'readAgain': {'ms': 'Baca lagi', 'en': 'Read again', 'zh': '再读一次'},
+  'question': {'ms': 'Soalan', 'en': 'Question', 'zh': '问题'},
 };
 
 const praise = {
