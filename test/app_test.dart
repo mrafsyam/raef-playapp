@@ -2,27 +2,33 @@ import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:raef_playapp/core/app_state.dart';
 import 'package:raef_playapp/core/content_repo.dart';
+import 'package:raef_playapp/home_screen.dart';
+import 'package:raef_playapp/apps/baca_buku/shelf_screen.dart';
+import 'package:raef_playapp/apps/baca_buku/reader_screen.dart';
+import 'package:raef_playapp/apps/baca_buku/book_done_screen.dart';
 import 'package:raef_playapp/screens/gift_screens.dart';
-import 'package:raef_playapp/screens/adventure_screen.dart';
+import 'package:raef_playapp/apps/quick_game/adventure_screen.dart';
 import 'package:raef_playapp/screens/game_screen.dart';
-import 'package:raef_playapp/screens/intro_screen.dart';
-import 'package:raef_playapp/screens/result_screen.dart';
-import 'package:raef_playapp/screens/backpack_screen.dart';
+import 'package:raef_playapp/apps/quick_game/intro_screen.dart';
+import 'package:raef_playapp/apps/quick_game/result_screen.dart';
+import 'package:raef_playapp/apps/quick_game/backpack_screen.dart';
 import 'package:raef_playapp/screens/settings_screen.dart';
-import 'package:raef_playapp/screens/stop_screen.dart';
+import 'package:raef_playapp/apps/quick_game/stop_screen.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
-Future<AppState> _state({bool unlockAll = true}) async {
+Future<AppState> _state({bool unlockAll = true, Map<String, Object> extra = const {}}) async {
   SharedPreferences.setMockInitialValues({
     'introSeen': true,
     'unlockAll': unlockAll,
     'voice': false,
     'sfx': false,
     'music': false,
+    ...extra,
   });
   final prefs = await SharedPreferences.getInstance();
   final adv = await ContentRepo.load();
-  return AppState(prefs, adv);
+  final lib = await ContentRepo.loadLibrary();
+  return AppState(prefs, adv, lib);
 }
 
 Widget _wrap(AppState s, Widget child) => AppScope(
@@ -37,7 +43,28 @@ void main() {
       t.view.devicePixelRatio = 1;
       addTearDown(t.view.reset);
       final s = await t.runAsync(() => _state());
-      await t.pumpWidget(_wrap(s!, const AdventureScreen()));
+      await t.pumpWidget(_wrap(s!, const HomeScreen()));
+      await t.pump(const Duration(milliseconds: 500));
+      expect(t.takeException(), isNull);
+      for (final lang in ['ms', 'en', 'zh']) {
+        s.lang = lang;
+        await t.pumpWidget(_wrap(s, ShelfScreen(key: UniqueKey())));
+        await t.pump(const Duration(milliseconds: 500));
+        expect(t.takeException(), isNull, reason: 'shelf $lang at $size');
+      }
+      s.lang = 'ms';
+      for (final b in s.library.books) {
+        await t.pumpWidget(_wrap(s, ReaderScreen(key: UniqueKey(), book: b)));
+        await t.pump(const Duration(milliseconds: 500));
+        expect(t.takeException(), isNull, reason: '${b.id} reader at $size');
+        await t.pumpWidget(_wrap(s, GameScreen(key: UniqueKey(), pack: b.questionPack('ms'))));
+        await t.pump(const Duration(milliseconds: 600));
+        expect(t.takeException(), isNull, reason: '${b.id} questions at $size');
+        await t.pumpWidget(_wrap(s, BookDoneScreen(key: UniqueKey(), book: b, stars: 3)));
+        await t.pump(const Duration(seconds: 3));
+        expect(t.takeException(), isNull, reason: '${b.id} done at $size');
+      }
+      await t.pumpWidget(_wrap(s, const AdventureScreen()));
       await t.pump(const Duration(milliseconds: 500));
       expect(t.takeException(), isNull);
       await t.pumpWidget(_wrap(s, const IntroScreen()));
@@ -72,4 +99,29 @@ void main() {
       await t.pump(const Duration(seconds: 5));
     });
   }
+
+  test('books unlock level by level and earn gifts', () async {
+    TestWidgetsFlutterBinding.ensureInitialized();
+    final s = await _state(unlockAll: false);
+    s.lang = 'ms';
+    final books = s.library.forLang('ms');
+    final levels = {for (final b in books) b.level}.toList()..sort();
+    expect(s.levelOpen(levels.first, 'ms'), isTrue);
+    if (levels.length > 1) expect(s.levelOpen(levels[1], 'ms'), isFalse);
+    final giftsBefore = s.giftsEarned;
+    final opened = <int>[];
+    for (final b in books.where((b) => b.level == levels.first)) {
+      opened.addAll(s.recordBook(b.id, 2));
+    }
+    if (levels.length > 1) {
+      expect(opened, contains(levels[1]));
+      expect(s.levelOpen(levels[1], 'ms'), isTrue);
+    }
+    for (var i = 0; i < AppState.booksPerGift; i++) {
+      s.recordBook('extra$i', 1);
+    }
+    expect(s.giftsEarned, greaterThan(giftsBefore));
+    s.resetProgress();
+    expect(s.booksDone, 0);
+  });
 }

@@ -2,6 +2,7 @@ import 'dart:convert';
 
 import 'package:flutter/services.dart';
 
+import 'books.dart';
 import 'models.dart';
 
 /// Loads the adventure (stops) and every content pack listed in it.
@@ -34,5 +35,25 @@ class ContentRepo {
       gifts = (g['gifts'] as List).map((e) => Gift.fromJson((e as Map).cast<String, dynamic>())).toList();
     } catch (_) {}
     return Adventure(stops, packs, gifts);
+  }
+
+  /// Loads the Baca Buku shelf (assets/content/books/index.json and each book).
+  static Future<Library> loadLibrary({AssetBundle? bundle}) async {
+    final b = bundle ?? rootBundle;
+    try {
+      final idx = jsonDecode(await b.loadString('assets/content/books/index.json')) as Map<String, dynamic>;
+      final levels = ((idx['levels'] as List?) ?? const [])
+          .map((e) => (e as Map).cast<String, dynamic>())
+          .map((m) => BookLevel((m['level'] as num).toInt(), m['name']))
+          .toList();
+      final books = <Book>[];
+      for (final id in (idx['books'] as List? ?? const [])) {
+        final j = jsonDecode(await b.loadString('assets/content/books/$id.json')) as Map<String, dynamic>;
+        books.add(Book.fromJson(j));
+      }
+      return Library(levels, books);
+    } catch (_) {
+      return Library.empty;
+    }
   }
 }

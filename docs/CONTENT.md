@@ -83,3 +83,34 @@ Gifts live in `assets/content/gifts.json`: `rank` (common/rare/epic/legendary), 
 appear at), `emoji` or `image`, and either `wear` (on Raef, fractions of his 424x1100 picture; `shoes`/`cape` are
 special; `back`, `flip`, `strap`, `busy`+`alt`) or `place` (in the collection scene: x centre, y bottom, size; drawn back to front by y). One gift pick per place won by stars, plus one
 for finishing every game at the final stop.
+
+## Baca Buku (books)
+
+Books live in `assets/content/books/`. `index.json` lists the levels (1 Mudah,
+2 Sederhana, 3 Susah) and the book ids in shelf order. Each book is
+`books/<id>.json`:
+
+```json
+{
+  "id": "sekolah",
+  "level": 1,
+  "title": {"ms": "Raef Pergi ke Sekolah", "en": "Raef Goes to School"},
+  "cover": "images/books/sekolah/cover.webp",
+  "pages": [
+    {"image": "images/books/sekolah/p01.webp",
+     "text": {"ms": "Hari sudah pagi. Raef bangun dari katil.", "en": "It is morning. Raef gets out of bed."},
+     "audio": {"ms": "sounds/books/sekolah_p01_ms.mp3"}}
+  ],
+  "questions": [ ...same items as the "pick" template... ]
+}
+```
+
+- A book shows on the shelf for every language its `title` has; the page text is
+  read in the app language. Keep pages to 1-2 short sentences.
+- `audio` is optional: a recorded narration file (e.g. a parent's voice) played
+  instead of the phone's voice. Without it the phone reads the page and lights up
+  each word as it is read.
+- Finishing every book of a level (in the current language) opens the next level.
+  Every 3 finished books earn a gift pick (shared with Quick Game).
+- Add the book's picture folder to `pubspec.yaml` assets (a test checks this).
+- `tools/draw_books.py` draws the two sample books and the home tile pictures.

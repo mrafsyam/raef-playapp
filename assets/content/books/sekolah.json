@@ -1,0 +1,224 @@
+{
+  "id": "sekolah",
+  "level": 1,
+  "title": {
+    "ms": "Raef Pergi ke Sekolah",
+    "en": "Raef Goes to School"
+  },
+  "cover": "images/books/sekolah/cover.webp",
+  "pages": [
+    {
+      "image": "images/books/sekolah/p01.webp",
+      "text": {
+        "ms": "Hari sudah pagi. Raef bangun dari katil.",
+        "en": "It is morning. Raef gets out of bed."
+      }
+    },
+    {
+      "image": "images/books/sekolah/p02.webp",
+      "text": {
+        "ms": "Raef gosok gigi. Gigi Raef bersih!",
+        "en": "Raef brushes his teeth. His teeth are clean!"
+      }
+    },
+    {
+      "image": "images/books/sekolah/p03.webp",
+      "text": {
+        "ms": "Raef makan roti dan minum susu.",
+        "en": "Raef eats bread and drinks milk."
+      }
+    },
+    {
+      "image": "images/books/sekolah/p04.webp",
+      "text": {
+        "ms": "Raef pakai beg dinosaurnya. Dia sudah siap!",
+        "en": "Raef puts on his dinosaur bag. He is ready!"
+      }
+    },
+    {
+      "image": "images/books/sekolah/p05.webp",
+      "text": {
+        "ms": "Raef pergi ke sekolah naik kereta.",
+        "en": "Raef goes to school by car."
+      }
+    },
+    {
+      "image": "images/books/sekolah/p06.webp",
+      "text": {
+        "ms": "Itu sekolah Raef. Besarnya!",
+        "en": "That is Raef's school. It is so big!"
+      }
+    },
+    {
+      "image": "images/books/sekolah/p07.webp",
+      "text": {
+        "ms": "Raef masuk ke kelas. \"Selamat pagi, cikgu!\"",
+        "en": "Raef goes into class. \"Good morning, teacher!\""
+      }
+    },
+    {
+      "image": "images/books/sekolah/p08.webp",
+      "text": {
+        "ms": "Raef baca buku dan mewarna.",
+        "en": "Raef reads a book and colours."
+      }
+    },
+    {
+      "image": "images/books/sekolah/p09.webp",
+      "text": {
+        "ms": "Waktu rehat! Raef main bola.",
+        "en": "Break time! Raef plays ball."
+      }
+    },
+    {
+      "image": "images/books/sekolah/p10.webp",
+      "text": {
+        "ms": "Loceng berbunyi. Raef pulang dengan gembira.",
+        "en": "The bell rings. Raef goes home happy."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "instruction": {
+        "ms": "Raef makan apa pagi tadi?",
+        "en": "What did Raef eat this morning?"
+      },
+      "prompt": {
+        "image": "images/books/sekolah/p01.webp"
+      },
+      "options": [
+        {
+          "emoji": "🍞",
+          "sub": {
+            "ms": "roti",
+            "en": "bread"
+          }
+        },
+        {
+          "emoji": "🍦",
+          "sub": {
+            "ms": "aiskrim",
+            "en": "ice cream"
+          }
+        },
+        {
+          "emoji": "🍕",
+          "sub": {
+            "ms": "piza",
+            "en": "pizza"
+          }
+        }
+      ],
+      "optionSay": [
+        {
+          "ms": "roti",
+          "en": "bread"
+        },
+        {
+          "ms": "aiskrim",
+          "en": "ice cream"
+        },
+        {
+          "ms": "piza",
+          "en": "pizza"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "instruction": {
+        "ms": "Raef pergi ke sekolah naik apa?",
+        "en": "How does Raef go to school?"
+      },
+      "prompt": {
+        "image": "images/books/sekolah/p04.webp"
+      },
+      "options": [
+        {
+          "emoji": "✈️",
+          "sub": {
+            "ms": "kapal terbang",
+            "en": "aeroplane"
+          }
+        },
+        {
+          "emoji": "🚗",
+          "sub": {
+            "ms": "kereta",
+            "en": "car"
+          }
+        },
+        {
+          "emoji": "⛵",
+          "sub": {
+            "ms": "bot",
+            "en": "boat"
+          }
+        }
+      ],
+      "optionSay": [
+        {
+          "ms": "kapal terbang",
+          "en": "aeroplane"
+        },
+        {
+          "ms": "kereta",
+          "en": "car"
+        },
+        {
+          "ms": "bot",
+          "en": "boat"
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "instruction": {
+        "ms": "Apa Raef buat waktu rehat?",
+        "en": "What does Raef do at break time?"
+      },
+      "prompt": {
+        "image": "images/books/sekolah/p08.webp"
+      },
+      "options": [
+        {
+          "emoji": "😴",
+          "sub": {
+            "ms": "tidur",
+            "en": "sleep"
+          }
+        },
+        {
+          "emoji": "🏊",
+          "sub": {
+            "ms": "berenang",
+            "en": "swim"
+          }
+        },
+        {
+          "emoji": "⚽",
+          "sub": {
+            "ms": "main bola",
+            "en": "play ball"
+          }
+        }
+      ],
+      "optionSay": [
+        {
+          "ms": "tidur",
+          "en": "sleep"
+        },
+        {
+          "ms": "berenang",
+          "en": "swim"
+        },
+        {
+          "ms": "main bola",
+          "en": "play ball"
+        }
+      ],
+      "answer": 2
+    }
+  ]
+}

@@ -1,11 +1,11 @@
 import 'package:flutter/material.dart';
 
-import '../core/app_state.dart';
-import '../core/models.dart';
-import '../core/strings.dart';
-import '../core/theme.dart';
-import '../widgets/common.dart';
-import '../widgets/raef.dart';
+import 'package:raef_playapp/core/app_state.dart';
+import 'package:raef_playapp/core/models.dart';
+import 'package:raef_playapp/core/strings.dart';
+import 'package:raef_playapp/core/theme.dart';
+import 'package:raef_playapp/widgets/common.dart';
+import 'package:raef_playapp/widgets/raef.dart';
 
 /// Raef's magic backpack: a sticker album. A game's sticker is earned
 /// with at least one star.

@@ -6,27 +6,27 @@ import 'core/app_state.dart';
 import 'core/audio.dart';
 import 'core/content_repo.dart';
 import 'core/theme.dart';
-import 'screens/adventure_screen.dart';
-import 'screens/intro_screen.dart';
+import 'home_screen.dart';
 
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
   SystemChrome.setEnabledSystemUIMode(SystemUiMode.immersiveSticky);
   final prefs = await SharedPreferences.getInstance();
   final adventure = await ContentRepo.load();
-  final state = AppState(prefs, adventure);
+  final library = await ContentRepo.loadLibrary();
+  final state = AppState(prefs, adventure, library);
   await Sound.I.init(state);
-  runApp(RaefApp(state: state));
+  runApp(LearnPlayApp(state: state));
 }
 
-class RaefApp extends StatefulWidget {
-  const RaefApp({super.key, required this.state});
+class LearnPlayApp extends StatefulWidget {
+  const LearnPlayApp({super.key, required this.state});
   final AppState state;
   @override
-  State<RaefApp> createState() => _RaefAppState();
+  State<LearnPlayApp> createState() => _LearnPlayAppState();
 }
 
-class _RaefAppState extends State<RaefApp> with WidgetsBindingObserver {
+class _LearnPlayAppState extends State<LearnPlayApp> with WidgetsBindingObserver {
   @override
   void initState() {
     super.initState();
@@ -53,14 +53,14 @@ class _RaefAppState extends State<RaefApp> with WidgetsBindingObserver {
     return AppScope(
       state: widget.state,
       child: MaterialApp(
-        title: "Raef's Adventure",
+        title: 'Learn&Play',
         debugShowCheckedModeBanner: false,
         theme: ThemeData(
           fontFamily: kFont,
           colorScheme: ColorScheme.fromSeed(seedColor: Palette.orange),
           useMaterial3: true,
         ),
-        home: widget.state.introSeen ? const AdventureScreen() : const IntroScreen(),
+        home: const HomeScreen(),
       ),
     );
   }
