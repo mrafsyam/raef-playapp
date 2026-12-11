@@ -1,3 +1,4 @@
+import 'dart:io';
 import 'dart:math';
 
 import 'package:flutter/material.dart';
@@ -7,6 +8,8 @@ import 'package:raef_playapp/apps/brain_teaser/brain_teaser_screen.dart';
 import 'package:raef_playapp/apps/brain_teaser/jigsaw_screen.dart';
 import 'package:raef_playapp/apps/brain_teaser/jigsaw_shelf_screen.dart';
 import 'package:raef_playapp/apps/brain_teaser/maze_shelf_screen.dart';
+import 'package:raef_playapp/apps/brain_teaser/shadow_screen.dart';
+import 'package:raef_playapp/apps/brain_teaser/shadow_shelf_screen.dart';
 import 'package:raef_playapp/apps/brain_teaser/word_search_screen.dart';
 import 'package:raef_playapp/apps/brain_teaser/word_search_shelf_screen.dart';
 import 'package:raef_playapp/apps/jom_tulis/trace_screen.dart';
@@ -231,6 +234,9 @@ void main() {
         const BrainTeaserScreen(),
         const JigsawShelfScreen(),
         const WordSearchShelfScreen(),
+        const ShadowShelfScreen(),
+        ShadowScreen(def: s.puzzles.shadows.first),
+        ShadowScreen(def: s.puzzles.shadows.last),
         JigsawScreen(def: s.puzzles.jigsaws.last),
         JigsawScreen(def: s.puzzles.jigsaws.first),
         WordSearchScreen(def: s.puzzles.wordSearches.last),
@@ -350,6 +356,81 @@ void main() {
     await t.pump(const Duration(seconds: 3));
     expect(find.byType(PuzzleDoneScreen), findsOneWidget);
     expect(s.jigsawStars(def.id), 3);
+    await t.pumpWidget(const SizedBox());
+    await t.pump(const Duration(seconds: 5));
+  });
+
+  test('shadow match puzzles follow the 2 levels and spots do not overlap', () async {
+    final s = await _state();
+    final all = s.puzzles.shadows;
+    expect(all.where((p) => p.level == 1).length, 6);
+    expect(all.where((p) => p.level == 2).length, 6);
+    for (final p in all) {
+      final lv = s.puzzles.shadowLevel(p.level)!;
+      expect(File(p.image).existsSync(), isTrue, reason: p.image);
+      if (p.level == 1) {
+        expect(p.items.length, inInclusiveRange(3, 4));
+        expect(p.items.every((i) => i.tilt == 0), isTrue);
+        expect(lv.glow, isTrue);
+      } else {
+        expect(p.items.length, inInclusiveRange(5, 6));
+        expect(p.items.every((i) => i.tilt != 0 && i.tilt % 45 == 0), isTrue, reason: p.id);
+      }
+      expect({for (final i in p.items) i.emoji}.length, p.items.length, reason: '${p.id} has a repeat');
+      final size = lv.size * 900;
+      for (var a = 0; a < p.items.length; a++) {
+        final ia = p.items[a];
+        expect(ia.x, inInclusiveRange(0.05, 0.95));
+        expect(ia.y, inInclusiveRange(0.1, 0.95));
+        for (var b = a + 1; b < p.items.length; b++) {
+          final ib = p.items[b];
+          final d = sqrt(pow((ia.x - ib.x) * 1600, 2) + pow((ia.y - ib.y) * 900, 2));
+          expect(d, greaterThan(size * 0.95), reason: '${p.id}: ${ia.en} and ${ib.en} overlap');
+        }
+      }
+    }
+    expect(angleDiff(360 + 45, 0), 45);
+    expect(angleDiff(-90, 0), -90);
+    expect(angleDiff(180, 0), 180);
+  });
+
+  testWidgets('matching every picture (turning the tilted ones) finishes a shadow match', (t) async {
+    t.view.physicalSize = const Size(800, 360);
+    t.view.devicePixelRatio = 1;
+    addTearDown(t.view.reset);
+    final s = await t.runAsync(() => _state());
+    final def = s!.puzzles.shadows.firstWhere((p) => p.level == 2);
+    await t.pumpWidget(_wrap(s, ShadowScreen(def: def)));
+    await t.pump(const Duration(milliseconds: 300));
+    Finder card(String e) =>
+        find.descendant(of: find.byType(Wrap), matching: find.byWidgetPredicate((w) => w is EmojiPic && w.emoji == e));
+    Finder shadow(String e) => find.byWidgetPredicate((w) => w is Silhouette && w.emoji == e);
+    // One wrong try: the shadow shakes, the picture goes home.
+    await t.tap(card(def.items[0].emoji), warnIfMissed: false);
+    await t.pump();
+    await t.tap(shadow(def.items[1].emoji));
+    await t.pump();
+    await t.pump(const Duration(milliseconds: 400));
+    for (final it in def.items) {
+      await t.tap(card(it.emoji), warnIfMissed: false);
+      await t.pump();
+      await t.tap(shadow(it.emoji));
+      await t.pump();
+      await t.pump(const Duration(milliseconds: 400));
+      // Parked on its shadow the wrong way round: tap it to turn until it fits.
+      var turns = 0;
+      while (shadow(it.emoji).evaluate().isNotEmpty && turns < 8) {
+        await t.tapAt(t.getCenter(shadow(it.emoji)));
+        await t.pump(const Duration(milliseconds: 400));
+        turns++;
+      }
+      expect(shadow(it.emoji), findsNothing, reason: it.en);
+      expect(turns, lessThan(8));
+    }
+    await t.pump(const Duration(seconds: 3));
+    await t.pump(const Duration(seconds: 3));
+    expect(find.byType(PuzzleDoneScreen), findsOneWidget);
+    expect(s.shadowStars(def.id), 3);
     await t.pumpWidget(const SizedBox());
     await t.pump(const Duration(seconds: 5));
   });

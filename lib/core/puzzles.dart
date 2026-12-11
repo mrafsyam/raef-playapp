@@ -522,6 +522,61 @@ List<(int, int)> snapLine((int, int) a, (int, int) b) {
 
 // ------------------------------------------------------------------ the packs
 
+// ---------------------------------------------------------------- shadow match
+
+class ShadowLevel {
+  final int level;
+  final dynamic name;
+  final double size; // item size as a fraction of the picture height
+  final bool glow; // soft coloured outline around the shadows (Tahap 1)
+  ShadowLevel.fromJson(Map<String, dynamic> j)
+    : level = (j['level'] as num).toInt(),
+      name = j['name'],
+      size = (j['size'] as num?)?.toDouble() ?? 0.25,
+      glow = j['glow'] as bool? ?? false;
+}
+
+class ShadowItem {
+  final String emoji;
+  final String ms;
+  final String en;
+  final double x; // centre, fraction of the picture width
+  final double y; // centre, fraction of the picture height
+  final int tilt; // starting turn of the piece in degrees (multiple of 45); 0 = upright
+  ShadowItem.fromJson(Map<String, dynamic> j)
+    : emoji = j['e'] as String,
+      ms = j['ms'] as String,
+      en = j['en'] as String,
+      x = (j['x'] as num).toDouble(),
+      y = (j['y'] as num).toDouble(),
+      tilt = (j['tilt'] as num?)?.toInt() ?? 0;
+
+  String word(String lang) => lang == 'en' ? en : ms;
+}
+
+class ShadowDef {
+  final String id;
+  final int level;
+  final String scene; // assets/images/shadow/<scene>.webp
+  final dynamic title;
+  final List<ShadowItem> items;
+  ShadowDef.fromJson(Map<String, dynamic> j)
+    : id = j['id'] as String,
+      level = (j['level'] as num?)?.toInt() ?? 1,
+      scene = j['scene'] as String,
+      title = j['title'],
+      items = [for (final e in j['items'] as List) ShadowItem.fromJson((e as Map).cast<String, dynamic>())];
+
+  String get image => 'assets/images/shadow/$scene.webp';
+}
+
+/// Turns needed: pieces turn clockwise 45° per tap. Returns the angle difference in (-180, 180].
+int angleDiff(int a, int b) {
+  var d = (a - b) % 360;
+  if (d > 180) d -= 360;
+  return d;
+}
+
 class PuzzleLevel {
   final int level;
   final dynamic name;
@@ -542,6 +597,8 @@ class Puzzles {
   final List<JigsawDef> jigsaws;
   final List<PuzzleLevel> wordLevels;
   final List<WordSearchDef> wordSearches;
+  final List<ShadowLevel> shadowLevels;
+  final List<ShadowDef> shadows;
 
   const Puzzles({
     this.mazeLevels = const [],
@@ -554,7 +611,16 @@ class Puzzles {
     this.jigsaws = const [],
     this.wordLevels = const [],
     this.wordSearches = const [],
+    this.shadowLevels = const [],
+    this.shadows = const [],
   });
+
+  ShadowLevel? shadowLevel(int level) {
+    for (final l in shadowLevels) {
+      if (l.level == level) return l;
+    }
+    return null;
+  }
 
   JigsawLevel? jigsawLevel(int level) {
     for (final l in jigsawLevels) {

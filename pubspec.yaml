@@ -66,6 +66,7 @@ flutter:
     - assets/images/home/
     - assets/images/books/sekolah/
     - assets/images/books/taman/
+    - assets/images/shadow/
     - assets/flags/my/
     - assets/flags/world/
     - assets/maps/

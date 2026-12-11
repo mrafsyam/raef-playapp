@@ -13,6 +13,8 @@ import 'package:raef_playapp/widgets/common.dart';
 import 'jigsaw_shelf_screen.dart';
 import 'maze_screen.dart';
 import 'maze_shelf_screen.dart';
+import 'shadow_screen.dart';
+import 'shadow_shelf_screen.dart';
 import 'word_search_shelf_screen.dart';
 
 /// Brain Teaser: one big card per puzzle type. New types = one more card here.
@@ -66,6 +68,13 @@ class _BrainTeaserScreenState extends State<BrainTeaserScreen> {
         Palette.orange,
         p.jigsaws.isEmpty ? const SizedBox() : _JigsawPicture(def: p.jigsaws.first),
         () => const JigsawShelfScreen(),
+      ),
+      (
+        tr('shadow', lang),
+        '${st.shadowsDone}/${p.shadows.length}',
+        const Color(0xFF7E6BC4),
+        const _ShadowPicture(),
+        () => const ShadowShelfScreen(),
       ),
     ];
     return Scaffold(
@@ -247,4 +256,26 @@ class _CutLines extends CustomPainter {
 
   @override
   bool shouldRepaint(covariant _CutLines o) => false;
+}
+
+class _ShadowPicture extends StatelessWidget {
+  const _ShadowPicture();
+  @override
+  Widget build(BuildContext context) {
+    return Container(
+      color: const Color(0xFFEFF5FA),
+      padding: const EdgeInsets.all(10),
+      child: FittedBox(
+        child: Row(
+          children: [
+            Silhouette(emoji: '☂️', size: 70, glow: Color(0xFFFFC94A)),
+            SizedBox(width: 4),
+            Text('→', style: TextStyle(fontSize: 34, color: Color(0xFF8A7A6A))),
+            SizedBox(width: 4),
+            EmojiPic(emoji: '☂️', size: 70),
+          ],
+        ),
+      ),
+    );
+  }
 }

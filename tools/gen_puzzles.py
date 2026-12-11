@@ -12,6 +12,7 @@
 Run: python tools/gen_puzzles.py
 """
 import json
+import random
 import math
 import os
 
@@ -241,6 +242,79 @@ def wordsearch():
     return {'levels': WS_LEVEL_NAMES, 'puzzles': out}
 
 
+# ---------------------------------------------------------------- shadow match
+# Padanan Bayang. Tahap 1 (age 4): 3-4 very different things on the play mat,
+# upright, shadows with a glow. Tahap 2 (age 5): 5-6 things in a scene with
+# look-alike pairs; pieces start tilted and are turned with the ↻ button.
+# Item: (emoji, BM, EN, x, y) with x/y = centre as a fraction of the 16:9 picture.
+# Backgrounds are Raf's drawings (assets/images/shadow/<scene>.webp, 1600x900);
+# spots sit on their open areas (mat, grass, road, sky, sand).
+SH_LEVELS = [
+    {'level': 1, 'name': {'ms': 'Umur 4', 'en': 'Age 4'}, 'size': 0.30, 'glow': True},
+    {'level': 2, 'name': {'ms': 'Cabaran Umur 5', 'en': 'Age 5 Challenge'}, 'size': 0.19, 'glow': False},
+]
+SPOTS3 = [(0.22, 0.70), (0.50, 0.70), (0.78, 0.70)]
+SPOTS4 = [(0.17, 0.64), (0.39, 0.80), (0.61, 0.64), (0.83, 0.80)]
+SH_EASY = [
+    [('⚽', 'Bola', 'Ball'), ('⭐', 'Bintang', 'Star'), ('🍌', 'Pisang', 'Banana')],
+    [('🚗', 'Kereta', 'Car'), ('🥄', 'Sudu', 'Spoon'), ('🐱', 'Kucing', 'Cat'), ('☂️', 'Payung', 'Umbrella')],
+    [('🍎', 'Epal', 'Apple'), ('🔑', 'Kunci', 'Key'), ('🐟', 'Ikan', 'Fish')],
+    [('🏠', 'Rumah', 'House'), ('🌙', 'Bulan', 'Moon'), ('✂️', 'Gunting', 'Scissors'),
+     ('🦋', 'Rama-rama', 'Butterfly')],
+    [('🎈', 'Belon', 'Balloon'), ('👟', 'Kasut', 'Shoe'), ('🐢', 'Penyu', 'Turtle')],
+    [('🌳', 'Pokok', 'Tree'), ('✈️', 'Kapal Terbang', 'Airplane'), ('🍦', 'Aiskrim', 'Ice cream'),
+     ('🦒', 'Zirafah', 'Giraffe')],
+]
+SH_SCENES = [
+    ('ladang', 'Di Ladang', 'On the Farm', [
+        ('🚜', 'Traktor', 'Tractor', 0.15, 0.82), ('🚚', 'Lori', 'Lorry', 0.38, 0.84),
+        ('🐔', 'Ayam', 'Chicken', 0.56, 0.74), ('🦆', 'Itik', 'Duck', 0.72, 0.86),
+        ('🐱', 'Kucing', 'Cat', 0.89, 0.80), ('🐿️', 'Tupai', 'Squirrel', 0.45, 0.62)]),
+    ('jalan', 'Jalan Raya', 'On the Road', [
+        ('🚌', 'Bas', 'Bus', 0.12, 0.88), ('🚗', 'Kereta', 'Car', 0.35, 0.88),
+        ('🚕', 'Teksi', 'Taxi', 0.58, 0.88), ('🏍️', 'Motosikal', 'Motorcycle', 0.84, 0.88),
+        ('🚲', 'Basikal', 'Bicycle', 0.24, 0.60), ('🛴', 'Skuter', 'Scooter', 0.62, 0.60)]),
+    ('langit', 'Di Langit', 'In the Sky', [
+        ('✈️', 'Kapal Terbang', 'Airplane', 0.20, 0.30), ('🚁', 'Helikopter', 'Helicopter', 0.48, 0.22),
+        ('🐦', 'Burung', 'Bird', 0.76, 0.44), ('🚀', 'Roket', 'Rocket', 0.60, 0.64),
+        ('🎈', 'Belon', 'Balloon', 0.34, 0.64), ('🦋', 'Rama-rama', 'Butterfly', 0.10, 0.70)]),
+    ('zoo', 'Di Zoo', 'At the Zoo', [
+        ('🐘', 'Gajah', 'Elephant', 0.20, 0.80), ('🦏', 'Badak', 'Rhino', 0.40, 0.88),
+        ('🦌', 'Rusa', 'Deer', 0.60, 0.86), ('🐎', 'Kuda', 'Horse', 0.34, 0.60),
+        ('🦒', 'Zirafah', 'Giraffe', 0.55, 0.57), ('🐫', 'Unta', 'Camel', 0.80, 0.74)]),
+    ('rumah', 'Di Rumah', 'At Home', [
+        ('🛋️', 'Sofa', 'Sofa', 0.12, 0.86), ('🪑', 'Kerusi', 'Chair', 0.32, 0.82),
+        ('🛏️', 'Katil', 'Bed', 0.55, 0.86), ('💡', 'Lampu', 'Lamp', 0.27, 0.58),
+        ('⏰', 'Jam', 'Clock', 0.68, 0.28), ('☂️', 'Payung', 'Umbrella', 0.85, 0.90)]),
+    ('pantai', 'Di Pantai', 'At the Beach', [
+        ('🐟', 'Ikan', 'Fish', 0.25, 0.56), ('🐡', 'Ikan Buntal', 'Pufferfish', 0.45, 0.60),
+        ('⛵', 'Bot', 'Boat', 0.60, 0.50), ('🐢', 'Penyu', 'Turtle', 0.30, 0.86),
+        ('🦀', 'Ketam', 'Crab', 0.52, 0.90), ('🦐', 'Udang', 'Prawn', 0.86, 0.92)]),
+]
+TILTS = [90, 135, 180, -90, -135, 45]
+
+
+def shadows():
+    out = []
+    for i, items in enumerate(SH_EASY):
+        spots = SPOTS3 if len(items) == 3 else SPOTS4
+        out.append({'id': f'sh1{i + 1}', 'level': 1, 'scene': 'bilik',
+                    'title': {'ms': f'Bilik Main {i + 1}', 'en': f'Playroom {i + 1}'},
+                    'items': [{'e': e, 'ms': ms, 'en': en, 'x': x, 'y': y, 'tilt': 0}
+                              for (e, ms, en), (x, y) in zip(items, spots)]})
+    for i, (scene, ms_t, en_t, items) in enumerate(SH_SCENES):
+        rnd = random.Random(900 + i)
+        tilts = TILTS[:]
+        rnd.shuffle(tilts)
+        out.append({'id': f'sh2{i + 1}', 'level': 2, 'scene': scene, 'title': {'ms': ms_t, 'en': en_t},
+                    'items': [{'e': e, 'ms': ms, 'en': en, 'x': x, 'y': y, 'tilt': tilts[k % len(tilts)]}
+                              for k, (e, ms, en, x, y) in enumerate(items)]})
+    for p in out:
+        n = len(p['items'])
+        assert (3 <= n <= 4) if p['level'] == 1 else (5 <= n <= 6), p['id']
+    return {'levels': SH_LEVELS, 'puzzles': out}
+
+
 def main():
     os.makedirs(OUT, exist_ok=True)
     for t in tracing()['items']:
@@ -253,6 +327,7 @@ def main():
         'tracing.json': tracing(),
         'jigsaw.json': jigsaw(),
         'wordsearch.json': wordsearch(),
+        'shadows.json': shadows(),
     }
     for name, data in files.items():
         with open(os.path.join(OUT, name), 'w', encoding='utf-8') as f:

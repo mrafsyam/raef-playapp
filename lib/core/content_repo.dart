@@ -74,6 +74,7 @@ class ContentRepo {
     final t = await get('tracing.json');
     final j = await get('jigsaw.json');
     final w = await get('wordsearch.json');
+    final sh = await get('shadows.json');
     return Puzzles(
       mazeLevels: PuzzleLevel.listFrom(m?['levels']),
       mazes: [for (final e in (m?['mazes'] as List? ?? const [])) MazeDef.fromJson((e as Map).cast<String, dynamic>())],
@@ -93,6 +94,12 @@ class ContentRepo {
       wordSearches: [
         for (final e in (w?['puzzles'] as List? ?? const []))
           WordSearchDef.fromJson((e as Map).cast<String, dynamic>()),
+      ],
+      shadowLevels: [
+        for (final e in (sh?['levels'] as List? ?? const [])) ShadowLevel.fromJson((e as Map).cast<String, dynamic>()),
+      ],
+      shadows: [
+        for (final e in (sh?['puzzles'] as List? ?? const [])) ShadowDef.fromJson((e as Map).cast<String, dynamic>()),
       ],
     );
   }

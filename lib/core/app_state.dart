@@ -67,7 +67,7 @@ class AppState extends ChangeNotifier {
     if (last != null && totalStars >= last.unlockStars && last.games.every((g) => starsFor(g) > 0)) n++;
     n += booksDone ~/ booksPerGift;
     n += (mazesDone ~/ puzzlesPerGift) + (tracesDone ~/ puzzlesPerGift);
-    n += (jigsawsDone ~/ puzzlesPerGift) + (wordSearchesDone ~/ puzzlesPerGift);
+    n += (jigsawsDone ~/ puzzlesPerGift) + (wordSearchesDone ~/ puzzlesPerGift) + (shadowsDone ~/ puzzlesPerGift);
     return min(n, adventure.gifts.length);
   }
 
@@ -102,6 +102,19 @@ class AppState extends ChangeNotifier {
   int get wordSearchesDone => _countDone('word:');
   int jigsawStars(String id) => puzzleStars['jig:$id'] ?? 0;
   int wordStars(String id) => puzzleStars['word:$id'] ?? 0;
+  int get shadowsDone => _countDone('shadow:');
+  int shadowStars(String id) => puzzleStars['shadow:$id'] ?? 0;
+
+  /// A shadow match level is open when every puzzle of the levels below it is done.
+  bool shadowLevelOpen(int level) =>
+      unlockAll || puzzles.shadows.where((m) => m.level < level).every((m) => shadowStars(m.id) > 0);
+
+  List<int> recordShadow(String id, int value) {
+    final levels = {for (final m in puzzles.shadows) m.level}.toList()..sort();
+    final before = levels.where(shadowLevelOpen).toSet();
+    _recordPuzzle('shadow:$id', value);
+    return levels.where((l) => shadowLevelOpen(l) && !before.contains(l)).toList();
+  }
 
   /// A jigsaw level is open when every picture of the levels below it is done.
   bool jigsawLevelOpen(int level) =>
