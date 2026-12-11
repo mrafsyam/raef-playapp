@@ -14,7 +14,8 @@ Future<void> main() async {
   final prefs = await SharedPreferences.getInstance();
   final adventure = await ContentRepo.load();
   final library = await ContentRepo.loadLibrary();
-  final state = AppState(prefs, adventure, library);
+  final puzzles = await ContentRepo.loadPuzzles();
+  final state = AppState(prefs, adventure, library, puzzles);
   await Sound.I.init(state);
   runApp(LearnPlayApp(state: state));
 }

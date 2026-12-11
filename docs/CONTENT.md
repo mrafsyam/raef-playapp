@@ -114,3 +114,17 @@ Books live in `assets/content/books/`. `index.json` lists the levels (1 Mudah,
   Every 3 finished books earn a gift pick (shared with Quick Game).
 - Add the book's picture folder to `pubspec.yaml` assets (a test checks this).
 - `tools/draw_books.py` draws the two sample books and the home tile pictures.
+
+## Brain Teaser mazes and Jom Tulis tracing (assets/content/puzzles)
+
+Made by `python tools/gen_puzzles.py`; edit the lists in that script, or the JSON directly.
+
+- `mazes.json`: `levels` (names) and `mazes`: `{"id","level","cols","rows","seed","goal":"🏫","name":{..},"say":{..}}`.
+  The app builds the maze from cols/rows/seed (always solvable, same on every device) and turns it so
+  the long side follows the screen. Finishing every maze of a level opens the next level.
+- `letters.json`: stroke font. Every capital letter is a list of strokes in writing order and direction,
+  as points on a box 100 units tall (`w` = letter width).
+- `tracing.json`: `rounds` (guide fades each round) and `items`:
+  `{"id","lang":"ms"|"en","level","text":"BA","word":"BAJU","pic":"👕","say":"ba","sayWord":"baju"}`.
+  `text` must appear inside `word` (it is coloured in the picture word). Chinese uses the Malay list for now.
+- Every 3 finished mazes, and every 3 traced items, earn one gift pick (`AppState.puzzlesPerGift`).

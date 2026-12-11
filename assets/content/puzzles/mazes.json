@@ -1,0 +1,315 @@
+{
+ "levels": [
+  {
+   "level": 1,
+   "name": {
+    "ms": "Mudah",
+    "en": "Easy"
+   }
+  },
+  {
+   "level": 2,
+   "name": {
+    "ms": "Sederhana",
+    "en": "Medium"
+   }
+  },
+  {
+   "level": 3,
+   "name": {
+    "ms": "Susah",
+    "en": "Hard"
+   }
+  }
+ ],
+ "mazes": [
+  {
+   "id": "m1",
+   "level": 1,
+   "cols": 4,
+   "rows": 5,
+   "seed": 101,
+   "goal": "🏫",
+   "name": {
+    "ms": "Sekolah",
+    "en": "The school"
+   },
+   "say": {
+    "ms": "Tolong Raef cari sekolah!",
+    "en": "Help Raef find the school!"
+   }
+  },
+  {
+   "id": "m2",
+   "level": 1,
+   "cols": 4,
+   "rows": 5,
+   "seed": 138,
+   "goal": "🍦",
+   "name": {
+    "ms": "Aiskrim",
+    "en": "The ice cream"
+   },
+   "say": {
+    "ms": "Tolong Raef cari aiskrim!",
+    "en": "Help Raef find the ice cream!"
+   }
+  },
+  {
+   "id": "m3",
+   "level": 1,
+   "cols": 4,
+   "rows": 5,
+   "seed": 175,
+   "goal": "🚲",
+   "name": {
+    "ms": "Basikal",
+    "en": "His bike"
+   },
+   "say": {
+    "ms": "Tolong Raef cari basikal!",
+    "en": "Help Raef find his bike!"
+   }
+  },
+  {
+   "id": "m4",
+   "level": 1,
+   "cols": 4,
+   "rows": 5,
+   "seed": 212,
+   "goal": "🏠",
+   "name": {
+    "ms": "Rumah",
+    "en": "His house"
+   },
+   "say": {
+    "ms": "Tolong Raef cari rumah!",
+    "en": "Help Raef find his house!"
+   }
+  },
+  {
+   "id": "m5",
+   "level": 1,
+   "cols": 4,
+   "rows": 5,
+   "seed": 249,
+   "goal": "⚽",
+   "name": {
+    "ms": "Bola",
+    "en": "The ball"
+   },
+   "say": {
+    "ms": "Tolong Raef cari bola!",
+    "en": "Help Raef find the ball!"
+   }
+  },
+  {
+   "id": "m6",
+   "level": 1,
+   "cols": 4,
+   "rows": 5,
+   "seed": 286,
+   "goal": "🌳",
+   "name": {
+    "ms": "Taman",
+    "en": "The park"
+   },
+   "say": {
+    "ms": "Tolong Raef cari taman!",
+    "en": "Help Raef find the park!"
+   }
+  },
+  {
+   "id": "m7",
+   "level": 2,
+   "cols": 6,
+   "rows": 7,
+   "seed": 323,
+   "goal": "👵",
+   "name": {
+    "ms": "Nenek",
+    "en": "Grandma"
+   },
+   "say": {
+    "ms": "Tolong Raef cari nenek!",
+    "en": "Help Raef find Grandma!"
+   }
+  },
+  {
+   "id": "m8",
+   "level": 2,
+   "cols": 6,
+   "rows": 7,
+   "seed": 360,
+   "goal": "🎂",
+   "name": {
+    "ms": "Kek",
+    "en": "The cake"
+   },
+   "say": {
+    "ms": "Tolong Raef cari kek!",
+    "en": "Help Raef find the cake!"
+   }
+  },
+  {
+   "id": "m9",
+   "level": 2,
+   "cols": 6,
+   "rows": 7,
+   "seed": 397,
+   "goal": "🐱",
+   "name": {
+    "ms": "Kucing",
+    "en": "The cat"
+   },
+   "say": {
+    "ms": "Tolong Raef cari kucing!",
+    "en": "Help Raef find the cat!"
+   }
+  },
+  {
+   "id": "m10",
+   "level": 2,
+   "cols": 6,
+   "rows": 7,
+   "seed": 434,
+   "goal": "🏖️",
+   "name": {
+    "ms": "Pantai",
+    "en": "The beach"
+   },
+   "say": {
+    "ms": "Tolong Raef cari pantai!",
+    "en": "Help Raef find the beach!"
+   }
+  },
+  {
+   "id": "m11",
+   "level": 2,
+   "cols": 6,
+   "rows": 7,
+   "seed": 471,
+   "goal": "🏪",
+   "name": {
+    "ms": "Kedai",
+    "en": "The shop"
+   },
+   "say": {
+    "ms": "Tolong Raef cari kedai!",
+    "en": "Help Raef find the shop!"
+   }
+  },
+  {
+   "id": "m12",
+   "level": 2,
+   "cols": 6,
+   "rows": 7,
+   "seed": 508,
+   "goal": "🍎",
+   "name": {
+    "ms": "Epal",
+    "en": "The apple"
+   },
+   "say": {
+    "ms": "Tolong Raef cari epal!",
+    "en": "Help Raef find the apple!"
+   }
+  },
+  {
+   "id": "m13",
+   "level": 3,
+   "cols": 7,
+   "rows": 9,
+   "seed": 545,
+   "goal": "🚌",
+   "name": {
+    "ms": "Bas sekolah",
+    "en": "The school bus"
+   },
+   "say": {
+    "ms": "Tolong Raef cari bas sekolah!",
+    "en": "Help Raef find the school bus!"
+   }
+  },
+  {
+   "id": "m14",
+   "level": 3,
+   "cols": 7,
+   "rows": 9,
+   "seed": 582,
+   "goal": "🚂",
+   "name": {
+    "ms": "Kereta api",
+    "en": "The train"
+   },
+   "say": {
+    "ms": "Tolong Raef cari kereta api!",
+    "en": "Help Raef find the train!"
+   }
+  },
+  {
+   "id": "m15",
+   "level": 3,
+   "cols": 7,
+   "rows": 9,
+   "seed": 619,
+   "goal": "📚",
+   "name": {
+    "ms": "Buku",
+    "en": "His books"
+   },
+   "say": {
+    "ms": "Tolong Raef cari buku!",
+    "en": "Help Raef find his books!"
+   }
+  },
+  {
+   "id": "m16",
+   "level": 3,
+   "cols": 7,
+   "rows": 9,
+   "seed": 656,
+   "goal": "🚀",
+   "name": {
+    "ms": "Roket",
+    "en": "The rocket"
+   },
+   "say": {
+    "ms": "Tolong Raef cari roket!",
+    "en": "Help Raef find the rocket!"
+   }
+  },
+  {
+   "id": "m17",
+   "level": 3,
+   "cols": 7,
+   "rows": 9,
+   "seed": 693,
+   "goal": "🦖",
+   "name": {
+    "ms": "Dinosaur",
+    "en": "The dinosaur"
+   },
+   "say": {
+    "ms": "Tolong Raef cari dinosaur!",
+    "en": "Help Raef find the dinosaur!"
+   }
+  },
+  {
+   "id": "m18",
+   "level": 3,
+   "cols": 7,
+   "rows": 9,
+   "seed": 730,
+   "goal": "🌈",
+   "name": {
+    "ms": "Pelangi",
+    "en": "The rainbow"
+   },
+   "say": {
+    "ms": "Tolong Raef cari pelangi!",
+    "en": "Help Raef find the rainbow!"
+   }
+  }
+ ]
+}

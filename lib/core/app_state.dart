@@ -6,10 +6,11 @@ import 'package:shared_preferences/shared_preferences.dart';
 
 import 'books.dart';
 import 'models.dart';
+import 'puzzles.dart';
 
 /// Settings and progress, saved on the device.
 class AppState extends ChangeNotifier {
-  AppState(this._prefs, this.adventure, [this.library = Library.empty]) {
+  AppState(this._prefs, this.adventure, [this.library = Library.empty, this.puzzles = Puzzles.empty]) {
     lang = _prefs.getString('lang') ?? 'ms';
     music = _prefs.getBool('music') ?? true;
     sfx = _prefs.getBool('sfx') ?? true;
@@ -26,11 +27,19 @@ class AppState extends ChangeNotifier {
     if (b != null) {
       bookStars = (jsonDecode(b) as Map).map((k, v) => MapEntry(k as String, (v as num).toInt()));
     }
+    final p = _prefs.getString('puzzleStars');
+    if (p != null) {
+      puzzleStars = (jsonDecode(p) as Map).map((k, v) => MapEntry(k as String, (v as num).toInt()));
+    }
   }
 
   final SharedPreferences _prefs;
   final Adventure adventure;
   final Library library;
+  final Puzzles puzzles;
+
+  /// Brain Teaser + Jom Tulis: best stars per finished item, keyed "maze:ID" / "trace:ID".
+  Map<String, int> puzzleStars = {};
 
   /// Baca Buku: best stars per finished book (read + questions answered).
   Map<String, int> bookStars = {};
@@ -57,6 +66,7 @@ class AppState extends ChangeNotifier {
     final last = stops.isEmpty ? null : stops.last;
     if (last != null && totalStars >= last.unlockStars && last.games.every((g) => starsFor(g) > 0)) n++;
     n += booksDone ~/ booksPerGift;
+    n += mazesDone ~/ puzzlesPerGift + tracesDone ~/ puzzlesPerGift;
     return min(n, adventure.gifts.length);
   }
 
@@ -79,6 +89,36 @@ class AppState extends ChangeNotifier {
       notifyListeners();
     }
     return levels.where((l) => levelOpen(l, lang) && !before.contains(l)).toList();
+  }
+
+  /// Every [puzzlesPerGift] finished mazes (or traced words) earn one gift pick.
+  static const puzzlesPerGift = 3;
+  int _countDone(String prefix) => puzzleStars.keys.where((k) => k.startsWith(prefix)).length;
+  int get mazesDone => _countDone('maze:');
+  int get tracesDone => _countDone('trace:');
+  int mazeStars(String id) => puzzleStars['maze:$id'] ?? 0;
+  int traceStars(String id) => puzzleStars['trace:$id'] ?? 0;
+
+  /// A maze level is open when every maze of the levels below it is done.
+  bool mazeLevelOpen(int level) =>
+      unlockAll || puzzles.mazes.where((m) => m.level < level).every((m) => mazeStars(m.id) > 0);
+
+  /// Records a finished maze. Returns the levels that opened because of it.
+  List<int> recordMaze(String id, int value) {
+    final levels = {for (final m in puzzles.mazes) m.level}.toList()..sort();
+    final before = levels.where(mazeLevelOpen).toSet();
+    _recordPuzzle('maze:$id', value);
+    return levels.where((l) => mazeLevelOpen(l) && !before.contains(l)).toList();
+  }
+
+  void recordTrace(String id, int value) => _recordPuzzle('trace:$id', value);
+
+  void _recordPuzzle(String key, int value) {
+    if (value > (puzzleStars[key] ?? 0)) {
+      puzzleStars[key] = value;
+      _prefs.setString('puzzleStars', jsonEncode(puzzleStars));
+      notifyListeners();
+    }
   }
 
   int get giftsPending => max(0, giftsEarned - gifts.length);
@@ -167,6 +207,8 @@ class AppState extends ChangeNotifier {
     _prefs.remove('stars');
     bookStars = {};
     _prefs.remove('bookStars');
+    puzzleStars = {};
+    _prefs.remove('puzzleStars');
     notifyListeners();
   }
 }
