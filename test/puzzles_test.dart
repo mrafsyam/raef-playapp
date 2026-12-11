@@ -3,7 +3,12 @@ import 'dart:math';
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:raef_playapp/apps/brain_teaser/maze_screen.dart';
+import 'package:raef_playapp/apps/brain_teaser/brain_teaser_screen.dart';
+import 'package:raef_playapp/apps/brain_teaser/jigsaw_screen.dart';
+import 'package:raef_playapp/apps/brain_teaser/jigsaw_shelf_screen.dart';
 import 'package:raef_playapp/apps/brain_teaser/maze_shelf_screen.dart';
+import 'package:raef_playapp/apps/brain_teaser/word_search_screen.dart';
+import 'package:raef_playapp/apps/brain_teaser/word_search_shelf_screen.dart';
 import 'package:raef_playapp/apps/jom_tulis/trace_screen.dart';
 import 'package:raef_playapp/apps/jom_tulis/trace_shelf_screen.dart';
 import 'package:raef_playapp/apps/puzzle_common.dart';
@@ -152,6 +157,51 @@ void main() {
     expect(s.mazesDone + s.tracesDone, 0);
   });
 
+  test('word searches follow the rules: size, 3-4 letter words, only right or down, each once', () async {
+    final p = await ContentRepo.loadPuzzles();
+    expect(p.wordSearchesFor('ms').length, 18);
+    expect(p.wordSearchesFor('en').length, 18);
+    for (final w in p.wordSearches) {
+      final n = w.size;
+      expect(n, inInclusiveRange(4, 6), reason: w.id);
+      expect(w.grid.every((r) => r.length == n), isTrue, reason: w.id);
+      expect(w.words.length, inInclusiveRange(3, 4), reason: w.id);
+      final lines = [
+        ...w.grid,
+        for (var c = 0; c < n; c++) [for (final r in w.grid) r[c]].join(),
+      ];
+      for (final s in w.words) {
+        expect(s.word.length, inInclusiveRange(3, 4), reason: '${w.id} ${s.word}');
+        expect(s.pic, isNotEmpty);
+        expect(s.cells.map((rc) => w.at(rc.$1, rc.$2)).join(), s.word, reason: '${w.id} ${s.word}');
+        final hits = lines.fold<int>(0, (a, l) => a + RegExp(s.word).allMatches(l).length);
+        expect(hits, 1, reason: '${w.id} ${s.word} must appear exactly once');
+        expect(w.match(s.cells.last, s.cells.first), s, reason: 'backwards drag also counts');
+      }
+    }
+    expect(snapLine((0, 0), (1, 3)), [(0, 0), (0, 1), (0, 2), (0, 3)]);
+    expect(snapLine((0, 1), (3, 0)), [(0, 1), (1, 1), (2, 1), (3, 1)]);
+  });
+
+  test('jigsaw pieces fit: every inside edge is a tab on one side and a hole on the other', () async {
+    final p = await ContentRepo.loadPuzzles();
+    expect(p.jigsaws.length, 15);
+    for (final j in p.jigsaws) {
+      final l = p.jigsawLevel(j.level)!;
+      final cut = JigsawCut(l.cols, l.rows, j.seed);
+      for (var r = 0; r < l.rows; r++) {
+        for (var c = 0; c < l.cols; c++) {
+          final (t, rt, b, lf) = cut.sides(c, r);
+          if (c + 1 < l.cols) expect(rt, -cut.sides(c + 1, r).$4);
+          if (r + 1 < l.rows) expect(b, -cut.sides(c, r + 1).$1);
+          if (r == 0) expect(t, 0);
+          if (c == 0) expect(lf, 0);
+        }
+      }
+    }
+    expect([for (final l in p.jigsawLevels) l.cols * l.rows], [6, 12, 16]);
+  });
+
   for (final size in [const Size(800, 360), const Size(400, 860), const Size(1280, 800), const Size(820, 1180)]) {
     testWidgets('maze and tracing screens render at $size', (t) async {
       t.view.physicalSize = size;
@@ -176,6 +226,20 @@ void main() {
         await t.pumpWidget(_wrap(s, MazeScreen(key: UniqueKey(), def: m)));
         await t.pump(const Duration(milliseconds: 500));
         expect(t.takeException(), isNull, reason: m.id);
+      }
+      for (final w in [
+        const BrainTeaserScreen(),
+        const JigsawShelfScreen(),
+        const WordSearchShelfScreen(),
+        JigsawScreen(def: s.puzzles.jigsaws.last),
+        JigsawScreen(def: s.puzzles.jigsaws.first),
+        WordSearchScreen(def: s.puzzles.wordSearches.last),
+        WordSearchScreen(def: s.puzzles.wordSearches.first),
+      ]) {
+        await t.pumpWidget(_wrap(s, KeyedSubtree(key: UniqueKey(), child: w)));
+        await t.runAsync(() => Future.delayed(const Duration(milliseconds: 100)));
+        await t.pump(const Duration(milliseconds: 500));
+        expect(t.takeException(), isNull, reason: '$w at $size');
       }
       for (final item in s.puzzles.traces.where((x) => x.id == 'ms_ba' || x.id == 'ms_kam' || x.id == 'en_cup')) {
         await t.pumpWidget(_wrap(s, TraceScreen(key: UniqueKey(), item: item)));
@@ -230,6 +294,91 @@ void main() {
     await t.pump(const Duration(seconds: 3));
     expect(find.byType(PuzzleDoneScreen), findsOneWidget);
     expect(s.mazeStars(def.id), 3);
+    await t.pumpWidget(const SizedBox());
+    await t.pump(const Duration(seconds: 5));
+  });
+
+  testWidgets('tap-tap and drag finish a jigsaw', (t) async {
+    t.view.physicalSize = const Size(800, 360);
+    t.view.devicePixelRatio = 1;
+    addTearDown(t.view.reset);
+    final s = await t.runAsync(() => _state());
+    final def = s!.puzzles.jigsaws.first;
+    await t.runAsync(() => PictureLoader.load('assets/${def.image}'));
+    await t.pumpWidget(_wrap(s, JigsawScreen(def: def)));
+    await t.pump(const Duration(milliseconds: 300));
+    final board = find.byWidgetPredicate((w) => w is CustomPaint && w.painter is BoardPainter);
+    final painter = t.widget<CustomPaint>(board).painter as BoardPainter;
+    final rect = t.getRect(board);
+    final cell = painter.cell, tab = painter.tab;
+    Offset slot(int id) =>
+        rect.topLeft + Offset(tab + (id % 3 + 0.5) * cell.width, tab + (id ~/ 3 + 0.5) * cell.height);
+    Finder dockPiece(int id) => find.byWidgetPredicate(
+      (w) =>
+          w is CustomPaint &&
+          w.painter is PiecePainter &&
+          (w.painter as PiecePainter).c == id % 3 &&
+          (w.painter as PiecePainter).r == id ~/ 3 &&
+          (w.painter as PiecePainter).scale < 1,
+    );
+    // Piece 0 by drag (finger aims 26 px below the slot so the lifted piece lands on it).
+    final g = await t.startGesture(t.getCenter(dockPiece(0)));
+    await g.moveBy(const Offset(-20, 0));
+    await t.pump();
+    await g.moveTo(slot(0) + const Offset(0, 26));
+    await t.pump();
+    await g.up();
+    await t.pump();
+    await t.pump(const Duration(milliseconds: 400));
+    // The rest by tap-tap; a wrong slot first does nothing.
+    await t.tap(dockPiece(1));
+    await t.pump();
+    await t.tapAt(slot(5));
+    await t.pump(const Duration(milliseconds: 500));
+    for (final id in [1, 2, 3, 4, 5]) {
+      final f = dockPiece(id);
+      await t.ensureVisible(f);
+      await t.pump();
+      // Piece 1 is still selected after the wrong slot, so it only needs its slot.
+      if (id != 1) await t.tap(f);
+      await t.pump();
+      await t.tapAt(slot(id));
+      await t.pump();
+      await t.pump(const Duration(milliseconds: 600));
+    }
+    await t.pump(const Duration(seconds: 2));
+    await t.pump(const Duration(seconds: 3));
+    expect(find.byType(PuzzleDoneScreen), findsOneWidget);
+    expect(s.jigsawStars(def.id), 3);
+    await t.pumpWidget(const SizedBox());
+    await t.pump(const Duration(seconds: 5));
+  });
+
+  testWidgets('dragging across every word finishes a word search', (t) async {
+    t.view.physicalSize = const Size(800, 360);
+    t.view.devicePixelRatio = 1;
+    addTearDown(t.view.reset);
+    final s = await t.runAsync(() => _state());
+    final def = s!.puzzles.wordSearches.first;
+    await t.pumpWidget(_wrap(s, WordSearchScreen(def: def)));
+    await t.pump(const Duration(milliseconds: 300));
+    final grid = find.byWidgetPredicate((w) => w is CustomPaint && w.painter.runtimeType.toString() == '_GridPainter');
+    final rect = t.getRect(grid);
+    final cell = rect.width / def.size;
+    Offset at((int, int) rc) => rect.topLeft + Offset((rc.$2 + 0.5) * cell, (rc.$1 + 0.5) * cell);
+    for (final w in def.words) {
+      final g = await t.startGesture(at(w.cells.first));
+      for (final c in w.cells.skip(1)) {
+        await g.moveTo(at(c) + const Offset(3, 4));
+        await t.pump();
+      }
+      await g.up();
+      await t.pump(const Duration(milliseconds: 300));
+    }
+    await t.pump(const Duration(seconds: 2));
+    await t.pump(const Duration(seconds: 3));
+    expect(find.byType(PuzzleDoneScreen), findsOneWidget);
+    expect(s.wordStars(def.id), 3);
     await t.pumpWidget(const SizedBox());
     await t.pump(const Duration(seconds: 5));
   });

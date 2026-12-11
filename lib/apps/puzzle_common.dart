@@ -518,3 +518,234 @@ class _PuzzleDoneScreenState extends State<PuzzleDoneScreen> {
     );
   }
 }
+
+/// "Keluar?" pop-up so a stray tap on ✖ never throws away a half-done puzzle.
+Future<void> confirmQuit(BuildContext context) async {
+  final lang = AppScope.read(context).lang;
+  final sc = uiScale(context).clamp(1.0, 1.3);
+  final quit = await showDialog<bool>(
+    context: context,
+    barrierDismissible: true,
+    builder: (ctx) => Dialog(
+      backgroundColor: Colors.white,
+      shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(28)),
+      child: Padding(
+        padding: EdgeInsets.all(18 * sc),
+        child: Column(
+          mainAxisSize: MainAxisSize.min,
+          children: [
+            Text(tr('puzzleQuitAsk', lang), style: txt(26 * sc, weight: 700)),
+            SizedBox(height: 14 * sc),
+            Row(
+              mainAxisSize: MainAxisSize.min,
+              children: [
+                RoundButton(
+                  icon: Icons.play_arrow_rounded,
+                  color: Palette.green,
+                  iconColor: Colors.white,
+                  size: 70 * sc,
+                  onTap: () => Navigator.of(ctx).pop(false),
+                ),
+                SizedBox(width: 26 * sc),
+                RoundButton(
+                  icon: Icons.home_rounded,
+                  color: Palette.yellow,
+                  size: 60 * sc,
+                  onTap: () => Navigator.of(ctx).pop(true),
+                ),
+              ],
+            ),
+          ],
+        ),
+      ),
+    ),
+  );
+  if (quit == true && context.mounted) Navigator.of(context).pop();
+}
+
+/// A pill button with an icon and a word, for the slim game top bars (💡 Petunjuk, 🖼 Intai).
+class PillButton extends StatelessWidget {
+  const PillButton({
+    super.key,
+    required this.icon,
+    required this.label,
+    required this.onTap,
+    this.active = false,
+    this.compact = false,
+  });
+  final bool compact;
+  final String icon;
+  final String label;
+  final VoidCallback onTap;
+  final bool active;
+  @override
+  Widget build(BuildContext context) {
+    final sc = uiScale(context).clamp(1.0, 1.3);
+    return Bouncy(
+      onTap: onTap,
+      child: Container(
+        height: 42 * sc,
+        padding: EdgeInsets.symmetric(horizontal: 12 * sc),
+        decoration: BoxDecoration(
+          color: active ? Palette.yellow : const Color(0xFFFFF6E3),
+          borderRadius: BorderRadius.circular(22 * sc),
+          border: Border.all(color: const Color(0xFFC9974F), width: 2),
+          boxShadow: const [BoxShadow(color: Color(0x22000000), blurRadius: 4, offset: Offset(0, 2))],
+        ),
+        child: Row(
+          mainAxisSize: MainAxisSize.min,
+          children: [
+            Text(icon, style: TextStyle(fontSize: 20 * sc)),
+            if (!compact) ...[SizedBox(width: 6 * sc), Text(label, style: txt(17 * sc, weight: 600))],
+          ],
+        ),
+      ),
+    );
+  }
+}
+
+/// A shelf of puzzles grouped by level: header per level, cards, the next one
+/// glows, locked levels shake and say what's left.
+class PuzzleShelf<T> extends StatefulWidget {
+  const PuzzleShelf({
+    super.key,
+    required this.title,
+    required this.hello,
+    required this.giftIcon,
+    required this.giftDone,
+    required this.items,
+    required this.levelOf,
+    required this.idOf,
+    required this.starsOf,
+    required this.levelName,
+    required this.levelOpen,
+    required this.lockedText,
+    required this.titleOf,
+    required this.picture,
+    required this.open,
+    this.top = const Color(0xFF7CCB86),
+    this.bottom = const Color(0xFFD9F2C8),
+    this.aspect = 0.75,
+    this.showLang = false,
+  });
+  final String title;
+  final String hello;
+  final String giftIcon;
+  final int giftDone;
+  final List<T> items;
+  final int Function(T) levelOf;
+  final String Function(T) idOf;
+  final int Function(T) starsOf;
+  final String Function(int) levelName;
+  final bool Function(int) levelOpen;
+  final String Function(int) lockedText;
+  final String Function(T) titleOf;
+  final Widget Function(T) picture;
+  final Widget Function(T) open;
+  final Color top, bottom;
+  final double aspect;
+  final bool showLang;
+  @override
+  State<PuzzleShelf<T>> createState() => _PuzzleShelfState<T>();
+}
+
+class _PuzzleShelfState<T> extends State<PuzzleShelf<T>> {
+  final Map<String, int> shakes = {};
+
+  @override
+  void initState() {
+    super.initState();
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      if (!mounted) return;
+      final lang = AppScope.read(context).lang;
+      Sound.I.say([Speech(widget.hello, lang)]);
+    });
+  }
+
+  void _tap(T item) {
+    final l = widget.levelOf(item);
+    if (!widget.levelOpen(l)) {
+      final lang = AppScope.read(context).lang;
+      setState(() => shakes[widget.idOf(item)] = (shakes[widget.idOf(item)] ?? 0) + 1);
+      Sound.I.play(Sfx.wrong);
+      Sound.I.say([Speech(widget.lockedText(l), lang)]);
+      return;
+    }
+    Navigator.of(context).push(MaterialPageRoute(builder: (_) => widget.open(item)));
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    AppScope.of(context); // rebuild when progress changes
+    final sc = uiScale(context);
+    final wide = MediaQuery.sizeOf(context).width > MediaQuery.sizeOf(context).height;
+    final items = widget.items;
+    final levels = {for (final t in items) widget.levelOf(t)}.toList()..sort();
+    T? next;
+    for (final t in items) {
+      if (widget.levelOpen(widget.levelOf(t)) && widget.starsOf(t) == 0) {
+        next = t;
+        break;
+      }
+    }
+    final gift = PuzzleGiftBar(done: widget.giftDone, icon: widget.giftIcon);
+    return Scaffold(
+      body: SkyBackground(
+        top: widget.top,
+        bottom: widget.bottom,
+        child: SafeArea(
+          child: Column(
+            children: [
+              ShelfTopBar(title: widget.title, showLang: widget.showLang, middle: wide ? gift : null),
+              if (!wide) ...[gift, SizedBox(height: 6 * sc)],
+              Expanded(
+                child: LayoutBuilder(
+                  builder: (context, c) {
+                    final (_, w) = shelfGrid(context, c.maxWidth, target: wide ? 140 : 170);
+                    return ListView(
+                      padding: EdgeInsets.fromLTRB(14 * sc, 4 * sc, 14 * sc, 20 * sc),
+                      children: [
+                        for (final l in levels) ...[
+                          PuzzleLevelHeader(
+                            level: l,
+                            name: widget.levelName(l),
+                            open: widget.levelOpen(l),
+                            done: items.where((t) => widget.levelOf(t) == l && widget.starsOf(t) > 0).length,
+                            total: items.where((t) => widget.levelOf(t) == l).length,
+                            lockedText: widget.lockedText(l),
+                          ),
+                          SizedBox(height: 8 * sc),
+                          Wrap(
+                            spacing: 12 * sc,
+                            runSpacing: 12 * sc,
+                            children: [
+                              for (final t in items.where((t) => widget.levelOf(t) == l))
+                                Shake(
+                                  trigger: shakes[widget.idOf(t)] ?? 0,
+                                  child: PuzzleCard(
+                                    width: w,
+                                    aspect: widget.aspect,
+                                    open: widget.levelOpen(l),
+                                    stars: widget.starsOf(t),
+                                    glow: identical(t, next),
+                                    title: widget.titleOf(t),
+                                    picture: widget.picture(t),
+                                    onTap: () => _tap(t),
+                                  ),
+                                ),
+                            ],
+                          ),
+                          SizedBox(height: 18 * sc),
+                        ],
+                      ],
+                    );
+                  },
+                ),
+              ),
+            ],
+          ),
+        ),
+      ),
+    );
+  }
+}

@@ -66,7 +66,8 @@ class AppState extends ChangeNotifier {
     final last = stops.isEmpty ? null : stops.last;
     if (last != null && totalStars >= last.unlockStars && last.games.every((g) => starsFor(g) > 0)) n++;
     n += booksDone ~/ booksPerGift;
-    n += mazesDone ~/ puzzlesPerGift + tracesDone ~/ puzzlesPerGift;
+    n += (mazesDone ~/ puzzlesPerGift) + (tracesDone ~/ puzzlesPerGift);
+    n += (jigsawsDone ~/ puzzlesPerGift) + (wordSearchesDone ~/ puzzlesPerGift);
     return min(n, adventure.gifts.length);
   }
 
@@ -97,6 +98,33 @@ class AppState extends ChangeNotifier {
   int get mazesDone => _countDone('maze:');
   int get tracesDone => _countDone('trace:');
   int mazeStars(String id) => puzzleStars['maze:$id'] ?? 0;
+  int get jigsawsDone => _countDone('jig:');
+  int get wordSearchesDone => _countDone('word:');
+  int jigsawStars(String id) => puzzleStars['jig:$id'] ?? 0;
+  int wordStars(String id) => puzzleStars['word:$id'] ?? 0;
+
+  /// A jigsaw level is open when every picture of the levels below it is done.
+  bool jigsawLevelOpen(int level) =>
+      unlockAll || puzzles.jigsaws.where((m) => m.level < level).every((m) => jigsawStars(m.id) > 0);
+
+  /// A word search level is open when every puzzle below it (in this language) is done.
+  bool wordLevelOpen(int level) =>
+      unlockAll || puzzles.wordSearchesFor(lang).where((m) => m.level < level).every((m) => wordStars(m.id) > 0);
+
+  List<int> recordJigsaw(String id, int value) {
+    final levels = {for (final m in puzzles.jigsaws) m.level}.toList()..sort();
+    final before = levels.where(jigsawLevelOpen).toSet();
+    _recordPuzzle('jig:$id', value);
+    return levels.where((l) => jigsawLevelOpen(l) && !before.contains(l)).toList();
+  }
+
+  List<int> recordWordSearch(String id, int value) {
+    final levels = {for (final m in puzzles.wordSearchesFor(lang)) m.level}.toList()..sort();
+    final before = levels.where(wordLevelOpen).toSet();
+    _recordPuzzle('word:$id', value);
+    return levels.where((l) => wordLevelOpen(l) && !before.contains(l)).toList();
+  }
+
   int traceStars(String id) => puzzleStars['trace:$id'] ?? 0;
 
   /// A maze level is open when every maze of the levels below it is done.

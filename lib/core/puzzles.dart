@@ -2,7 +2,7 @@
 // New mazes, letters or words are data only: run tools/gen_puzzles.py or edit the JSON.
 
 import 'dart:math';
-import 'dart:ui' show Offset;
+import 'dart:ui' show Offset, Path, Size;
 
 // ------------------------------------------------------------------ mazes
 
@@ -355,6 +355,171 @@ class TraceTracker {
   }
 }
 
+// ------------------------------------------------------------------ jigsaw
+
+class JigsawLevel {
+  final int level;
+  final dynamic name;
+  final int cols;
+  final int rows;
+  final double ghost; // opacity of the picture under the tray
+  JigsawLevel.fromJson(Map<String, dynamic> j)
+    : level = (j['level'] as num).toInt(),
+      name = j['name'],
+      cols = (j['cols'] as num).toInt(),
+      rows = (j['rows'] as num).toInt(),
+      ghost = (j['ghost'] as num?)?.toDouble() ?? 0.2;
+}
+
+class JigsawDef {
+  final String id;
+  final int level;
+  final String image; // asset path under assets/
+  final dynamic title;
+  final int seed;
+  JigsawDef.fromJson(Map<String, dynamic> j)
+    : id = j['id'] as String,
+      level = (j['level'] as num?)?.toInt() ?? 1,
+      image = j['image'] as String,
+      title = j['title'],
+      seed = (j['seed'] as num?)?.toInt() ?? 1;
+}
+
+/// How a picture is cut: which way every inside edge's tab points. The same
+/// seed always gives the same cut. Pieces never rotate.
+class JigsawCut {
+  final int cols;
+  final int rows;
+
+  /// vEdge[c][r]: edge right of piece (c, r). +1 = tab sticks out to the right.
+  final List<List<int>> vEdge;
+
+  /// hEdge[c][r]: edge below piece (c, r). +1 = tab sticks out downwards.
+  final List<List<int>> hEdge;
+
+  JigsawCut._(this.cols, this.rows, this.vEdge, this.hEdge);
+
+  factory JigsawCut(int cols, int rows, int seed) {
+    var s = seed % 2147483647;
+    if (s <= 0) s += 2147483646;
+    int flip() {
+      s = (s * 48271) % 2147483647;
+      return ((s >> 4) & 1) == 0 ? 1 : -1;
+    }
+
+    final v = List.generate(cols, (_) => List.generate(rows, (_) => flip()));
+    final h = List.generate(cols, (_) => List.generate(rows, (_) => flip()));
+    return JigsawCut._(cols, rows, v, h);
+  }
+
+  int count() => cols * rows;
+
+  /// Edge signs of piece (c, r): top, right, bottom, left. +1 = tab out, -1 = hole, 0 = flat border.
+  (int, int, int, int) sides(int c, int r) => (
+    r == 0 ? 0 : -hEdge[c][r - 1],
+    c == cols - 1 ? 0 : vEdge[c][r],
+    r == rows - 1 ? 0 : hEdge[c][r],
+    c == 0 ? 0 : -vEdge[c - 1][r],
+  );
+
+  /// Tab size for a cell.
+  static double tabFor(Size cell) => min(cell.width, cell.height) * 0.24;
+
+  /// Outline of piece (c, r) for cells of [cell] size, with the cell's top
+  /// left corner at [origin] (leave room for tabs around it).
+  Path piecePath(int c, int r, Size cell, Offset origin) {
+    final (t, rt, b, l) = sides(c, r);
+    final k = tabFor(cell);
+    final w = cell.width, h = cell.height;
+    final p = Path()..moveTo(origin.dx, origin.dy);
+    void edge(Offset a, Offset dir, double len, Offset out, int sign) {
+      Offset pt(double tt, double hh) => a + dir * (tt * len) + out * (hh * k * sign);
+      if (sign == 0) {
+        final e = pt(1, 0);
+        p.lineTo(e.dx, e.dy);
+        return;
+      }
+      void cub(List<double> v) {
+        final p1 = pt(v[0], v[1]), p2 = pt(v[2], v[3]), p3 = pt(v[4], v[5]);
+        p.cubicTo(p1.dx, p1.dy, p2.dx, p2.dy, p3.dx, p3.dy);
+      }
+
+      final s0 = pt(0.36, 0);
+      p.lineTo(s0.dx, s0.dy);
+      cub([0.42, 0.0, 0.44, 0.30, 0.38, 0.55]);
+      cub([0.30, 1.0, 0.70, 1.0, 0.62, 0.55]);
+      cub([0.56, 0.30, 0.58, 0.0, 0.64, 0.0]);
+      final e = pt(1, 0);
+      p.lineTo(e.dx, e.dy);
+    }
+
+    edge(origin, const Offset(1, 0), w, const Offset(0, -1), t);
+    edge(origin + Offset(w, 0), const Offset(0, 1), h, const Offset(1, 0), rt);
+    edge(origin + Offset(w, h), const Offset(-1, 0), w, const Offset(0, 1), b);
+    edge(origin + Offset(0, h), const Offset(0, -1), h, const Offset(-1, 0), l);
+    return p..close();
+  }
+}
+
+// ------------------------------------------------------------------ word search
+
+class WordSpot {
+  final String word;
+  final String pic;
+  final String say;
+  final int row;
+  final int col;
+  final bool down; // false = left to right
+  WordSpot.fromJson(Map<String, dynamic> j)
+    : word = j['w'] as String,
+      pic = j['pic'] as String? ?? '',
+      say = j['say'] as String? ?? (j['w'] as String).toLowerCase(),
+      row = (j['r'] as num).toInt(),
+      col = (j['c'] as num).toInt(),
+      down = j['dir'] == 'v';
+
+  List<(int, int)> get cells => [for (var i = 0; i < word.length; i++) down ? (row + i, col) : (row, col + i)];
+}
+
+class WordSearchDef {
+  final String id;
+  final String lang;
+  final int level;
+  final List<String> grid; // rows of letters
+  final List<WordSpot> words;
+  WordSearchDef.fromJson(Map<String, dynamic> j)
+    : id = j['id'] as String,
+      lang = j['lang'] as String? ?? 'ms',
+      level = (j['level'] as num?)?.toInt() ?? 1,
+      grid = [for (final r in j['grid'] as List) r as String],
+      words = [for (final w in j['words'] as List) WordSpot.fromJson((w as Map).cast<String, dynamic>())];
+
+  int get size => grid.length;
+  String at(int r, int c) => grid[r][c];
+
+  /// The word whose cells are exactly the straight line from a to b (either
+  /// end first), or null.
+  WordSpot? match((int, int) a, (int, int) b) {
+    for (final w in words) {
+      final cs = w.cells;
+      if ((cs.first == a && cs.last == b) || (cs.first == b && cs.last == a)) return w;
+    }
+    return null;
+  }
+}
+
+/// Straight line of cells from [a] towards [b], snapped to → or ↓ (or ← / ↑
+/// while the finger is still moving), whichever axis the finger moved more.
+List<(int, int)> snapLine((int, int) a, (int, int) b) {
+  final dr = b.$1 - a.$1, dc = b.$2 - a.$2;
+  if (dr.abs() >= dc.abs()) {
+    final s = dr >= 0 ? 1 : -1;
+    return [for (var i = 0; i <= dr.abs(); i++) (a.$1 + i * s, a.$2)];
+  }
+  final s = dc >= 0 ? 1 : -1;
+  return [for (var i = 0; i <= dc.abs(); i++) (a.$1, a.$2 + i * s)];
+}
+
 // ------------------------------------------------------------------ the packs
 
 class PuzzleLevel {
@@ -373,6 +538,10 @@ class Puzzles {
   final List<PuzzleLevel> traceLevels;
   final List<TraceItem> traces;
   final int traceRounds;
+  final List<JigsawLevel> jigsawLevels;
+  final List<JigsawDef> jigsaws;
+  final List<PuzzleLevel> wordLevels;
+  final List<WordSearchDef> wordSearches;
 
   const Puzzles({
     this.mazeLevels = const [],
@@ -381,7 +550,25 @@ class Puzzles {
     this.traceLevels = const [],
     this.traces = const [],
     this.traceRounds = 3,
+    this.jigsawLevels = const [],
+    this.jigsaws = const [],
+    this.wordLevels = const [],
+    this.wordSearches = const [],
   });
+
+  JigsawLevel? jigsawLevel(int level) {
+    for (final l in jigsawLevels) {
+      if (l.level == level) return l;
+    }
+    return null;
+  }
+
+  /// Word searches for a language (Chinese gets the Malay ones for now).
+  List<WordSearchDef> wordSearchesFor(String lang) {
+    final l = wordSearches.where((w) => w.lang == lang).toList();
+    return l.isNotEmpty ? l : wordSearches.where((w) => w.lang == 'ms').toList();
+  }
+
   static const empty = Puzzles();
 
   /// Tracing items for a language. Languages with none (Chinese for now) get the Malay ones.

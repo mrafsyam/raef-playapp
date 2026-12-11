@@ -4,6 +4,8 @@
                  so it is always solvable. Add a maze = add a line.
   letters.json - stroke font for tracing: every capital letter as strokes, in
                  writing order and direction, on a box 100 units tall.
+  jigsaw.json  - jigsaw pictures by level (Raef's book pages), cut by seed in the app.
+  wordsearch.json - word search grids (words only -> or down, each exactly once).
   tracing.json - what to trace: syllables / short words per language and level,
                  with a picture word that uses them (BA -> BAJU).
 
@@ -124,6 +126,121 @@ def tracing():
     return {'rounds': 3, 'levels': TRACE_LEVELS, 'items': items}
 
 
+# ---------------------------------------------------------------- jigsaw
+# Pictures are Raef's own book pages (4:3). Level: (cols, rows, ghost opacity).
+JIG_LEVELS = [
+    {'level': 1, 'name': {'ms': '6 keping', 'en': '6 pieces'}, 'cols': 3, 'rows': 2, 'ghost': 0.25},
+    {'level': 2, 'name': {'ms': '12 keping', 'en': '12 pieces'}, 'cols': 4, 'rows': 3, 'ghost': 0.15},
+    {'level': 3, 'name': {'ms': '16 keping', 'en': '16 pieces'}, 'cols': 4, 'rows': 4, 'ghost': 0.0},
+]
+JIG = {
+    1: [('sekolah', 6, 'Sekolah Raef', "Raef's school"), ('taman', 4, 'Gelongsor', 'The slide'),
+        ('sekolah', 3, 'Sarapan', 'Breakfast'), ('taman', 5, 'Buaian', 'The swing'),
+        ('sekolah', 9, 'Main bola', 'Football')],
+    2: [('sekolah', 1, 'Bangun pagi', 'Good morning'), ('sekolah', 5, 'Naik kereta', 'In the car'),
+        ('taman', 6, 'Panjat jaring', 'The climbing net'), ('taman', 7, 'Rama-rama', 'The butterfly'),
+        ('sekolah', 8, 'Mewarna', 'Colouring')],
+    3: [('sekolah', 2, 'Gosok gigi', 'Brushing teeth'), ('sekolah', 7, 'Dalam kelas', 'In class'),
+        ('taman', 2, 'Hari cuti', 'Holiday'), ('taman', 9, 'Gol!', 'Goal!'), ('taman', 10, 'Pulang', 'Going home')],
+}
+
+
+def jigsaw():
+    out = []
+    for level, rows in JIG.items():
+        for i, (book, page, ms, en) in enumerate(rows):
+            out.append({'id': f'j{level}{i + 1}', 'level': level, 'image': f'images/books/{book}/p{page:02d}.webp',
+                        'title': {'ms': ms, 'en': en}, 'seed': 500 + level * 31 + i * 7})
+    return {'levels': JIG_LEVELS, 'puzzles': out}
+
+
+# ---------------------------------------------------------------- word search
+# Everyday 3-4 letter words with a picture. Only left-to-right and top-to-bottom.
+WS_WORDS = {
+    'ms': [('BAS', '🚌'), ('LORI', '🚚'), ('VAN', '🚐'), ('BOT', '🚤'), ('KEK', '🎂'), ('ROTI', '🍞'),
+           ('NASI', '🍚'), ('SUSU', '🥛'), ('TEH', '🍵'), ('KOPI', '☕'), ('EPAL', '🍎'), ('IKAN', '🐟'),
+           ('AYAM', '🐔'), ('KUDA', '🐴'), ('ULAR', '🐍'), ('JAM', '⏰'), ('BEG', '🎒'), ('PEN', '🖊️'),
+           ('BUKU', '📖'), ('SUDU', '🥄'), ('TOPI', '🧢'), ('BAJU', '👕'), ('BOLA', '⚽'), ('API', '🔥'),
+           ('KAKI', '🦶'), ('MATA', '👁️'), ('GIGI', '🦷'), ('LARI', '🏃'), ('BACA', '📚'), ('TARI', '💃'),
+           ('SAPU', '🧹')],
+    'en': [('BUS', '🚌'), ('CAR', '🚗'), ('VAN', '🚐'), ('BIKE', '🚲'), ('BOAT', '⛵'), ('CAT', '🐱'),
+           ('DOG', '🐶'), ('FISH', '🐟'), ('CUP', '☕'), ('HAT', '👒'), ('BED', '🛏️'), ('BOX', '📦'),
+           ('KEY', '🔑'), ('PEN', '🖊️'), ('BOOK', '📖'), ('BALL', '⚽'), ('DOOR', '🚪'), ('SHOE', '👟'),
+           ('CAKE', '🎂'), ('MILK', '🥛'), ('SUN', '☀️'), ('STAR', '⭐'), ('RUN', '🏃'), ('EAT', '🍽️'),
+           ('HOP', '🐇'), ('SWIM', '🏊'), ('READ', '📚')],
+}
+# level: (grid size, word counts, allowed lengths)
+WS_LEVELS = {1: (4, (3,), (3,)), 2: (5, (3, 4), (3, 4)), 3: (6, (4,), (3, 4))}
+WS_LEVEL_NAMES = [
+    {'level': 1, 'name': {'ms': '4×4 · 3 perkataan', 'en': '4×4 · 3 words'}},
+    {'level': 2, 'name': {'ms': '5×5 · 3–4 perkataan', 'en': '5×5 · 3–4 words'}},
+    {'level': 3, 'name': {'ms': '6×6 · 4 perkataan', 'en': '6×6 · 4 words'}},
+]
+FILL = 'ABDEGIKLMNOPRSTU'
+
+
+def lines(grid):
+    n = len(grid)
+    return [''.join(r) for r in grid] + [''.join(grid[r][c] for r in range(n)) for c in range(n)]
+
+
+def count(grid, word):
+    return sum(line.count(word) for line in lines(grid))
+
+
+def make_ws(rnd, size, words):
+    for _ in range(2000):
+        g = [[None] * size for _ in range(size)]
+        spots, ok = [], True
+        for w, pic in words:
+            opts = []
+            for d in 'hv':
+                for r in range(size):
+                    for c in range(size):
+                        cells = [(r, c + i) if d == 'h' else (r + i, c) for i in range(len(w))]
+                        if any(x >= size or y >= size for x, y in cells):
+                            continue
+                        if all(g[x][y] in (None, w[i]) for i, (x, y) in enumerate(cells)):
+                            opts.append((d, r, c, cells))
+            if not opts:
+                ok = False
+                break
+            d, r, c, cells = rnd.choice(opts)
+            for i, (x, y) in enumerate(cells):
+                g[x][y] = w[i]
+            spots.append({'w': w, 'pic': pic, 'say': w.lower(), 'r': r, 'c': c, 'dir': d})
+        if not ok:
+            continue
+        for x in range(size):
+            for y in range(size):
+                if g[x][y] is None:
+                    g[x][y] = rnd.choice(FILL)
+        # every word exactly once (reading -> or down), and no word hides inside another line backwards
+        if all(count(g, w) == 1 for w, _ in words) and \
+                all(''.join(reversed(line)).count(w) == 0 for line in lines(g) for w, _ in words if w != w[::-1]):
+            return [''.join(r) for r in g], spots
+    raise RuntimeError('could not place', words)
+
+
+def wordsearch():
+    import random
+    out = []
+    for lang, pool in WS_WORDS.items():
+        rnd = random.Random(77 if lang == 'ms' else 78)
+        for level, (size, counts, lens) in WS_LEVELS.items():
+            usable = [w for w in pool if len(w[0]) in lens and len(w[0]) <= size]
+            used = {w: 0 for w in usable}
+            for k in range(6):
+                n = counts[k % len(counts)]
+                # spread the words out: least-used first
+                words = sorted(usable, key=lambda w: (used[w], rnd.random()))[:n]
+                for w in words:
+                    used[w] += 1
+                grid, spots = make_ws(rnd, size, words)
+                out.append({'id': f'{lang}_w{level}{k + 1}', 'lang': lang, 'level': level, 'grid': grid, 'words': spots})
+    return {'levels': WS_LEVEL_NAMES, 'puzzles': out}
+
+
 def main():
     os.makedirs(OUT, exist_ok=True)
     for t in tracing()['items']:
@@ -134,6 +251,8 @@ def main():
         'letters.json': {'height': 100, 'gap': 16,
                          'letters': {k: {'w': w, 'strokes': s} for k, (w, s) in LETTERS.items()}},
         'tracing.json': tracing(),
+        'jigsaw.json': jigsaw(),
+        'wordsearch.json': wordsearch(),
     }
     for name, data in files.items():
         with open(os.path.join(OUT, name), 'w', encoding='utf-8') as f:

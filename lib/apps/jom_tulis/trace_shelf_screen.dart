@@ -52,7 +52,6 @@ class _TraceShelfScreenState extends State<TraceShelfScreen> {
             children: [
               ShelfTopBar(
                 title: tr('jomTulis', lang),
-                showLang: true,
                 middle: wide ? PuzzleGiftBar(done: st.tracesDone, icon: '✏️') : null,
               ),
               if (!wide) ...[PuzzleGiftBar(done: st.tracesDone, icon: '✏️'), SizedBox(height: 6 * sc)],

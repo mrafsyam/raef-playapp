@@ -1,0 +1,1539 @@
+{
+ "levels": [
+  {
+   "level": 1,
+   "name": {
+    "ms": "4×4 · 3 perkataan",
+    "en": "4×4 · 3 words"
+   }
+  },
+  {
+   "level": 2,
+   "name": {
+    "ms": "5×5 · 3–4 perkataan",
+    "en": "5×5 · 3–4 words"
+   }
+  },
+  {
+   "level": 3,
+   "name": {
+    "ms": "6×6 · 4 perkataan",
+    "en": "6×6 · 4 words"
+   }
+  }
+ ],
+ "puzzles": [
+  {
+   "id": "ms_w11",
+   "lang": "ms",
+   "level": 1,
+   "grid": [
+    "TEHU",
+    "BOTI",
+    "KRIO",
+    "APIO"
+   ],
+   "words": [
+    {
+     "w": "TEH",
+     "pic": "🍵",
+     "say": "teh",
+     "r": 0,
+     "c": 0,
+     "dir": "h"
+    },
+    {
+     "w": "API",
+     "pic": "🔥",
+     "say": "api",
+     "r": 3,
+     "c": 0,
+     "dir": "h"
+    },
+    {
+     "w": "BOT",
+     "pic": "🚤",
+     "say": "bot",
+     "r": 1,
+     "c": 0,
+     "dir": "h"
+    }
+   ]
+  },
+  {
+   "id": "ms_w12",
+   "lang": "ms",
+   "level": 1,
+   "grid": [
+    "OBAS",
+    "JAMD",
+    "EKEK",
+    "TDEM"
+   ],
+   "words": [
+    {
+     "w": "JAM",
+     "pic": "⏰",
+     "say": "jam",
+     "r": 1,
+     "c": 0,
+     "dir": "h"
+    },
+    {
+     "w": "BAS",
+     "pic": "🚌",
+     "say": "bas",
+     "r": 0,
+     "c": 1,
+     "dir": "h"
+    },
+    {
+     "w": "KEK",
+     "pic": "🎂",
+     "say": "kek",
+     "r": 2,
+     "c": 1,
+     "dir": "h"
+    }
+   ]
+  },
+  {
+   "id": "ms_w13",
+   "lang": "ms",
+   "level": 1,
+   "grid": [
+    "PURG",
+    "EBEG",
+    "NRAB",
+    "BVAN"
+   ],
+   "words": [
+    {
+     "w": "VAN",
+     "pic": "🚐",
+     "say": "van",
+     "r": 3,
+     "c": 1,
+     "dir": "h"
+    },
+    {
+     "w": "BEG",
+     "pic": "🎒",
+     "say": "beg",
+     "r": 1,
+     "c": 1,
+     "dir": "h"
+    },
+    {
+     "w": "PEN",
+     "pic": "🖊️",
+     "say": "pen",
+     "r": 0,
+     "c": 0,
+     "dir": "v"
+    }
+   ]
+  },
+  {
+   "id": "ms_w14",
+   "lang": "ms",
+   "level": 1,
+   "grid": [
+    "TEHG",
+    "NDAV",
+    "AUPA",
+    "PSIN"
+   ],
+   "words": [
+    {
+     "w": "VAN",
+     "pic": "🚐",
+     "say": "van",
+     "r": 1,
+     "c": 3,
+     "dir": "v"
+    },
+    {
+     "w": "API",
+     "pic": "🔥",
+     "say": "api",
+     "r": 1,
+     "c": 2,
+     "dir": "v"
+    },
+    {
+     "w": "TEH",
+     "pic": "🍵",
+     "say": "teh",
+     "r": 0,
+     "c": 0,
+     "dir": "h"
+    }
+   ]
+  },
+  {
+   "id": "ms_w15",
+   "lang": "ms",
+   "level": 1,
+   "grid": [
+    "JEGL",
+    "ABEG",
+    "MMKD",
+    "IPEN"
+   ],
+   "words": [
+    {
+     "w": "BEG",
+     "pic": "🎒",
+     "say": "beg",
+     "r": 1,
+     "c": 1,
+     "dir": "h"
+    },
+    {
+     "w": "JAM",
+     "pic": "⏰",
+     "say": "jam",
+     "r": 0,
+     "c": 0,
+     "dir": "v"
+    },
+    {
+     "w": "PEN",
+     "pic": "🖊️",
+     "say": "pen",
+     "r": 3,
+     "c": 1,
+     "dir": "h"
+    }
+   ]
+  },
+  {
+   "id": "ms_w16",
+   "lang": "ms",
+   "level": 1,
+   "grid": [
+    "EBUS",
+    "KONB",
+    "ETMA",
+    "KNTS"
+   ],
+   "words": [
+    {
+     "w": "BAS",
+     "pic": "🚌",
+     "say": "bas",
+     "r": 1,
+     "c": 3,
+     "dir": "v"
+    },
+    {
+     "w": "KEK",
+     "pic": "🎂",
+     "say": "kek",
+     "r": 1,
+     "c": 0,
+     "dir": "v"
+    },
+    {
+     "w": "BOT",
+     "pic": "🚤",
+     "say": "bot",
+     "r": 0,
+     "c": 1,
+     "dir": "v"
+    }
+   ]
+  },
+  {
+   "id": "ms_w21",
+   "lang": "ms",
+   "level": 2,
+   "grid": [
+    "RMRNL",
+    "DRBMO",
+    "EOOGR",
+    "GTTPI",
+    "BIKBA"
+   ],
+   "words": [
+    {
+     "w": "ROTI",
+     "pic": "🍞",
+     "say": "roti",
+     "r": 1,
+     "c": 1,
+     "dir": "v"
+    },
+    {
+     "w": "LORI",
+     "pic": "🚚",
+     "say": "lori",
+     "r": 0,
+     "c": 4,
+     "dir": "v"
+    },
+    {
+     "w": "BOT",
+     "pic": "🚤",
+     "say": "bot",
+     "r": 1,
+     "c": 2,
+     "dir": "v"
+    }
+   ]
+  },
+  {
+   "id": "ms_w22",
+   "lang": "ms",
+   "level": 2,
+   "grid": [
+    "VDLDP",
+    "ABAME",
+    "NRRAN",
+    "DIITU",
+    "KOOAU"
+   ],
+   "words": [
+    {
+     "w": "PEN",
+     "pic": "🖊️",
+     "say": "pen",
+     "r": 0,
+     "c": 4,
+     "dir": "v"
+    },
+    {
+     "w": "MATA",
+     "pic": "👁️",
+     "say": "mata",
+     "r": 1,
+     "c": 3,
+     "dir": "v"
+    },
+    {
+     "w": "VAN",
+     "pic": "🚐",
+     "say": "van",
+     "r": 0,
+     "c": 0,
+     "dir": "v"
+    },
+    {
+     "w": "LARI",
+     "pic": "🏃",
+     "say": "lari",
+     "r": 0,
+     "c": 2,
+     "dir": "v"
+    }
+   ]
+  },
+  {
+   "id": "ms_w23",
+   "lang": "ms",
+   "level": 2,
+   "grid": [
+    "IANSS",
+    "TARIS",
+    "RAPIE",
+    "TPTEH",
+    "UURIR"
+   ],
+   "words": [
+    {
+     "w": "TARI",
+     "pic": "💃",
+     "say": "tari",
+     "r": 1,
+     "c": 0,
+     "dir": "h"
+    },
+    {
+     "w": "TEH",
+     "pic": "🍵",
+     "say": "teh",
+     "r": 3,
+     "c": 2,
+     "dir": "h"
+    },
+    {
+     "w": "API",
+     "pic": "🔥",
+     "say": "api",
+     "r": 2,
+     "c": 1,
+     "dir": "h"
+    }
+   ]
+  },
+  {
+   "id": "ms_w24",
+   "lang": "ms",
+   "level": 2,
+   "grid": [
+    "SBUKU",
+    "BLKBB",
+    "ABUEA",
+    "JESGC",
+    "UADAA"
+   ],
+   "words": [
+    {
+     "w": "BAJU",
+     "pic": "👕",
+     "say": "baju",
+     "r": 1,
+     "c": 0,
+     "dir": "v"
+    },
+    {
+     "w": "BEG",
+     "pic": "🎒",
+     "say": "beg",
+     "r": 1,
+     "c": 3,
+     "dir": "v"
+    },
+    {
+     "w": "BUKU",
+     "pic": "📖",
+     "say": "buku",
+     "r": 0,
+     "c": 1,
+     "dir": "h"
+    },
+    {
+     "w": "BACA",
+     "pic": "📚",
+     "say": "baca",
+     "r": 1,
+     "c": 4,
+     "dir": "v"
+    }
+   ]
+  },
+  {
+   "id": "ms_w25",
+   "lang": "ms",
+   "level": 2,
+   "grid": [
+    "EULNO",
+    "BASMO",
+    "GIGIU",
+    "POLAB",
+    "ALKEK"
+   ],
+   "words": [
+    {
+     "w": "BAS",
+     "pic": "🚌",
+     "say": "bas",
+     "r": 1,
+     "c": 0,
+     "dir": "h"
+    },
+    {
+     "w": "KEK",
+     "pic": "🎂",
+     "say": "kek",
+     "r": 4,
+     "c": 2,
+     "dir": "h"
+    },
+    {
+     "w": "GIGI",
+     "pic": "🦷",
+     "say": "gigi",
+     "r": 2,
+     "c": 0,
+     "dir": "h"
+    }
+   ]
+  },
+  {
+   "id": "ms_w26",
+   "lang": "ms",
+   "level": 2,
+   "grid": [
+    "BULAR",
+    "GAKPS",
+    "TYAIA",
+    "EAKIP",
+    "MMINU"
+   ],
+   "words": [
+    {
+     "w": "KAKI",
+     "pic": "🦶",
+     "say": "kaki",
+     "r": 1,
+     "c": 2,
+     "dir": "v"
+    },
+    {
+     "w": "ULAR",
+     "pic": "🐍",
+     "say": "ular",
+     "r": 0,
+     "c": 1,
+     "dir": "h"
+    },
+    {
+     "w": "AYAM",
+     "pic": "🐔",
+     "say": "ayam",
+     "r": 1,
+     "c": 1,
+     "dir": "v"
+    },
+    {
+     "w": "SAPU",
+     "pic": "🧹",
+     "say": "sapu",
+     "r": 1,
+     "c": 4,
+     "dir": "v"
+    }
+   ]
+  },
+  {
+   "id": "ms_w31",
+   "lang": "ms",
+   "level": 3,
+   "grid": [
+    "RSREGA",
+    "EUOAGL",
+    "NDTSEO",
+    "TUIMGR",
+    "LGUDOI",
+    "IKANLS"
+   ],
+   "words": [
+    {
+     "w": "IKAN",
+     "pic": "🐟",
+     "say": "ikan",
+     "r": 5,
+     "c": 0,
+     "dir": "h"
+    },
+    {
+     "w": "ROTI",
+     "pic": "🍞",
+     "say": "roti",
+     "r": 0,
+     "c": 2,
+     "dir": "v"
+    },
+    {
+     "w": "SUDU",
+     "pic": "🥄",
+     "say": "sudu",
+     "r": 0,
+     "c": 1,
+     "dir": "v"
+    },
+    {
+     "w": "LORI",
+     "pic": "🚚",
+     "say": "lori",
+     "r": 1,
+     "c": 5,
+     "dir": "v"
+    }
+   ]
+  },
+  {
+   "id": "ms_w32",
+   "lang": "ms",
+   "level": 3,
+   "grid": [
+    "PBSEBL",
+    "NKUBAS",
+    "EESNJA",
+    "NKUEUP",
+    "TSKSOU",
+    "DANSON"
+   ],
+   "words": [
+    {
+     "w": "SAPU",
+     "pic": "🧹",
+     "say": "sapu",
+     "r": 1,
+     "c": 5,
+     "dir": "v"
+    },
+    {
+     "w": "KEK",
+     "pic": "🎂",
+     "say": "kek",
+     "r": 1,
+     "c": 1,
+     "dir": "v"
+    },
+    {
+     "w": "BAJU",
+     "pic": "👕",
+     "say": "baju",
+     "r": 0,
+     "c": 4,
+     "dir": "v"
+    },
+    {
+     "w": "SUSU",
+     "pic": "🥛",
+     "say": "susu",
+     "r": 0,
+     "c": 2,
+     "dir": "v"
+    }
+   ]
+  },
+  {
+   "id": "ms_w33",
+   "lang": "ms",
+   "level": 3,
+   "grid": [
+    "LULARR",
+    "NAPIAL",
+    "KOPIRP",
+    "BTORAS",
+    "ASSKAB",
+    "SEDUNK"
+   ],
+   "words": [
+    {
+     "w": "API",
+     "pic": "🔥",
+     "say": "api",
+     "r": 1,
+     "c": 1,
+     "dir": "h"
+    },
+    {
+     "w": "ULAR",
+     "pic": "🐍",
+     "say": "ular",
+     "r": 0,
+     "c": 1,
+     "dir": "h"
+    },
+    {
+     "w": "KOPI",
+     "pic": "☕",
+     "say": "kopi",
+     "r": 2,
+     "c": 0,
+     "dir": "h"
+    },
+    {
+     "w": "BAS",
+     "pic": "🚌",
+     "say": "bas",
+     "r": 3,
+     "c": 0,
+     "dir": "v"
+    }
+   ]
+  },
+  {
+   "id": "ms_w34",
+   "lang": "ms",
+   "level": 3,
+   "grid": [
+    "KUDAUU",
+    "UBOLAU",
+    "EBNIUM",
+    "ABEIUE",
+    "KAKIPN",
+    "TOPIDR"
+   ],
+   "words": [
+    {
+     "w": "TOPI",
+     "pic": "🧢",
+     "say": "topi",
+     "r": 5,
+     "c": 0,
+     "dir": "h"
+    },
+    {
+     "w": "KAKI",
+     "pic": "🦶",
+     "say": "kaki",
+     "r": 4,
+     "c": 0,
+     "dir": "h"
+    },
+    {
+     "w": "KUDA",
+     "pic": "🐴",
+     "say": "kuda",
+     "r": 0,
+     "c": 0,
+     "dir": "h"
+    },
+    {
+     "w": "BOLA",
+     "pic": "⚽",
+     "say": "bola",
+     "r": 1,
+     "c": 1,
+     "dir": "h"
+    }
+   ]
+  },
+  {
+   "id": "ms_w35",
+   "lang": "ms",
+   "level": 3,
+   "grid": [
+    "KDIPKJ",
+    "IONBSA",
+    "BOTBRM",
+    "PPBUKU",
+    "IELARI",
+    "LBPSKO"
+   ],
+   "words": [
+    {
+     "w": "BUKU",
+     "pic": "📖",
+     "say": "buku",
+     "r": 3,
+     "c": 2,
+     "dir": "h"
+    },
+    {
+     "w": "BOT",
+     "pic": "🚤",
+     "say": "bot",
+     "r": 2,
+     "c": 0,
+     "dir": "h"
+    },
+    {
+     "w": "LARI",
+     "pic": "🏃",
+     "say": "lari",
+     "r": 4,
+     "c": 2,
+     "dir": "h"
+    },
+    {
+     "w": "JAM",
+     "pic": "⏰",
+     "say": "jam",
+     "r": 0,
+     "c": 5,
+     "dir": "v"
+    }
+   ]
+  },
+  {
+   "id": "ms_w36",
+   "lang": "ms",
+   "level": 3,
+   "grid": [
+    "MPGTRU",
+    "TTISER",
+    "ENGUPB",
+    "HOLMAA",
+    "TIUOLC",
+    "AGIGIA"
+   ],
+   "words": [
+    {
+     "w": "TEH",
+     "pic": "🍵",
+     "say": "teh",
+     "r": 1,
+     "c": 0,
+     "dir": "v"
+    },
+    {
+     "w": "BACA",
+     "pic": "📚",
+     "say": "baca",
+     "r": 2,
+     "c": 5,
+     "dir": "v"
+    },
+    {
+     "w": "GIGI",
+     "pic": "🦷",
+     "say": "gigi",
+     "r": 5,
+     "c": 1,
+     "dir": "h"
+    },
+    {
+     "w": "EPAL",
+     "pic": "🍎",
+     "say": "epal",
+     "r": 1,
+     "c": 4,
+     "dir": "v"
+    }
+   ]
+  },
+  {
+   "id": "en_w11",
+   "lang": "en",
+   "level": 1,
+   "grid": [
+    "SOSI",
+    "CARI",
+    "BEDP",
+    "PHAT"
+   ],
+   "words": [
+    {
+     "w": "HAT",
+     "pic": "👒",
+     "say": "hat",
+     "r": 3,
+     "c": 1,
+     "dir": "h"
+    },
+    {
+     "w": "CAR",
+     "pic": "🚗",
+     "say": "car",
+     "r": 1,
+     "c": 0,
+     "dir": "h"
+    },
+    {
+     "w": "BED",
+     "pic": "🛏️",
+     "say": "bed",
+     "r": 2,
+     "c": 0,
+     "dir": "h"
+    }
+   ]
+  },
+  {
+   "id": "en_w12",
+   "lang": "en",
+   "level": 1,
+   "grid": [
+    "BUSP",
+    "LDOG",
+    "SDSS",
+    "KVAN"
+   ],
+   "words": [
+    {
+     "w": "BUS",
+     "pic": "🚌",
+     "say": "bus",
+     "r": 0,
+     "c": 0,
+     "dir": "h"
+    },
+    {
+     "w": "DOG",
+     "pic": "🐶",
+     "say": "dog",
+     "r": 1,
+     "c": 1,
+     "dir": "h"
+    },
+    {
+     "w": "VAN",
+     "pic": "🚐",
+     "say": "van",
+     "r": 3,
+     "c": 1,
+     "dir": "h"
+    }
+   ]
+  },
+  {
+   "id": "en_w13",
+   "lang": "en",
+   "level": 1,
+   "grid": [
+    "HOPN",
+    "PENK",
+    "TATR",
+    "STGD"
+   ],
+   "words": [
+    {
+     "w": "EAT",
+     "pic": "🍽️",
+     "say": "eat",
+     "r": 1,
+     "c": 1,
+     "dir": "v"
+    },
+    {
+     "w": "PEN",
+     "pic": "🖊️",
+     "say": "pen",
+     "r": 1,
+     "c": 0,
+     "dir": "h"
+    },
+    {
+     "w": "HOP",
+     "pic": "🐇",
+     "say": "hop",
+     "r": 0,
+     "c": 0,
+     "dir": "h"
+    }
+   ]
+  },
+  {
+   "id": "en_w14",
+   "lang": "en",
+   "level": 1,
+   "grid": [
+    "BOXA",
+    "KEYC",
+    "RAUU",
+    "BORP"
+   ],
+   "words": [
+    {
+     "w": "CUP",
+     "pic": "☕",
+     "say": "cup",
+     "r": 1,
+     "c": 3,
+     "dir": "v"
+    },
+    {
+     "w": "KEY",
+     "pic": "🔑",
+     "say": "key",
+     "r": 1,
+     "c": 0,
+     "dir": "h"
+    },
+    {
+     "w": "BOX",
+     "pic": "📦",
+     "say": "box",
+     "r": 0,
+     "c": 0,
+     "dir": "h"
+    }
+   ]
+  },
+  {
+   "id": "en_w15",
+   "lang": "en",
+   "level": 1,
+   "grid": [
+    "OCAT",
+    "TOKG",
+    "RUNG",
+    "PSUN"
+   ],
+   "words": [
+    {
+     "w": "RUN",
+     "pic": "🏃",
+     "say": "run",
+     "r": 2,
+     "c": 0,
+     "dir": "h"
+    },
+    {
+     "w": "CAT",
+     "pic": "🐱",
+     "say": "cat",
+     "r": 0,
+     "c": 1,
+     "dir": "h"
+    },
+    {
+     "w": "SUN",
+     "pic": "☀️",
+     "say": "sun",
+     "r": 3,
+     "c": 1,
+     "dir": "h"
+    }
+   ]
+  },
+  {
+   "id": "en_w16",
+   "lang": "en",
+   "level": 1,
+   "grid": [
+    "CATM",
+    "TOGI",
+    "BOXO",
+    "CUPS"
+   ],
+   "words": [
+    {
+     "w": "CUP",
+     "pic": "☕",
+     "say": "cup",
+     "r": 3,
+     "c": 0,
+     "dir": "h"
+    },
+    {
+     "w": "BOX",
+     "pic": "📦",
+     "say": "box",
+     "r": 2,
+     "c": 0,
+     "dir": "h"
+    },
+    {
+     "w": "CAT",
+     "pic": "🐱",
+     "say": "cat",
+     "r": 0,
+     "c": 0,
+     "dir": "h"
+    }
+   ]
+  },
+  {
+   "id": "en_w21",
+   "lang": "en",
+   "level": 2,
+   "grid": [
+    "RDTTU",
+    "UOGBL",
+    "NOTPE",
+    "IRDPB",
+    "HATOK"
+   ],
+   "words": [
+    {
+     "w": "DOOR",
+     "pic": "🚪",
+     "say": "door",
+     "r": 0,
+     "c": 1,
+     "dir": "v"
+    },
+    {
+     "w": "RUN",
+     "pic": "🏃",
+     "say": "run",
+     "r": 0,
+     "c": 0,
+     "dir": "v"
+    },
+    {
+     "w": "HAT",
+     "pic": "👒",
+     "say": "hat",
+     "r": 4,
+     "c": 0,
+     "dir": "h"
+    }
+   ]
+  },
+  {
+   "id": "en_w22",
+   "lang": "en",
+   "level": 2,
+   "grid": [
+    "GSDPD",
+    "AUMEK",
+    "LNINE",
+    "NULUY",
+    "NOKTK"
+   ],
+   "words": [
+    {
+     "w": "PEN",
+     "pic": "🖊️",
+     "say": "pen",
+     "r": 0,
+     "c": 3,
+     "dir": "v"
+    },
+    {
+     "w": "KEY",
+     "pic": "🔑",
+     "say": "key",
+     "r": 1,
+     "c": 4,
+     "dir": "v"
+    },
+    {
+     "w": "SUN",
+     "pic": "☀️",
+     "say": "sun",
+     "r": 0,
+     "c": 1,
+     "dir": "v"
+    },
+    {
+     "w": "MILK",
+     "pic": "🥛",
+     "say": "milk",
+     "r": 1,
+     "c": 2,
+     "dir": "v"
+    }
+   ]
+  },
+  {
+   "id": "en_w23",
+   "lang": "en",
+   "level": 2,
+   "grid": [
+    "LSCAR",
+    "RTAAK",
+    "LTKIS",
+    "LKEKP",
+    "FISHB"
+   ],
+   "words": [
+    {
+     "w": "CAR",
+     "pic": "🚗",
+     "say": "car",
+     "r": 0,
+     "c": 2,
+     "dir": "h"
+    },
+    {
+     "w": "CAKE",
+     "pic": "🎂",
+     "say": "cake",
+     "r": 0,
+     "c": 2,
+     "dir": "v"
+    },
+    {
+     "w": "FISH",
+     "pic": "🐟",
+     "say": "fish",
+     "r": 4,
+     "c": 0,
+     "dir": "h"
+    }
+   ]
+  },
+  {
+   "id": "en_w24",
+   "lang": "en",
+   "level": 2,
+   "grid": [
+    "NBUSB",
+    "UTLVA",
+    "IMDAL",
+    "ODPNL",
+    "BOXMT"
+   ],
+   "words": [
+    {
+     "w": "VAN",
+     "pic": "🚐",
+     "say": "van",
+     "r": 1,
+     "c": 3,
+     "dir": "v"
+    },
+    {
+     "w": "BOX",
+     "pic": "📦",
+     "say": "box",
+     "r": 4,
+     "c": 0,
+     "dir": "h"
+    },
+    {
+     "w": "BUS",
+     "pic": "🚌",
+     "say": "bus",
+     "r": 0,
+     "c": 1,
+     "dir": "h"
+    },
+    {
+     "w": "BALL",
+     "pic": "⚽",
+     "say": "ball",
+     "r": 0,
+     "c": 4,
+     "dir": "v"
+    }
+   ]
+  },
+  {
+   "id": "en_w25",
+   "lang": "en",
+   "level": 2,
+   "grid": [
+    "SPMSA",
+    "ABSCU",
+    "MITUO",
+    "MKAPG",
+    "LEREK"
+   ],
+   "words": [
+    {
+     "w": "STAR",
+     "pic": "⭐",
+     "say": "star",
+     "r": 1,
+     "c": 2,
+     "dir": "v"
+    },
+    {
+     "w": "BIKE",
+     "pic": "🚲",
+     "say": "bike",
+     "r": 1,
+     "c": 1,
+     "dir": "v"
+    },
+    {
+     "w": "CUP",
+     "pic": "☕",
+     "say": "cup",
+     "r": 1,
+     "c": 3,
+     "dir": "v"
+    }
+   ]
+  },
+  {
+   "id": "en_w26",
+   "lang": "en",
+   "level": 2,
+   "grid": [
+    "SEATP",
+    "BOATP",
+    "DOGIE",
+    "BEDNK",
+    "DUKBL"
+   ],
+   "words": [
+    {
+     "w": "BED",
+     "pic": "🛏️",
+     "say": "bed",
+     "r": 3,
+     "c": 0,
+     "dir": "h"
+    },
+    {
+     "w": "DOG",
+     "pic": "🐶",
+     "say": "dog",
+     "r": 2,
+     "c": 0,
+     "dir": "h"
+    },
+    {
+     "w": "BOAT",
+     "pic": "⛵",
+     "say": "boat",
+     "r": 1,
+     "c": 0,
+     "dir": "h"
+    },
+    {
+     "w": "EAT",
+     "pic": "🍽️",
+     "say": "eat",
+     "r": 0,
+     "c": 1,
+     "dir": "h"
+    }
+   ]
+  },
+  {
+   "id": "en_w31",
+   "lang": "en",
+   "level": 3,
+   "grid": [
+    "KMGEDL",
+    "DCBAIS",
+    "TAATSU",
+    "KTODTN",
+    "IDGOTO",
+    "RUBEDN"
+   ],
+   "words": [
+    {
+     "w": "BED",
+     "pic": "🛏️",
+     "say": "bed",
+     "r": 5,
+     "c": 2,
+     "dir": "h"
+    },
+    {
+     "w": "EAT",
+     "pic": "🍽️",
+     "say": "eat",
+     "r": 0,
+     "c": 3,
+     "dir": "v"
+    },
+    {
+     "w": "CAT",
+     "pic": "🐱",
+     "say": "cat",
+     "r": 1,
+     "c": 1,
+     "dir": "v"
+    },
+    {
+     "w": "SUN",
+     "pic": "☀️",
+     "say": "sun",
+     "r": 1,
+     "c": 5,
+     "dir": "v"
+    }
+   ]
+  },
+  {
+   "id": "en_w32",
+   "lang": "en",
+   "level": 3,
+   "grid": [
+    "GPEVPC",
+    "KKLALA",
+    "TKENEK",
+    "BIKEBE",
+    "NPLRBS",
+    "EIAHAT"
+   ],
+   "words": [
+    {
+     "w": "BIKE",
+     "pic": "🚲",
+     "say": "bike",
+     "r": 3,
+     "c": 0,
+     "dir": "h"
+    },
+    {
+     "w": "CAKE",
+     "pic": "🎂",
+     "say": "cake",
+     "r": 0,
+     "c": 5,
+     "dir": "v"
+    },
+    {
+     "w": "HAT",
+     "pic": "👒",
+     "say": "hat",
+     "r": 5,
+     "c": 3,
+     "dir": "h"
+    },
+    {
+     "w": "VAN",
+     "pic": "🚐",
+     "say": "van",
+     "r": 0,
+     "c": 3,
+     "dir": "v"
+    }
+   ]
+  },
+  {
+   "id": "en_w33",
+   "lang": "en",
+   "level": 3,
+   "grid": [
+    "ISHOEG",
+    "ESTARE",
+    "IUIDLP",
+    "SLMOME",
+    "NPDGUN",
+    "DOAPOO"
+   ],
+   "words": [
+    {
+     "w": "PEN",
+     "pic": "🖊️",
+     "say": "pen",
+     "r": 2,
+     "c": 5,
+     "dir": "v"
+    },
+    {
+     "w": "DOG",
+     "pic": "🐶",
+     "say": "dog",
+     "r": 2,
+     "c": 3,
+     "dir": "v"
+    },
+    {
+     "w": "STAR",
+     "pic": "⭐",
+     "say": "star",
+     "r": 1,
+     "c": 1,
+     "dir": "h"
+    },
+    {
+     "w": "SHOE",
+     "pic": "👟",
+     "say": "shoe",
+     "r": 0,
+     "c": 1,
+     "dir": "h"
+    }
+   ]
+  },
+  {
+   "id": "en_w34",
+   "lang": "en",
+   "level": 3,
+   "grid": [
+    "DREADC",
+    "IOGONU",
+    "DDNBNP",
+    "EOBOGI",
+    "OGNXLE",
+    "KSMILK"
+   ],
+   "words": [
+    {
+     "w": "READ",
+     "pic": "📚",
+     "say": "read",
+     "r": 0,
+     "c": 1,
+     "dir": "h"
+    },
+    {
+     "w": "MILK",
+     "pic": "🥛",
+     "say": "milk",
+     "r": 5,
+     "c": 2,
+     "dir": "h"
+    },
+    {
+     "w": "BOX",
+     "pic": "📦",
+     "say": "box",
+     "r": 2,
+     "c": 3,
+     "dir": "v"
+    },
+    {
+     "w": "CUP",
+     "pic": "☕",
+     "say": "cup",
+     "r": 0,
+     "c": 5,
+     "dir": "v"
+    }
+   ]
+  },
+  {
+   "id": "en_w35",
+   "lang": "en",
+   "level": 3,
+   "grid": [
+    "MMKITB",
+    "RNBALL",
+    "NBOATE",
+    "DOORLL",
+    "LURRUN",
+    "BDURMA"
+   ],
+   "words": [
+    {
+     "w": "RUN",
+     "pic": "🏃",
+     "say": "run",
+     "r": 4,
+     "c": 3,
+     "dir": "h"
+    },
+    {
+     "w": "DOOR",
+     "pic": "🚪",
+     "say": "door",
+     "r": 3,
+     "c": 0,
+     "dir": "h"
+    },
+    {
+     "w": "BALL",
+     "pic": "⚽",
+     "say": "ball",
+     "r": 1,
+     "c": 2,
+     "dir": "h"
+    },
+    {
+     "w": "BOAT",
+     "pic": "⛵",
+     "say": "boat",
+     "r": 2,
+     "c": 1,
+     "dir": "h"
+    }
+   ]
+  },
+  {
+   "id": "en_w36",
+   "lang": "en",
+   "level": 3,
+   "grid": [
+    "EASWIM",
+    "GITDPC",
+    "TPNGEA",
+    "OROBNR",
+    "EKKEYB",
+    "HOPTNM"
+   ],
+   "words": [
+    {
+     "w": "SWIM",
+     "pic": "🏊",
+     "say": "swim",
+     "r": 0,
+     "c": 2,
+     "dir": "h"
+    },
+    {
+     "w": "HOP",
+     "pic": "🐇",
+     "say": "hop",
+     "r": 5,
+     "c": 0,
+     "dir": "h"
+    },
+    {
+     "w": "KEY",
+     "pic": "🔑",
+     "say": "key",
+     "r": 4,
+     "c": 2,
+     "dir": "h"
+    },
+    {
+     "w": "CAR",
+     "pic": "🚗",
+     "say": "car",
+     "r": 1,
+     "c": 5,
+     "dir": "v"
+    }
+   ]
+  }
+ ]
+}

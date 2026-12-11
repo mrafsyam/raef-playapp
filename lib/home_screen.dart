@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 
 import 'apps/baca_buku/shelf_screen.dart';
-import 'apps/brain_teaser/maze_shelf_screen.dart';
+import 'apps/brain_teaser/brain_teaser_screen.dart';
 import 'apps/jom_tulis/trace_shelf_screen.dart';
 import 'apps/quick_game/adventure_screen.dart';
 import 'apps/quick_game/intro_screen.dart';
@@ -45,7 +45,7 @@ final subApps = <SubApp>[
     say: 'brainTeaserSay',
     image: 'assets/images/home/brain_teaser.webp',
     color: Palette.orange,
-    open: (_) => const MazeShelfScreen(),
+    open: (_) => const BrainTeaserScreen(),
   ),
   SubApp(
     name: 'jomTulis',

@@ -128,3 +128,8 @@ Made by `python tools/gen_puzzles.py`; edit the lists in that script, or the JSO
   `{"id","lang":"ms"|"en","level","text":"BA","word":"BAJU","pic":"👕","say":"ba","sayWord":"baju"}`.
   `text` must appear inside `word` (it is coloured in the picture word). Chinese uses the Malay list for now.
 - Every 3 finished mazes, and every 3 traced items, earn one gift pick (`AppState.puzzlesPerGift`).
+
+### Jigsaw and Word Search (Brain Teaser)
+- `jigsaw.json`: `levels` (cols, rows, ghost opacity: 3×2 25%, 4×3 15%, 4×4 none) and `puzzles` (`id`, `level`, `image` under assets/, `title` {ms,en}, `seed`). The seed fixes where the tabs go, so a picture always cuts the same way. A new jigsaw = an image + one line.
+- `wordsearch.json`: `levels` (4×4, 5×5, 6×6) and `puzzles` per language: `grid` (rows of letters) and `words` (`w`, `pic` emoji, `say`, start `r`,`c`, `dir` "h" or "v"). Words only go right or down and appear once. `tools/gen_puzzles.py` makes them and checks the rules.
+- Progress: prefs `puzzleStars` keys `jig:<id>` and `word:<id>`. Every 3 finished of a type = 1 gift.
