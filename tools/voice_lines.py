@@ -151,6 +151,7 @@ def en_num(n):
 
 
 def speakable(t, l):
+    t = re.sub(r'\bRaef\b', 'Ra-iif', t)  # Raf picked this spelling: "ra-eef", not "ra-f"
     num = ms_num if l == 'ms' else en_num
     t = re.sub(r'RM\s?(\d+)', lambda m: num(int(m.group(1))) + ' ringgit', t)
     t = re.sub(r'\d+', lambda m: num(int(m.group(0))), t)

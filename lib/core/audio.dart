@@ -198,7 +198,7 @@ class Sound {
         if (l != null) await _tts.setLanguage(l);
         await _tts.setSpeechRate(_state?.speechRate ?? 0.42);
         if (token != _speakToken) return;
-        await _tts.speak(_clean(p.text));
+        await _tts.speak(sayName(_clean(p.text), p.lang));
       } catch (e) {
         debugPrint('tts failed: $e');
       }
@@ -251,6 +251,9 @@ class Sound {
   }
 
   AudioPlayer? _narrator;
+
+  /// Raf: "Raef" is said "ra-eef", not "ra-f". Respell it for the phone voice.
+  static String sayName(String t, String lang) => t.replaceAll(RegExp(r'\bRaef\b'), lang == 'ms' ? 'Ra-iif' : 'Ra-eef');
 
   String _clean(String t) => t.replaceAll(RegExp(r'[_?]+'), ' ').replaceAll('=', ' ').trim();
 
