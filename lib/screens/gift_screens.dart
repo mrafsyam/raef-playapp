@@ -68,9 +68,14 @@ class GiftCard extends StatelessWidget {
                 color: owned ? Colors.white.withValues(alpha: 0.9) : Colors.white10,
                 borderRadius: BorderRadius.circular(40),
               ),
+              // Small cards show star dots only: the rank word would be too
+              // small to read (and a 5-year-old can't read it anyway).
               child: Text(
-                '${'★' * (r + 1)} ${GiftRank.name(r, lang).toUpperCase()}',
-                style: txt(width * 0.085, color: owned ? GiftRank.dark(r) : Colors.white38),
+                width >= 140 ? '${'★' * (r + 1)} ${GiftRank.name(r, lang).toUpperCase()}' : '★' * (r + 1),
+                style: txt(
+                  width >= 140 ? width * 0.085 : width * 0.16,
+                  color: owned ? GiftRank.dark(r) : Colors.white60,
+                ),
               ),
             ),
             Expanded(
@@ -78,25 +83,27 @@ class GiftCard extends StatelessWidget {
                 alignment: Alignment.center,
                 children: [
                   if (owned && r >= 2) Positioned.fill(child: GloryRays(color: Colors.white, rays: 10)),
-                  GiftIcon(gift, size: width * 0.62, silhouette: !owned),
+                  GiftIcon(gift, size: width * (owned ? 0.62 : 0.78), silhouette: !owned),
                 ],
               ),
             ),
-            Padding(
-              padding: EdgeInsets.fromLTRB(width * 0.06, 0, width * 0.06, h * 0.06),
-              child: SizedBox(
-                height: h * 0.16,
-                child: FittedBox(
-                  child: Text(
-                    owned ? resolveText(gift.name, lang) : '???',
-                    textAlign: TextAlign.center,
-                    style: txt(40, color: owned ? Colors.white : Colors.white38).copyWith(
-                      shadows: const [Shadow(color: Color(0x88000000), blurRadius: 4, offset: Offset(0, 2))],
+            if (!owned) SizedBox(height: h * 0.06),
+            if (owned)
+              Padding(
+                padding: EdgeInsets.fromLTRB(width * 0.06, 0, width * 0.06, h * 0.06),
+                child: SizedBox(
+                  height: h * 0.16,
+                  child: FittedBox(
+                    child: Text(
+                      resolveText(gift.name, lang),
+                      textAlign: TextAlign.center,
+                      style: txt(40, color: owned ? Colors.white : Colors.white38).copyWith(
+                        shadows: const [Shadow(color: Color(0x88000000), blurRadius: 4, offset: Offset(0, 2))],
+                      ),
                     ),
                   ),
                 ),
               ),
-            ),
           ],
         ),
       ),
@@ -394,7 +401,11 @@ class _CollectionScreenState extends State<CollectionScreen> with SingleTickerPr
                 padding: EdgeInsets.fromLTRB(12 * sc, 10 * sc, 12 * sc, 6 * sc),
                 child: Row(
                   children: [
-                    RoundButton(icon: Icons.arrow_back_rounded, onTap: () => Navigator.of(context).pop()),
+                    RoundButton(
+                      icon: Icons.arrow_back_rounded,
+                      size: 48 * sc.clamp(1.0, 1.3),
+                      onTap: () => Navigator.of(context).pop(),
+                    ),
                     SizedBox(width: 12 * sc),
                     Expanded(
                       child: FittedBox(
@@ -402,7 +413,7 @@ class _CollectionScreenState extends State<CollectionScreen> with SingleTickerPr
                         fit: BoxFit.scaleDown,
                         child: Text(
                           _t(lang, '🏆 Koleksi Raef', "🏆 Raef's Collection", '🏆 Raef的收藏'),
-                          style: txt(32 * sc, color: Colors.white),
+                          style: txt(26 * sc, color: Colors.white),
                         ),
                       ),
                     ),
