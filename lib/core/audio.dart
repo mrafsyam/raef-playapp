@@ -2,7 +2,10 @@ import 'dart:async';
 import 'dart:math';
 
 import 'package:audioplayers/audioplayers.dart';
+import 'dart:convert';
+
 import 'package:flutter/foundation.dart';
+import 'package:flutter/services.dart';
 import 'package:flutter_tts/flutter_tts.dart';
 
 import 'app_state.dart';
@@ -35,8 +38,22 @@ class Sound {
     'zh': ['zh-CN', 'cmn-CN', 'zh-TW', 'zh'],
   };
 
+  /// Recorded voice clips (idayu, Malay + English): "lang|text" -> file under
+  /// assets/voice/. Lines without a clip use the phone's text-to-speech.
+  Map<String, String> _clips = const {};
+
+  Future<void> _loadClips() async {
+    try {
+      final j = jsonDecode(await rootBundle.loadString('assets/voice/manifest.json')) as Map<String, dynamic>;
+      _clips = j.map((k, v) => MapEntry(k, v as String));
+    } catch (_) {}
+  }
+
+  String? clipFor(Speech p) => _clips['${p.lang}|${_clean(p.text)}'];
+
   Future<void> init(AppState state) async {
     _state = state;
+    await _loadClips();
     state.addListener(_onSettings);
     try {
       await AudioPlayer.global.setAudioContext(
@@ -162,6 +179,20 @@ class Sound {
     for (final p in parts) {
       if (p == null || p.text.trim().isEmpty) continue;
       if (token != _speakToken) return;
+      final clip = clipFor(p);
+      if (clip != null) {
+        try {
+          final pl = _narrator ??= AudioPlayer(playerId: 'narrator');
+          await pl.stop();
+          if (token != _speakToken) return;
+          await pl.play(AssetSource('voice/$clip'));
+          await pl.onPlayerComplete.first.timeout(const Duration(seconds: 30));
+          continue;
+        } catch (e) {
+          debugPrint('clip failed, using phone voice: $e');
+        }
+        if (token != _speakToken) return;
+      }
       try {
         final l = await _pickVoiceLang(p.lang);
         if (l != null) await _tts.setLanguage(l);

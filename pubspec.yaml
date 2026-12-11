@@ -69,6 +69,7 @@ flutter:
     - assets/flags/world/
     - assets/maps/
     - assets/sounds/
+    - assets/voice/
   fonts:
     - family: Fredoka
       fonts:
