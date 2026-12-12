@@ -165,6 +165,48 @@ class RaefDressed extends StatelessWidget {
 
   static const aspect = 424 / 1100;
 
+  /// The worn gift under [p] (in Raef's own box, sized by [height]); the
+  /// smallest one wins, so the sunglasses beat the cape behind them.
+  static Gift? wornAt(Offset p, double height, List<Gift> worn) {
+    final h = height;
+    final w = h * aspect;
+    final ids = worn.map((g) => g.id).toSet();
+    Gift? best;
+    var bestArea = double.infinity;
+    for (final g in worn) {
+      final m = g.wear;
+      if (m == null) continue;
+      Rect? r;
+      final layers = _layersOf(g, ids);
+      if (layers != null) {
+        for (final l in layers) {
+          final f = ((l as Map)['fit'] as List).map((e) => (e as num).toDouble()).toList();
+          final lr = Rect.fromLTWH(f[0] * w, f[1] * h, f[2] * w, f[3] * h);
+          r = r == null ? lr : r.expandToInclude(lr);
+        }
+      } else if (m['x'] != null) {
+        final sp = (m['busy'] != null && ids.contains(m['busy']) && m['alt'] is Map)
+            ? (m['alt'] as Map).cast<String, dynamic>()
+            : m;
+        final size = w * (sp['w'] as num).toDouble();
+        r = Rect.fromCenter(
+          center: Offset((sp['x'] as num).toDouble() * w, (sp['y'] as num).toDouble() * h),
+          width: size,
+          height: size,
+        );
+      }
+      if (r == null) continue;
+      // small things get a little extra room for small fingers
+      final hit = r.inflate(min(r.shortestSide * 0.25, w * 0.06));
+      final area = r.width * r.height;
+      if (hit.contains(p) && area < bestArea) {
+        best = g;
+        bestArea = area;
+      }
+    }
+    return best;
+  }
+
   @override
   Widget build(BuildContext context) {
     final h = height;

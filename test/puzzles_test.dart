@@ -138,7 +138,7 @@ void main() {
     expect(t.down(const Offset(500, 500)), TraceEvent.none);
   });
 
-  test('mazes unlock level by level and finished puzzles earn gifts', () async {
+  test('mazes unlock level by level and puzzle stars count toward gifts', () async {
     final s = await _state();
     final mazes = s.puzzles.mazes;
     expect(s.mazeLevelOpen(1), isTrue);
@@ -150,12 +150,16 @@ void main() {
     }
     expect(opened, [2]);
     expect(s.mazesDone, 6);
-    expect(s.giftsEarned, g0 + 6 ~/ AppState.puzzlesPerGift);
+    // 6 mazes x 2 stars = 12 stars = 6 gift picks
+    expect(s.giftsEarned, g0 + 6);
     final g1 = s.giftsEarned;
-    for (final t in s.puzzles.tracesFor('ms').take(3)) {
-      s.recordTrace(t.id, 3);
-    }
+    s.recordTrace(s.puzzles.tracesFor('ms').first.id, 3);
+    expect(s.lastGain, 3);
     expect(s.giftsEarned, g1 + 1);
+    expect(s.starsToNextGift, 1);
+    // replaying only counts when it beats the old best
+    s.recordTrace(s.puzzles.tracesFor('ms').first.id, 3);
+    expect(s.lastGain, 0);
     s.resetProgress();
     expect(s.mazesDone + s.tracesDone, 0);
   });
@@ -260,8 +264,6 @@ void main() {
           PuzzleDoneScreen(
             title: item.text,
             stars: 3,
-            giftIcon: '✏️',
-            doneCount: (x) => x.tracesDone,
             record: (x) {
               x.recordTrace(item.id, 3);
               return null;

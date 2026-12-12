@@ -32,6 +32,19 @@ class AppState extends ChangeNotifier {
     if (p != null) {
       puzzleStars = (jsonDecode(p) as Map).map((k, v) => MapEntry(k as String, (v as num).toInt()));
     }
+    // v1.7: gifts come from one star counter. Saves from before keep the gifts
+    // they own and any pick they had waiting; only stars earned from now on
+    // add new picks (so an old save doesn't get a pile of picks at once).
+    final base = _prefs.getInt('giftBase');
+    if (base != null) {
+      giftBase = base;
+    } else {
+      final hadSave =
+          _prefs.containsKey('stars') || _prefs.containsKey('bookStars') || _prefs.containsKey('puzzleStars');
+      final keep = hadSave ? max(gifts.length, _oldGiftsEarned()) : gifts.length;
+      giftBase = giftStars - starsPerGift * keep;
+      _prefs.setInt('giftBase', giftBase);
+    }
   }
 
   final SharedPreferences _prefs;
@@ -67,20 +80,46 @@ class AppState extends ChangeNotifier {
 
   bool isUnlocked(Stop s) => unlockAll || totalStars >= s.unlockStars;
 
-  /// Places won by stars (not by the parent "unlock all" switch), plus the final place when all its games are done.
-  int get giftsEarned {
+  /// The one star counter behind gifts: the best stars of every Quick Game
+  /// game and test, Brain Teaser puzzle and Jom Tulis word, plus [bookStarValue]
+  /// for each finished book. Replaying only adds stars when it beats the old best.
+  int get giftStars => totalStars + puzzleStars.values.fold<int>(0, (a, b) => a + b) + bookStarValue * bookStars.length;
+
+  /// Every [starsPerGift] stars earn one gift pick.
+  static const starsPerGift = 2;
+
+  /// A finished book is worth this many stars.
+  static const bookStarValue = 2;
+
+  /// Stars already "spent" before the star counter existed (see the constructor).
+  int giftBase = 0;
+
+  /// Stars earned since the counter started.
+  int get _counted => max(0, giftStars - giftBase);
+
+  int get giftsEarned => min(_counted ~/ starsPerGift, adventure.gifts.length);
+
+  /// Stars toward the next pick (0 or 1 of 2).
+  int get starsToNextGift => _counted % starsPerGift;
+
+  bool get allGiftsOwned => adventure.gifts.isNotEmpty && gifts.length >= adventure.gifts.length;
+
+  /// Stars the last finished game, book or puzzle added to the counter.
+  int lastGain = 0;
+
+  /// The pre-1.7 rules (a gift per place won, every 3 books, every 3 of a puzzle type), used once to migrate.
+  int _oldGiftsEarned() {
     final stops = adventure.stops;
     var n = stops.where((s) => s.unlockStars > 0 && totalStars >= s.unlockStars).length;
     final last = stops.isEmpty ? null : stops.last;
     if (last != null && totalStars >= last.unlockStars && last.games.every((g) => starsFor(g) > 0)) n++;
-    n += booksDone ~/ booksPerGift;
-    n += (mazesDone ~/ puzzlesPerGift) + (tracesDone ~/ puzzlesPerGift);
-    n += (jigsawsDone ~/ puzzlesPerGift) + (wordSearchesDone ~/ puzzlesPerGift) + (shadowsDone ~/ puzzlesPerGift);
+    n += bookStars.length ~/ 3;
+    for (final k in ['maze:', 'trace:', 'jig:', 'word:', 'shadow:']) {
+      n += _countDone(k) ~/ 3;
+    }
     return min(n, adventure.gifts.length);
   }
 
-  /// Every [booksPerGift] finished books earn one gift pick too.
-  static const booksPerGift = 3;
   int get booksDone => bookStars.length;
   bool bookDone(String id) => bookStars.containsKey(id);
 
@@ -98,6 +137,7 @@ class AppState extends ChangeNotifier {
   List<int> recordBook(String id, int value) {
     final levels = {for (final b in library.forLang(lang)) b.level}.toList()..sort();
     final before = levels.where((l) => levelOpen(l, lang)).toSet();
+    lastGain = bookStars.containsKey(id) ? 0 : bookStarValue;
     if (value > (bookStars[id] ?? 0)) {
       bookStars[id] = value;
       _prefs.setString('bookStars', jsonEncode(bookStars));
@@ -106,8 +146,6 @@ class AppState extends ChangeNotifier {
     return levels.where((l) => levelOpen(l, lang) && !before.contains(l)).toList();
   }
 
-  /// Every [puzzlesPerGift] finished mazes (or traced words) earn one gift pick.
-  static const puzzlesPerGift = 3;
   int _countDone(String prefix) => puzzleStars.keys.where((k) => k.startsWith(prefix)).length;
   int get mazesDone => _countDone('maze:');
   int get tracesDone => _countDone('trace:');
@@ -169,6 +207,7 @@ class AppState extends ChangeNotifier {
   void recordTrace(String id, int value) => _recordPuzzle('trace:$id', value);
 
   void _recordPuzzle(String key, int value) {
+    lastGain = max(0, value - (puzzleStars[key] ?? 0));
     if (value > (puzzleStars[key] ?? 0)) {
       puzzleStars[key] = value;
       _prefs.setString('puzzleStars', jsonEncode(puzzleStars));
@@ -222,6 +261,7 @@ class AppState extends ChangeNotifier {
   /// Returns the stops newly unlocked by this result.
   List<Stop> recordStars(String packId, int value) {
     final before = adventure.stops.where(isUnlocked).map((e) => e.id).toSet();
+    lastGain = max(0, value - starsFor(packId));
     if (value > starsFor(packId)) {
       stars[packId] = value;
       _prefs.setString('stars', jsonEncode(stars));
@@ -281,6 +321,9 @@ class AppState extends ChangeNotifier {
     _prefs.remove('puzzleStars');
     raefAt = 0;
     _prefs.remove('raefAt');
+    // gifts stay: count from zero again without taking any away
+    giftBase = -starsPerGift * gifts.length;
+    _prefs.setInt('giftBase', giftBase);
     notifyListeners();
   }
 }

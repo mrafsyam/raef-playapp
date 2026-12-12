@@ -15,6 +15,11 @@
     "y": 0.54,
     "w": 0.3,
     "r": -0.1
+   },
+   "info": {
+    "ms": "Minum air supaya kuat bermain.",
+    "en": "Drink water to stay strong at play.",
+    "zh": "多喝水,玩得更开心。"
    }
   },
   {
@@ -39,6 +44,11 @@
       ]
      }
     ]
+   },
+   "info": {
+    "ms": "Topi ini lindungi Raef dari panas.",
+    "en": "This cap keeps the sun off Raef.",
+    "zh": "帽子帮Raef挡太阳。"
    }
   },
   {
@@ -63,6 +73,11 @@
       ]
      }
     ]
+   },
+   "info": {
+    "ms": "Gaya! Mata tak silau lagi.",
+    "en": "So cool! No more sun in his eyes.",
+    "zh": "好酷!太阳不刺眼了。"
    }
   },
   {
@@ -108,6 +123,11 @@
       ]
      }
     ]
+   },
+   "info": {
+    "ms": "Suluh jalan bila malam gelap.",
+    "en": "Lights the way on a dark night.",
+    "zh": "晚上照亮小路。"
    }
   },
   {
@@ -124,6 +144,11 @@
     "x": 0.47,
     "y": 0.99,
     "s": 0.08
+   },
+   "info": {
+    "ms": "Lantun, lantun, masuk jaring!",
+    "en": "Bounce, bounce, into the hoop!",
+    "zh": "拍一拍,投进篮筐!"
    }
   },
   {
@@ -140,6 +165,11 @@
     "x": 0.09,
     "y": 0.615,
     "s": 0.09
+   },
+   "info": {
+    "ms": "Beg untuk buku dan pensel Raef.",
+    "en": "A bag for Raef's books and pencils.",
+    "zh": "装Raef的书和铅笔。"
    }
   },
   {
@@ -173,6 +203,11 @@
       ]
      }
     ]
+   },
+   "info": {
+    "ms": "Setiap langkah, kasut ini menyala!",
+    "en": "Every step makes them light up!",
+    "zh": "每走一步都会发光!"
    }
   },
   {
@@ -190,6 +225,11 @@
     "y": 0.39,
     "w": 0.15,
     "r": 0.9
+   },
+   "info": {
+    "ms": "Jam ini beritahu masa bermain.",
+    "en": "This watch tells Raef the time.",
+    "zh": "手表告诉Raef时间。"
    }
   },
   {
@@ -208,6 +248,11 @@
     "w": 0.4,
     "r": 0,
     "strap": true
+   },
+   "info": {
+    "ms": "Nampak burung jauh di atas pokok.",
+    "en": "See birds far up in the trees.",
+    "zh": "看见树上远远的小鸟。"
    }
   },
   {
@@ -224,6 +269,11 @@
     "x": 0.25,
     "y": 0.63,
     "s": 0.13
+   },
+   "info": {
+    "ms": "Rawr! Kawan dinosaur Raef.",
+    "en": "Rawr! Raef's dinosaur friend.",
+    "zh": "吼!Raef的恐龙朋友。"
    }
   },
   {
@@ -258,6 +308,11 @@
       ]
      }
     ]
+   },
+   "info": {
+    "ms": "Raef jadi wira yang baik hati.",
+    "en": "Raef the kind little hero.",
+    "zh": "Raef变成善良的小英雄。"
    }
   },
   {
@@ -274,6 +329,11 @@
     "x": 0.9,
     "y": 0.8,
     "s": 0.17
+   },
+   "info": {
+    "ms": "Kawan robot yang suka menari.",
+    "en": "A robot friend who loves to dance.",
+    "zh": "爱跳舞的机器人朋友。"
    }
   },
   {
@@ -290,6 +350,11 @@
     "x": 0.16,
     "y": 0.83,
     "s": 0.13
+   },
+   "info": {
+    "ms": "Vroom! Kereta paling laju.",
+    "en": "Vroom! The fastest car.",
+    "zh": "呜!最快的赛车。"
    }
   },
   {
@@ -306,6 +371,11 @@
     "x": 0.19,
     "y": 0.75,
     "s": 0.15
+   },
+   "info": {
+    "ms": "Nee-naw! Bomba datang membantu.",
+    "en": "Nee-naw! Here to help.",
+    "zh": "呜哇!消防车来帮忙。"
    }
   },
   {
@@ -322,6 +392,11 @@
     "x": 0.8,
     "y": 0.985,
     "s": 0.21
+   },
+   "info": {
+    "ms": "Tolak dan meluncur di taman.",
+    "en": "Push and glide in the park.",
+    "zh": "在公园里滑呀滑。"
    }
   },
   {
@@ -338,6 +413,11 @@
     "x": 0.17,
     "y": 0.545,
     "s": 0.25
+   },
+   "info": {
+    "ms": "Rumah kecil untuk berkhemah.",
+    "en": "A little house for camping.",
+    "zh": "露营的小房子。"
    }
   },
   {
@@ -354,6 +434,11 @@
     "x": 0.18,
     "y": 0.985,
     "s": 0.25
+   },
+   "info": {
+    "ms": "Kayuh, kayuh, jom bersiar-siar!",
+    "en": "Pedal, pedal, let's go for a ride!",
+    "zh": "踩呀踩,去兜风!"
    }
   },
   {
@@ -370,6 +455,11 @@
     "x": 0.83,
     "y": 0.535,
     "s": 0.22
+   },
+   "info": {
+    "ms": "3, 2, 1... terbang ke bulan!",
+    "en": "3, 2, 1... off to the moon!",
+    "zh": "3,2,1……飞向月亮!"
    }
   },
   {
@@ -394,6 +484,11 @@
       ]
      }
     ]
+   },
+   "info": {
+    "ms": "Juara! Raef rajin belajar.",
+    "en": "Champion! Raef learned so much.",
+    "zh": "冠军!Raef学了好多。"
    }
   }
  ]

@@ -1,3 +1,5 @@
+import 'dart:convert';
+
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:raef_playapp/core/app_state.dart';
@@ -11,7 +13,6 @@ import 'package:raef_playapp/apps/quick_game/adventure_screen.dart';
 import 'package:raef_playapp/screens/game_screen.dart';
 import 'package:raef_playapp/apps/quick_game/intro_screen.dart';
 import 'package:raef_playapp/apps/quick_game/result_screen.dart';
-import 'package:raef_playapp/apps/quick_game/backpack_screen.dart';
 import 'package:raef_playapp/screens/settings_screen.dart';
 import 'package:raef_playapp/apps/quick_game/stop_screen.dart';
 import 'package:shared_preferences/shared_preferences.dart';
@@ -75,7 +76,6 @@ void main() {
       for (final w in [
         ResultScreen(pack: s.adventure.packs['ujian_mini']!, stars: 3, score: 9, total: 10),
         ResultScreen(pack: s.adventure.packs['kira']!, stars: 2, score: 5, total: 6),
-        const BackpackScreen(),
         const SettingsScreen(),
         const CollectionScreen(),
         const GiftPickScreen(),
@@ -124,7 +124,7 @@ void main() {
     expect(s.nextGame?.pack.id, first.games[1]);
   });
 
-  test('books unlock level by level and earn gifts', () async {
+  test('books unlock level by level and earn 2 gift stars each', () async {
     TestWidgetsFlutterBinding.ensureInitialized();
     final s = await _state(unlockAll: false);
     s.lang = 'ms';
@@ -146,11 +146,57 @@ void main() {
     final upper = books.firstWhere((b) => b.level == levels.last);
     s.recordBook(upper.id, 1);
     expect(s.levelOpen(levels.last, 'ms'), isTrue);
-    for (var i = 0; i < AppState.booksPerGift; i++) {
-      s.recordBook('extra$i', 1);
-    }
+    final g = s.giftsEarned;
+    s.recordBook('extra', 1);
+    expect(s.lastGain, AppState.bookStarValue);
+    expect(s.giftsEarned, g + 1);
+    s.recordBook('extra', 3);
+    expect(s.lastGain, 0);
     expect(s.giftsEarned, greaterThan(giftsBefore));
     s.resetProgress();
     expect(s.booksDone, 0);
+  });
+
+  test('every 2 stars from any game is one gift pick', () async {
+    TestWidgetsFlutterBinding.ensureInitialized();
+    final s = await _state(unlockAll: false);
+    expect(s.giftsPending, 0);
+    final games = s.adventure.stops.first.games;
+    s.recordStars(games[0], 1);
+    expect(s.giftsPending, 0);
+    expect(s.starsToNextGift, 1);
+    s.recordStars(games[1], 3);
+    expect(s.giftsPending, 2);
+    s.pickGift(s.giftOffer().first.id);
+    expect(s.gifts.length, 1);
+    expect(s.giftsPending, 1);
+    // a parent reset keeps the gifts and starts counting again from zero
+    s.resetProgress();
+    expect(s.gifts.length, 1);
+    expect(s.giftsPending, 0);
+    s.recordStars(games[0], 2);
+    expect(s.giftsPending, 1);
+  });
+
+  test('old saves keep their gifts and waiting picks, but no flood of new picks', () async {
+    TestWidgetsFlutterBinding.ensureInitialized();
+    final adv = await ContentRepo.load();
+    final first = adv.stops.first;
+    // a save from v1.6: 12 games at 3 stars, 3 gifts owned
+    final stars = {for (final g in adv.packs.keys.take(12)) g: 3};
+    final s = await _state(
+      unlockAll: false,
+      extra: {
+        'stars': jsonEncode(stars),
+        'gifts': adv.gifts.take(3).map((g) => g.id).toList(),
+        'bookStars': jsonEncode({'a': 2, 'b': 2, 'c': 2}),
+      },
+    );
+    expect(s.gifts.length, 3);
+    // 36 + 6 stars would be 21 picks; the old rules gave places won + 1 for 3 books
+    expect(s.giftsPending, lessThan((36 + 6) ~/ 2 - 3));
+    final pending = s.giftsPending;
+    s.recordStars(first.games.firstWhere((g) => !stars.containsKey(g), orElse: () => 'new_game'), 2);
+    expect(s.giftsPending, pending + 1);
   });
 }

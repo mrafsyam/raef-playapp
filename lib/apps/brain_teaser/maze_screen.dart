@@ -99,8 +99,6 @@ class _MazeScreenState extends State<MazeScreen> with TickerProviderStateMixin {
         builder: (_) => PuzzleDoneScreen(
           title: resolveText(widget.def.name, lang),
           stars: stars,
-          giftIcon: '🧩',
-          doneCount: (s) => s.mazesDone,
           record: (s) => s.recordMaze(widget.def.id, stars).isNotEmpty ? tr('levelOpened', s.lang) : null,
           again: () => MazeScreen(def: widget.def),
           next: next == null ? null : () => MazeScreen(def: next),
