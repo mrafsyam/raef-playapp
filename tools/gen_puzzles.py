@@ -307,7 +307,7 @@ SH_SCENES_MORE = [
         ('🍎', 'Epal', 'Apple'), ('🍅', 'Tomato', 'Tomato'), ('🥭', 'Mangga', 'Mango'), ('🍍', 'Nanas', 'Pineapple'),
         ('🍉', 'Tembikai', 'Watermelon'), ('🍇', 'Anggur', 'Grapes')]),
     ('permainan', 'Taman Permainan', 'Playground', 'ground', [
-        ('⚽', 'Bola Sepak', 'Football'), ('🏀', 'Bola Keranjang', 'Basketball'), ('🪁', 'Layang-layang', 'Kite'),
+        ('⚽', 'Bola Sepak', 'Football'), ('🛹', 'Papan Luncur', 'Skateboard'), ('🪁', 'Layang-layang', 'Kite'),
         ('🛝', 'Gelongsor', 'Slide'), ('🚲', 'Basikal', 'Bicycle'), ('🛴', 'Skuter', 'Scooter')]),
     ('bunga', 'Taman Bunga', 'Flower Garden', 'ground', [
         ('🌻', 'Bunga Matahari', 'Sunflower'), ('🌹', 'Bunga Ros', 'Rose'), ('🦋', 'Rama-rama', 'Butterfly'),
@@ -317,22 +317,36 @@ SH_SCENES_MORE = [
         ('🦑', 'Sotong', 'Squid'), ('🐙', 'Kurita', 'Octopus'), ('🐠', 'Ikan Tropika', 'Tropical fish')]),
     ('hutan', 'Di Hutan', 'In the Jungle', 'ground', [
         ('🐒', 'Monyet', 'Monkey'), ('🦧', 'Orang Utan', 'Orangutan'), ('🐅', 'Harimau', 'Tiger'),
-        ('🐆', 'Harimau Bintang', 'Leopard'), ('🐍', 'Ular', 'Snake'), ('🦜', 'Burung Kakak Tua', 'Parrot')]),
+        ('🐘', 'Gajah', 'Elephant'), ('🐍', 'Ular', 'Snake'), ('🦜', 'Burung Kakak Tua', 'Parrot')]),
     ('kelas', 'Di Kelas', 'In the Classroom', 'ground', [
-        ('✏️', 'Pensel', 'Pencil'), ('🖊️', 'Pen', 'Pen'), ('🖍️', 'Krayon', 'Crayon'), ('📏', 'Pembaris', 'Ruler'),
+        ('✏️', 'Pensel', 'Pencil'), ('🖊️', 'Pen', 'Pen'), ('📚', 'Buku', 'Books'), ('📏', 'Pembaris', 'Ruler'),
         ('✂️', 'Gunting', 'Scissors'), ('🎒', 'Beg Sekolah', 'School bag')]),
     ('stesen', 'Stesen Kereta Api', 'Train Station', 'ground', [
         ('🚂', 'Kereta Api Wap', 'Steam train'), ('🚆', 'Kereta Api', 'Train'), ('🚝', 'Monorel', 'Monorail'),
-        ('🚋', 'Trem', 'Tram'), ('🚌', 'Bas', 'Bus'), ('🚕', 'Teksi', 'Taxi')]),
+        ('🧳', 'Beg Pakaian', 'Suitcase'), ('🚌', 'Bas', 'Bus'), ('🚕', 'Teksi', 'Taxi')]),
     ('angkasa', 'Angkasa Lepas', 'Outer Space', 'open', [
         ('🚀', 'Roket', 'Rocket'), ('🛸', 'UFO', 'UFO'), ('🪐', 'Planet', 'Planet'), ('🌙', 'Bulan', 'Moon'),
         ('⭐', 'Bintang', 'Star'), ('🛰️', 'Satelit', 'Satellite')]),
     ('bomba', 'Balai Bomba', 'Fire Station', 'ground', [
         ('🚒', 'Kereta Bomba', 'Fire engine'), ('🚓', 'Kereta Polis', 'Police car'), ('🚑', 'Ambulans', 'Ambulance'),
-        ('🚚', 'Lori', 'Lorry'), ('🚐', 'Van', 'Van'), ('🚕', 'Teksi', 'Taxi')]),
+        ('🚚', 'Lori', 'Lorry'), ('🚐', 'Van', 'Van'), ('🧯', 'Alat Pemadam Api', 'Fire extinguisher')]),
 ]
 # Spots fitted to Raf's picture, once it is in: scene -> [(x, y)] in item order.
-SPOTS_FITTED = {}
+# Spots fitted to Raf's pictures (item order). Kept on floors / open sky, away from furniture.
+SPOTS_FITTED = {
+    'dapur': [(0.15, 0.58), (0.45, 0.55), (0.78, 0.58), (0.28, 0.83), (0.60, 0.84), (0.88, 0.82)],
+    'pasar': [(0.22, 0.60), (0.50, 0.55), (0.78, 0.60), (0.15, 0.84), (0.45, 0.85), (0.80, 0.84)],
+    'permainan': [(0.15, 0.55), (0.45, 0.52), (0.80, 0.55), (0.28, 0.76), (0.58, 0.78), (0.85, 0.76)],
+    'bunga': [(0.25, 0.58), (0.50, 0.56), (0.75, 0.58), (0.15, 0.83), (0.45, 0.85), (0.78, 0.83)],
+    'laut': [(0.15, 0.22), (0.45, 0.18), (0.80, 0.25), (0.28, 0.50), (0.45, 0.84), (0.62, 0.52)],
+    'hutan': [(0.22, 0.62), (0.50, 0.58), (0.76, 0.62), (0.30, 0.85), (0.55, 0.87), (0.80, 0.86)],
+    'kelas': [(0.18, 0.52), (0.48, 0.50), (0.78, 0.50), (0.25, 0.78), (0.55, 0.80), (0.85, 0.78)],
+    'stesen': [(0.13, 0.62), (0.45, 0.62), (0.78, 0.62), (0.20, 0.86), (0.50, 0.86), (0.80, 0.86)],
+    'angkasa': [(0.40, 0.25), (0.75, 0.25), (0.20, 0.65), (0.50, 0.60), (0.82, 0.62), (0.62, 0.85)],
+    'bomba': [(0.15, 0.62), (0.45, 0.62), (0.78, 0.62), (0.28, 0.85), (0.58, 0.86), (0.87, 0.84)],
+}
+# Night scenes: the shadows get a bright moon-like patch so dark shapes still show.
+DARK_SCENES = {'angkasa'}
 SHADOW_IMG = os.path.join(os.path.dirname(OUT), '..', 'images', 'shadow')
 
 TILTS = [90, 135, 180, -90, -135, 45]
@@ -358,6 +372,7 @@ def shadows():
         tilts = TILTS[:]
         rnd.shuffle(tilts)
         out.append({'id': f'sh2{i + 1}', 'level': 2, 'scene': scene, 'title': {'ms': ms_t, 'en': en_t},
+                    **({'dark': True} if scene in DARK_SCENES else {}),
                     'items': [{'e': e, 'ms': ms, 'en': en, 'x': x, 'y': y, 'tilt': tilts[k % len(tilts)]}
                               for k, (e, ms, en, x, y) in enumerate(items)]})
     for p in out:

@@ -607,6 +607,597 @@
      "tilt": 45
     }
    ]
+  },
+  {
+   "id": "sh27",
+   "level": 2,
+   "scene": "dapur",
+   "title": {
+    "ms": "Di Dapur",
+    "en": "In the Kitchen"
+   },
+   "items": [
+    {
+     "e": "🥄",
+     "ms": "Sudu",
+     "en": "Spoon",
+     "x": 0.15,
+     "y": 0.58,
+     "tilt": -90
+    },
+    {
+     "e": "🍴",
+     "ms": "Garpu",
+     "en": "Fork",
+     "x": 0.45,
+     "y": 0.55,
+     "tilt": 135
+    },
+    {
+     "e": "☕",
+     "ms": "Cawan",
+     "en": "Cup",
+     "x": 0.78,
+     "y": 0.58,
+     "tilt": 45
+    },
+    {
+     "e": "🫖",
+     "ms": "Teko",
+     "en": "Teapot",
+     "x": 0.28,
+     "y": 0.83,
+     "tilt": -135
+    },
+    {
+     "e": "🍳",
+     "ms": "Kuali",
+     "en": "Frying pan",
+     "x": 0.6,
+     "y": 0.84,
+     "tilt": 180
+    },
+    {
+     "e": "🔪",
+     "ms": "Pisau",
+     "en": "Knife",
+     "x": 0.88,
+     "y": 0.82,
+     "tilt": 90
+    }
+   ]
+  },
+  {
+   "id": "sh28",
+   "level": 2,
+   "scene": "pasar",
+   "title": {
+    "ms": "Pasar Buah",
+    "en": "Fruit Market"
+   },
+   "items": [
+    {
+     "e": "🍎",
+     "ms": "Epal",
+     "en": "Apple",
+     "x": 0.22,
+     "y": 0.6,
+     "tilt": 180
+    },
+    {
+     "e": "🍅",
+     "ms": "Tomato",
+     "en": "Tomato",
+     "x": 0.5,
+     "y": 0.55,
+     "tilt": 135
+    },
+    {
+     "e": "🥭",
+     "ms": "Mangga",
+     "en": "Mango",
+     "x": 0.78,
+     "y": 0.6,
+     "tilt": -135
+    },
+    {
+     "e": "🍍",
+     "ms": "Nanas",
+     "en": "Pineapple",
+     "x": 0.15,
+     "y": 0.84,
+     "tilt": 90
+    },
+    {
+     "e": "🍉",
+     "ms": "Tembikai",
+     "en": "Watermelon",
+     "x": 0.45,
+     "y": 0.85,
+     "tilt": -90
+    },
+    {
+     "e": "🍇",
+     "ms": "Anggur",
+     "en": "Grapes",
+     "x": 0.8,
+     "y": 0.84,
+     "tilt": 45
+    }
+   ]
+  },
+  {
+   "id": "sh29",
+   "level": 2,
+   "scene": "permainan",
+   "title": {
+    "ms": "Taman Permainan",
+    "en": "Playground"
+   },
+   "items": [
+    {
+     "e": "⚽",
+     "ms": "Bola Sepak",
+     "en": "Football",
+     "x": 0.15,
+     "y": 0.55,
+     "tilt": 135
+    },
+    {
+     "e": "🛹",
+     "ms": "Papan Luncur",
+     "en": "Skateboard",
+     "x": 0.45,
+     "y": 0.52,
+     "tilt": 180
+    },
+    {
+     "e": "🪁",
+     "ms": "Layang-layang",
+     "en": "Kite",
+     "x": 0.8,
+     "y": 0.55,
+     "tilt": -135
+    },
+    {
+     "e": "🛝",
+     "ms": "Gelongsor",
+     "en": "Slide",
+     "x": 0.28,
+     "y": 0.76,
+     "tilt": -90
+    },
+    {
+     "e": "🚲",
+     "ms": "Basikal",
+     "en": "Bicycle",
+     "x": 0.58,
+     "y": 0.78,
+     "tilt": 90
+    },
+    {
+     "e": "🛴",
+     "ms": "Skuter",
+     "en": "Scooter",
+     "x": 0.85,
+     "y": 0.76,
+     "tilt": 45
+    }
+   ]
+  },
+  {
+   "id": "sh210",
+   "level": 2,
+   "scene": "bunga",
+   "title": {
+    "ms": "Taman Bunga",
+    "en": "Flower Garden"
+   },
+   "items": [
+    {
+     "e": "🌻",
+     "ms": "Bunga Matahari",
+     "en": "Sunflower",
+     "x": 0.25,
+     "y": 0.58,
+     "tilt": -135
+    },
+    {
+     "e": "🌹",
+     "ms": "Bunga Ros",
+     "en": "Rose",
+     "x": 0.5,
+     "y": 0.56,
+     "tilt": 180
+    },
+    {
+     "e": "🦋",
+     "ms": "Rama-rama",
+     "en": "Butterfly",
+     "x": 0.75,
+     "y": 0.58,
+     "tilt": 90
+    },
+    {
+     "e": "🐝",
+     "ms": "Lebah",
+     "en": "Bee",
+     "x": 0.15,
+     "y": 0.83,
+     "tilt": 45
+    },
+    {
+     "e": "🐞",
+     "ms": "Kumbang",
+     "en": "Ladybird",
+     "x": 0.45,
+     "y": 0.85,
+     "tilt": -90
+    },
+    {
+     "e": "🐌",
+     "ms": "Siput",
+     "en": "Snail",
+     "x": 0.78,
+     "y": 0.83,
+     "tilt": 135
+    }
+   ]
+  },
+  {
+   "id": "sh211",
+   "level": 2,
+   "scene": "laut",
+   "title": {
+    "ms": "Dasar Laut",
+    "en": "Under the Sea"
+   },
+   "items": [
+    {
+     "e": "🦈",
+     "ms": "Jerung",
+     "en": "Shark",
+     "x": 0.15,
+     "y": 0.22,
+     "tilt": 135
+    },
+    {
+     "e": "🐬",
+     "ms": "Ikan Lumba-lumba",
+     "en": "Dolphin",
+     "x": 0.45,
+     "y": 0.18,
+     "tilt": 90
+    },
+    {
+     "e": "🐳",
+     "ms": "Ikan Paus",
+     "en": "Whale",
+     "x": 0.8,
+     "y": 0.25,
+     "tilt": 180
+    },
+    {
+     "e": "🦑",
+     "ms": "Sotong",
+     "en": "Squid",
+     "x": 0.28,
+     "y": 0.5,
+     "tilt": -90
+    },
+    {
+     "e": "🐙",
+     "ms": "Kurita",
+     "en": "Octopus",
+     "x": 0.45,
+     "y": 0.84,
+     "tilt": 45
+    },
+    {
+     "e": "🐠",
+     "ms": "Ikan Tropika",
+     "en": "Tropical fish",
+     "x": 0.62,
+     "y": 0.52,
+     "tilt": -135
+    }
+   ]
+  },
+  {
+   "id": "sh212",
+   "level": 2,
+   "scene": "hutan",
+   "title": {
+    "ms": "Di Hutan",
+    "en": "In the Jungle"
+   },
+   "items": [
+    {
+     "e": "🐒",
+     "ms": "Monyet",
+     "en": "Monkey",
+     "x": 0.22,
+     "y": 0.62,
+     "tilt": 135
+    },
+    {
+     "e": "🦧",
+     "ms": "Orang Utan",
+     "en": "Orangutan",
+     "x": 0.5,
+     "y": 0.58,
+     "tilt": 180
+    },
+    {
+     "e": "🐅",
+     "ms": "Harimau",
+     "en": "Tiger",
+     "x": 0.76,
+     "y": 0.62,
+     "tilt": 90
+    },
+    {
+     "e": "🐘",
+     "ms": "Gajah",
+     "en": "Elephant",
+     "x": 0.3,
+     "y": 0.85,
+     "tilt": -135
+    },
+    {
+     "e": "🐍",
+     "ms": "Ular",
+     "en": "Snake",
+     "x": 0.55,
+     "y": 0.87,
+     "tilt": 45
+    },
+    {
+     "e": "🦜",
+     "ms": "Burung Kakak Tua",
+     "en": "Parrot",
+     "x": 0.8,
+     "y": 0.86,
+     "tilt": -90
+    }
+   ]
+  },
+  {
+   "id": "sh213",
+   "level": 2,
+   "scene": "kelas",
+   "title": {
+    "ms": "Di Kelas",
+    "en": "In the Classroom"
+   },
+   "items": [
+    {
+     "e": "✏️",
+     "ms": "Pensel",
+     "en": "Pencil",
+     "x": 0.18,
+     "y": 0.52,
+     "tilt": 90
+    },
+    {
+     "e": "🖊️",
+     "ms": "Pen",
+     "en": "Pen",
+     "x": 0.48,
+     "y": 0.5,
+     "tilt": -90
+    },
+    {
+     "e": "📚",
+     "ms": "Buku",
+     "en": "Books",
+     "x": 0.78,
+     "y": 0.5,
+     "tilt": 45
+    },
+    {
+     "e": "📏",
+     "ms": "Pembaris",
+     "en": "Ruler",
+     "x": 0.25,
+     "y": 0.78,
+     "tilt": 135
+    },
+    {
+     "e": "✂️",
+     "ms": "Gunting",
+     "en": "Scissors",
+     "x": 0.55,
+     "y": 0.8,
+     "tilt": 180
+    },
+    {
+     "e": "🎒",
+     "ms": "Beg Sekolah",
+     "en": "School bag",
+     "x": 0.85,
+     "y": 0.78,
+     "tilt": -135
+    }
+   ]
+  },
+  {
+   "id": "sh214",
+   "level": 2,
+   "scene": "stesen",
+   "title": {
+    "ms": "Stesen Kereta Api",
+    "en": "Train Station"
+   },
+   "items": [
+    {
+     "e": "🚂",
+     "ms": "Kereta Api Wap",
+     "en": "Steam train",
+     "x": 0.13,
+     "y": 0.62,
+     "tilt": -135
+    },
+    {
+     "e": "🚆",
+     "ms": "Kereta Api",
+     "en": "Train",
+     "x": 0.45,
+     "y": 0.62,
+     "tilt": 135
+    },
+    {
+     "e": "🚝",
+     "ms": "Monorel",
+     "en": "Monorail",
+     "x": 0.78,
+     "y": 0.62,
+     "tilt": 180
+    },
+    {
+     "e": "🧳",
+     "ms": "Beg Pakaian",
+     "en": "Suitcase",
+     "x": 0.2,
+     "y": 0.86,
+     "tilt": -90
+    },
+    {
+     "e": "🚌",
+     "ms": "Bas",
+     "en": "Bus",
+     "x": 0.5,
+     "y": 0.86,
+     "tilt": 45
+    },
+    {
+     "e": "🚕",
+     "ms": "Teksi",
+     "en": "Taxi",
+     "x": 0.8,
+     "y": 0.86,
+     "tilt": 90
+    }
+   ]
+  },
+  {
+   "id": "sh215",
+   "level": 2,
+   "scene": "angkasa",
+   "title": {
+    "ms": "Angkasa Lepas",
+    "en": "Outer Space"
+   },
+   "dark": true,
+   "items": [
+    {
+     "e": "🚀",
+     "ms": "Roket",
+     "en": "Rocket",
+     "x": 0.4,
+     "y": 0.25,
+     "tilt": 135
+    },
+    {
+     "e": "🛸",
+     "ms": "UFO",
+     "en": "UFO",
+     "x": 0.75,
+     "y": 0.25,
+     "tilt": -90
+    },
+    {
+     "e": "🪐",
+     "ms": "Planet",
+     "en": "Planet",
+     "x": 0.2,
+     "y": 0.65,
+     "tilt": -135
+    },
+    {
+     "e": "🌙",
+     "ms": "Bulan",
+     "en": "Moon",
+     "x": 0.5,
+     "y": 0.6,
+     "tilt": 45
+    },
+    {
+     "e": "⭐",
+     "ms": "Bintang",
+     "en": "Star",
+     "x": 0.82,
+     "y": 0.62,
+     "tilt": 180
+    },
+    {
+     "e": "🛰️",
+     "ms": "Satelit",
+     "en": "Satellite",
+     "x": 0.62,
+     "y": 0.85,
+     "tilt": 90
+    }
+   ]
+  },
+  {
+   "id": "sh216",
+   "level": 2,
+   "scene": "bomba",
+   "title": {
+    "ms": "Balai Bomba",
+    "en": "Fire Station"
+   },
+   "items": [
+    {
+     "e": "🚒",
+     "ms": "Kereta Bomba",
+     "en": "Fire engine",
+     "x": 0.15,
+     "y": 0.62,
+     "tilt": -90
+    },
+    {
+     "e": "🚓",
+     "ms": "Kereta Polis",
+     "en": "Police car",
+     "x": 0.45,
+     "y": 0.62,
+     "tilt": 90
+    },
+    {
+     "e": "🚑",
+     "ms": "Ambulans",
+     "en": "Ambulance",
+     "x": 0.78,
+     "y": 0.62,
+     "tilt": 45
+    },
+    {
+     "e": "🚚",
+     "ms": "Lori",
+     "en": "Lorry",
+     "x": 0.28,
+     "y": 0.85,
+     "tilt": -135
+    },
+    {
+     "e": "🚐",
+     "ms": "Van",
+     "en": "Van",
+     "x": 0.58,
+     "y": 0.86,
+     "tilt": 180
+    },
+    {
+     "e": "🧯",
+     "ms": "Alat Pemadam Api",
+     "en": "Fire extinguisher",
+     "x": 0.87,
+     "y": 0.84,
+     "tilt": 135
+    }
+   ]
   }
  ]
 }
