@@ -145,7 +145,7 @@ File names: `assets/images/books/<book id>/cover.webp`, `p01.webp` ... `p10.webp
 ### Raef Visits Grandma / Raef ke Rumah Nenek  (`melaka`)
 
 - **Cover**: Raef hugging Nenek in front of her Melaka house, Oyen the orange cat at their feet, Atuk's big motorbike parked at the side.
-- **p01** (The school holidays are here! Raef and Papa drive to Grandma's house in Melaka.): The car on the highway; a road sign "Melaka"; Raef in the back seat, excited.
+- **p01** (The school holidays are here! Raef and Papa drive to Grandma's house in Melaka.): The car on the highway; a green highway sign (no readable words); Raef in the back seat, excited.
 - **p02** (It is a long ride. Raef sings songs in the car.): Inside the car: Raef singing with music notes in the air; Papa smiling while driving.
 - **p03** (Grandma waits in front of the house. She hugs and kisses Raef.): A traditional Melaka house (stairs at the front, colourful tiles). Nenek in baju kurung and tudung hugs Raef.
 - **p04** ("Meow!" Grandma's cat comes over. Its name is Oyen.): Oyen, a fluffy orange cat, walks up to Raef with its tail up.

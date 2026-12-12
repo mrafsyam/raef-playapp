@@ -1,6 +1,7 @@
 {
   "id": "kolam",
   "level": 1,
+  "ready": false,
   "title": {
     "ms": "Raef Pergi Berenang",
     "en": "Raef Goes Swimming"

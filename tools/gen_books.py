@@ -18,6 +18,10 @@ CAST = """- **Raef**: Raf's son as in the other books (dino backpack, crocs). Dr
 - **Nenek & Atuk** (Grandma & Grandpa, Melaka book), **Oyen** (Nenek's orange house cat).
 - **Sepupu** (Raef's cousins, Cyberjaya book): two children, one a bit older, one about Raef's age, plus their Mak Cik (aunt)."""
 
+# Books whose pictures are done. Any other book gets "ready": false and stays off the
+# shelf (the app skips it) until its pictures come in. Add the id here when they do.
+READY = {'pasaraya'}
+
 BOOKS = [
     # ---------------- Level 1 (Mudah) ----------------
     dict(id='pasaraya', level=1,
@@ -324,7 +328,7 @@ BOOKS = [
          cover='Raef hugging Nenek in front of her Melaka house, Oyen the orange cat at their feet, Atuk\'s big motorbike parked at the side.',
          pages=[
              ('Cuti sekolah sudah tiba! Raef dan Papa naik kereta ke rumah Nenek di Melaka.', 'The school ho·li·days are here! Ra·ef and Pa·pa drive to Grand·ma\'s house in Me·la·ka.',
-              'The car on the highway; a road sign "Melaka"; Raef in the back seat, excited.'),
+              'The car on the highway; a green highway sign (no readable words); Raef in the back seat, excited.'),
              ('Perjalanan jauh. Raef nyanyi lagu dalam kereta.', 'It is a long ride. Ra·ef sings songs in the car.',
               'Inside the car: Raef singing with music notes in the air; Papa smiling while driving.'),
              ('Nenek tunggu di depan rumah. Nenek peluk dan cium Raef.', 'Grand·ma waits in front of the house. She hugs and kiss·es Ra·ef.',
@@ -376,6 +380,7 @@ def book_json(b):
     return {
         'id': bid,
         'level': b['level'],
+        **({} if bid in READY else {'ready': False}),
         'title': {'ms': b['title'][0], 'en': b['title'][1]},
         'cover': f'images/books/{bid}/cover.webp',
         'pages': pages,

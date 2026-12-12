@@ -1,6 +1,7 @@
 {
   "id": "pantai",
   "level": 1,
+  "ready": false,
   "title": {
     "ms": "Raef ke Pantai",
     "en": "Raef at the Beach"

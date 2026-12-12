@@ -1,6 +1,7 @@
 {
   "id": "berkhemah",
   "level": 3,
+  "ready": false,
   "title": {
     "ms": "Raef Pergi Berkhemah",
     "en": "Raef Goes Camping"

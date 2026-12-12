@@ -1,6 +1,7 @@
 {
   "id": "pasarmalam",
   "level": 1,
+  "ready": false,
   "title": {
     "ms": "Raef ke Pasar Malam",
     "en": "Raef at the Night Market"

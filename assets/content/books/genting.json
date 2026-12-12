@@ -1,6 +1,7 @@
 {
   "id": "genting",
   "level": 3,
+  "ready": false,
   "title": {
     "ms": "Raef ke Genting Highlands",
     "en": "Raef Goes to Genting Highlands"

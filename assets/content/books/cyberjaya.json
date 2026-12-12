@@ -1,6 +1,7 @@
 {
   "id": "cyberjaya",
   "level": 2,
+  "ready": false,
   "title": {
     "ms": "Raef ke Rumah Sepupu",
     "en": "Raef Visits His Cousins"
