@@ -113,13 +113,13 @@ class _ReaderScreenState extends State<ReaderScreen> {
     final sc = uiScale(context);
     final p = book.pages[page];
     final last = page == book.pages.length - 1;
-    final picture = ClipRRect(
-      borderRadius: BorderRadius.circular(22 * sc),
-      child: Container(
-        color: Colors.white,
-        child: p.image == null ? const SizedBox() : Image.asset('assets/${p.image}', fit: BoxFit.contain),
-      ),
-    );
+    // The picture keeps its own shape (4:3 or wider), with rounded corners.
+    final picture = p.image == null
+        ? const SizedBox()
+        : ClipRRect(
+            borderRadius: BorderRadius.circular(22 * sc),
+            child: Image.asset('assets/${p.image}', fit: BoxFit.contain),
+          );
     final words = _WordsCard(
       text: _text(st.lang),
       marked: p.syllables is Map ? (p.syllables as Map)[st.lang] as String? : null,
@@ -158,12 +158,7 @@ class _ReaderScreenState extends State<ReaderScreen> {
                 Expanded(
                   child: Row(
                     children: [
-                      Expanded(
-                        flex: 6,
-                        child: Center(
-                          child: AspectRatio(aspectRatio: 4 / 3, child: picture),
-                        ),
-                      ),
+                      Expanded(flex: 6, child: Center(child: picture)),
                       SizedBox(width: 12 * sc),
                       Expanded(
                         flex: 4,
