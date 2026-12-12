@@ -85,8 +85,14 @@ class AppState extends ChangeNotifier {
   bool bookDone(String id) => bookStars.containsKey(id);
 
   /// A level is open when every book of the levels below it (in this language) is done.
-  bool levelOpen(int level, String lang) =>
-      unlockAll || library.forLang(lang).where((b) => b.level < level).every((b) => bookDone(b.id));
+  /// A level opens when every book below it is done. It stays open once a book in it was read,
+  /// so adding new books to a lower level never locks books a child already reads.
+  bool levelOpen(int level, String lang) {
+    if (unlockAll) return true;
+    final books = library.forLang(lang);
+    if (books.any((b) => b.level == level && bookDone(b.id))) return true;
+    return books.where((b) => b.level < level).every((b) => bookDone(b.id));
+  }
 
   /// Records a finished book. Returns the levels that opened because of it.
   List<int> recordBook(String id, int value) {

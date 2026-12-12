@@ -1,0 +1,255 @@
+{
+  "id": "melaka",
+  "level": 3,
+  "ready": false,
+  "title": {
+    "ms": "Raef ke Rumah Nenek",
+    "en": "Raef Visits Grandma"
+  },
+  "cover": "images/books/melaka/cover.webp",
+  "pages": [
+    {
+      "image": "images/books/melaka/p01.webp",
+      "text": {
+        "ms": "Cuti sekolah sudah tiba! Raef dan Papa naik kereta ke rumah Nenek di Melaka.",
+        "en": "The school holidays are here! Raef and Papa drive to Grandma's house in Melaka."
+      },
+      "syllables": {
+        "en": "The school ho·li·days are here! Ra·ef and Pa·pa drive to Grand·ma's house in Me·la·ka."
+      }
+    },
+    {
+      "image": "images/books/melaka/p02.webp",
+      "text": {
+        "ms": "Perjalanan jauh. Raef nyanyi lagu dalam kereta.",
+        "en": "It is a long ride. Raef sings songs in the car."
+      },
+      "syllables": {
+        "en": "It is a long ride. Ra·ef sings songs in the car."
+      }
+    },
+    {
+      "image": "images/books/melaka/p03.webp",
+      "text": {
+        "ms": "Nenek tunggu di depan rumah. Nenek peluk dan cium Raef.",
+        "en": "Grandma waits in front of the house. She hugs and kisses Raef."
+      },
+      "syllables": {
+        "en": "Grand·ma waits in front of the house. She hugs and kiss·es Ra·ef."
+      }
+    },
+    {
+      "image": "images/books/melaka/p04.webp",
+      "text": {
+        "ms": "\"Meow!\" Kucing Nenek datang. Namanya Oyen.",
+        "en": "\"Meow!\" Grandma's cat comes over. Its name is Oyen."
+      },
+      "syllables": {
+        "en": "\"Me·ow!\" Grand·ma's cat comes o·ver. Its name is O·yen."
+      }
+    },
+    {
+      "image": "images/books/melaka/p05.webp",
+      "text": {
+        "ms": "Raef usap bulu Oyen perlahan-lahan. Oyen suka dan berdengkur.",
+        "en": "Raef strokes Oyen gently. Oyen likes it and purrs."
+      },
+      "syllables": {
+        "en": "Ra·ef strokes O·yen gent·ly. O·yen likes it and purrs."
+      }
+    },
+    {
+      "image": "images/books/melaka/p06.webp",
+      "text": {
+        "ms": "Atuk tunjuk motosikal besarnya. Motosikal Atuk berkilat!",
+        "en": "Grandpa shows his big motorbike. Grandpa's bike is so shiny!"
+      },
+      "syllables": {
+        "en": "Grand·pa shows his big mo·tor·bike. Grand·pa's bike is so shi·ny!"
+      }
+    },
+    {
+      "image": "images/books/melaka/p07.webp",
+      "text": {
+        "ms": "Raef duduk atas motosikal Atuk. Atuk kata, \"Bila besar nanti, kita naik sama-sama.\"",
+        "en": "Raef sits on Grandpa's bike. Grandpa says, \"When you are bigger, we will ride together.\""
+      },
+      "syllables": {
+        "en": "Ra·ef sits on Grand·pa's bike. Grand·pa says, \"When you are big·ger, we will ride to·ge·ther.\""
+      }
+    },
+    {
+      "image": "images/books/melaka/p08.webp",
+      "text": {
+        "ms": "Nenek masak asam pedas dan cucur udang. Semua makan bersama-sama.",
+        "en": "Grandma cooks asam pedas and prawn fritters. Everyone eats together."
+      },
+      "syllables": {
+        "en": "Grand·ma cooks a·sam pe·das and prawn frit·ters. Ev·ery·one eats to·ge·ther."
+      }
+    },
+    {
+      "image": "images/books/melaka/p09.webp",
+      "text": {
+        "ms": "Petang itu, mereka naik beca berhias. Beca itu ada lampu berwarna-warni!",
+        "en": "That evening, they ride a decorated trishaw. The trishaw has colourful lights!"
+      },
+      "syllables": {
+        "en": "That eve·ning, they ride a dec·o·rat·ed tri·shaw. The tri·shaw has col·our·ful lights!"
+      }
+    },
+    {
+      "image": "images/books/melaka/p10.webp",
+      "text": {
+        "ms": "Malam itu, Raef tidur di sebelah Oyen. \"Selamat malam, Nenek dan Atuk!\"",
+        "en": "That night, Raef sleeps next to Oyen. \"Good night, Grandma and Grandpa!\""
+      },
+      "syllables": {
+        "en": "That night, Ra·ef sleeps next to O·yen. \"Good night, Grand·ma and Grand·pa!\""
+      }
+    }
+  ],
+  "questions": [
+    {
+      "instruction": {
+        "ms": "Haiwan apa ada di rumah Nenek?",
+        "en": "Which animal lives at Grandma's house?"
+      },
+      "prompt": {
+        "image": "images/books/melaka/p04.webp"
+      },
+      "options": [
+        {
+          "emoji": "🐰",
+          "sub": {
+            "ms": "arnab",
+            "en": "rabbit"
+          }
+        },
+        {
+          "emoji": "🐱",
+          "sub": {
+            "ms": "kucing",
+            "en": "cat"
+          }
+        },
+        {
+          "emoji": "🐔",
+          "sub": {
+            "ms": "ayam",
+            "en": "chicken"
+          }
+        }
+      ],
+      "optionSay": [
+        {
+          "ms": "arnab",
+          "en": "rabbit"
+        },
+        {
+          "ms": "kucing",
+          "en": "cat"
+        },
+        {
+          "ms": "ayam",
+          "en": "chicken"
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "instruction": {
+        "ms": "Atuk ada apa yang besar?",
+        "en": "What big thing does Grandpa have?"
+      },
+      "prompt": {
+        "image": "images/books/melaka/p06.webp"
+      },
+      "options": [
+        {
+          "emoji": "🏍️",
+          "sub": {
+            "ms": "motosikal",
+            "en": "motorbike"
+          }
+        },
+        {
+          "emoji": "🚌",
+          "sub": {
+            "ms": "bas",
+            "en": "bus"
+          }
+        },
+        {
+          "emoji": "⛵",
+          "sub": {
+            "ms": "bot",
+            "en": "boat"
+          }
+        }
+      ],
+      "optionSay": [
+        {
+          "ms": "motosikal",
+          "en": "motorbike"
+        },
+        {
+          "ms": "bas",
+          "en": "bus"
+        },
+        {
+          "ms": "bot",
+          "en": "boat"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "instruction": {
+        "ms": "Mereka naik apa waktu petang?",
+        "en": "What did they ride in the evening?"
+      },
+      "prompt": {
+        "image": "images/books/melaka/p09.webp"
+      },
+      "options": [
+        {
+          "emoji": "🚂",
+          "sub": {
+            "ms": "kereta api",
+            "en": "train"
+          }
+        },
+        {
+          "emoji": "🚁",
+          "sub": {
+            "ms": "helikopter",
+            "en": "helicopter"
+          }
+        },
+        {
+          "emoji": "🛺",
+          "sub": {
+            "ms": "beca",
+            "en": "trishaw"
+          }
+        }
+      ],
+      "optionSay": [
+        {
+          "ms": "kereta api",
+          "en": "train"
+        },
+        {
+          "ms": "helikopter",
+          "en": "helicopter"
+        },
+        {
+          "ms": "beca",
+          "en": "trishaw"
+        }
+      ],
+      "answer": 2
+    }
+  ]
+}

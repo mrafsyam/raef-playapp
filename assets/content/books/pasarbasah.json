@@ -1,0 +1,255 @@
+{
+  "id": "pasarbasah",
+  "level": 2,
+  "ready": false,
+  "title": {
+    "ms": "Raef ke Pasar Basah",
+    "en": "Raef at the Wet Market"
+  },
+  "cover": "images/books/pasarbasah/cover.webp",
+  "pages": [
+    {
+      "image": "images/books/pasarbasah/p01.webp",
+      "text": {
+        "ms": "Pagi-pagi lagi, Papa bawa Raef ke pasar basah.",
+        "en": "Early in the morning, Papa takes Raef to the wet market."
+      },
+      "syllables": {
+        "en": "Ear·ly in the mor·ning, Pa·pa takes Ra·ef to the wet mar·ket."
+      }
+    },
+    {
+      "image": "images/books/pasarbasah/p02.webp",
+      "text": {
+        "ms": "Lantai pasar basah dan licin. Raef jalan perlahan-lahan.",
+        "en": "The market floor is wet and slippery. Raef walks slowly."
+      },
+      "syllables": {
+        "en": "The mar·ket floor is wet and slip·pe·ry. Ra·ef walks slow·ly."
+      }
+    },
+    {
+      "image": "images/books/pasarbasah/p03.webp",
+      "text": {
+        "ms": "Pak cik jual ikan. Ada ikan besar dan ikan kecil.",
+        "en": "An uncle sells fish. There are big ones and small ones."
+      },
+      "syllables": {
+        "en": "An un·cle sells fish. There are big ones and small ones."
+      }
+    },
+    {
+      "image": "images/books/pasarbasah/p04.webp",
+      "text": {
+        "ms": "Ini udang. Udang ada misai panjang!",
+        "en": "These are prawns. Prawns have long whiskers!"
+      },
+      "syllables": {
+        "en": "These are prawns. Prawns have long whis·kers!"
+      }
+    },
+    {
+      "image": "images/books/pasarbasah/p05.webp",
+      "text": {
+        "ms": "Ketam dalam bakul bergerak-gerak. Raef terkejut!",
+        "en": "The crabs in the basket move about. Raef jumps!"
+      },
+      "syllables": {
+        "en": "The crabs in the bas·ket move a·bout. Ra·ef jumps!"
+      }
+    },
+    {
+      "image": "images/books/pasarbasah/p06.webp",
+      "text": {
+        "ms": "Itu sotong. Sotong ada banyak kaki.",
+        "en": "That is a squid. A squid has many legs."
+      },
+      "syllables": {
+        "en": "That is a squid. A squid has ma·ny legs."
+      }
+    },
+    {
+      "image": "images/books/pasarbasah/p07.webp",
+      "text": {
+        "ms": "Papa pilih ikan kembung untuk makan tengah hari.",
+        "en": "Papa picks mackerel for lunch."
+      },
+      "syllables": {
+        "en": "Pa·pa picks mack·er·el for lunch."
+      }
+    },
+    {
+      "image": "images/books/pasarbasah/p08.webp",
+      "text": {
+        "ms": "Pak cik timbang ikan. \"Satu kilo!\"",
+        "en": "The uncle weighs the fish. \"One kilo!\""
+      },
+      "syllables": {
+        "en": "The un·cle weighs the fish. \"One ki·lo!\""
+      }
+    },
+    {
+      "image": "images/books/pasarbasah/p09.webp",
+      "text": {
+        "ms": "Papa beli sayur kangkung dan cili juga.",
+        "en": "Papa buys water spinach and chillies too."
+      },
+      "syllables": {
+        "en": "Pa·pa buys wa·ter spin·ach and chil·lies too."
+      }
+    },
+    {
+      "image": "images/books/pasarbasah/p10.webp",
+      "text": {
+        "ms": "Di rumah, Papa masak ikan goreng. Sedapnya!",
+        "en": "At home, Papa cooks fried fish. Delicious!"
+      },
+      "syllables": {
+        "en": "At home, Pa·pa cooks fried fish. De·li·cious!"
+      }
+    }
+  ],
+  "questions": [
+    {
+      "instruction": {
+        "ms": "Apa yang ada misai panjang?",
+        "en": "What has long whiskers?"
+      },
+      "prompt": {
+        "image": "images/books/pasarbasah/p04.webp"
+      },
+      "options": [
+        {
+          "emoji": "🐟",
+          "sub": {
+            "ms": "ikan",
+            "en": "fish"
+          }
+        },
+        {
+          "emoji": "🦐",
+          "sub": {
+            "ms": "udang",
+            "en": "prawn"
+          }
+        },
+        {
+          "emoji": "🦑",
+          "sub": {
+            "ms": "sotong",
+            "en": "squid"
+          }
+        }
+      ],
+      "optionSay": [
+        {
+          "ms": "ikan",
+          "en": "fish"
+        },
+        {
+          "ms": "udang",
+          "en": "prawn"
+        },
+        {
+          "ms": "sotong",
+          "en": "squid"
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "instruction": {
+        "ms": "Sotong ada banyak apa?",
+        "en": "A squid has many what?"
+      },
+      "prompt": {
+        "image": "images/books/pasarbasah/p06.webp"
+      },
+      "options": [
+        {
+          "emoji": "🦵",
+          "sub": {
+            "ms": "kaki",
+            "en": "legs"
+          }
+        },
+        {
+          "emoji": "👂",
+          "sub": {
+            "ms": "telinga",
+            "en": "ears"
+          }
+        },
+        {
+          "emoji": "🪽",
+          "sub": {
+            "ms": "sayap",
+            "en": "wings"
+          }
+        }
+      ],
+      "optionSay": [
+        {
+          "ms": "kaki",
+          "en": "legs"
+        },
+        {
+          "ms": "telinga",
+          "en": "ears"
+        },
+        {
+          "ms": "sayap",
+          "en": "wings"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "instruction": {
+        "ms": "Papa masak apa di rumah?",
+        "en": "What did Papa cook at home?"
+      },
+      "prompt": {
+        "image": "images/books/pasarbasah/p10.webp"
+      },
+      "options": [
+        {
+          "emoji": "🍔",
+          "sub": {
+            "ms": "burger",
+            "en": "burger"
+          }
+        },
+        {
+          "emoji": "🍜",
+          "sub": {
+            "ms": "mi sup",
+            "en": "noodle soup"
+          }
+        },
+        {
+          "emoji": "🐟",
+          "sub": {
+            "ms": "ikan goreng",
+            "en": "fried fish"
+          }
+        }
+      ],
+      "optionSay": [
+        {
+          "ms": "burger",
+          "en": "burger"
+        },
+        {
+          "ms": "mi sup",
+          "en": "noodle soup"
+        },
+        {
+          "ms": "ikan goreng",
+          "en": "fried fish"
+        }
+      ],
+      "answer": 2
+    }
+  ]
+}
