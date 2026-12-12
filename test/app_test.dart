@@ -150,8 +150,10 @@ void main() {
     s.recordBook('extra', 1);
     expect(s.lastGain, AppState.bookStarValue);
     expect(s.giftsEarned, g + 1);
+    // a re-read earns 2 stars again
     s.recordBook('extra', 3);
-    expect(s.lastGain, 0);
+    expect(s.lastGain, AppState.bookStarValue);
+    expect(s.giftsEarned, g + 2);
     expect(s.giftsEarned, greaterThan(giftsBefore));
     s.resetProgress();
     expect(s.booksDone, 0);

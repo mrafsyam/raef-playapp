@@ -157,9 +157,10 @@ void main() {
     expect(s.lastGain, 3);
     expect(s.giftsEarned, g1 + 1);
     expect(s.starsToNextGift, 1);
-    // replaying only counts when it beats the old best
+    // replaying earns stars again
     s.recordTrace(s.puzzles.tracesFor('ms').first.id, 3);
-    expect(s.lastGain, 0);
+    expect(s.lastGain, 3);
+    expect(s.giftsEarned, g1 + 3);
     s.resetProgress();
     expect(s.mazesDone + s.tracesDone, 0);
   });
