@@ -1,5 +1,5 @@
 {
-  "_comment": "Baca Buku shelf. Add a book: put books/<id>.json + pictures in assets/images/books/<id>/, then list the id here. level 1 = Mudah, 2 = Sederhana, 3 = Susah. Finishing every book of a level (in the current language) opens the next level.",
+  "_comment": "Baca Buku shelf. Add a book: put books/<id>.json + pictures in assets/images/books/<id>/, then list the id here. level 1 = Mudah, 2 = Sederhana, 3 = Susah. Finishing every book of a level (in the current language) opens the next level. Words are coloured syllable by syllable: Malay is split by rule; for English give each page a \"syllables\": {\"en\": \"It is mor·ning.\"} copy of the text with · between syllables (without it, a rough rule is used).",
   "levels": [
     {"level": 1, "name": {"ms": "Mudah", "en": "Easy", "zh": "简单"}},
     {"level": 2, "name": {"ms": "Sederhana", "en": "Medium", "zh": "中等"}},
