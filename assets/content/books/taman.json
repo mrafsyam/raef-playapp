@@ -12,6 +12,9 @@
       "text": {
         "ms": "Hari ini hari cuti. Cuaca cerah.",
         "en": "Today is a holiday. The sun is out."
+      },
+      "syllables": {
+        "en": "To·day is a ho·li·day. The sun is out."
       }
     },
     {
@@ -19,6 +22,9 @@
       "text": {
         "ms": "\"Jom pergi ke taman!\" kata Raef.",
         "en": "\"Let's go to the park!\" says Raef."
+      },
+      "syllables": {
+        "en": "\"Let's go to the park!\" says Ra·ef."
       }
     },
     {
@@ -26,6 +32,9 @@
       "text": {
         "ms": "Raef jalan kaki ke taman.",
         "en": "Raef walks to the park."
+      },
+      "syllables": {
+        "en": "Ra·ef walks to the park."
       }
     },
     {
@@ -33,6 +42,9 @@
       "text": {
         "ms": "Raef main gelongsor. Wiii!",
         "en": "Raef goes down the slide. Wheee!"
+      },
+      "syllables": {
+        "en": "Ra·ef goes down the slide. Wheee!"
       }
     },
     {
@@ -40,6 +52,9 @@
       "text": {
         "ms": "Raef main buaian. Tinggi, tinggi!",
         "en": "Raef plays on the swing. Up, up high!"
+      },
+      "syllables": {
+        "en": "Ra·ef plays on the swing. Up, up high!"
       }
     },
     {
@@ -47,6 +62,9 @@
       "text": {
         "ms": "Raef panjat jaring. Raef berani!",
         "en": "Raef climbs the net. Raef is brave!"
+      },
+      "syllables": {
+        "en": "Ra·ef climbs the net. Ra·ef is brave!"
       }
     },
     {
@@ -54,6 +72,9 @@
       "text": {
         "ms": "Raef nampak rama-rama. Cantiknya!",
         "en": "Raef sees a butterfly. How pretty!"
+      },
+      "syllables": {
+        "en": "Ra·ef sees a but·ter·fly. How pret·ty!"
       }
     },
     {
@@ -61,6 +82,9 @@
       "text": {
         "ms": "Raef penat. Dia minum air.",
         "en": "Raef is tired. He drinks some water."
+      },
+      "syllables": {
+        "en": "Ra·ef is tired. He drinks some wa·ter."
       }
     },
     {
@@ -68,6 +92,9 @@
       "text": {
         "ms": "Raef sepak bola. Gol!",
         "en": "Raef kicks the ball. Goal!"
+      },
+      "syllables": {
+        "en": "Ra·ef kicks the ball. Goal!"
       }
     },
     {
@@ -75,6 +102,9 @@
       "text": {
         "ms": "Hari sudah petang. Raef pulang ke rumah.",
         "en": "It is evening. Raef goes home."
+      },
+      "syllables": {
+        "en": "It is eve·ning. Ra·ef goes home."
       }
     }
   ],

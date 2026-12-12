@@ -12,6 +12,9 @@
       "text": {
         "ms": "Hari sudah pagi. Raef bangun dari katil.",
         "en": "It is morning. Raef gets out of bed."
+      },
+      "syllables": {
+        "en": "It is mor·ning. Ra·ef gets out of bed."
       }
     },
     {
@@ -19,6 +22,9 @@
       "text": {
         "ms": "Raef gosok gigi. Gigi Raef bersih!",
         "en": "Raef brushes his teeth. His teeth are clean!"
+      },
+      "syllables": {
+        "en": "Ra·ef brush·es his teeth. His teeth are clean!"
       }
     },
     {
@@ -26,6 +32,9 @@
       "text": {
         "ms": "Raef makan roti dan minum susu.",
         "en": "Raef eats bread and drinks milk."
+      },
+      "syllables": {
+        "en": "Ra·ef eats bread and drinks milk."
       }
     },
     {
@@ -33,6 +42,9 @@
       "text": {
         "ms": "Raef pakai beg dinosaurnya. Dia sudah siap!",
         "en": "Raef puts on his dinosaur bag. He is ready!"
+      },
+      "syllables": {
+        "en": "Ra·ef puts on his di·no·saur bag. He is rea·dy!"
       }
     },
     {
@@ -40,6 +52,9 @@
       "text": {
         "ms": "Raef pergi ke sekolah naik kereta.",
         "en": "Raef goes to school by car."
+      },
+      "syllables": {
+        "en": "Ra·ef goes to school by car."
       }
     },
     {
@@ -47,6 +62,9 @@
       "text": {
         "ms": "Itu sekolah Raef. Besarnya!",
         "en": "That is Raef's school. It is so big!"
+      },
+      "syllables": {
+        "en": "That is Ra·ef's school. It is so big!"
       }
     },
     {
@@ -54,6 +72,9 @@
       "text": {
         "ms": "Raef masuk ke kelas. \"Selamat pagi, cikgu!\"",
         "en": "Raef goes into class. \"Good morning, teacher!\""
+      },
+      "syllables": {
+        "en": "Ra·ef goes in·to class. \"Good mor·ning, tea·cher!\""
       }
     },
     {
@@ -61,6 +82,9 @@
       "text": {
         "ms": "Raef baca buku dan mewarna.",
         "en": "Raef reads a book and colours."
+      },
+      "syllables": {
+        "en": "Ra·ef reads a book and col·ours."
       }
     },
     {
@@ -68,6 +92,9 @@
       "text": {
         "ms": "Waktu rehat! Raef main bola.",
         "en": "Break time! Raef plays ball."
+      },
+      "syllables": {
+        "en": "Break time! Ra·ef plays ball."
       }
     },
     {
@@ -75,6 +102,9 @@
       "text": {
         "ms": "Loceng berbunyi. Raef pulang dengan gembira.",
         "en": "The bell rings. Raef goes home happy."
+      },
+      "syllables": {
+        "en": "The bell rings. Ra·ef goes home hap·py."
       }
     }
   ],

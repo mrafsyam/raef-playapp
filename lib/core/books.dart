@@ -7,8 +7,15 @@ class BookPage {
   final String? image; // asset path under assets/
   final dynamic text; // per-language map {"ms":..,"en":..,"zh":..}
   final dynamic audio; // optional recorded narration per language (asset path under assets/)
+  /// Optional hand-made syllable split per language, the page text with "·"
+  /// between syllables ("It is mor·ning."). Without it the reader splits by rule.
+  final dynamic syllables;
 
-  BookPage.fromJson(Map<String, dynamic> j) : image = j['image'] as String?, text = j['text'], audio = j['audio'];
+  BookPage.fromJson(Map<String, dynamic> j)
+    : image = j['image'] as String?,
+      text = j['text'],
+      audio = j['audio'],
+      syllables = j['syllables'];
 }
 
 class Book {
