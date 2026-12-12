@@ -20,7 +20,7 @@ CAST = """- **Raef**: Raf's son as in the other books (dino backpack, crocs). Dr
 
 # Books whose pictures are done. Any other book gets "ready": false and stays off the
 # shelf (the app skips it) until its pictures come in. Add the id here when they do.
-READY = {'pasaraya', 'kolam', 'pantai', 'pasarmalam', 'pasarbasah', 'motosikal', 'cyberjaya', 'genting'}
+READY = {'pasaraya', 'kolam', 'pantai', 'pasarmalam', 'pasarbasah', 'motosikal', 'cyberjaya', 'genting', 'berkhemah'}
 
 BOOKS = [
     # ---------------- Level 1 (Mudah) ----------------
