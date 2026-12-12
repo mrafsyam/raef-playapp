@@ -205,7 +205,8 @@ void main() {
     expect([for (final l in p.jigsawLevels) l.cols * l.rows], [6, 12, 16]);
   });
 
-  for (final size in [const Size(800, 360), const Size(400, 860), const Size(1280, 800), const Size(820, 1180)]) {
+  // The app is landscape-only: phone (small, common, wide) and tablet.
+  for (final size in [const Size(760, 340), const Size(800, 360), const Size(915, 412), const Size(1280, 800)]) {
     testWidgets('maze and tracing screens render at $size', (t) async {
       t.view.physicalSize = size;
       t.view.devicePixelRatio = 1;

@@ -2,6 +2,7 @@ import 'dart:async';
 import 'dart:math';
 
 import 'package:flutter/material.dart';
+import 'package:raef_playapp/screens/game_screen.dart' show QuitDialog;
 import 'package:raef_playapp/core/app_state.dart';
 import 'package:raef_playapp/core/audio.dart';
 import 'package:raef_playapp/core/models.dart';
@@ -519,47 +520,10 @@ class _PuzzleDoneScreenState extends State<PuzzleDoneScreen> {
   }
 }
 
-/// "Keluar?" pop-up so a stray tap on ✖ never throws away a half-done puzzle.
+/// The app's "Nak berhenti?" pop-up (shared with the games), so a stray tap on ✖
+/// never throws away a half-done puzzle.
 Future<void> confirmQuit(BuildContext context) async {
-  final lang = AppScope.read(context).lang;
-  final sc = uiScale(context).clamp(1.0, 1.3);
-  final quit = await showDialog<bool>(
-    context: context,
-    barrierDismissible: true,
-    builder: (ctx) => Dialog(
-      backgroundColor: Colors.white,
-      shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(28)),
-      child: Padding(
-        padding: EdgeInsets.all(18 * sc),
-        child: Column(
-          mainAxisSize: MainAxisSize.min,
-          children: [
-            Text(tr('puzzleQuitAsk', lang), style: txt(26 * sc, weight: 700)),
-            SizedBox(height: 14 * sc),
-            Row(
-              mainAxisSize: MainAxisSize.min,
-              children: [
-                RoundButton(
-                  icon: Icons.play_arrow_rounded,
-                  color: Palette.green,
-                  iconColor: Colors.white,
-                  size: 70 * sc,
-                  onTap: () => Navigator.of(ctx).pop(false),
-                ),
-                SizedBox(width: 26 * sc),
-                RoundButton(
-                  icon: Icons.home_rounded,
-                  color: Palette.yellow,
-                  size: 60 * sc,
-                  onTap: () => Navigator.of(ctx).pop(true),
-                ),
-              ],
-            ),
-          ],
-        ),
-      ),
-    ),
-  );
+  final quit = await showDialog<bool>(context: context, builder: (_) => const QuitDialog());
   if (quit == true && context.mounted) Navigator.of(context).pop();
 }
 

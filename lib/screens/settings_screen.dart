@@ -38,21 +38,38 @@ class _ParentGateButtonState extends State<ParentGateButton> with SingleTickerPr
   Widget build(BuildContext context) {
     final sc = uiScale(context).clamp(1.0, 1.3);
     final lang = AppScope.of(context).lang;
-    return Row(
-      mainAxisSize: MainAxisSize.min,
+    // The hint floats above the gear (it never takes room from the row it
+    // sits in, so it can't be squeezed into a sliver on small phones).
+    return Stack(
+      clipBehavior: Clip.none,
+      alignment: Alignment.bottomRight,
       children: [
-        Flexible(
-          child: AnimatedOpacity(
-            opacity: _showHint ? 1 : 0,
-            duration: const Duration(milliseconds: 200),
-            child: Container(
-              padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 6),
-              decoration: BoxDecoration(color: Colors.white, borderRadius: BorderRadius.circular(12)),
-              child: Text(tr('holdToOpen', lang), maxLines: 2, overflow: TextOverflow.ellipsis, style: txt(14 * sc)),
+        Positioned(
+          right: 0,
+          bottom: 62 * sc,
+          child: IgnorePointer(
+            child: AnimatedOpacity(
+              opacity: _showHint ? 1 : 0,
+              duration: const Duration(milliseconds: 200),
+              child: Container(
+                width: 190 * sc,
+                padding: EdgeInsets.symmetric(horizontal: 12 * sc, vertical: 8 * sc),
+                decoration: BoxDecoration(
+                  color: Colors.white,
+                  borderRadius: BorderRadius.circular(14),
+                  boxShadow: const [BoxShadow(color: Color(0x33000000), blurRadius: 6, offset: Offset(0, 3))],
+                ),
+                child: Row(
+                  children: [
+                    Text('👆', style: TextStyle(fontSize: 22 * sc)),
+                    SizedBox(width: 6 * sc),
+                    Expanded(child: Text(tr('holdToOpen', lang), style: txt(14 * sc, height: 1.15))),
+                  ],
+                ),
+              ),
             ),
           ),
         ),
-        const SizedBox(width: 8),
         GestureDetector(
           onTapDown: (_) => _c.forward(),
           onTapUp: (_) {

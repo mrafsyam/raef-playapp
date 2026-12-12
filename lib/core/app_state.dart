@@ -19,6 +19,7 @@ class AppState extends ChangeNotifier {
     introSeen = _prefs.getBool('introSeen') ?? false;
     speechRate = _prefs.getDouble('speechRate') ?? 0.42;
     gifts = _prefs.getStringList('gifts') ?? [];
+    raefAt = _prefs.getInt('raefAt') ?? 0;
     final s = _prefs.getString('stars');
     if (s != null) {
       stars = (jsonDecode(s) as Map).map((k, v) => MapEntry(k as String, (v as num).toInt()));
@@ -53,6 +54,13 @@ class AppState extends ChangeNotifier {
   late double speechRate;
   Map<String, int> stars = {};
   List<String> gifts = []; // collected gift ids, in the order picked
+
+  /// Map stop where Raef last stood, so he can walk to a newly opened place.
+  int raefAt = 0;
+  void setRaefAt(int i) {
+    raefAt = i;
+    _prefs.setInt('raefAt', i);
+  }
 
   int get totalStars => stars.values.fold(0, (a, b) => a + b);
   int starsFor(String packId) => stars[packId] ?? 0;
@@ -162,6 +170,21 @@ class AppState extends ChangeNotifier {
     }
   }
 
+  /// The game Raef should play next: the first game with no stars in the
+  /// first open place that has one; otherwise the first game under 3 stars.
+  ({Stop stop, Pack pack})? get nextGame {
+    for (final want in [1, 3]) {
+      for (final s in adventure.stops) {
+        if (!isUnlocked(s)) continue;
+        for (final g in s.games) {
+          final p = adventure.packs[g];
+          if (p != null && starsFor(g) < want) return (stop: s, pack: p);
+        }
+      }
+    }
+    return null;
+  }
+
   int get giftsPending => max(0, giftsEarned - gifts.length);
 
   /// The 3 gifts offered for the next pick. Same 3 until one is picked; gifts not picked stay for later.
@@ -250,6 +273,8 @@ class AppState extends ChangeNotifier {
     _prefs.remove('bookStars');
     puzzleStars = {};
     _prefs.remove('puzzleStars');
+    raefAt = 0;
+    _prefs.remove('raefAt');
     notifyListeners();
   }
 }

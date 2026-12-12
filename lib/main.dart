@@ -11,6 +11,9 @@ import 'home_screen.dart';
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
   SystemChrome.setEnabledSystemUIMode(SystemUiMode.immersiveSticky);
+  // Landscape only (either way round): books read like an open book and the
+  // phone can lie flat on a table.
+  await SystemChrome.setPreferredOrientations([DeviceOrientation.landscapeLeft, DeviceOrientation.landscapeRight]);
   final prefs = await SharedPreferences.getInstance();
   final adventure = await ContentRepo.load();
   final library = await ContentRepo.loadLibrary();

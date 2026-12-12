@@ -44,63 +44,10 @@ class _IntroScreenState extends State<IntroScreen> {
       body: SkyBackground(
         child: SafeArea(
           child: Padding(
-            padding: EdgeInsets.all(16 * sc),
+            padding: EdgeInsets.fromLTRB(16 * sc, 8 * sc, 16 * sc, 12 * sc),
             child: Column(
               children: [
-                const Align(alignment: Alignment.topRight, child: LangSwitch()),
-                Expanded(
-                  child: LayoutBuilder(
-                    builder: (context, c) {
-                      final wide = c.maxWidth > c.maxHeight;
-                      final avatar = RaefFigure(
-                        height: wide ? c.maxHeight * 0.92 : 600,
-                        mood: RaefMood.happy,
-                        moodTick: page,
-                      );
-                      final bubble = GestureDetector(
-                        onTap: _say,
-                        child: Container(
-                          constraints: BoxConstraints(maxWidth: 520 * sc),
-                          padding: EdgeInsets.all(20 * sc),
-                          decoration: BoxDecoration(
-                            color: Colors.white,
-                            borderRadius: BorderRadius.circular(28 * sc),
-                            boxShadow: const [
-                              BoxShadow(color: Color(0x33000000), blurRadius: 10, offset: Offset(0, 5)),
-                            ],
-                          ),
-                          child: Column(
-                            mainAxisSize: MainAxisSize.min,
-                            children: [
-                              Text(emoji, style: TextStyle(fontSize: 54 * sc)),
-                              SizedBox(height: 8 * sc),
-                              Text(tr(key, st.lang), textAlign: TextAlign.center, style: txt(24 * sc, height: 1.25)),
-                            ],
-                          ),
-                        ),
-                      );
-                      return wide
-                          ? Row(
-                              mainAxisAlignment: MainAxisAlignment.center,
-                              children: [
-                                avatar,
-                                SizedBox(width: 24 * sc),
-                                Flexible(child: bubble),
-                              ],
-                            )
-                          : Column(
-                              mainAxisAlignment: MainAxisAlignment.center,
-                              children: [
-                                Expanded(child: FittedBox(child: avatar)),
-                                SizedBox(height: 16 * sc),
-                                bubble,
-                              ],
-                            );
-                    },
-                  ),
-                ),
                 Row(
-                  mainAxisAlignment: MainAxisAlignment.center,
                   children: [
                     for (var i = 0; i < pages.length; i++)
                       Container(
@@ -112,15 +59,61 @@ class _IntroScreenState extends State<IntroScreen> {
                           color: i == page ? Palette.orange : Colors.white70,
                         ),
                       ),
+                    const Spacer(),
+                    const LangSwitch(),
                   ],
                 ),
-                SizedBox(height: 10 * sc),
-                RoundButton(
-                  icon: Icons.arrow_forward_rounded,
-                  color: Palette.green,
-                  iconColor: Colors.white,
-                  size: 92 * sc,
-                  onTap: _next,
+                Expanded(
+                  child: LayoutBuilder(
+                    builder: (context, c) {
+                      // Landscape: Raef, his speech bubble, then the big next button.
+                      return Row(
+                        mainAxisAlignment: MainAxisAlignment.center,
+                        children: [
+                          RaefFigure(height: c.maxHeight * 0.95, mood: RaefMood.happy, moodTick: page),
+                          SizedBox(width: 20 * sc),
+                          Flexible(
+                            child: GestureDetector(
+                              onTap: _say,
+                              child: Container(
+                                constraints: BoxConstraints(maxWidth: 520 * sc, maxHeight: c.maxHeight),
+                                padding: EdgeInsets.all(18 * sc),
+                                decoration: BoxDecoration(
+                                  color: Colors.white,
+                                  borderRadius: BorderRadius.circular(28 * sc),
+                                  boxShadow: const [
+                                    BoxShadow(color: Color(0x33000000), blurRadius: 10, offset: Offset(0, 5)),
+                                  ],
+                                ),
+                                child: SingleChildScrollView(
+                                  child: Column(
+                                    mainAxisSize: MainAxisSize.min,
+                                    children: [
+                                      Text(emoji, style: TextStyle(fontSize: 46 * sc)),
+                                      SizedBox(height: 6 * sc),
+                                      Text(
+                                        tr(key, st.lang),
+                                        textAlign: TextAlign.center,
+                                        style: txt(23 * sc, height: 1.25),
+                                      ),
+                                    ],
+                                  ),
+                                ),
+                              ),
+                            ),
+                          ),
+                          SizedBox(width: 20 * sc),
+                          RoundButton(
+                            icon: Icons.arrow_forward_rounded,
+                            color: Palette.green,
+                            iconColor: Colors.white,
+                            size: 84 * sc,
+                            onTap: _next,
+                          ),
+                        ],
+                      );
+                    },
+                  ),
                 ),
               ],
             ),
