@@ -609,10 +609,14 @@ class _ShadowScreenState extends State<ShadowScreen> with TickerProviderStateMix
             decoration: BoxDecoration(
               shape: BoxShape.circle,
               gradient: RadialGradient(
-                colors: [
-                  Colors.white.withValues(alpha: placed ? 0.35 : 0.55),
-                  Colors.white.withValues(alpha: 0),
-                ],
+                colors: widget.def.dark
+                    ? [
+                        const Color(0xFFFFF6DC).withValues(alpha: placed ? 0.45 : 0.9),
+                        const Color(0xFFFFF6DC).withValues(alpha: placed ? 0.3 : 0.75),
+                        const Color(0xFFFFF6DC).withValues(alpha: 0),
+                      ]
+                    : [Colors.white.withValues(alpha: placed ? 0.35 : 0.55), Colors.white.withValues(alpha: 0)],
+                stops: widget.def.dark ? const [0, 0.6, 1] : null,
               ),
             ),
           ),

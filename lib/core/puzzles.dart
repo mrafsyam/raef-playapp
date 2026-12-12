@@ -560,8 +560,10 @@ class ShadowDef {
   final String scene; // assets/images/shadow/<scene>.webp
   final dynamic title;
   final List<ShadowItem> items;
+  final bool dark; // night picture: shadows sit on a bright patch
   ShadowDef.fromJson(Map<String, dynamic> j)
     : id = j['id'] as String,
+      dark = j['dark'] == true,
       level = (j['level'] as num?)?.toInt() ?? 1,
       scene = j['scene'] as String,
       title = j['title'],

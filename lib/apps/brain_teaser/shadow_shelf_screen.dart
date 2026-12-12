@@ -60,7 +60,18 @@ class ShadowCardPicture extends StatelessWidget {
                 top: it.y * c.maxHeight - s / 2,
                 width: s,
                 height: s,
-                child: Silhouette(emoji: it.emoji, size: s),
+                child: def.dark
+                    ? DecoratedBox(
+                        decoration: BoxDecoration(
+                          shape: BoxShape.circle,
+                          color: const Color(0xFFFFF6DC).withValues(alpha: 0.8),
+                        ),
+                        child: Padding(
+                          padding: EdgeInsets.all(s * 0.12),
+                          child: Silhouette(emoji: it.emoji, size: s * 0.76),
+                        ),
+                      )
+                    : Silhouette(emoji: it.emoji, size: s),
               ),
           ],
         );
