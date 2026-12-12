@@ -108,8 +108,6 @@ class _TraceScreenState extends State<TraceScreen> with TickerProviderStateMixin
         builder: (_) => PuzzleDoneScreen(
           title: i.text,
           stars: stars,
-          giftIcon: '✏️',
-          doneCount: (s) => s.tracesDone,
           record: (s) {
             s.recordTrace(i.id, stars);
             return null;

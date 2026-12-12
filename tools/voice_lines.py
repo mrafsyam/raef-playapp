@@ -89,10 +89,11 @@ for s in adv['stops']:
     add(s.get('title'))
 for g in json.load(open('assets/content/gifts.json')).get('gifts', []):
     add(g.get('name'))
+    add(g.get('info'))
     for l in LANGS:
         n = text_of(g.get('name'), l)
         if n:
-            lines[l].add(clean(('Hebat! ' if l == 'ms' else 'Awesome! ') + n + '!'))
+            lines[l].add(clean(('Wah! ' if l == 'ms' else 'Wow! ') + n + '!'))
 
 # ---- UI strings (lib/core/strings.dart) and literals in screens ----
 src = open('lib/core/strings.dart').read()

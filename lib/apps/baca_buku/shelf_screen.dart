@@ -75,7 +75,6 @@ class _ShelfScreenState extends State<ShelfScreen> {
                         onTap: () => Navigator.of(context).pop(),
                       ),
                       const Spacer(),
-                      if (books.isNotEmpty) const GiftProgress(),
                       const Spacer(),
                       GiftButton(pending: st.giftsPending, size: btn, onTap: () => openGifts(context)),
                     ],
@@ -311,43 +310,6 @@ class _CoverState extends State<_Cover> with SingleTickerProviderStateMixin {
               child: RepaintBoundary(child: card),
             )
           : card,
-    );
-  }
-}
-
-/// Books toward the next gift: books that fill up, then the gift. No
-/// sentence to read; tapping it says how many books are left.
-class GiftProgress extends StatelessWidget {
-  const GiftProgress({super.key});
-  @override
-  Widget build(BuildContext context) {
-    final st = AppScope.of(context);
-    final sc = uiScale(context).clamp(1.0, 1.3);
-    const per = AppState.booksPerGift;
-    final have = st.booksDone % per;
-    final say = tr('giftBooks', st.lang, args: {'n': '${per - have}'});
-    return Bouncy(
-      onTap: () => Sound.I.say([Speech(say, st.lang)]),
-      child: Container(
-        padding: EdgeInsets.symmetric(horizontal: 14 * sc, vertical: 5 * sc),
-        decoration: BoxDecoration(color: Colors.white.withValues(alpha: 0.9), borderRadius: BorderRadius.circular(30)),
-        child: Row(
-          mainAxisSize: MainAxisSize.min,
-          children: [
-            for (var i = 0; i < per; i++)
-              Padding(
-                padding: EdgeInsets.symmetric(horizontal: 3 * sc),
-                child: Opacity(
-                  opacity: i < have ? 1 : 0.25,
-                  child: Text('📕', style: TextStyle(fontSize: 24 * sc)),
-                ),
-              ),
-            Icon(Icons.arrow_forward_rounded, size: 22 * sc, color: Palette.ink.withValues(alpha: 0.5)),
-            SizedBox(width: 4 * sc),
-            Text('🎁', style: TextStyle(fontSize: 26 * sc)),
-          ],
-        ),
-      ),
     );
   }
 }

@@ -159,8 +159,6 @@ class _WordSearchScreenState extends State<WordSearchScreen> with SingleTickerPr
         builder: (_) => PuzzleDoneScreen(
           title: d.words.map((w) => w.word).join(' · '),
           stars: stars,
-          giftIcon: '🔤',
-          doneCount: (s) => s.wordSearchesDone,
           record: (s) => s.recordWordSearch(d.id, stars).isNotEmpty ? tr('levelOpened', s.lang) : null,
           again: () => WordSearchScreen(def: d),
           next: next == null ? null : () => WordSearchScreen(def: next),

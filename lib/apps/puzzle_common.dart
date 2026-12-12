@@ -246,44 +246,6 @@ class _PuzzleCardState extends State<PuzzleCard> with SingleTickerProviderStateM
   return (perRow, w);
 }
 
-/// "3 more to get a gift!" bar that fills with [icon]s.
-class PuzzleGiftBar extends StatelessWidget {
-  const PuzzleGiftBar({super.key, required this.done, required this.icon});
-  final int done;
-  final String icon;
-  @override
-  Widget build(BuildContext context) {
-    final st = AppScope.of(context);
-    final sc = uiScale(context).clamp(1.0, 1.3);
-    const per = AppState.puzzlesPerGift;
-    final have = done % per;
-    return FittedBox(
-      fit: BoxFit.scaleDown,
-      child: Container(
-        padding: EdgeInsets.symmetric(horizontal: 14 * sc, vertical: 6 * sc),
-        decoration: BoxDecoration(color: Colors.white.withValues(alpha: 0.9), borderRadius: BorderRadius.circular(30)),
-        child: Row(
-          mainAxisSize: MainAxisSize.min,
-          children: [
-            Text('🎁', style: TextStyle(fontSize: 22 * sc)),
-            SizedBox(width: 4 * sc),
-            for (var i = 0; i < per; i++)
-              Padding(
-                padding: EdgeInsets.symmetric(horizontal: 2 * sc),
-                child: Opacity(
-                  opacity: i < have ? 1 : 0.25,
-                  child: Text(icon, style: TextStyle(fontSize: 22 * sc)),
-                ),
-              ),
-            SizedBox(width: 8 * sc),
-            Text(tr('giftMore', st.lang, args: {'n': '${per - have}'}), style: txt(17 * sc, weight: 500)),
-          ],
-        ),
-      ),
-    );
-  }
-}
-
 /// Finished a maze or a traced word: Raef celebrates, stars pop in, the gift
 /// bar fills, and a gift can be picked when one is waiting.
 class PuzzleDoneScreen extends StatefulWidget {
@@ -291,8 +253,6 @@ class PuzzleDoneScreen extends StatefulWidget {
     super.key,
     required this.title,
     required this.stars,
-    required this.giftIcon,
-    required this.doneCount,
     required this.record,
     required this.again,
     this.next,
@@ -301,10 +261,8 @@ class PuzzleDoneScreen extends StatefulWidget {
   });
   final String title;
   final int stars;
-  final String giftIcon;
 
   /// How many of this kind are finished (read after [record]).
-  final int Function(AppState) doneCount;
 
   /// Saves the result; returns a line to show and say (e.g. "New level!"), or null.
   final String? Function(AppState) record;
@@ -319,6 +277,7 @@ class PuzzleDoneScreen extends StatefulWidget {
 class _PuzzleDoneScreenState extends State<PuzzleDoneScreen> {
   int shown = 0;
   String? news;
+  int gain = 0;
   final List<Timer> _timers = [];
 
   @override
@@ -328,6 +287,7 @@ class _PuzzleDoneScreenState extends State<PuzzleDoneScreen> {
       final st = AppScope.read(context);
       final lang = st.lang;
       news = widget.record(st);
+      gain = st.lastGain;
       Sound.I.play(Sfx.win);
       final words = [
         Speech(tr(widget.stars == 1 ? 'goodTry' : 'wellDone', lang), lang),
@@ -409,6 +369,7 @@ class _PuzzleDoneScreenState extends State<PuzzleDoneScreen> {
                 ),
             ],
           ),
+          if (gain > 0 && shown >= widget.stars) ...[SizedBox(height: 6 * sc * k), StarGainChip(gain: gain)],
           if (news != null) ...[
             SizedBox(height: 6 * sc),
             Container(
@@ -443,7 +404,7 @@ class _PuzzleDoneScreenState extends State<PuzzleDoneScreen> {
             ),
           )
         else
-          PuzzleGiftBar(done: widget.doneCount(st), icon: widget.giftIcon),
+          const GiftStarBar(),
         SizedBox(height: 14 * sc * k),
         Row(
           mainAxisSize: MainAxisSize.min,
@@ -575,8 +536,6 @@ class PuzzleShelf<T> extends StatefulWidget {
     super.key,
     required this.title,
     required this.hello,
-    required this.giftIcon,
-    required this.giftDone,
     required this.items,
     required this.levelOf,
     required this.idOf,
@@ -594,8 +553,6 @@ class PuzzleShelf<T> extends StatefulWidget {
   });
   final String title;
   final String hello;
-  final String giftIcon;
-  final int giftDone;
   final List<T> items;
   final int Function(T) levelOf;
   final String Function(T) idOf;
@@ -652,7 +609,6 @@ class _PuzzleShelfState<T> extends State<PuzzleShelf<T>> {
         break;
       }
     }
-    final gift = PuzzleGiftBar(done: widget.giftDone, icon: widget.giftIcon);
     return Scaffold(
       body: SkyBackground(
         top: widget.top,
@@ -660,8 +616,7 @@ class _PuzzleShelfState<T> extends State<PuzzleShelf<T>> {
         child: SafeArea(
           child: Column(
             children: [
-              ShelfTopBar(title: widget.title, showLang: widget.showLang, middle: wide ? gift : null),
-              if (!wide) ...[gift, SizedBox(height: 6 * sc)],
+              ShelfTopBar(title: widget.title, showLang: widget.showLang),
               Expanded(
                 child: LayoutBuilder(
                   builder: (context, c) {

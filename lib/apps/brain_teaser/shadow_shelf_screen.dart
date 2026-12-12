@@ -18,8 +18,6 @@ class ShadowShelfScreen extends StatelessWidget {
     return PuzzleShelf<ShadowDef>(
       title: tr('shadow', lang),
       hello: tr('shadowHello', lang),
-      giftIcon: '👤',
-      giftDone: st.shadowsDone,
       items: all,
       top: const Color(0xFF9FC9E8),
       bottom: const Color(0xFFEAF3EC),

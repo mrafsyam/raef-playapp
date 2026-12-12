@@ -10,7 +10,6 @@ import 'package:raef_playapp/core/theme.dart';
 import 'package:raef_playapp/widgets/common.dart';
 import 'package:raef_playapp/widgets/gift_button.dart';
 import 'package:raef_playapp/widgets/raef.dart';
-import 'backpack_screen.dart';
 import 'package:raef_playapp/screens/settings_screen.dart';
 import 'stop_screen.dart';
 
@@ -172,17 +171,6 @@ class _AdventureScreenState extends State<AdventureScreen> with TickerProviderSt
                         SizedBox(width: 8 * sc),
                       ],
                       _StarCounter(stars: st.totalStars),
-                      SizedBox(width: 8 * sc),
-                      RoundButton(
-                        icon: Icons.backpack_rounded,
-                        color: Palette.green,
-                        size: btn,
-                        child: Center(
-                          child: Text('🎒', style: TextStyle(fontSize: btn * 0.5)),
-                        ),
-                        onTap: () =>
-                            Navigator.of(context).push(MaterialPageRoute(builder: (_) => const BackpackScreen())),
-                      ),
                       const Spacer(),
                       GiftButton(pending: st.giftsPending, size: btn, onTap: () => openGifts(context)),
                       SizedBox(width: 8 * sc),

@@ -174,6 +174,9 @@ class Gift {
   final Map<String, dynamic>? wear;
   final Map<String, dynamic>? place;
 
+  /// One short line about the gift, shown on its info card.
+  final dynamic info;
+
   Gift.fromJson(Map<String, dynamic> j)
     : id = j['id'] as String,
       rank = (j['rank'] ?? 'common') as String,
@@ -182,7 +185,8 @@ class Gift {
       emoji = j['emoji'] as String?,
       image = j['image'] as String?,
       wear = (j['wear'] as Map?)?.cast<String, dynamic>(),
-      place = (j['place'] as Map?)?.cast<String, dynamic>();
+      place = (j['place'] as Map?)?.cast<String, dynamic>(),
+      info = j['info'];
 
   static const ranks = ['common', 'rare', 'epic', 'legendary'];
   int get rankIndex => ranks.indexOf(rank).clamp(0, 3);

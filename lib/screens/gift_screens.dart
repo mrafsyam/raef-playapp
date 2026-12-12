@@ -5,8 +5,10 @@ import 'package:flutter/material.dart';
 import '../core/app_state.dart';
 import '../core/audio.dart';
 import '../core/models.dart';
+import '../core/strings.dart';
 import '../core/theme.dart';
 import '../widgets/common.dart';
+import '../widgets/gift_button.dart';
 import '../widgets/gifts.dart';
 
 String _t(String lang, String ms, String en, String zh) => lang == 'ms' ? ms : (lang == 'zh' ? zh : en);
@@ -111,7 +113,108 @@ class GiftCard extends StatelessWidget {
   }
 }
 
-/// Pick 1 of 3 gifts after winning a place.
+/// Box colours for the 3 closed gift boxes: [box, shade, ribbon].
+const _boxColors = [
+  [Color(0xFFEF5350), Color(0xFFC62828), Color(0xFFFFD54F)], // red, gold ribbon
+  [Color(0xFF42A5F5), Color(0xFF1565C0), Color(0xFFFFFFFF)], // blue, white ribbon
+  [Color(0xFF66BB6A), Color(0xFF2E7D32), Color(0xFFFF80AB)], // green, pink ribbon
+];
+
+/// A closed gift box with a ribbon and bow. [lid] 0 = shut, 1 = lid flown off.
+class GiftBox extends StatelessWidget {
+  const GiftBox({super.key, required this.size, required this.colors, this.lid = 0});
+  final double size;
+  final List<Color> colors;
+  final double lid;
+  @override
+  Widget build(BuildContext context) => CustomPaint(size: Size(size, size), painter: _BoxPainter(colors, lid));
+}
+
+class _BoxPainter extends CustomPainter {
+  _BoxPainter(this.c, this.lid);
+  final List<Color> c;
+  final double lid;
+  @override
+  void paint(Canvas canvas, Size s) {
+    final w = s.width, h = s.height;
+    final outline = Paint()
+      ..color = const Color(0xFF3B2A1A)
+      ..style = PaintingStyle.stroke
+      ..strokeWidth = w * 0.022
+      ..strokeJoin = StrokeJoin.round;
+    // shadow
+    canvas.drawOval(
+      Rect.fromCenter(center: Offset(w * 0.5, h * 0.96), width: w * 0.8, height: h * 0.07),
+      Paint()..color = Colors.black.withValues(alpha: 0.25),
+    );
+    // body
+    final body = RRect.fromRectAndRadius(
+      Rect.fromLTWH(w * 0.14, h * 0.42, w * 0.72, h * 0.52),
+      Radius.circular(w * 0.05),
+    );
+    canvas.drawRRect(
+      body,
+      Paint()
+        ..shader = LinearGradient(
+          begin: Alignment.topLeft,
+          end: Alignment.bottomRight,
+          colors: [c[0], c[1]],
+        ).createShader(body.outerRect),
+    );
+    // shade on the right side
+    canvas.save();
+    canvas.clipRRect(body);
+    canvas.drawRect(
+      Rect.fromLTWH(w * 0.64, h * 0.42, w * 0.22, h * 0.52),
+      Paint()..color = Colors.black.withValues(alpha: 0.12),
+    );
+    canvas.restore();
+    // body ribbon
+    canvas.drawRect(Rect.fromLTWH(w * 0.44, h * 0.42, w * 0.12, h * 0.52), Paint()..color = c[2]);
+    canvas.drawRRect(body, outline);
+    canvas.drawLine(Offset(w * 0.44, h * 0.42), Offset(w * 0.44, h * 0.94), outline..strokeWidth = w * 0.012);
+    canvas.drawLine(Offset(w * 0.56, h * 0.42), Offset(w * 0.56, h * 0.94), outline);
+    outline.strokeWidth = w * 0.022;
+
+    // lid (flies up and tips over when opening)
+    canvas.save();
+    final lift = Curves.easeOut.transform(lid) * h * 0.55;
+    canvas.translate(w * 0.5 + lid * w * 0.25, h * 0.36 - lift);
+    canvas.rotate(lid * 0.7);
+    final lidRect = RRect.fromRectAndRadius(
+      Rect.fromLTWH(-w * 0.42, -h * 0.02, w * 0.84, h * 0.14),
+      Radius.circular(w * 0.04),
+    );
+    canvas.drawRRect(lidRect, Paint()..color = c[0]);
+    canvas.drawRect(Rect.fromLTWH(-w * 0.06, -h * 0.02, w * 0.12, h * 0.14), Paint()..color = c[2]);
+    canvas.drawRRect(lidRect, outline);
+    // bow: two loops and a knot
+    final bow = Paint()..color = c[2];
+    for (final side in [-1.0, 1.0]) {
+      final loop = Path()
+        ..moveTo(0, -h * 0.02)
+        ..cubicTo(side * w * 0.05, -h * 0.2, side * w * 0.26, -h * 0.17, side * w * 0.2, -h * 0.06)
+        ..cubicTo(side * w * 0.16, -h * 0.01, side * w * 0.06, -h * 0.02, 0, -h * 0.02);
+      canvas.drawPath(loop, bow);
+      canvas.drawPath(loop, outline);
+    }
+    canvas.drawCircle(Offset(0, -h * 0.03), w * 0.05, bow);
+    canvas.drawCircle(Offset(0, -h * 0.03), w * 0.05, outline);
+    canvas.restore();
+
+    // shine on the body
+    canvas.drawRRect(
+      RRect.fromRectAndRadius(Rect.fromLTWH(w * 0.19, h * 0.47, w * 0.06, h * 0.2), Radius.circular(w * 0.03)),
+      Paint()..color = Colors.white.withValues(alpha: 0.35),
+    );
+  }
+
+  @override
+  bool shouldRepaint(_BoxPainter o) => o.lid != lid || o.c != c;
+}
+
+/// Pick 1 of 3 closed gift boxes. The picked box pops open and turns into its
+/// gift; the other two go back into the pool for later picks.
 class GiftPickScreen extends StatefulWidget {
   const GiftPickScreen({super.key});
   @override
@@ -120,56 +223,72 @@ class GiftPickScreen extends StatefulWidget {
 
 class _GiftPickScreenState extends State<GiftPickScreen> with TickerProviderStateMixin {
   late List<Gift> offer;
-  Gift? picked;
+  int? opened;
   late final AnimationController _in = AnimationController(vsync: this, duration: const Duration(milliseconds: 1100));
-  late final AnimationController _win = AnimationController(vsync: this, duration: const Duration(milliseconds: 900));
+  late final AnimationController _idle = AnimationController(vsync: this, duration: const Duration(milliseconds: 2400))
+    ..repeat();
+  late final AnimationController _open = AnimationController(vsync: this, duration: const Duration(milliseconds: 2400));
+
+  Gift? get picked => opened == null ? null : offer[opened!];
+
+  /// The offer leads with its rarest gift; the boxes hide which is which.
+  List<Gift> _shuffled() => AppScope.read(context).giftOffer()..shuffle(Random());
 
   @override
   void initState() {
     super.initState();
-    offer = AppScope.read(context).giftOffer();
+    offer = _shuffled();
     _in.forward();
+    _open.addStatusListener((s) {
+      if (s == AnimationStatus.completed && mounted) setState(() {});
+    });
     WidgetsBinding.instance.addPostFrameCallback((_) {
       final lang = AppScope.read(context).lang;
       Sound.I.play(Sfx.unlock);
-      Sound.I.say([Speech(_t(lang, 'Pilih satu hadiah!', 'Pick one gift!', '选一个礼物!'), lang)]);
+      Sound.I.say([Speech(tr('giftBox', lang), lang)]);
     });
   }
 
   @override
   void dispose() {
     _in.dispose();
-    _win.dispose();
+    _idle.dispose();
+    _open.dispose();
     super.dispose();
   }
 
-  void _pick(Gift g) {
-    if (picked != null) return;
+  void _pick(int i) {
+    if (opened != null) return;
     final st = AppScope.read(context);
+    final g = offer[i];
     st.pickGift(g.id);
-    setState(() => picked = g);
-    _win.forward();
-    Sound.I.play(Sfx.win);
-    final lang = st.lang;
-    Sound.I.say([
-      Speech(
-        _t(
+    setState(() => opened = i);
+    Sound.I.play(Sfx.pop);
+    _open.forward();
+    Future.delayed(const Duration(milliseconds: 1000), () {
+      if (!mounted) return;
+      Sound.I.play(Sfx.win);
+      final lang = st.lang;
+      Sound.I.say([
+        Speech(
+          _t(
+            lang,
+            'Wah! ${resolveText(g.name, lang)}!',
+            'Wow! ${resolveText(g.name, lang)}!',
+            '哇!${resolveText(g.name, lang)}!',
+          ),
           lang,
-          'Hebat! ${resolveText(g.name, lang)}!',
-          'Awesome! ${resolveText(g.name, lang)}!',
-          '太棒了!${resolveText(g.name, lang)}!',
         ),
-        lang,
-      ),
-    ]);
+      ]);
+    });
   }
 
   void _again() {
     setState(() {
-      picked = null;
-      offer = AppScope.read(context).giftOffer();
+      opened = null;
+      offer = _shuffled();
     });
-    _win.reset();
+    _open.reset();
     _in.forward(from: 0);
   }
 
@@ -178,88 +297,80 @@ class _GiftPickScreenState extends State<GiftPickScreen> with TickerProviderStat
     final st = AppScope.of(context);
     final lang = st.lang;
     final sc = uiScale(context);
+    final done = _open.isCompleted;
     return Scaffold(
       body: _TreasureBackground(
         child: SafeArea(
           child: LayoutBuilder(
             builder: (context, c) {
-              final wide = c.maxWidth > c.maxHeight;
-              final cardW = wide
-                  ? min(c.maxWidth / 4.2, c.maxHeight / 2.2)
-                  : min(c.maxWidth / 2.4, (c.maxHeight - 220) / 2.8);
+              final box = min(c.maxWidth / 4.0, c.maxHeight * 0.5);
               return Stack(
                 children: [
+                  Column(
+                    children: [
+                      SizedBox(height: 12 * sc),
+                      SizedBox(
+                        height: 50 * sc,
+                        child: FittedBox(
+                          child: Text(
+                            picked == null
+                                ? '🎁 ${tr('giftBox', lang)}'
+                                : _t(lang, '✨ Hadiah baru! ✨', '✨ New gift! ✨', '✨ 新礼物! ✨'),
+                            style: txt(
+                              38 * sc,
+                              color: Colors.white,
+                            ).copyWith(shadows: const [Shadow(color: Color(0xFFFFC107), blurRadius: 16)]),
+                          ),
+                        ),
+                      ),
+                      Expanded(child: picked == null ? _boxes(box) : _reveal(box, c)),
+                      SizedBox(
+                        height: 70 * sc,
+                        child: done
+                            ? Wrap(
+                                spacing: 18 * sc,
+                                runSpacing: 10 * sc,
+                                alignment: WrapAlignment.center,
+                                children: [
+                                  _Pill(
+                                    text: _t(lang, 'Lihat koleksi', 'See collection', '看收藏'),
+                                    icon: '🏆',
+                                    color: Palette.yellow,
+                                    onTap: () => Navigator.of(
+                                      context,
+                                    ).pushReplacement(MaterialPageRoute(builder: (_) => const CollectionScreen())),
+                                  ),
+                                  if (st.giftsPending > 0)
+                                    _Pill(
+                                      text: _t(
+                                        lang,
+                                        'Buka lagi (${st.giftsPending})',
+                                        'Open another (${st.giftsPending})',
+                                        '再开一个(${st.giftsPending})',
+                                      ),
+                                      icon: '🎁',
+                                      color: Palette.pink,
+                                      onTap: _again,
+                                    )
+                                  else
+                                    _Pill(
+                                      text: _t(lang, 'Teruskan', 'Continue', '继续'),
+                                      icon: '▶️',
+                                      color: Palette.green,
+                                      onTap: () => Navigator.of(context).pop(),
+                                    ),
+                                ],
+                              )
+                            : null,
+                      ),
+                    ],
+                  ),
                   Positioned(
                     left: 12 * sc,
                     top: 10 * sc,
                     child: RoundButton(icon: Icons.close_rounded, onTap: () => Navigator.of(context).pop()),
                   ),
-                  Column(
-                    children: [
-                      SizedBox(height: 74 * sc),
-                      Text(
-                        picked == null
-                            ? _t(lang, '🎁 Pilih 1 hadiah!', '🎁 Pick 1 gift!', '🎁 选一个礼物!')
-                            : _t(lang, '✨ Hadiah baru! ✨', '✨ New gift! ✨', '✨ 新礼物! ✨'),
-                        style: txt(
-                          38 * sc,
-                          color: Colors.white,
-                        ).copyWith(shadows: const [Shadow(color: Color(0xFFFFC107), blurRadius: 16)]),
-                      ),
-                      SizedBox(height: 4 * sc),
-                      Text(
-                        picked == null
-                            ? _t(
-                                lang,
-                                'Hadiah yang tak dipilih akan muncul lagi nanti',
-                                'Gifts you skip come back later',
-                                '没选的礼物以后还会出现',
-                              )
-                            : _t(lang, 'Masuk koleksi Raef!', "Added to Raef's collection!", '已加入Raef的收藏!'),
-                        style: txt(18 * sc, color: Colors.white70),
-                      ),
-                      Expanded(child: picked == null ? _choices(cardW) : _winner(cardW * 1.5)),
-                      if (picked != null)
-                        Padding(
-                          padding: EdgeInsets.only(bottom: 18 * sc),
-                          child: Wrap(
-                            spacing: 18 * sc,
-                            runSpacing: 10 * sc,
-                            alignment: WrapAlignment.center,
-                            children: [
-                              _Pill(
-                                text: _t(lang, 'Lihat koleksi', 'See collection', '看收藏'),
-                                icon: '🏆',
-                                color: Palette.yellow,
-                                onTap: () => Navigator.of(
-                                  context,
-                                ).pushReplacement(MaterialPageRoute(builder: (_) => const CollectionScreen())),
-                              ),
-                              if (st.giftsPending > 0)
-                                _Pill(
-                                  text: _t(
-                                    lang,
-                                    'Pilih lagi (${st.giftsPending})',
-                                    'Pick again (${st.giftsPending})',
-                                    '再选(${st.giftsPending})',
-                                  ),
-                                  icon: '🎁',
-                                  color: Palette.pink,
-                                  onTap: _again,
-                                )
-                              else
-                                _Pill(
-                                  text: _t(lang, 'Teruskan', 'Continue', '继续'),
-                                  icon: '▶️',
-                                  color: Palette.green,
-                                  onTap: () => Navigator.of(context).pop(),
-                                ),
-                            ],
-                          ),
-                        ),
-                    ],
-                  ),
-                  if (picked != null) const Positioned.fill(child: IgnorePointer(child: Confetti())),
+                  if (done) const Positioned.fill(child: IgnorePointer(child: Confetti())),
                 ],
               );
             },
@@ -269,23 +380,29 @@ class _GiftPickScreenState extends State<GiftPickScreen> with TickerProviderStat
     );
   }
 
-  Widget _choices(double cardW) {
+  Widget _boxes(double size) {
     return Center(
-      child: Wrap(
-        spacing: cardW * 0.14,
-        runSpacing: cardW * 0.14,
-        alignment: WrapAlignment.center,
+      child: Row(
+        mainAxisSize: MainAxisSize.min,
         children: [
           for (var i = 0; i < offer.length; i++)
-            AnimatedBuilder(
-              animation: _in,
-              builder: (context, child) {
-                final t = Curves.elasticOut.transform(((_in.value - i * 0.15) / 0.7).clamp(0.0, 1.0));
-                return Transform.scale(scale: t, child: child);
-              },
-              child: Bouncy(
-                onTap: () => _pick(offer[i]),
-                child: GiftCard(gift: offer[i], width: cardW),
+            Padding(
+              padding: EdgeInsets.symmetric(horizontal: size * 0.12),
+              child: AnimatedBuilder(
+                animation: Listenable.merge([_in, _idle]),
+                builder: (context, child) {
+                  final t = Curves.elasticOut.transform(((_in.value - i * 0.15) / 0.7).clamp(0.0, 1.0));
+                  // each box hops in turn, so they look alive and tappable
+                  final hop = sin(((_idle.value * 3 - i) % 3).clamp(0.0, 1.0) * pi);
+                  return Transform.translate(
+                    offset: Offset(0, -hop * size * 0.06),
+                    child: Transform.scale(scale: t, child: child),
+                  );
+                },
+                child: Bouncy(
+                  onTap: () => _pick(i),
+                  child: GiftBox(size: size, colors: _boxColors[i % _boxColors.length]),
+                ),
               ),
             ),
         ],
@@ -293,27 +410,60 @@ class _GiftPickScreenState extends State<GiftPickScreen> with TickerProviderStat
     );
   }
 
-  Widget _winner(double w) {
+  Widget _reveal(double size, BoxConstraints c) {
     final g = picked!;
-    return Center(
-      child: AnimatedBuilder(
-        animation: _win,
-        builder: (context, child) {
-          final t = Curves.elasticOut.transform(_win.value);
-          return Transform.scale(scale: 0.4 + 0.6 * t, child: child);
-        },
-        child: SizedBox(
-          width: w * 1.9,
-          height: w * 1.9,
-          child: Stack(
-            alignment: Alignment.center,
-            children: [
-              Positioned.fill(child: GloryRays(color: GiftRank.light(g.rankIndex), rays: 16)),
-              GiftCard(gift: g, width: w),
-            ],
-          ),
-        ),
-      ),
+    final i = opened!;
+    return AnimatedBuilder(
+      animation: _open,
+      builder: (context, _) {
+        final v = _open.value;
+        final shake = v < 0.28 ? sin(v / 0.28 * pi * 8) * 0.09 * (1 - v / 0.28) : 0.0;
+        final lid = ((v - 0.28) / 0.2).clamp(0.0, 1.0);
+        final grow = Curves.elasticOut.transform(((v - 0.42) / 0.58).clamp(0.0, 1.0));
+        final boxFade = 1 - ((v - 0.48) / 0.2).clamp(0.0, 1.0);
+        final others = 1 - (v / 0.25).clamp(0.0, 1.0);
+        final cardW = min(size * 1.1, c.maxHeight * 0.55);
+        return Stack(
+          alignment: Alignment.center,
+          children: [
+            // the other two boxes sink away (back into the pool)
+            Row(
+              mainAxisSize: MainAxisSize.min,
+              children: [
+                for (var j = 0; j < offer.length; j++)
+                  Padding(
+                    padding: EdgeInsets.symmetric(horizontal: size * 0.12),
+                    child: Opacity(
+                      opacity: j == i ? boxFade : others,
+                      child: Transform.translate(
+                        offset: Offset(0, j == i ? 0 : (1 - others) * size * 0.4),
+                        child: Transform.rotate(
+                          angle: j == i ? shake : 0,
+                          child: GiftBox(size: size, colors: _boxColors[j % _boxColors.length], lid: j == i ? lid : 0),
+                        ),
+                      ),
+                    ),
+                  ),
+              ],
+            ),
+            if (grow > 0)
+              Transform.scale(
+                scale: grow,
+                child: SizedBox(
+                  width: cardW * 2.2,
+                  height: cardW * 2.2,
+                  child: Stack(
+                    alignment: Alignment.center,
+                    children: [
+                      Positioned.fill(child: GloryRays(color: GiftRank.light(g.rankIndex), rays: 16)),
+                      GiftCard(gift: g, width: cardW),
+                    ],
+                  ),
+                ),
+              ),
+          ],
+        );
+      },
     );
   }
 }
@@ -330,56 +480,218 @@ class _Pill extends StatelessWidget {
     return Bouncy(
       onTap: onTap,
       child: Container(
-        padding: EdgeInsets.symmetric(horizontal: 22 * sc, vertical: 12 * sc),
+        padding: EdgeInsets.symmetric(horizontal: 22 * sc, vertical: 10 * sc),
         decoration: BoxDecoration(
           color: color,
           borderRadius: BorderRadius.circular(40),
           border: Border.all(color: Colors.white, width: 3),
           boxShadow: const [BoxShadow(color: Color(0x55000000), blurRadius: 8, offset: Offset(0, 4))],
         ),
-        child: Text('$icon  $text', style: txt(24 * sc, color: Palette.ink)),
+        child: Text('$icon  $text', style: txt(22 * sc, color: Palette.ink)),
       ),
     );
   }
 }
 
-/// Raef's collection: one scene with Raef wearing and using every gift, plus all 20 cards.
+/// Info card for one gift: big picture, name, rank stars and one short line.
+/// Says the name and the line out loud.
+void showGiftInfo(BuildContext context, Gift g, bool owned) {
+  final lang = AppScope.read(context).lang;
+  final name = resolveText(g.name, lang);
+  final line = owned ? resolveText(g.info ?? '', lang) : tr('giftLocked', lang);
+  Sound.I.say([if (owned) Speech(name, lang), if (line.isNotEmpty) Speech(line, lang)]);
+  showDialog<void>(
+    context: context,
+    barrierColor: const Color(0xCC120B30),
+    builder: (ctx) {
+      final size = MediaQuery.sizeOf(ctx);
+      final sc = uiScale(ctx);
+      final h = min(size.height * 0.78, 380.0 * sc.clamp(1.0, 1.4));
+      final w = min(size.width * 0.86, h * 1.75);
+      final r = g.rankIndex;
+      return Center(
+        child: GestureDetector(
+          onTap: () => Navigator.of(ctx).pop(),
+          child: Material(
+            color: Colors.transparent,
+            child: Container(
+              width: w,
+              height: h,
+              padding: EdgeInsets.all(h * 0.06),
+              decoration: BoxDecoration(
+                borderRadius: BorderRadius.circular(h * 0.1),
+                gradient: owned
+                    ? LinearGradient(
+                        begin: Alignment.topLeft,
+                        end: Alignment.bottomRight,
+                        colors: [GiftRank.light(r), GiftRank.dark(r)],
+                      )
+                    : const LinearGradient(colors: [Color(0xFF37305E), Color(0xFF2A2350)]),
+                border: Border.all(color: Colors.white, width: 4),
+                boxShadow: [BoxShadow(color: GiftRank.light(r).withValues(alpha: 0.6), blurRadius: 30)],
+              ),
+              child: Row(
+                children: [
+                  SizedBox(
+                    width: h * 0.82,
+                    height: h * 0.82,
+                    child: Stack(
+                      alignment: Alignment.center,
+                      children: [
+                        if (owned) Positioned.fill(child: GloryRays(color: Colors.white, rays: 12)),
+                        GiftIcon(g, size: h * 0.7, silhouette: !owned),
+                      ],
+                    ),
+                  ),
+                  SizedBox(width: h * 0.05),
+                  Expanded(
+                    child: Column(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      mainAxisAlignment: MainAxisAlignment.center,
+                      children: [
+                        Text(
+                          '${'★' * (r + 1)}  ${GiftRank.name(r, lang)}',
+                          style: txt(h * 0.06, color: Colors.white.withValues(alpha: 0.9)),
+                        ),
+                        SizedBox(height: h * 0.02),
+                        FittedBox(
+                          fit: BoxFit.scaleDown,
+                          alignment: Alignment.centerLeft,
+                          child: Text(
+                            owned ? name : '? ? ?',
+                            style: txt(h * 0.12, color: Colors.white).copyWith(
+                              shadows: const [Shadow(color: Color(0x88000000), blurRadius: 4, offset: Offset(0, 2))],
+                            ),
+                          ),
+                        ),
+                        SizedBox(height: h * 0.04),
+                        Text(line, style: txt(h * 0.07, weight: 500, color: Colors.white)),
+                        SizedBox(height: h * 0.06),
+                        Bouncy(
+                          onTap: () => Sound.I.say([if (owned) Speech(name, lang), Speech(line, lang)]),
+                          child: Container(
+                            padding: EdgeInsets.all(h * 0.03),
+                            decoration: const BoxDecoration(color: Colors.white, shape: BoxShape.circle),
+                            child: Icon(Icons.volume_up_rounded, size: h * 0.09, color: Palette.ink),
+                          ),
+                        ),
+                      ],
+                    ),
+                  ),
+                ],
+              ),
+            ),
+          ),
+        ),
+      );
+    },
+  );
+}
+
+/// Raef's collection: the night-park scene with Raef wearing and using every
+/// gift, filling the screen. Pinch or the +/- buttons zoom; tapping a gift
+/// (on Raef or in the park) opens its info card. All cards are one tap away.
 class CollectionScreen extends StatefulWidget {
   const CollectionScreen({super.key});
   @override
   State<CollectionScreen> createState() => _CollectionScreenState();
 }
 
-class _CollectionScreenState extends State<CollectionScreen> with SingleTickerProviderStateMixin {
+class _CollectionScreenState extends State<CollectionScreen> with TickerProviderStateMixin {
   late final AnimationController _bob = AnimationController(vsync: this, duration: const Duration(milliseconds: 2400))
     ..repeat();
+  final _zoom = TransformationController();
+  late final AnimationController _zoomAnim = AnimationController(
+    vsync: this,
+    duration: const Duration(milliseconds: 350),
+  );
+  Animation<Matrix4>? _zoomTween;
+  Size _view = Size.zero;
+  Size _stage = Size.zero;
+
+  static const maxZoom = 4.0;
+
+  @override
+  void initState() {
+    super.initState();
+    _zoomAnim.addListener(() {
+      if (_zoomTween != null) _zoom.value = _zoomTween!.value;
+    });
+  }
 
   @override
   void dispose() {
     _bob.dispose();
+    _zoom.dispose();
+    _zoomAnim.dispose();
     super.dispose();
   }
 
-  void _show(Gift g, bool owned) {
-    final lang = AppScope.read(context).lang;
-    if (owned) Sound.I.say([Speech(resolveText(g.name, lang), lang)]);
-    showDialog<void>(
+  /// Matrix that shows the stage at [scale] with stage point [focus] in the middle of the screen.
+  Matrix4 _matrixFor(double scale, Offset focus) {
+    var dx = _view.width / 2 - focus.dx * scale;
+    var dy = _view.height / 2 - focus.dy * scale;
+    dx = dx.clamp(_view.width - _stage.width * scale, 0.0);
+    dy = dy.clamp(_view.height - _stage.height * scale, 0.0);
+    return Matrix4.identity()
+      ..translate(dx, dy)
+      ..scale(scale);
+  }
+
+  void _animateTo(Matrix4 m) {
+    _zoomTween = Matrix4Tween(
+      begin: _zoom.value,
+      end: m,
+    ).animate(CurvedAnimation(parent: _zoomAnim, curve: Curves.easeOut));
+    _zoomAnim.forward(from: 0);
+  }
+
+  void _zoomBy(double f) {
+    final m = _zoom.value;
+    final scale = m.getMaxScaleOnAxis();
+    final next = (scale * f).clamp(1.0, maxZoom);
+    // keep the middle of the screen where it is
+    final centre = _zoom.toScene(Offset(_view.width / 2, _view.height / 2));
+    _animateTo(_matrixFor(next, centre));
+  }
+
+  void _reset(Size view, Size stage) {
+    _view = view;
+    _stage = stage;
+    _zoom.value = _matrixFor(1, Offset(stage.width / 2, stage.height / 2));
+  }
+
+  void _openAll(BuildContext context) {
+    final st = AppScope.read(context);
+    showModalBottomSheet<void>(
       context: context,
-      barrierColor: const Color(0xCC120B30),
-      builder: (_) => GestureDetector(
-        onTap: () => Navigator.of(context).pop(),
-        child: Center(
-          child: SizedBox(
-            width: 360,
-            height: 360,
-            child: Stack(
-              alignment: Alignment.center,
-              children: [
-                if (owned) Positioned.fill(child: GloryRays(color: GiftRank.light(g.rankIndex))),
-                GiftCard(gift: g, width: 220, owned: owned),
-              ],
+      isScrollControlled: true,
+      backgroundColor: const Color(0xFF241B52),
+      shape: const RoundedRectangleBorder(borderRadius: BorderRadius.vertical(top: Radius.circular(24))),
+      builder: (ctx) => SizedBox(
+        height: MediaQuery.sizeOf(ctx).height * 0.86,
+        child: Column(
+          children: [
+            Padding(
+              padding: const EdgeInsets.fromLTRB(16, 10, 8, 0),
+              child: Row(
+                children: [
+                  Text('🃏 ${tr('allGifts', st.lang)}', style: txt(22, color: Colors.white)),
+                  const Spacer(),
+                  Text('${st.gifts.length} / ${st.adventure.gifts.length}', style: txt(20, color: Palette.yellow)),
+                  const SizedBox(width: 8),
+                  RoundButton(icon: Icons.close_rounded, size: 40, onTap: () => Navigator.of(ctx).pop()),
+                ],
+              ),
             ),
-          ),
+            Expanded(
+              child: _Grid(
+                all: st.adventure.gifts,
+                owned: st.gifts.toSet(),
+                onTap: (g, owned) => showGiftInfo(ctx, g, owned),
+              ),
+            ),
+          ],
         ),
       ),
     );
@@ -392,104 +704,164 @@ class _CollectionScreenState extends State<CollectionScreen> with SingleTickerPr
     final sc = uiScale(context);
     final all = st.adventure.gifts;
     final owned = all.where((g) => st.gifts.contains(g.id)).toList();
+    final btn = 48 * sc.clamp(1.0, 1.3);
     return Scaffold(
-      body: _TreasureBackground(
-        child: SafeArea(
-          child: Column(
+      backgroundColor: const Color(0xFF0E1B4D),
+      body: LayoutBuilder(
+        builder: (context, c) {
+          // The 2:1 stage covers the whole screen; zooming in goes up to 4x.
+          final view = Size(c.maxWidth, c.maxHeight);
+          final stage = view.width / view.height > _Scene.aspect
+              ? Size(view.width, view.width / _Scene.aspect)
+              : Size(view.height * _Scene.aspect, view.height);
+          if (view != _view || stage != _stage) _reset(view, stage);
+          return Stack(
+            fit: StackFit.expand,
             children: [
-              Padding(
-                padding: EdgeInsets.fromLTRB(12 * sc, 10 * sc, 12 * sc, 6 * sc),
-                child: Row(
-                  children: [
-                    RoundButton(
-                      icon: Icons.arrow_back_rounded,
-                      size: 48 * sc.clamp(1.0, 1.3),
-                      onTap: () => Navigator.of(context).pop(),
+              Positioned.fill(
+                child: InteractiveViewer(
+                  transformationController: _zoom,
+                  constrained: false,
+                  minScale: 1,
+                  maxScale: maxZoom,
+                  boundaryMargin: EdgeInsets.zero,
+                  child: SizedBox.fromSize(
+                    size: stage,
+                    child: _Scene(
+                      owned: owned,
+                      bob: _bob,
+                      onTap: (g) => showGiftInfo(context, g, true),
+                      onRaef: () =>
+                          Sound.I.say([Speech(_t(lang, 'Hai! Ini Ra-iif!', "Hi! I'm Raef!", '你好!我是Raef!'), lang)]),
                     ),
-                    SizedBox(width: 12 * sc),
-                    Expanded(
-                      child: FittedBox(
-                        alignment: Alignment.centerLeft,
-                        fit: BoxFit.scaleDown,
-                        child: Text(
-                          _t(lang, '🏆 Koleksi Raef', "🏆 Raef's Collection", '🏆 Raef的收藏'),
-                          style: txt(26 * sc, color: Colors.white),
-                        ),
-                      ),
-                    ),
-                    Container(
-                      padding: EdgeInsets.symmetric(horizontal: 14 * sc, vertical: 6 * sc),
-                      decoration: BoxDecoration(color: Colors.white12, borderRadius: BorderRadius.circular(30)),
-                      child: Text('${owned.length} / ${all.length}', style: txt(24 * sc, color: Palette.yellow)),
-                    ),
-                    if (st.giftsPending > 0) ...[
-                      SizedBox(width: 10 * sc),
-                      _Pill(
-                        text: '${st.giftsPending}',
-                        icon: '🎁',
-                        color: Palette.pink,
-                        onTap: () =>
-                            Navigator.of(context).push(MaterialPageRoute(builder: (_) => const GiftPickScreen())),
-                      ),
-                    ],
-                  ],
+                  ),
                 ),
               ),
-              Expanded(
-                child: LayoutBuilder(
-                  builder: (context, c) {
-                    final wide = c.maxWidth > c.maxHeight * 1.05;
-                    final scene = _Scene(owned: owned, bob: _bob);
-                    final grid = _Grid(all: all, owned: st.gifts.toSet(), onTap: _show);
-                    if (wide) {
-                      return Row(
-                        children: [
-                          Expanded(flex: 5, child: scene),
-                          Expanded(flex: 4, child: grid),
-                        ],
-                      );
-                    }
-                    return Column(
+              // top bar floats on the night sky
+              Positioned(
+                left: 0,
+                right: 0,
+                top: 0,
+                child: SafeArea(
+                  bottom: false,
+                  child: Padding(
+                    padding: EdgeInsets.fromLTRB(12 * sc, 8 * sc, 12 * sc, 0),
+                    child: Row(
                       children: [
-                        Expanded(flex: 6, child: scene),
-                        Expanded(flex: 4, child: grid),
+                        RoundButton(
+                          icon: Icons.arrow_back_rounded,
+                          size: btn,
+                          onTap: () => Navigator.of(context).pop(),
+                        ),
+                        SizedBox(width: 10 * sc),
+                        Flexible(
+                          child: Container(
+                            padding: EdgeInsets.symmetric(horizontal: 14 * sc, vertical: 6 * sc),
+                            decoration: BoxDecoration(color: Colors.black26, borderRadius: BorderRadius.circular(30)),
+                            child: FittedBox(
+                              fit: BoxFit.scaleDown,
+                              child: Text(
+                                '🏆 ${_t(lang, 'Koleksi Raef', "Raef's Collection", 'Raef的收藏')}  ${owned.length}/${all.length}',
+                                style: txt(22 * sc, color: Colors.white),
+                              ),
+                            ),
+                          ),
+                        ),
+                        const Spacer(),
+                        GiftButton(
+                          pending: st.giftsPending,
+                          size: btn,
+                          onTap: () => st.giftsPending > 0
+                              ? Navigator.of(context).push(MaterialPageRoute(builder: (_) => const GiftPickScreen()))
+                              : Sound.I.say([Speech(giftHint(st), lang)]),
+                        ),
+                        SizedBox(width: 8 * sc),
+                        RoundButton(
+                          icon: Icons.grid_view_rounded,
+                          size: btn,
+                          color: Palette.yellow,
+                          onTap: () => _openAll(context),
+                        ),
                       ],
-                    );
-                  },
+                    ),
+                  ),
                 ),
               ),
+              // zoom buttons for fingers that can't pinch yet
+              Positioned(
+                right: 12 * sc,
+                bottom: 12 * sc,
+                child: SafeArea(
+                  child: Column(
+                    mainAxisSize: MainAxisSize.min,
+                    children: [
+                      RoundButton(icon: Icons.add_rounded, size: btn * 0.9, onTap: () => _zoomBy(1.6)),
+                      SizedBox(height: 8 * sc),
+                      RoundButton(icon: Icons.remove_rounded, size: btn * 0.9, onTap: () => _zoomBy(1 / 1.6)),
+                    ],
+                  ),
+                ),
+              ),
+              if (owned.isEmpty)
+                Positioned(
+                  left: 0,
+                  right: 0,
+                  bottom: 16 * sc,
+                  child: Center(
+                    child: Container(
+                      padding: EdgeInsets.symmetric(horizontal: 16 * sc, vertical: 8 * sc),
+                      decoration: BoxDecoration(color: Colors.black38, borderRadius: BorderRadius.circular(20)),
+                      child: Text(
+                        _t(
+                          lang,
+                          '⭐⭐ = 🎁  Main dan baca untuk kumpul bintang!',
+                          '⭐⭐ = 🎁  Play and read to collect stars!',
+                          '⭐⭐ = 🎁  玩游戏、读书,收集星星!',
+                        ),
+                        style: txt(18 * sc, color: Colors.white),
+                      ),
+                    ),
+                  ),
+                ),
             ],
-          ),
-        ),
+          );
+        },
       ),
     );
   }
 }
 
+/// The night park. A 2:1 stage; the old 4:5 "core" (where gifts.json places
+/// things and Raef stands) sits in the middle, from x = 0.3 to 0.7.
 class _Scene extends StatelessWidget {
-  const _Scene({required this.owned, required this.bob});
+  const _Scene({required this.owned, required this.bob, required this.onTap, required this.onRaef});
   final List<Gift> owned;
   final Animation<double> bob;
+  final void Function(Gift) onTap;
+  final VoidCallback onRaef;
+
+  static const aspect = 2.0;
+  static const coreAspect = 0.8;
 
   @override
   Widget build(BuildContext context) {
     return LayoutBuilder(
       builder: (context, c) {
-        // Fixed 4:5 stage, as big as fits.
-        var h = c.maxHeight;
-        var w = h * 0.8;
-        if (w > c.maxWidth) {
-          w = c.maxWidth;
-          h = w / 0.8;
-        }
-        // place: x = centre (stage width), y = bottom (stage height), s = box size (stage height).
+        final h = c.maxHeight;
+        final w = h * coreAspect; // core width
+        final left = (c.maxWidth - w) / 2;
+        // place: x = centre (core width), y = bottom (stage height), s = box size (stage height).
         Widget placed(Gift g) {
           final p = g.place!;
           final s = (p['s'] as num).toDouble() * h;
           return Positioned(
-            left: (p['x'] as num).toDouble() * w - s / 2,
+            left: left + (p['x'] as num).toDouble() * w - s / 2,
             top: (p['y'] as num).toDouble() * h - s,
-            child: GiftIcon(g, size: s),
+            child: GestureDetector(
+              behavior: HitTestBehavior.opaque,
+              onTap: () => onTap(g),
+              child: GiftIcon(g, size: s),
+            ),
           );
         }
 
@@ -499,54 +871,31 @@ class _Scene extends StatelessWidget {
         final back = onGround.where((g) => (g.place!['y'] as num) <= raefFoot).toList();
         final front = onGround.where((g) => (g.place!['y'] as num) > raefFoot).toList();
         final raefH = h * 0.66;
-        return Center(
-          child: ClipRRect(
-            borderRadius: BorderRadius.circular(28),
-            child: SizedBox(
-              width: w,
-              height: h,
-              child: Stack(
-                clipBehavior: Clip.hardEdge,
-                children: [
-                  // stage: night-time park (drawn by tools/draw_scene.py)
-                  Positioned.fill(child: Image.asset('assets/images/gifts/scene_bg.jpg', fit: BoxFit.cover)),
-                  Positioned(left: 0, right: 0, top: 0, height: h * 0.42, child: const Sparkles(count: 18)),
-                  for (final g in back) placed(g),
-                  AnimatedBuilder(
-                    animation: bob,
-                    builder: (context, child) => Positioned(
-                      left: w / 2 - raefH * RaefDressed.aspect / 2,
-                      top: h * raefFoot - raefH - sin(bob.value * 2 * pi).abs() * h * 0.012,
-                      child: child!,
-                    ),
-                    child: RaefDressed(height: raefH, worn: owned),
-                  ),
-                  for (final g in front) placed(g),
-                  if (owned.isEmpty)
-                    Positioned(
-                      left: 0,
-                      right: 0,
-                      top: h * 0.03,
-                      child: Center(
-                        child: Container(
-                          padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 8),
-                          decoration: BoxDecoration(color: Colors.black26, borderRadius: BorderRadius.circular(20)),
-                          child: Text(
-                            _t(
-                              AppScope.of(context).lang,
-                              'Menangi tempat baru untuk dapat hadiah!',
-                              'Win a new place to get a gift!',
-                              '赢得新地点就能拿礼物!',
-                            ),
-                            style: txt(h * 0.032, color: Colors.white),
-                          ),
-                        ),
-                      ),
-                    ),
-                ],
+        final worn = owned.where((g) => g.wear != null).toList();
+        return Stack(
+          clipBehavior: Clip.hardEdge,
+          children: [
+            Positioned.fill(child: Image.asset('assets/images/gifts/scene_bg.jpg', fit: BoxFit.fill)),
+            Positioned(left: 0, right: 0, top: 0, height: h * 0.42, child: const Sparkles(count: 40)),
+            for (final g in back) placed(g),
+            AnimatedBuilder(
+              animation: bob,
+              builder: (context, child) => Positioned(
+                left: c.maxWidth / 2 - raefH * RaefDressed.aspect / 2,
+                top: h * raefFoot - raefH - sin(bob.value * 2 * pi).abs() * h * 0.012,
+                child: child!,
+              ),
+              child: GestureDetector(
+                behavior: HitTestBehavior.opaque,
+                onTapUp: (d) {
+                  final g = RaefDressed.wornAt(d.localPosition, raefH, worn);
+                  g != null ? onTap(g) : onRaef();
+                },
+                child: RaefDressed(height: raefH, worn: owned),
               ),
             ),
-          ),
+            for (final g in front) placed(g),
+          ],
         );
       },
     );
@@ -563,10 +912,10 @@ class _Grid extends StatelessWidget {
     final sorted = [...all]..sort((a, b) => b.rankIndex.compareTo(a.rankIndex));
     return LayoutBuilder(
       builder: (context, c) {
-        final cols = max(4, (c.maxWidth / 110).floor());
-        final cw = (c.maxWidth - 16 - (cols - 1) * 10) / cols;
+        final cols = max(5, (c.maxWidth / 120).floor());
+        final cw = (c.maxWidth - 24 - (cols - 1) * 10) / cols;
         return SingleChildScrollView(
-          padding: const EdgeInsets.all(8),
+          padding: const EdgeInsets.all(12),
           child: Wrap(
             spacing: 10,
             runSpacing: 10,

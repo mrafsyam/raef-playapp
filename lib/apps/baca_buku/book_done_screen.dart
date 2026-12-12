@@ -8,11 +8,11 @@ import 'package:raef_playapp/core/models.dart';
 import 'package:raef_playapp/core/strings.dart';
 import 'package:raef_playapp/core/theme.dart';
 import 'package:raef_playapp/screens/gift_screens.dart';
+import 'package:raef_playapp/widgets/gift_button.dart';
 import 'package:raef_playapp/widgets/common.dart';
 import 'package:raef_playapp/widgets/raef.dart';
 
 import 'reader_screen.dart';
-import 'shelf_screen.dart';
 
 /// Book finished: Raef celebrates, stars, the gift bar fills, and every 3rd
 /// book a gift is waiting.
@@ -27,6 +27,7 @@ class BookDoneScreen extends StatefulWidget {
 class _BookDoneScreenState extends State<BookDoneScreen> {
   int shown = 0;
   List<int> opened = [];
+  int gain = 0;
   final List<Timer> _timers = [];
 
   @override
@@ -36,6 +37,7 @@ class _BookDoneScreenState extends State<BookDoneScreen> {
       final st = AppScope.read(context);
       final lang = st.lang;
       opened = st.recordBook(widget.book.id, widget.stars);
+      gain = st.lastGain;
       Sound.I.play(Sfx.win);
       final words = [Speech(tr('bookDone', lang), lang)];
       if (opened.isNotEmpty) words.add(Speech(tr('levelOpened', lang), lang));
@@ -126,6 +128,10 @@ class _BookDoneScreenState extends State<BookDoneScreen> {
                                           ),
                                       ],
                                     ),
+                                    if (gain > 0 && shown >= widget.stars) ...[
+                                      SizedBox(height: 6 * sc),
+                                      StarGainChip(gain: gain),
+                                    ],
                                     if (opened.isNotEmpty) ...[
                                       SizedBox(height: 8 * sc),
                                       Container(
@@ -165,7 +171,7 @@ class _BookDoneScreenState extends State<BookDoneScreen> {
                                   ),
                                 )
                               else
-                                const GiftProgress(),
+                                const GiftStarBar(),
                               SizedBox(height: 12 * sc),
                               Row(
                                 mainAxisAlignment: MainAxisAlignment.center,
