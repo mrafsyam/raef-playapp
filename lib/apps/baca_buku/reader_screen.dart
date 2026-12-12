@@ -4,6 +4,7 @@ import 'package:raef_playapp/core/app_state.dart';
 import 'package:raef_playapp/core/audio.dart';
 import 'package:raef_playapp/core/books.dart';
 import 'package:raef_playapp/core/models.dart';
+import 'package:raef_playapp/core/syllables.dart';
 import 'package:raef_playapp/core/theme.dart';
 import 'package:raef_playapp/screens/game_screen.dart';
 import 'package:raef_playapp/widgets/common.dart';
@@ -119,7 +120,13 @@ class _ReaderScreenState extends State<ReaderScreen> {
         child: p.image == null ? const SizedBox() : Image.asset('assets/${p.image}', fit: BoxFit.contain),
       ),
     );
-    final words = _WordsCard(text: _text(st.lang), lang: st.lang, hlStart: hlStart, hlEnd: hlEnd);
+    final words = _WordsCard(
+      text: _text(st.lang),
+      marked: p.syllables is Map ? (p.syllables as Map)[st.lang] as String? : null,
+      lang: st.lang,
+      hlStart: hlStart,
+      hlEnd: hlEnd,
+    );
     return Scaffold(
       body: SkyBackground(
         top: const Color(0xFFFFE3B3),
@@ -205,31 +212,58 @@ class _ReaderScreenState extends State<ReaderScreen> {
   }
 }
 
-/// The page's words. The word being read is highlighted; tap a word to hear it.
+/// The page's words, coloured syllable by syllable (orange, blue, orange...)
+/// so a child sees how each word is spelt. The word being read is
+/// highlighted; tap a word to hear it.
 class _WordsCard extends StatelessWidget {
-  const _WordsCard({required this.text, required this.lang, this.hlStart, this.hlEnd});
+  const _WordsCard({required this.text, required this.lang, this.marked, this.hlStart, this.hlEnd});
   final String text;
   final String lang;
+  final String? marked; // optional hand-made split, e.g. "mor·ning"
   final int? hlStart;
   final int? hlEnd;
+
+  static const syllableColors = [Color(0xFFF2791C), Color(0xFF3E6CC9)];
 
   @override
   Widget build(BuildContext context) {
     final sc = uiScale(context);
     final spans = <InlineSpan>[];
-    for (final m in RegExp(r'\S+|\s+').allMatches(text)) {
-      final w = m.group(0)!;
-      if (w.trim().isEmpty) {
-        spans.add(TextSpan(text: w));
+    final pieces = splitMarked(text, marked, lang);
+    // Group the syllables back into words, keeping each word's place in [text].
+    var pos = 0;
+    var colour = 0;
+    var i = 0;
+    while (i < pieces.length) {
+      if (pieces[i].trim().isEmpty) {
+        spans.add(TextSpan(text: pieces[i]));
+        pos += pieces[i].length;
+        i++;
         continue;
       }
-      final on = hlStart != null && hlEnd != null && m.start < hlEnd! && m.end > hlStart!;
+      final start = pos;
+      final syl = <String>[];
+      while (i < pieces.length && pieces[i].trim().isNotEmpty) {
+        syl.add(pieces[i]);
+        pos += pieces[i].length;
+        i++;
+      }
+      final w = syl.join();
+      final on = hlStart != null && hlEnd != null && start < hlEnd! && pos > hlStart!;
       final clean = w.replaceAll(RegExp(r'''[^\p{L}\p{N}'-]''', unicode: true), '');
+      final tap = clean.isEmpty ? null : (TapGestureRecognizer()..onTap = () => Sound.I.say([Speech(clean, lang)]));
       spans.add(
         TextSpan(
-          text: w,
           style: on ? const TextStyle(backgroundColor: Color(0xFFFFE066)) : null,
-          recognizer: clean.isEmpty ? null : (TapGestureRecognizer()..onTap = () => Sound.I.say([Speech(clean, lang)])),
+          children: [
+            for (final s in syl)
+              TextSpan(
+                text: s,
+                // Punctuation alone keeps the ink colour and does not use up a turn.
+                style: TextStyle(color: _hasLetter(s) ? syllableColors[colour++ % 2] : Palette.ink),
+                recognizer: tap,
+              ),
+          ],
         ),
       );
     }
@@ -253,7 +287,7 @@ class _WordsCard extends StatelessWidget {
                 child: Text.rich(
                   TextSpan(children: spans),
                   textAlign: TextAlign.center,
-                  style: txt(size, weight: 600, height: 1.45),
+                  style: txt(size, weight: 700, height: 1.45),
                 ),
               ),
             ),
@@ -339,3 +373,5 @@ class _NextButtonState extends State<_NextButton> with SingleTickerProviderState
     );
   }
 }
+
+bool _hasLetter(String s) => RegExp(r'\p{L}', unicode: true).hasMatch(s);
