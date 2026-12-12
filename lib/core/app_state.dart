@@ -6,10 +6,11 @@ import 'package:shared_preferences/shared_preferences.dart';
 
 import 'books.dart';
 import 'models.dart';
+import 'puzzles.dart';
 
 /// Settings and progress, saved on the device.
 class AppState extends ChangeNotifier {
-  AppState(this._prefs, this.adventure, [this.library = Library.empty]) {
+  AppState(this._prefs, this.adventure, [this.library = Library.empty, this.puzzles = Puzzles.empty]) {
     lang = _prefs.getString('lang') ?? 'ms';
     music = _prefs.getBool('music') ?? true;
     sfx = _prefs.getBool('sfx') ?? true;
@@ -18,6 +19,7 @@ class AppState extends ChangeNotifier {
     introSeen = _prefs.getBool('introSeen') ?? false;
     speechRate = _prefs.getDouble('speechRate') ?? 0.42;
     gifts = _prefs.getStringList('gifts') ?? [];
+    raefAt = _prefs.getInt('raefAt') ?? 0;
     final s = _prefs.getString('stars');
     if (s != null) {
       stars = (jsonDecode(s) as Map).map((k, v) => MapEntry(k as String, (v as num).toInt()));
@@ -26,11 +28,19 @@ class AppState extends ChangeNotifier {
     if (b != null) {
       bookStars = (jsonDecode(b) as Map).map((k, v) => MapEntry(k as String, (v as num).toInt()));
     }
+    final p = _prefs.getString('puzzleStars');
+    if (p != null) {
+      puzzleStars = (jsonDecode(p) as Map).map((k, v) => MapEntry(k as String, (v as num).toInt()));
+    }
   }
 
   final SharedPreferences _prefs;
   final Adventure adventure;
   final Library library;
+  final Puzzles puzzles;
+
+  /// Brain Teaser + Jom Tulis: best stars per finished item, keyed "maze:ID" / "trace:ID".
+  Map<String, int> puzzleStars = {};
 
   /// Baca Buku: best stars per finished book (read + questions answered).
   Map<String, int> bookStars = {};
@@ -45,6 +55,13 @@ class AppState extends ChangeNotifier {
   Map<String, int> stars = {};
   List<String> gifts = []; // collected gift ids, in the order picked
 
+  /// Map stop where Raef last stood, so he can walk to a newly opened place.
+  int raefAt = 0;
+  void setRaefAt(int i) {
+    raefAt = i;
+    _prefs.setInt('raefAt', i);
+  }
+
   int get totalStars => stars.values.fold(0, (a, b) => a + b);
   int starsFor(String packId) => stars[packId] ?? 0;
 
@@ -57,6 +74,8 @@ class AppState extends ChangeNotifier {
     final last = stops.isEmpty ? null : stops.last;
     if (last != null && totalStars >= last.unlockStars && last.games.every((g) => starsFor(g) > 0)) n++;
     n += booksDone ~/ booksPerGift;
+    n += (mazesDone ~/ puzzlesPerGift) + (tracesDone ~/ puzzlesPerGift);
+    n += (jigsawsDone ~/ puzzlesPerGift) + (wordSearchesDone ~/ puzzlesPerGift) + (shadowsDone ~/ puzzlesPerGift);
     return min(n, adventure.gifts.length);
   }
 
@@ -66,8 +85,14 @@ class AppState extends ChangeNotifier {
   bool bookDone(String id) => bookStars.containsKey(id);
 
   /// A level is open when every book of the levels below it (in this language) is done.
-  bool levelOpen(int level, String lang) =>
-      unlockAll || library.forLang(lang).where((b) => b.level < level).every((b) => bookDone(b.id));
+  /// A level opens when every book below it is done. It stays open once a book in it was read,
+  /// so adding new books to a lower level never locks books a child already reads.
+  bool levelOpen(int level, String lang) {
+    if (unlockAll) return true;
+    final books = library.forLang(lang);
+    if (books.any((b) => b.level == level && bookDone(b.id))) return true;
+    return books.where((b) => b.level < level).every((b) => bookDone(b.id));
+  }
 
   /// Records a finished book. Returns the levels that opened because of it.
   List<int> recordBook(String id, int value) {
@@ -79,6 +104,91 @@ class AppState extends ChangeNotifier {
       notifyListeners();
     }
     return levels.where((l) => levelOpen(l, lang) && !before.contains(l)).toList();
+  }
+
+  /// Every [puzzlesPerGift] finished mazes (or traced words) earn one gift pick.
+  static const puzzlesPerGift = 3;
+  int _countDone(String prefix) => puzzleStars.keys.where((k) => k.startsWith(prefix)).length;
+  int get mazesDone => _countDone('maze:');
+  int get tracesDone => _countDone('trace:');
+  int mazeStars(String id) => puzzleStars['maze:$id'] ?? 0;
+  int get jigsawsDone => _countDone('jig:');
+  int get wordSearchesDone => _countDone('word:');
+  int jigsawStars(String id) => puzzleStars['jig:$id'] ?? 0;
+  int wordStars(String id) => puzzleStars['word:$id'] ?? 0;
+  int get shadowsDone => _countDone('shadow:');
+  int shadowStars(String id) => puzzleStars['shadow:$id'] ?? 0;
+
+  /// A shadow match level is open when every puzzle of the levels below it is done.
+  bool shadowLevelOpen(int level) =>
+      unlockAll || puzzles.shadows.where((m) => m.level < level).every((m) => shadowStars(m.id) > 0);
+
+  List<int> recordShadow(String id, int value) {
+    final levels = {for (final m in puzzles.shadows) m.level}.toList()..sort();
+    final before = levels.where(shadowLevelOpen).toSet();
+    _recordPuzzle('shadow:$id', value);
+    return levels.where((l) => shadowLevelOpen(l) && !before.contains(l)).toList();
+  }
+
+  /// A jigsaw level is open when every picture of the levels below it is done.
+  bool jigsawLevelOpen(int level) =>
+      unlockAll || puzzles.jigsaws.where((m) => m.level < level).every((m) => jigsawStars(m.id) > 0);
+
+  /// A word search level is open when every puzzle below it (in this language) is done.
+  bool wordLevelOpen(int level) =>
+      unlockAll || puzzles.wordSearchesFor(lang).where((m) => m.level < level).every((m) => wordStars(m.id) > 0);
+
+  List<int> recordJigsaw(String id, int value) {
+    final levels = {for (final m in puzzles.jigsaws) m.level}.toList()..sort();
+    final before = levels.where(jigsawLevelOpen).toSet();
+    _recordPuzzle('jig:$id', value);
+    return levels.where((l) => jigsawLevelOpen(l) && !before.contains(l)).toList();
+  }
+
+  List<int> recordWordSearch(String id, int value) {
+    final levels = {for (final m in puzzles.wordSearchesFor(lang)) m.level}.toList()..sort();
+    final before = levels.where(wordLevelOpen).toSet();
+    _recordPuzzle('word:$id', value);
+    return levels.where((l) => wordLevelOpen(l) && !before.contains(l)).toList();
+  }
+
+  int traceStars(String id) => puzzleStars['trace:$id'] ?? 0;
+
+  /// A maze level is open when every maze of the levels below it is done.
+  bool mazeLevelOpen(int level) =>
+      unlockAll || puzzles.mazes.where((m) => m.level < level).every((m) => mazeStars(m.id) > 0);
+
+  /// Records a finished maze. Returns the levels that opened because of it.
+  List<int> recordMaze(String id, int value) {
+    final levels = {for (final m in puzzles.mazes) m.level}.toList()..sort();
+    final before = levels.where(mazeLevelOpen).toSet();
+    _recordPuzzle('maze:$id', value);
+    return levels.where((l) => mazeLevelOpen(l) && !before.contains(l)).toList();
+  }
+
+  void recordTrace(String id, int value) => _recordPuzzle('trace:$id', value);
+
+  void _recordPuzzle(String key, int value) {
+    if (value > (puzzleStars[key] ?? 0)) {
+      puzzleStars[key] = value;
+      _prefs.setString('puzzleStars', jsonEncode(puzzleStars));
+      notifyListeners();
+    }
+  }
+
+  /// The game Raef should play next: the first game with no stars in the
+  /// first open place that has one; otherwise the first game under 3 stars.
+  ({Stop stop, Pack pack})? get nextGame {
+    for (final want in [1, 3]) {
+      for (final s in adventure.stops) {
+        if (!isUnlocked(s)) continue;
+        for (final g in s.games) {
+          final p = adventure.packs[g];
+          if (p != null && starsFor(g) < want) return (stop: s, pack: p);
+        }
+      }
+    }
+    return null;
   }
 
   int get giftsPending => max(0, giftsEarned - gifts.length);
@@ -167,6 +277,10 @@ class AppState extends ChangeNotifier {
     _prefs.remove('stars');
     bookStars = {};
     _prefs.remove('bookStars');
+    puzzleStars = {};
+    _prefs.remove('puzzleStars');
+    raefAt = 0;
+    _prefs.remove('raefAt');
     notifyListeners();
   }
 }

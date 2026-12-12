@@ -11,7 +11,7 @@ import 'package:flutter_tts/flutter_tts.dart';
 import 'app_state.dart';
 import 'models.dart';
 
-enum Sfx { correct, correct2, correct3, correct4, correct5, correct6, wrong, tap, pop, win, star, unlock }
+enum Sfx { correct, correct2, correct3, correct4, correct5, correct6, wrong, tap, pop, win, star, unlock, clack }
 
 /// The different "right answer" jingles; one is picked at random each time.
 const correctSounds = [Sfx.correct, Sfx.correct2, Sfx.correct3, Sfx.correct4, Sfx.correct5, Sfx.correct6];

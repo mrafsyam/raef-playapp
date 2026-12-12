@@ -114,3 +114,28 @@ Books live in `assets/content/books/`. `index.json` lists the levels (1 Mudah,
   Every 3 finished books earn a gift pick (shared with Quick Game).
 - Add the book's picture folder to `pubspec.yaml` assets (a test checks this).
 - `tools/draw_books.py` draws the two sample books and the home tile pictures.
+
+## Brain Teaser mazes and Jom Tulis tracing (assets/content/puzzles)
+
+Made by `python tools/gen_puzzles.py`; edit the lists in that script, or the JSON directly.
+
+- `mazes.json`: `levels` (names) and `mazes`: `{"id","level","cols","rows","seed","goal":"🏫","name":{..},"say":{..}}`.
+  The app builds the maze from cols/rows/seed (always solvable, same on every device) and turns it so
+  the long side follows the screen. Finishing every maze of a level opens the next level.
+- `letters.json`: stroke font. Every capital letter is a list of strokes in writing order and direction,
+  as points on a box 100 units tall (`w` = letter width).
+- `tracing.json`: `rounds` (guide fades each round) and `items`:
+  `{"id","lang":"ms"|"en","level","text":"BA","word":"BAJU","pic":"👕","say":"ba","sayWord":"baju"}`.
+  `text` must appear inside `word` (it is coloured in the picture word). Chinese uses the Malay list for now.
+- Every 3 finished mazes, and every 3 traced items, earn one gift pick (`AppState.puzzlesPerGift`).
+
+### Jigsaw and Word Search (Brain Teaser)
+- `jigsaw.json`: `levels` (cols, rows, ghost opacity: 3×2 25%, 4×3 15%, 4×4 none) and `puzzles` (`id`, `level`, `image` under assets/, `title` {ms,en}, `seed`). The seed fixes where the tabs go, so a picture always cuts the same way. A new jigsaw = an image + one line.
+- `wordsearch.json`: `levels` (4×4, 5×5, 6×6) and `puzzles` per language: `grid` (rows of letters) and `words` (`w`, `pic` emoji, `say`, start `r`,`c`, `dir` "h" or "v"). Words only go right or down and appear once. `tools/gen_puzzles.py` makes them and checks the rules.
+- Progress: prefs `puzzleStars` keys `jig:<id>` and `word:<id>`. Every 3 finished of a type = 1 gift.
+
+### Shadow Match / Padanan Bayang (Brain Teaser)
+- `shadows.json`: `levels` (Tahap 1 age 4: `size` 0.30 of the picture height, `glow` true; Tahap 2 age 5 challenge: size 0.19, no glow) and `puzzles` (`id`, `level`, `scene`, `title` {ms,en}, `items`).
+- Item: `e` emoji (the colour picture; its shadow is the same emoji painted dark), `ms`, `en` words (spoken "Payung, Umbrella!" on a match), `x`,`y` centre as a fraction of the 16:9 picture, `tilt` starting turn in degrees (multiple of 45; 0 in Tahap 1). Pieces turn 45° per tap; a piece within 45° of upright straightens itself on its shadow.
+- Backgrounds are Raf's drawings: `assets/images/shadow/<scene>.webp` (1600×900). Put spots on open areas (mat, grass, road, sky, sand). `tools/gen_puzzles.py` writes the file; the test checks spots don't overlap.
+- Progress: prefs `puzzleStars` key `shadow:<id>`. Every 3 done = 1 gift.

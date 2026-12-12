@@ -4,6 +4,7 @@ import 'package:raef_playapp/core/app_state.dart';
 import 'package:raef_playapp/core/audio.dart';
 import 'package:raef_playapp/core/books.dart';
 import 'package:raef_playapp/core/models.dart';
+import 'package:raef_playapp/core/syllables.dart';
 import 'package:raef_playapp/core/theme.dart';
 import 'package:raef_playapp/screens/game_screen.dart';
 import 'package:raef_playapp/widgets/common.dart';
@@ -112,21 +113,27 @@ class _ReaderScreenState extends State<ReaderScreen> {
     final sc = uiScale(context);
     final p = book.pages[page];
     final last = page == book.pages.length - 1;
-    final picture = ClipRRect(
-      borderRadius: BorderRadius.circular(22 * sc),
-      child: Container(
-        color: Colors.white,
-        child: p.image == null ? const SizedBox() : Image.asset('assets/${p.image}', fit: BoxFit.contain),
-      ),
+    // The picture keeps its own shape (4:3 or wider), with rounded corners.
+    final picture = p.image == null
+        ? const SizedBox()
+        : ClipRRect(
+            borderRadius: BorderRadius.circular(22 * sc),
+            child: Image.asset('assets/${p.image}', fit: BoxFit.contain),
+          );
+    final words = _WordsCard(
+      text: _text(st.lang),
+      marked: p.syllables is Map ? (p.syllables as Map)[st.lang] as String? : null,
+      lang: st.lang,
+      hlStart: hlStart,
+      hlEnd: hlEnd,
     );
-    final words = _WordsCard(text: _text(st.lang), lang: st.lang, hlStart: hlStart, hlEnd: hlEnd);
     return Scaffold(
       body: SkyBackground(
         top: const Color(0xFFFFE3B3),
         bottom: const Color(0xFFFFF6E3),
         child: SafeArea(
           child: Padding(
-            padding: EdgeInsets.all(12 * sc),
+            padding: EdgeInsets.fromLTRB(12 * sc, 8 * sc, 12 * sc, 10 * sc),
             child: Column(
               children: [
                 Row(
@@ -134,7 +141,7 @@ class _ReaderScreenState extends State<ReaderScreen> {
                     RoundButton(
                       icon: Icons.close_rounded,
                       color: Palette.yellow,
-                      size: 52 * sc.clamp(1.0, 1.3),
+                      size: 46 * sc.clamp(1.0, 1.3),
                       onTap: () => Navigator.of(context).pop(),
                     ),
                     SizedBox(width: 12 * sc),
@@ -142,61 +149,54 @@ class _ReaderScreenState extends State<ReaderScreen> {
                       child: _PageDots(total: book.pages.length, index: page),
                     ),
                     SizedBox(width: 12 * sc),
-                    SizedBox(width: 52 * sc.clamp(1.0, 1.3)),
+                    SizedBox(width: 46 * sc.clamp(1.0, 1.3)),
                   ],
                 ),
-                SizedBox(height: 10 * sc),
+                SizedBox(height: 8 * sc),
+                // Like an open book: the picture on the left, the words and
+                // the page buttons on the right.
                 Expanded(
-                  child: LayoutBuilder(
-                    builder: (context, c) {
-                      final wide = c.maxWidth > c.maxHeight * 1.1;
-                      if (wide) {
-                        return Row(
+                  child: Row(
+                    children: [
+                      Expanded(flex: 6, child: Center(child: picture)),
+                      SizedBox(width: 12 * sc),
+                      Expanded(
+                        flex: 4,
+                        child: Column(
                           children: [
-                            Expanded(
-                              flex: 6,
-                              child: Center(
-                                child: AspectRatio(aspectRatio: 4 / 3, child: picture),
-                              ),
+                            Expanded(child: words),
+                            SizedBox(height: 10 * sc),
+                            Row(
+                              mainAxisAlignment: MainAxisAlignment.spaceEvenly,
+                              children: [
+                                Opacity(
+                                  opacity: page == 0 ? 0.35 : 1,
+                                  child: RoundButton(
+                                    icon: Icons.arrow_back_rounded,
+                                    color: Palette.yellow,
+                                    size: 56 * sc.clamp(1.0, 1.3),
+                                    onTap: page == 0 ? null : () => _go(-1),
+                                  ),
+                                ),
+                                RoundButton(
+                                  icon: Icons.volume_up_rounded,
+                                  color: const Color(0xFFC8F0C0),
+                                  size: 56 * sc.clamp(1.0, 1.3),
+                                  onTap: _read,
+                                ),
+                                _NextButton(
+                                  glow: readDone,
+                                  last: last,
+                                  size: 56 * sc.clamp(1.0, 1.3),
+                                  onTap: () => _go(1),
+                                ),
+                              ],
                             ),
-                            SizedBox(width: 12 * sc),
-                            Expanded(flex: 4, child: words),
                           ],
-                        );
-                      }
-                      return Column(
-                        children: [
-                          AspectRatio(aspectRatio: 4 / 3, child: picture),
-                          SizedBox(height: 12 * sc),
-                          Expanded(child: words),
-                        ],
-                      );
-                    },
-                  ),
-                ),
-                SizedBox(height: 12 * sc),
-                Row(
-                  mainAxisAlignment: MainAxisAlignment.center,
-                  children: [
-                    Opacity(
-                      opacity: page == 0 ? 0.35 : 1,
-                      child: RoundButton(
-                        icon: Icons.arrow_back_rounded,
-                        color: Palette.yellow,
-                        size: 72 * sc.clamp(1.0, 1.3),
-                        onTap: page == 0 ? null : () => _go(-1),
+                        ),
                       ),
-                    ),
-                    SizedBox(width: 28 * sc),
-                    RoundButton(
-                      icon: Icons.volume_up_rounded,
-                      color: const Color(0xFFC8F0C0),
-                      size: 72 * sc.clamp(1.0, 1.3),
-                      onTap: _read,
-                    ),
-                    SizedBox(width: 28 * sc),
-                    _NextButton(glow: readDone, last: last, size: 72 * sc.clamp(1.0, 1.3), onTap: () => _go(1)),
-                  ],
+                    ],
+                  ),
                 ),
               ],
             ),
@@ -207,31 +207,58 @@ class _ReaderScreenState extends State<ReaderScreen> {
   }
 }
 
-/// The page's words. The word being read is highlighted; tap a word to hear it.
+/// The page's words, coloured syllable by syllable (orange, blue, orange...)
+/// so a child sees how each word is spelt. The word being read is
+/// highlighted; tap a word to hear it.
 class _WordsCard extends StatelessWidget {
-  const _WordsCard({required this.text, required this.lang, this.hlStart, this.hlEnd});
+  const _WordsCard({required this.text, required this.lang, this.marked, this.hlStart, this.hlEnd});
   final String text;
   final String lang;
+  final String? marked; // optional hand-made split, e.g. "mor·ning"
   final int? hlStart;
   final int? hlEnd;
+
+  static const syllableColors = [Color(0xFFF2791C), Color(0xFF3E6CC9)];
 
   @override
   Widget build(BuildContext context) {
     final sc = uiScale(context);
     final spans = <InlineSpan>[];
-    for (final m in RegExp(r'\S+|\s+').allMatches(text)) {
-      final w = m.group(0)!;
-      if (w.trim().isEmpty) {
-        spans.add(TextSpan(text: w));
+    final pieces = splitMarked(text, marked, lang);
+    // Group the syllables back into words, keeping each word's place in [text].
+    var pos = 0;
+    var colour = 0;
+    var i = 0;
+    while (i < pieces.length) {
+      if (pieces[i].trim().isEmpty) {
+        spans.add(TextSpan(text: pieces[i]));
+        pos += pieces[i].length;
+        i++;
         continue;
       }
-      final on = hlStart != null && hlEnd != null && m.start < hlEnd! && m.end > hlStart!;
+      final start = pos;
+      final syl = <String>[];
+      while (i < pieces.length && pieces[i].trim().isNotEmpty) {
+        syl.add(pieces[i]);
+        pos += pieces[i].length;
+        i++;
+      }
+      final w = syl.join();
+      final on = hlStart != null && hlEnd != null && start < hlEnd! && pos > hlStart!;
       final clean = w.replaceAll(RegExp(r'''[^\p{L}\p{N}'-]''', unicode: true), '');
+      final tap = clean.isEmpty ? null : (TapGestureRecognizer()..onTap = () => Sound.I.say([Speech(clean, lang)]));
       spans.add(
         TextSpan(
-          text: w,
           style: on ? const TextStyle(backgroundColor: Color(0xFFFFE066)) : null,
-          recognizer: clean.isEmpty ? null : (TapGestureRecognizer()..onTap = () => Sound.I.say([Speech(clean, lang)])),
+          children: [
+            for (final s in syl)
+              TextSpan(
+                text: s,
+                // Punctuation alone keeps the ink colour and does not use up a turn.
+                style: TextStyle(color: _hasLetter(s) ? syllableColors[colour++ % 2] : Palette.ink),
+                recognizer: tap,
+              ),
+          ],
         ),
       );
     }
@@ -255,7 +282,7 @@ class _WordsCard extends StatelessWidget {
                 child: Text.rich(
                   TextSpan(children: spans),
                   textAlign: TextAlign.center,
-                  style: txt(size, weight: 600, height: 1.45),
+                  style: txt(size, weight: 700, height: 1.45),
                 ),
               ),
             ),
@@ -341,3 +368,5 @@ class _NextButtonState extends State<_NextButton> with SingleTickerProviderState
     );
   }
 }
+
+bool _hasLetter(String s) => RegExp(r'\p{L}', unicode: true).hasMatch(s);

@@ -1,0 +1,254 @@
+{
+  "id": "kolam",
+  "level": 1,
+  "title": {
+    "ms": "Raef Pergi Berenang",
+    "en": "Raef Goes Swimming"
+  },
+  "cover": "images/books/kolam/cover.webp",
+  "pages": [
+    {
+      "image": "images/books/kolam/p01.webp",
+      "text": {
+        "ms": "Hari ini Raef pergi ke kolam renang.",
+        "en": "Today Raef goes to the swimming pool."
+      },
+      "syllables": {
+        "en": "To·day Ra·ef goes to the swim·ming pool."
+      }
+    },
+    {
+      "image": "images/books/kolam/p02.webp",
+      "text": {
+        "ms": "Raef pakai baju renang dan cermin mata renang.",
+        "en": "Raef puts on his swimsuit and goggles."
+      },
+      "syllables": {
+        "en": "Ra·ef puts on his swim·suit and gog·gles."
+      }
+    },
+    {
+      "image": "images/books/kolam/p03.webp",
+      "text": {
+        "ms": "Papa pakaikan pelampung di tangan Raef.",
+        "en": "Papa puts armbands on Raef's arms."
+      },
+      "syllables": {
+        "en": "Pa·pa puts arm·bands on Ra·ef's arms."
+      }
+    },
+    {
+      "image": "images/books/kolam/p04.webp",
+      "text": {
+        "ms": "Raef masuk air perlahan-lahan. Sejuknya!",
+        "en": "Raef gets in the water slowly. So cold!"
+      },
+      "syllables": {
+        "en": "Ra·ef gets in the wa·ter slow·ly. So cold!"
+      }
+    },
+    {
+      "image": "images/books/kolam/p05.webp",
+      "text": {
+        "ms": "Raef tendang kaki. Splash, splash!",
+        "en": "Raef kicks his legs. Splash, splash!"
+      },
+      "syllables": {
+        "en": "Ra·ef kicks his legs. Splash, splash!"
+      }
+    },
+    {
+      "image": "images/books/kolam/p06.webp",
+      "text": {
+        "ms": "Papa pegang Raef. Raef terapung!",
+        "en": "Papa holds Raef. Raef floats!"
+      },
+      "syllables": {
+        "en": "Pa·pa holds Ra·ef. Ra·ef floats!"
+      }
+    },
+    {
+      "image": "images/books/kolam/p07.webp",
+      "text": {
+        "ms": "Raef tiup buih dalam air. Blub, blub!",
+        "en": "Raef blows bubbles in the water. Blub, blub!"
+      },
+      "syllables": {
+        "en": "Ra·ef blows bub·bles in the wa·ter. Blub, blub!"
+      }
+    },
+    {
+      "image": "images/books/kolam/p08.webp",
+      "text": {
+        "ms": "Raef main gelongsor air. Wiii!",
+        "en": "Raef goes down the water slide. Wheee!"
+      },
+      "syllables": {
+        "en": "Ra·ef goes down the wa·ter slide. Wheee!"
+      }
+    },
+    {
+      "image": "images/books/kolam/p09.webp",
+      "text": {
+        "ms": "Raef lap badan dengan tuala.",
+        "en": "Raef dries off with a towel."
+      },
+      "syllables": {
+        "en": "Ra·ef dries off with a tow·el."
+      }
+    },
+    {
+      "image": "images/books/kolam/p10.webp",
+      "text": {
+        "ms": "Raef lapar. Jom makan!",
+        "en": "Raef is hungry. Let's eat!"
+      },
+      "syllables": {
+        "en": "Ra·ef is hun·gry. Let's eat!"
+      }
+    }
+  ],
+  "questions": [
+    {
+      "instruction": {
+        "ms": "Papa pakaikan apa di tangan Raef?",
+        "en": "What does Papa put on Raef's arms?"
+      },
+      "prompt": {
+        "image": "images/books/kolam/p03.webp"
+      },
+      "options": [
+        {
+          "emoji": "⌚",
+          "sub": {
+            "ms": "jam",
+            "en": "watch"
+          }
+        },
+        {
+          "emoji": "🧤",
+          "sub": {
+            "ms": "sarung tangan",
+            "en": "gloves"
+          }
+        },
+        {
+          "emoji": "🛟",
+          "sub": {
+            "ms": "pelampung",
+            "en": "armbands"
+          }
+        }
+      ],
+      "optionSay": [
+        {
+          "ms": "jam",
+          "en": "watch"
+        },
+        {
+          "ms": "sarung tangan",
+          "en": "gloves"
+        },
+        {
+          "ms": "pelampung",
+          "en": "armbands"
+        }
+      ],
+      "answer": 2
+    },
+    {
+      "instruction": {
+        "ms": "Air kolam rasa macam mana?",
+        "en": "How does the pool water feel?"
+      },
+      "prompt": {
+        "image": "images/books/kolam/p04.webp"
+      },
+      "options": [
+        {
+          "emoji": "🥶",
+          "sub": {
+            "ms": "sejuk",
+            "en": "cold"
+          }
+        },
+        {
+          "emoji": "🔥",
+          "sub": {
+            "ms": "panas",
+            "en": "hot"
+          }
+        },
+        {
+          "emoji": "🍯",
+          "sub": {
+            "ms": "melekit",
+            "en": "sticky"
+          }
+        }
+      ],
+      "optionSay": [
+        {
+          "ms": "sejuk",
+          "en": "cold"
+        },
+        {
+          "ms": "panas",
+          "en": "hot"
+        },
+        {
+          "ms": "melekit",
+          "en": "sticky"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "instruction": {
+        "ms": "Raef tiup apa dalam air?",
+        "en": "What does Raef blow in the water?"
+      },
+      "prompt": {
+        "image": "images/books/kolam/p07.webp"
+      },
+      "options": [
+        {
+          "emoji": "🎈",
+          "sub": {
+            "ms": "belon",
+            "en": "balloon"
+          }
+        },
+        {
+          "emoji": "🫧",
+          "sub": {
+            "ms": "buih",
+            "en": "bubbles"
+          }
+        },
+        {
+          "emoji": "🕯️",
+          "sub": {
+            "ms": "lilin",
+            "en": "candle"
+          }
+        }
+      ],
+      "optionSay": [
+        {
+          "ms": "belon",
+          "en": "balloon"
+        },
+        {
+          "ms": "buih",
+          "en": "bubbles"
+        },
+        {
+          "ms": "lilin",
+          "en": "candle"
+        }
+      ],
+      "answer": 1
+    }
+  ]
+}

@@ -1,0 +1,255 @@
+{
+  "id": "genting",
+  "level": 3,
+  "ready": false,
+  "title": {
+    "ms": "Raef ke Genting Highlands",
+    "en": "Raef Goes to Genting Highlands"
+  },
+  "cover": "images/books/genting/cover.webp",
+  "pages": [
+    {
+      "image": "images/books/genting/p01.webp",
+      "text": {
+        "ms": "Raef dan Papa pergi ke Genting Highlands. Genting ada di atas gunung.",
+        "en": "Raef and Papa go to Genting Highlands. Genting is on top of a mountain."
+      },
+      "syllables": {
+        "en": "Ra·ef and Pa·pa go to Gen·ting High·lands. Gen·ting is on top of a moun·tain."
+      }
+    },
+    {
+      "image": "images/books/genting/p02.webp",
+      "text": {
+        "ms": "Jalan ke atas bengkang-bengkok. Raef nampak hutan yang hijau.",
+        "en": "The road up winds round and round. Raef sees the green forest."
+      },
+      "syllables": {
+        "en": "The road up winds round and round. Ra·ef sees the green for·est."
+      }
+    },
+    {
+      "image": "images/books/genting/p03.webp",
+      "text": {
+        "ms": "Mereka naik kereta kabel Awana Skyway. Kereta kabel bergerak tinggi di atas pokok.",
+        "en": "They ride the Awana Skyway cable car. It glides high above the trees."
+      },
+      "syllables": {
+        "en": "They ride the A·wa·na Sky·way ca·ble car. It glides high a·bove the trees."
+      }
+    },
+    {
+      "image": "images/books/genting/p04.webp",
+      "text": {
+        "ms": "Di luar, ada kabus putih. Raef rasa macam terbang dalam awan!",
+        "en": "Outside, there is white fog. Raef feels like he is flying in the clouds!"
+      },
+      "syllables": {
+        "en": "Out·side, there is white fog. Ra·ef feels like he is fly·ing in the clouds!"
+      }
+    },
+    {
+      "image": "images/books/genting/p05.webp",
+      "text": {
+        "ms": "Di atas gunung, udara sejuk. Raef pakai baju sejuk.",
+        "en": "On the mountain, the air is cold. Raef puts on his jacket."
+      },
+      "syllables": {
+        "en": "On the moun·tain, the air is cold. Ra·ef puts on his jack·et."
+      }
+    },
+    {
+      "image": "images/books/genting/p06.webp",
+      "text": {
+        "ms": "Mereka pergi ke ladang strawberi. Raef petik strawberi yang merah.",
+        "en": "They visit a strawberry farm. Raef picks red strawberries."
+      },
+      "syllables": {
+        "en": "They vis·it a straw·ber·ry farm. Ra·ef picks red straw·ber·ries."
+      }
+    },
+    {
+      "image": "images/books/genting/p07.webp",
+      "text": {
+        "ms": "Mereka pergi ke taman tema. Raef naik kereta api kecil. Chuk, chuk!",
+        "en": "They go to the theme park. Raef rides a little train. Choo, choo!"
+      },
+      "syllables": {
+        "en": "They go to the theme park. Ra·ef rides a lit·tle train. Choo, choo!"
+      }
+    },
+    {
+      "image": "images/books/genting/p08.webp",
+      "text": {
+        "ms": "Hujan renyai-renyai turun. Papa buka payung besar.",
+        "en": "A light rain starts to fall. Papa opens a big umbrella."
+      },
+      "syllables": {
+        "en": "A light rain starts to fall. Pa·pa o·pens a big um·brel·la."
+      }
+    },
+    {
+      "image": "images/books/genting/p09.webp",
+      "text": {
+        "ms": "Mereka minum coklat panas. Tangan Raef jadi hangat.",
+        "en": "They drink hot chocolate. Raef's hands get warm."
+      },
+      "syllables": {
+        "en": "They drink hot cho·co·late. Ra·ef's hands get warm."
+      }
+    },
+    {
+      "image": "images/books/genting/p10.webp",
+      "text": {
+        "ms": "Kereta kabel bawa mereka turun. \"Selamat tinggal, Genting!\"",
+        "en": "The cable car takes them back down. \"Goodbye, Genting!\""
+      },
+      "syllables": {
+        "en": "The ca·ble car takes them back down. \"Good·bye, Gen·ting!\""
+      }
+    }
+  ],
+  "questions": [
+    {
+      "instruction": {
+        "ms": "Mereka naik apa ke atas gunung?",
+        "en": "What did they ride up the mountain?"
+      },
+      "prompt": {
+        "image": "images/books/genting/p03.webp"
+      },
+      "options": [
+        {
+          "emoji": "🚢",
+          "sub": {
+            "ms": "kapal",
+            "en": "ship"
+          }
+        },
+        {
+          "emoji": "🚡",
+          "sub": {
+            "ms": "kereta kabel",
+            "en": "cable car"
+          }
+        },
+        {
+          "emoji": "🚀",
+          "sub": {
+            "ms": "roket",
+            "en": "rocket"
+          }
+        }
+      ],
+      "optionSay": [
+        {
+          "ms": "kapal",
+          "en": "ship"
+        },
+        {
+          "ms": "kereta kabel",
+          "en": "cable car"
+        },
+        {
+          "ms": "roket",
+          "en": "rocket"
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "instruction": {
+        "ms": "Cuaca di atas gunung macam mana?",
+        "en": "What is the weather like on the mountain?"
+      },
+      "prompt": {
+        "image": "images/books/genting/p05.webp"
+      },
+      "options": [
+        {
+          "emoji": "🥶",
+          "sub": {
+            "ms": "sejuk",
+            "en": "cold"
+          }
+        },
+        {
+          "emoji": "🥵",
+          "sub": {
+            "ms": "panas terik",
+            "en": "very hot"
+          }
+        },
+        {
+          "emoji": "🌪️",
+          "sub": {
+            "ms": "ribut",
+            "en": "stormy"
+          }
+        }
+      ],
+      "optionSay": [
+        {
+          "ms": "sejuk",
+          "en": "cold"
+        },
+        {
+          "ms": "panas terik",
+          "en": "very hot"
+        },
+        {
+          "ms": "ribut",
+          "en": "stormy"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "instruction": {
+        "ms": "Raef petik buah apa?",
+        "en": "What fruit did Raef pick?"
+      },
+      "prompt": {
+        "image": "images/books/genting/p06.webp"
+      },
+      "options": [
+        {
+          "emoji": "🍍",
+          "sub": {
+            "ms": "nanas",
+            "en": "pineapple"
+          }
+        },
+        {
+          "emoji": "🥭",
+          "sub": {
+            "ms": "mangga",
+            "en": "mango"
+          }
+        },
+        {
+          "emoji": "🍓",
+          "sub": {
+            "ms": "strawberi",
+            "en": "strawberry"
+          }
+        }
+      ],
+      "optionSay": [
+        {
+          "ms": "nanas",
+          "en": "pineapple"
+        },
+        {
+          "ms": "mangga",
+          "en": "mango"
+        },
+        {
+          "ms": "strawberi",
+          "en": "strawberry"
+        }
+      ],
+      "answer": 2
+    }
+  ]
+}

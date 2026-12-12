@@ -1,0 +1,255 @@
+{
+  "id": "cyberjaya",
+  "level": 2,
+  "ready": false,
+  "title": {
+    "ms": "Raef ke Rumah Sepupu",
+    "en": "Raef Visits His Cousins"
+  },
+  "cover": "images/books/cyberjaya/cover.webp",
+  "pages": [
+    {
+      "image": "images/books/cyberjaya/p01.webp",
+      "text": {
+        "ms": "Raef dan Papa naik kereta ke Cyberjaya.",
+        "en": "Raef and Papa drive to Cyberjaya."
+      },
+      "syllables": {
+        "en": "Ra·ef and Pa·pa drive to Cy·ber·ja·ya."
+      }
+    },
+    {
+      "image": "images/books/cyberjaya/p02.webp",
+      "text": {
+        "ms": "Sepupu Raef tinggal di apartmen Lakefront Cyberjaya.",
+        "en": "Raef's cousins live at Lakefront Cyberjaya apartments."
+      },
+      "syllables": {
+        "en": "Ra·ef's cou·sins live at Lake·front Cy·ber·ja·ya a·part·ments."
+      }
+    },
+    {
+      "image": "images/books/cyberjaya/p03.webp",
+      "text": {
+        "ms": "Mereka naik lif ke tingkat atas. Ting!",
+        "en": "They take the lift up high. Ding!"
+      },
+      "syllables": {
+        "en": "They take the lift up high. Ding!"
+      }
+    },
+    {
+      "image": "images/books/cyberjaya/p04.webp",
+      "text": {
+        "ms": "\"Raef dah sampai!\" Sepupu Raef gembira.",
+        "en": "\"Raef is here!\" His cousins are happy."
+      },
+      "syllables": {
+        "en": "\"Ra·ef is here!\" His cou·sins are hap·py."
+      }
+    },
+    {
+      "image": "images/books/cyberjaya/p05.webp",
+      "text": {
+        "ms": "Dari tingkap, Raef nampak tasik yang besar.",
+        "en": "From the window, Raef sees a big lake."
+      },
+      "syllables": {
+        "en": "From the win·dow, Ra·ef sees a big lake."
+      }
+    },
+    {
+      "image": "images/books/cyberjaya/p06.webp",
+      "text": {
+        "ms": "Mereka turun ke taman permainan.",
+        "en": "They go down to the playground."
+      },
+      "syllables": {
+        "en": "They go down to the play·ground."
+      }
+    },
+    {
+      "image": "images/books/cyberjaya/p07.webp",
+      "text": {
+        "ms": "Raef dan sepupu main kejar-kejar.",
+        "en": "Raef and his cousins play tag."
+      },
+      "syllables": {
+        "en": "Ra·ef and his cou·sins play tag."
+      }
+    },
+    {
+      "image": "images/books/cyberjaya/p08.webp",
+      "text": {
+        "ms": "Kemudian mereka berenang di kolam apartmen.",
+        "en": "Then they swim in the apartment pool."
+      },
+      "syllables": {
+        "en": "Then they swim in the a·part·ment pool."
+      }
+    },
+    {
+      "image": "images/books/cyberjaya/p09.webp",
+      "text": {
+        "ms": "Mak cik hidang mi goreng. Semua makan bersama.",
+        "en": "Auntie serves fried noodles. Everyone eats together."
+      },
+      "syllables": {
+        "en": "Aun·tie serves fried noo·dles. Ev·ery·one eats to·ge·ther."
+      }
+    },
+    {
+      "image": "images/books/cyberjaya/p10.webp",
+      "text": {
+        "ms": "\"Bye-bye! Jumpa lagi!\" Raef melambai.",
+        "en": "\"Bye-bye! See you again!\" Raef waves."
+      },
+      "syllables": {
+        "en": "\"Bye-bye! See you a·gain!\" Ra·ef waves."
+      }
+    }
+  ],
+  "questions": [
+    {
+      "instruction": {
+        "ms": "Raef nampak apa dari tingkap?",
+        "en": "What did Raef see from the window?"
+      },
+      "prompt": {
+        "image": "images/books/cyberjaya/p05.webp"
+      },
+      "options": [
+        {
+          "emoji": "🏜️",
+          "sub": {
+            "ms": "padang pasir",
+            "en": "desert"
+          }
+        },
+        {
+          "emoji": "🏞️",
+          "sub": {
+            "ms": "tasik",
+            "en": "lake"
+          }
+        },
+        {
+          "emoji": "🌋",
+          "sub": {
+            "ms": "gunung berapi",
+            "en": "volcano"
+          }
+        }
+      ],
+      "optionSay": [
+        {
+          "ms": "padang pasir",
+          "en": "desert"
+        },
+        {
+          "ms": "tasik",
+          "en": "lake"
+        },
+        {
+          "ms": "gunung berapi",
+          "en": "volcano"
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "instruction": {
+        "ms": "Mereka naik apa ke tingkat atas?",
+        "en": "How did they go up?"
+      },
+      "prompt": {
+        "image": "images/books/cyberjaya/p03.webp"
+      },
+      "options": [
+        {
+          "emoji": "🚁",
+          "sub": {
+            "ms": "helikopter",
+            "en": "helicopter"
+          }
+        },
+        {
+          "emoji": "🪜",
+          "sub": {
+            "ms": "tangga kayu",
+            "en": "ladder"
+          }
+        },
+        {
+          "emoji": "🛗",
+          "sub": {
+            "ms": "lif",
+            "en": "lift"
+          }
+        }
+      ],
+      "optionSay": [
+        {
+          "ms": "helikopter",
+          "en": "helicopter"
+        },
+        {
+          "ms": "tangga kayu",
+          "en": "ladder"
+        },
+        {
+          "ms": "lif",
+          "en": "lift"
+        }
+      ],
+      "answer": 2
+    },
+    {
+      "instruction": {
+        "ms": "Mak cik hidang apa?",
+        "en": "What did Auntie serve?"
+      },
+      "prompt": {
+        "image": "images/books/cyberjaya/p09.webp"
+      },
+      "options": [
+        {
+          "emoji": "🍜",
+          "sub": {
+            "ms": "mi goreng",
+            "en": "fried noodles"
+          }
+        },
+        {
+          "emoji": "🍣",
+          "sub": {
+            "ms": "sushi",
+            "en": "sushi"
+          }
+        },
+        {
+          "emoji": "🌭",
+          "sub": {
+            "ms": "hot dog",
+            "en": "hot dog"
+          }
+        }
+      ],
+      "optionSay": [
+        {
+          "ms": "mi goreng",
+          "en": "fried noodles"
+        },
+        {
+          "ms": "sushi",
+          "en": "sushi"
+        },
+        {
+          "ms": "hot dog",
+          "en": "hot dog"
+        }
+      ],
+      "answer": 0
+    }
+  ]
+}

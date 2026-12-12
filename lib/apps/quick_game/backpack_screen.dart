@@ -28,7 +28,7 @@ class BackpackScreen extends StatelessWidget {
         bottom: const Color(0xFFB5E8C5),
         child: SafeArea(
           child: Padding(
-            padding: EdgeInsets.all(12 * sc),
+            padding: EdgeInsets.fromLTRB(12 * sc, 8 * sc, 12 * sc, 12 * sc),
             child: Column(
               children: [
                 Row(
@@ -36,23 +36,28 @@ class BackpackScreen extends StatelessWidget {
                     RoundButton(
                       icon: Icons.home_rounded,
                       color: Palette.yellow,
+                      size: 48 * sc.clamp(1.0, 1.3),
                       onTap: () => Navigator.of(context).pop(),
                     ),
                     SizedBox(width: 12 * sc),
+                    Text('🎒 ${tr('backpack', st.lang)}', style: txt(24 * sc, color: Colors.white)),
+                    SizedBox(width: 12 * sc),
                     Expanded(
-                      child: Text(
-                        '🎒 ${tr('backpack', st.lang)}',
-                        maxLines: 1,
-                        overflow: TextOverflow.ellipsis,
-                        style: txt(26 * sc, color: Colors.white),
+                      child: Align(
+                        alignment: Alignment.centerLeft,
+                        child: RaefGuide(
+                          message: tr('backpackHint', st.lang),
+                          compact: true,
+                          maxLines: 2,
+                          avatarSize: 46 * sc.clamp(1.0, 1.3),
+                        ),
                       ),
                     ),
-                    Text('$got/${packs.length}', style: txt(24 * sc, color: Colors.white)),
+                    SizedBox(width: 8 * sc),
+                    Text('$got/${packs.length}', style: txt(22 * sc, color: Colors.white)),
                   ],
                 ),
                 SizedBox(height: 10 * sc),
-                RaefGuide(message: tr('backpackHint', st.lang)),
-                SizedBox(height: 12 * sc),
                 Expanded(
                   child: Container(
                     decoration: BoxDecoration(

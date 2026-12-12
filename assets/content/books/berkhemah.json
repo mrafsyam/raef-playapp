@@ -1,0 +1,255 @@
+{
+  "id": "berkhemah",
+  "level": 3,
+  "ready": false,
+  "title": {
+    "ms": "Raef Pergi Berkhemah",
+    "en": "Raef Goes Camping"
+  },
+  "cover": "images/books/berkhemah/cover.webp",
+  "pages": [
+    {
+      "image": "images/books/berkhemah/p01.webp",
+      "text": {
+        "ms": "Raef dan Papa pergi berkhemah dekat air terjun. Di sekeliling ada hutan hijau.",
+        "en": "Raef and Papa go camping near a waterfall. All around is green jungle."
+      },
+      "syllables": {
+        "en": "Ra·ef and Pa·pa go camp·ing near a wa·ter·fall. All a·round is green jun·gle."
+      }
+    },
+    {
+      "image": "images/books/berkhemah/p02.webp",
+      "text": {
+        "ms": "Mereka pasang khemah bersama-sama. Raef tolong pegang tiang.",
+        "en": "They put up the tent together. Raef helps hold the pole."
+      },
+      "syllables": {
+        "en": "They put up the tent to·ge·ther. Ra·ef helps hold the pole."
+      }
+    },
+    {
+      "image": "images/books/berkhemah/p03.webp",
+      "text": {
+        "ms": "Tiba-tiba hujan turun dengan lebat. Cepat, masuk khemah!",
+        "en": "Suddenly, heavy rain falls. Quick, into the tent!"
+      },
+      "syllables": {
+        "en": "Sud·den·ly, hea·vy rain falls. Quick, in·to the tent!"
+      }
+    },
+    {
+      "image": "images/books/berkhemah/p04.webp",
+      "text": {
+        "ms": "Tik tik tik, bunyi hujan atas khemah. Raef dan Papa selamat dan kering.",
+        "en": "Tap tap tap goes the rain on the tent. Raef and Papa stay safe and dry."
+      },
+      "syllables": {
+        "en": "Tap tap tap goes the rain on the tent. Ra·ef and Pa·pa stay safe and dry."
+      }
+    },
+    {
+      "image": "images/books/berkhemah/p05.webp",
+      "text": {
+        "ms": "Hujan sudah berhenti. Papa susun meja dan pasang lampu.",
+        "en": "The rain stops. Papa sets up the table and hangs a light."
+      },
+      "syllables": {
+        "en": "The rain stops. Pa·pa sets up the ta·ble and hangs a light."
+      }
+    },
+    {
+      "image": "images/books/berkhemah/p06.webp",
+      "text": {
+        "ms": "Papa nyalakan unggun api. Raef duduk jauh sedikit supaya selamat.",
+        "en": "Papa lights a campfire. Raef sits a little far away to stay safe."
+      },
+      "syllables": {
+        "en": "Pa·pa lights a camp·fire. Ra·ef sits a lit·tle far a·way to stay safe."
+      }
+    },
+    {
+      "image": "images/books/berkhemah/p07.webp",
+      "text": {
+        "ms": "Mereka masak sosej dan jagung. Baunya sedap sekali!",
+        "en": "They cook sausages and corn. It smells so good!"
+      },
+      "syllables": {
+        "en": "They cook sau·sa·ges and corn. It smells so good!"
+      }
+    },
+    {
+      "image": "images/books/berkhemah/p08.webp",
+      "text": {
+        "ms": "Papa pasang projektor dan skrin putih. Mereka tonton wayang di dalam hutan!",
+        "en": "Papa sets up a projector and a white screen. They watch a movie in the jungle!"
+      },
+      "syllables": {
+        "en": "Pa·pa sets up a pro·jec·tor and a white screen. They watch a mo·vie in the jun·gle!"
+      }
+    },
+    {
+      "image": "images/books/berkhemah/p09.webp",
+      "text": {
+        "ms": "Raef baring dan pandang ke langit. Banyaknya bintang berkelip-kelip!",
+        "en": "Raef lies down and looks at the sky. So many twinkling stars!"
+      },
+      "syllables": {
+        "en": "Ra·ef lies down and looks at the sky. So ma·ny twin·kling stars!"
+      }
+    },
+    {
+      "image": "images/books/berkhemah/p10.webp",
+      "text": {
+        "ms": "Esok pagi, mereka main air di air terjun. Airnya sejuk dan jernih!",
+        "en": "The next morning, they play at the waterfall. The water is cool and clear!"
+      },
+      "syllables": {
+        "en": "The next mor·ning, they play at the wa·ter·fall. The wa·ter is cool and clear!"
+      }
+    }
+  ],
+  "questions": [
+    {
+      "instruction": {
+        "ms": "Apa yang turun masa mereka pasang khemah?",
+        "en": "What fell while they put up the tent?"
+      },
+      "prompt": {
+        "image": "images/books/berkhemah/p03.webp"
+      },
+      "options": [
+        {
+          "emoji": "🌧️",
+          "sub": {
+            "ms": "hujan",
+            "en": "rain"
+          }
+        },
+        {
+          "emoji": "❄️",
+          "sub": {
+            "ms": "salji",
+            "en": "snow"
+          }
+        },
+        {
+          "emoji": "🍂",
+          "sub": {
+            "ms": "daun",
+            "en": "leaves"
+          }
+        }
+      ],
+      "optionSay": [
+        {
+          "ms": "hujan",
+          "en": "rain"
+        },
+        {
+          "ms": "salji",
+          "en": "snow"
+        },
+        {
+          "ms": "daun",
+          "en": "leaves"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "instruction": {
+        "ms": "Mereka tonton wayang guna apa?",
+        "en": "What did they use to watch a movie?"
+      },
+      "prompt": {
+        "image": "images/books/berkhemah/p08.webp"
+      },
+      "options": [
+        {
+          "emoji": "📻",
+          "sub": {
+            "ms": "radio",
+            "en": "radio"
+          }
+        },
+        {
+          "emoji": "📽️",
+          "sub": {
+            "ms": "projektor",
+            "en": "projector"
+          }
+        },
+        {
+          "emoji": "📞",
+          "sub": {
+            "ms": "telefon",
+            "en": "telephone"
+          }
+        }
+      ],
+      "optionSay": [
+        {
+          "ms": "radio",
+          "en": "radio"
+        },
+        {
+          "ms": "projektor",
+          "en": "projector"
+        },
+        {
+          "ms": "telefon",
+          "en": "telephone"
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "instruction": {
+        "ms": "Apa yang berkelip di langit malam?",
+        "en": "What twinkles in the night sky?"
+      },
+      "prompt": {
+        "image": "images/books/berkhemah/p09.webp"
+      },
+      "options": [
+        {
+          "emoji": "☀️",
+          "sub": {
+            "ms": "matahari",
+            "en": "sun"
+          }
+        },
+        {
+          "emoji": "🌈",
+          "sub": {
+            "ms": "pelangi",
+            "en": "rainbow"
+          }
+        },
+        {
+          "emoji": "⭐",
+          "sub": {
+            "ms": "bintang",
+            "en": "stars"
+          }
+        }
+      ],
+      "optionSay": [
+        {
+          "ms": "matahari",
+          "en": "sun"
+        },
+        {
+          "ms": "pelangi",
+          "en": "rainbow"
+        },
+        {
+          "ms": "bintang",
+          "en": "stars"
+        }
+      ],
+      "answer": 2
+    }
+  ]
+}

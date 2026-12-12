@@ -43,3 +43,8 @@ parts+=[(i*beat*2,tone(N(m),1.6,.8,(1,.3),.25)) for i,m in enumerate(bass)]
 total=len(mel)*beat
 buf=mix(parts,total+2); tail=buf[int(SR*total):]; buf=buf[:int(SR*total)]; buf[:len(tail)]+=tail
 save('music.wav',buf*0.6)
+# Wooden "klak" for a jigsaw piece snapping in: a short knock (filtered noise + a low hollow tone).
+rng=np.random.default_rng(3); n=int(SR*.12); t=np.arange(n)/SR
+noise=np.convolve(rng.standard_normal(n),np.ones(12)/12,'same')*np.exp(-t/.012)
+knock=np.sin(2*np.pi*520*t)*np.exp(-t/.035)+0.6*np.sin(2*np.pi*1180*t)*np.exp(-t/.02)
+save('clack.wav',mix([(0,noise*.9+knock)],0.16))

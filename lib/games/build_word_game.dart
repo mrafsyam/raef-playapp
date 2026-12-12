@@ -26,6 +26,7 @@ class _BuildWordGameState extends State<BuildWordGame> {
   late final List<String?> filled;
   late final List<_Tile> tiles;
   int mistakes = 0;
+  int slotMistakes = 0; // wrong tries on the current empty box
   bool done = false;
 
   RoundCtx get ctx => widget.ctx;
@@ -58,6 +59,7 @@ class _BuildWordGameState extends State<BuildWordGame> {
       setState(() {
         t.used = true;
         filled[slot] = parts[slot];
+        slotMistakes = 0;
       });
       if (nextSlot < 0) {
         done = true;
@@ -67,7 +69,10 @@ class _BuildWordGameState extends State<BuildWordGame> {
       }
     } else {
       mistakes++;
-      setState(() => t.shake++);
+      setState(() {
+        t.shake++;
+        slotMistakes++;
+      });
       ctx.onWrong();
     }
   }
@@ -76,6 +81,11 @@ class _BuildWordGameState extends State<BuildWordGame> {
   Widget build(BuildContext context) {
     final sc = uiScale(context);
     final visual = Visual.fromJson(ctx.item['visual']);
+    // After 2 wrong tries on the same box, the right tile glows gently.
+    final slot = nextSlot;
+    final hint = done || slot < 0 || slotMistakes < 2
+        ? -1
+        : tiles.indexWhere((t) => !t.used && t.text.toLowerCase() == parts[slot].toLowerCase());
     return GameLayout(
       promptFlex: 5,
       answersFlex: 4,
@@ -143,6 +153,8 @@ class _BuildWordGameState extends State<BuildWordGame> {
                 opacity: t.used ? 0.0 : 1,
                 child: CardBox(
                   color: Palette.tiles[i % Palette.tiles.length],
+                  borderColor: i == hint ? Palette.yellow : null,
+                  borderWidth: 6 * sc,
                   padding: EdgeInsets.all(6 * sc),
                   child: Center(
                     child: FittedBox(

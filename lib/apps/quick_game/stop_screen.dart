@@ -5,6 +5,7 @@ import 'package:flutter/material.dart';
 import 'package:raef_playapp/core/app_state.dart';
 import 'package:raef_playapp/core/audio.dart';
 import 'package:raef_playapp/core/models.dart';
+import 'package:raef_playapp/core/strings.dart';
 import 'package:raef_playapp/core/theme.dart';
 import 'package:raef_playapp/widgets/common.dart';
 import 'package:raef_playapp/widgets/raef.dart';
@@ -26,8 +27,14 @@ class _StopScreenState extends State<StopScreen> {
   }
 
   void _tell() {
-    final lang = AppScope.read(context).lang;
-    Sound.I.say([Speech(resolveText(widget.stop.story, lang), lang)]);
+    final st = AppScope.read(context);
+    final lang = st.lang;
+    final next = st.nextGame;
+    Sound.I.say([
+      Speech(resolveText(widget.stop.story, lang), lang),
+      if (next != null && next.stop == widget.stop)
+        Speech(tr('continueSay', lang, args: {'game': resolveText(next.pack.title, lang)}), lang),
+    ]);
   }
 
   @override
@@ -45,61 +52,94 @@ class _StopScreenState extends State<StopScreen> {
             padding: EdgeInsets.all(12 * sc),
             child: Column(
               children: [
-                Row(
-                  children: [
-                    RoundButton(
-                      icon: Icons.home_rounded,
-                      color: Palette.yellow,
-                      onTap: () => Navigator.of(context).pop(),
-                    ),
-                    SizedBox(width: 12 * sc),
-                    Text(widget.stop.icon, style: TextStyle(fontSize: 38 * sc)),
-                    SizedBox(width: 8 * sc),
-                    Expanded(
-                      child: Text(
-                        resolveText(widget.stop.title, st.lang),
-                        maxLines: 1,
-                        overflow: TextOverflow.ellipsis,
-                        style: txt(28 * sc, color: Colors.white).copyWith(
-                          shadows: const [Shadow(color: Color(0x55000000), blurRadius: 4, offset: Offset(0, 2))],
+                SizedBox(
+                  height: 48 * sc.clamp(1.0, 1.3),
+                  child: Row(
+                    children: [
+                      RoundButton(
+                        icon: Icons.home_rounded,
+                        color: Palette.yellow,
+                        size: 48 * sc.clamp(1.0, 1.3),
+                        onTap: () => Navigator.of(context).pop(),
+                      ),
+                      SizedBox(width: 10 * sc),
+                      Flexible(
+                        child: Container(
+                          padding: EdgeInsets.symmetric(horizontal: 14 * sc, vertical: 4 * sc),
+                          decoration: BoxDecoration(
+                            color: Colors.white.withValues(alpha: 0.92),
+                            borderRadius: BorderRadius.circular(30),
+                          ),
+                          child: Row(
+                            mainAxisSize: MainAxisSize.min,
+                            children: [
+                              Text(widget.stop.icon, style: TextStyle(fontSize: 26 * sc)),
+                              SizedBox(width: 8 * sc),
+                              Flexible(
+                                child: Text(
+                                  resolveText(widget.stop.title, st.lang),
+                                  maxLines: 1,
+                                  overflow: TextOverflow.ellipsis,
+                                  style: txt(24 * sc),
+                                ),
+                              ),
+                            ],
+                          ),
                         ),
                       ),
-                    ),
-                  ],
+                    ],
+                  ),
                 ),
                 SizedBox(height: 10 * sc),
-                RaefGuide(message: resolveText(widget.stop.story, st.lang), onTap: _tell, maxLines: 4),
-                SizedBox(height: 14 * sc),
                 Expanded(
-                  child: LayoutBuilder(
-                    builder: (context, c) {
-                      final gap = 14 * sc;
-                      var cols = (c.maxWidth / (210 * sc)).floor().clamp(2, 4);
-                      var best = 0.0;
-                      for (var k = 2; k <= 5; k++) {
-                        final rows = (packs.length / k).ceil();
-                        final tw = min(
-                          (c.maxWidth - gap * (k - 1)) / k,
-                          (c.maxHeight - gap * (rows - 1) - 4) / rows * 0.92,
-                        );
-                        if (tw > best) {
-                          best = tw;
-                          cols = k;
-                        }
-                      }
-                      if (best < 140 * sc.clamp(1.0, 1.2)) cols = (c.maxWidth / (210 * sc)).floor().clamp(2, 4);
-                      return GridView.builder(
-                        padding: EdgeInsets.only(bottom: 20 * sc),
-                        gridDelegate: SliverGridDelegateWithFixedCrossAxisCount(
-                          crossAxisCount: cols,
-                          mainAxisSpacing: gap,
-                          crossAxisSpacing: gap,
-                          childAspectRatio: 0.92,
+                  child: Row(
+                    crossAxisAlignment: CrossAxisAlignment.stretch,
+                    children: [
+                      // Raef on the left with the whole story (it scrolls if long, never "...").
+                      SizedBox(
+                        width: 190 * sc,
+                        child: _StoryColumn(text: resolveText(widget.stop.story, st.lang), onTap: _tell),
+                      ),
+                      SizedBox(width: 14 * sc),
+                      Expanded(
+                        child: LayoutBuilder(
+                          builder: (context, c) {
+                            final gap = 12 * sc;
+                            // Pick the column count that gives the biggest cards
+                            // when every game fits on screen without scrolling.
+                            var cols = 3;
+                            var best = 0.0;
+                            for (var k = 1; k <= packs.length; k++) {
+                              final rows = (packs.length / k).ceil();
+                              final cw = (c.maxWidth - 8 * sc - gap * (k - 1)) / k;
+                              final ch = (c.maxHeight - 8 * sc - gap * (rows - 1)) / rows;
+                              final area = min(cw, ch * 1.3) * min(ch, cw / 0.8);
+                              if (area > best) {
+                                best = area;
+                                cols = k;
+                              }
+                            }
+                            final rows = (packs.length / cols).ceil();
+                            final cw = (c.maxWidth - 8 * sc - gap * (cols - 1)) / cols;
+                            final ch = (c.maxHeight - 8 * sc - gap * (rows - 1)) / rows;
+                            final aspect = (cw / ch).clamp(0.8, 1.6);
+                            final next = st.nextGame;
+                            return GridView.builder(
+                              padding: EdgeInsets.all(4 * sc),
+                              gridDelegate: SliverGridDelegateWithFixedCrossAxisCount(
+                                crossAxisCount: cols,
+                                mainAxisSpacing: gap,
+                                crossAxisSpacing: gap,
+                                childAspectRatio: aspect,
+                              ),
+                              itemCount: packs.length,
+                              itemBuilder: (context, i) =>
+                                  _GameCard(pack: packs[i], index: i, next: next != null && next.pack == packs[i]),
+                            );
+                          },
                         ),
-                        itemCount: packs.length,
-                        itemBuilder: (context, i) => _GameCard(pack: packs[i], index: i),
-                      );
-                    },
+                      ),
+                    ],
                   ),
                 ),
               ],
@@ -111,10 +151,56 @@ class _StopScreenState extends State<StopScreen> {
   }
 }
 
+/// Raef's face above a speech bubble that holds the full story.
+class _StoryColumn extends StatelessWidget {
+  const _StoryColumn({required this.text, required this.onTap});
+  final String text;
+  final VoidCallback onTap;
+  @override
+  Widget build(BuildContext context) {
+    final sc = uiScale(context);
+    return GestureDetector(
+      onTap: onTap,
+      behavior: HitTestBehavior.opaque,
+      child: Column(
+        children: [
+          RaefAvatar(size: 70 * sc, mood: RaefMood.happy),
+          SizedBox(height: 6 * sc),
+          Expanded(
+            child: Container(
+              width: double.infinity,
+              padding: EdgeInsets.fromLTRB(12 * sc, 8 * sc, 12 * sc, 8 * sc),
+              decoration: BoxDecoration(
+                color: Colors.white,
+                borderRadius: BorderRadius.circular(20 * sc),
+                boxShadow: const [BoxShadow(color: Color(0x22000000), blurRadius: 6, offset: Offset(0, 3))],
+              ),
+              child: Column(
+                children: [
+                  Expanded(
+                    child: SingleChildScrollView(child: Text(text, style: txt(17 * sc, height: 1.25))),
+                  ),
+                  Align(
+                    alignment: Alignment.centerRight,
+                    child: Icon(Icons.volume_up_rounded, color: Palette.orange, size: 24 * sc),
+                  ),
+                ],
+              ),
+            ),
+          ),
+        ],
+      ),
+    );
+  }
+}
+
 class _GameCard extends StatelessWidget {
-  const _GameCard({required this.pack, required this.index});
+  const _GameCard({required this.pack, required this.index, this.next = false});
   final Pack pack;
   final int index;
+
+  /// The game to play next: it glows and says "Main ini!".
+  final bool next;
   @override
   Widget build(BuildContext context) {
     final st = AppScope.of(context);
@@ -125,15 +211,39 @@ class _GameCard extends StatelessWidget {
         decoration: BoxDecoration(
           color: Palette.tiles[index % Palette.tiles.length],
           borderRadius: BorderRadius.circular(28 * sc),
-          border: Border.all(color: Colors.white, width: 5 * sc),
-          boxShadow: const [BoxShadow(color: Color(0x33000000), blurRadius: 8, offset: Offset(0, 5))],
+          border: Border.all(color: next ? Palette.yellow : Colors.white, width: 5 * sc),
+          boxShadow: [
+            if (next) const BoxShadow(color: Color(0xCCFFD400), blurRadius: 16, spreadRadius: 3),
+            const BoxShadow(color: Color(0x33000000), blurRadius: 8, offset: Offset(0, 5)),
+          ],
         ),
-        padding: EdgeInsets.all(10 * sc),
+        padding: EdgeInsets.all(8 * sc),
         child: Column(
           children: [
             Expanded(
               flex: 5,
-              child: FittedBox(child: Text(pack.icon, style: const TextStyle(fontSize: 80))),
+              child: Stack(
+                alignment: Alignment.center,
+                children: [
+                  FittedBox(child: Text(pack.icon, style: const TextStyle(fontSize: 80))),
+                  if (next)
+                    Positioned(
+                      right: 0,
+                      top: 0,
+                      child: Container(
+                        padding: EdgeInsets.symmetric(horizontal: 8 * sc, vertical: 3 * sc),
+                        decoration: BoxDecoration(color: Palette.green, borderRadius: BorderRadius.circular(20)),
+                        child: Row(
+                          mainAxisSize: MainAxisSize.min,
+                          children: [
+                            Icon(Icons.play_arrow_rounded, color: Colors.white, size: 16 * sc),
+                            Text(tr('playThis', st.lang), style: txt(13 * sc, color: Colors.white)),
+                          ],
+                        ),
+                      ),
+                    ),
+                ],
+              ),
             ),
             Expanded(
               flex: 2,
@@ -149,7 +259,7 @@ class _GameCard extends StatelessWidget {
                 ),
               ),
             ),
-            StarRow(stars: st.starsFor(pack.id), size: 28 * sc),
+            StarRow(stars: st.starsFor(pack.id), size: 24 * sc),
           ],
         ),
       ),

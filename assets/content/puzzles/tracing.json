@@ -1,0 +1,501 @@
+{
+ "rounds": 3,
+ "levels": [
+  {
+   "level": 1,
+   "name": {
+    "ms": "Suku Kata",
+    "en": "Word Endings"
+   }
+  },
+  {
+   "level": 2,
+   "name": {
+    "ms": "Perkataan Pendek",
+    "en": "Short Words"
+   }
+  }
+ ],
+ "items": [
+  {
+   "id": "ms_ba",
+   "lang": "ms",
+   "level": 1,
+   "text": "BA",
+   "word": "BAJU",
+   "pic": "👕",
+   "say": "ba",
+   "sayWord": "baju"
+  },
+  {
+   "id": "ms_bu",
+   "lang": "ms",
+   "level": 1,
+   "text": "BU",
+   "word": "BUKU",
+   "pic": "📖",
+   "say": "bu",
+   "sayWord": "buku"
+  },
+  {
+   "id": "ms_ka",
+   "lang": "ms",
+   "level": 1,
+   "text": "KA",
+   "word": "KAKI",
+   "pic": "🦶",
+   "say": "ka",
+   "sayWord": "kaki"
+  },
+  {
+   "id": "ms_bo",
+   "lang": "ms",
+   "level": 1,
+   "text": "BO",
+   "word": "BOLA",
+   "pic": "⚽",
+   "say": "bo",
+   "sayWord": "bola"
+  },
+  {
+   "id": "ms_ma",
+   "lang": "ms",
+   "level": 1,
+   "text": "MA",
+   "word": "MATA",
+   "pic": "👁️",
+   "say": "ma",
+   "sayWord": "mata"
+  },
+  {
+   "id": "ms_su",
+   "lang": "ms",
+   "level": 1,
+   "text": "SU",
+   "word": "SUSU",
+   "pic": "🥛",
+   "say": "su",
+   "sayWord": "susu"
+  },
+  {
+   "id": "ms_ro",
+   "lang": "ms",
+   "level": 1,
+   "text": "RO",
+   "word": "ROTI",
+   "pic": "🍞",
+   "say": "ro",
+   "sayWord": "roti"
+  },
+  {
+   "id": "ms_ku",
+   "lang": "ms",
+   "level": 1,
+   "text": "KU",
+   "word": "KUDA",
+   "pic": "🐴",
+   "say": "ku",
+   "sayWord": "kuda"
+  },
+  {
+   "id": "ms_gi",
+   "lang": "ms",
+   "level": 1,
+   "text": "GI",
+   "word": "GIGI",
+   "pic": "🦷",
+   "say": "gi",
+   "sayWord": "gigi"
+  },
+  {
+   "id": "ms_na",
+   "lang": "ms",
+   "level": 1,
+   "text": "NA",
+   "word": "NASI",
+   "pic": "🍚",
+   "say": "na",
+   "sayWord": "nasi"
+  },
+  {
+   "id": "ms_to",
+   "lang": "ms",
+   "level": 1,
+   "text": "TO",
+   "word": "TOPI",
+   "pic": "🧢",
+   "say": "to",
+   "sayWord": "topi"
+  },
+  {
+   "id": "ms_sa",
+   "lang": "ms",
+   "level": 1,
+   "text": "SA",
+   "word": "SAPU",
+   "pic": "🧹",
+   "say": "sa",
+   "sayWord": "sapu"
+  },
+  {
+   "id": "ms_bas",
+   "lang": "ms",
+   "level": 2,
+   "text": "BAS",
+   "word": "BAS",
+   "pic": "🚌",
+   "say": "bas",
+   "sayWord": "bas"
+  },
+  {
+   "id": "ms_api",
+   "lang": "ms",
+   "level": 2,
+   "text": "API",
+   "word": "API",
+   "pic": "🔥",
+   "say": "api",
+   "sayWord": "api"
+  },
+  {
+   "id": "ms_ibu",
+   "lang": "ms",
+   "level": 2,
+   "text": "IBU",
+   "word": "IBU",
+   "pic": "👩",
+   "say": "ibu",
+   "sayWord": "ibu"
+  },
+  {
+   "id": "ms_ubi",
+   "lang": "ms",
+   "level": 2,
+   "text": "UBI",
+   "word": "UBI",
+   "pic": "🍠",
+   "say": "ubi",
+   "sayWord": "ubi"
+  },
+  {
+   "id": "ms_beg",
+   "lang": "ms",
+   "level": 2,
+   "text": "BEG",
+   "word": "BEG",
+   "pic": "🎒",
+   "say": "beg",
+   "sayWord": "beg"
+  },
+  {
+   "id": "ms_jam",
+   "lang": "ms",
+   "level": 2,
+   "text": "JAM",
+   "word": "JAM",
+   "pic": "⏰",
+   "say": "jam",
+   "sayWord": "jam"
+  },
+  {
+   "id": "ms_pan",
+   "lang": "ms",
+   "level": 2,
+   "text": "PAN",
+   "word": "PANDA",
+   "pic": "🐼",
+   "say": "pan",
+   "sayWord": "panda"
+  },
+  {
+   "id": "ms_lam",
+   "lang": "ms",
+   "level": 2,
+   "text": "LAM",
+   "word": "LAMPU",
+   "pic": "💡",
+   "say": "lam",
+   "sayWord": "lampu"
+  },
+  {
+   "id": "ms_bun",
+   "lang": "ms",
+   "level": 2,
+   "text": "BUN",
+   "word": "BUNGA",
+   "pic": "🌸",
+   "say": "bun",
+   "sayWord": "bunga"
+  },
+  {
+   "id": "ms_tan",
+   "lang": "ms",
+   "level": 2,
+   "text": "TAN",
+   "word": "TANGAN",
+   "pic": "✋",
+   "say": "tan",
+   "sayWord": "tangan"
+  },
+  {
+   "id": "ms_kam",
+   "lang": "ms",
+   "level": 2,
+   "text": "KAM",
+   "word": "KAMBING",
+   "pic": "🐐",
+   "say": "kam",
+   "sayWord": "kambing"
+  },
+  {
+   "id": "ms_sam",
+   "lang": "ms",
+   "level": 2,
+   "text": "SAM",
+   "word": "SAMPAN",
+   "pic": "🛶",
+   "say": "sam",
+   "sayWord": "sampan"
+  },
+  {
+   "id": "en_at",
+   "lang": "en",
+   "level": 1,
+   "text": "AT",
+   "word": "CAT",
+   "pic": "🐱",
+   "say": "at",
+   "sayWord": "cat"
+  },
+  {
+   "id": "en_an",
+   "lang": "en",
+   "level": 1,
+   "text": "AN",
+   "word": "VAN",
+   "pic": "🚐",
+   "say": "an",
+   "sayWord": "van"
+  },
+  {
+   "id": "en_ug",
+   "lang": "en",
+   "level": 1,
+   "text": "UG",
+   "word": "BUG",
+   "pic": "🐛",
+   "say": "ug",
+   "sayWord": "bug"
+  },
+  {
+   "id": "en_op",
+   "lang": "en",
+   "level": 1,
+   "text": "OP",
+   "word": "MOP",
+   "pic": "🧹",
+   "say": "op",
+   "sayWord": "mop"
+  },
+  {
+   "id": "en_ig",
+   "lang": "en",
+   "level": 1,
+   "text": "IG",
+   "word": "PIG",
+   "pic": "🐷",
+   "say": "ig",
+   "sayWord": "pig"
+  },
+  {
+   "id": "en_en",
+   "lang": "en",
+   "level": 1,
+   "text": "EN",
+   "word": "HEN",
+   "pic": "🐔",
+   "say": "en",
+   "sayWord": "hen"
+  },
+  {
+   "id": "en_un",
+   "lang": "en",
+   "level": 1,
+   "text": "UN",
+   "word": "SUN",
+   "pic": "☀️",
+   "say": "un",
+   "sayWord": "sun"
+  },
+  {
+   "id": "en_ed",
+   "lang": "en",
+   "level": 1,
+   "text": "ED",
+   "word": "BED",
+   "pic": "🛏️",
+   "say": "ed",
+   "sayWord": "bed"
+  },
+  {
+   "id": "en_ox",
+   "lang": "en",
+   "level": 1,
+   "text": "OX",
+   "word": "FOX",
+   "pic": "🦊",
+   "say": "ox",
+   "sayWord": "fox"
+  },
+  {
+   "id": "en_up",
+   "lang": "en",
+   "level": 1,
+   "text": "UP",
+   "word": "CUP",
+   "pic": "☕",
+   "say": "up",
+   "sayWord": "cup"
+  },
+  {
+   "id": "en_in",
+   "lang": "en",
+   "level": 1,
+   "text": "IN",
+   "word": "PIN",
+   "pic": "📌",
+   "say": "in",
+   "sayWord": "pin"
+  },
+  {
+   "id": "en_og",
+   "lang": "en",
+   "level": 1,
+   "text": "OG",
+   "word": "DOG",
+   "pic": "🐶",
+   "say": "og",
+   "sayWord": "dog"
+  },
+  {
+   "id": "en_cat",
+   "lang": "en",
+   "level": 2,
+   "text": "CAT",
+   "word": "CAT",
+   "pic": "🐱",
+   "say": "cat",
+   "sayWord": "cat"
+  },
+  {
+   "id": "en_dog",
+   "lang": "en",
+   "level": 2,
+   "text": "DOG",
+   "word": "DOG",
+   "pic": "🐶",
+   "say": "dog",
+   "sayWord": "dog"
+  },
+  {
+   "id": "en_sun",
+   "lang": "en",
+   "level": 2,
+   "text": "SUN",
+   "word": "SUN",
+   "pic": "☀️",
+   "say": "sun",
+   "sayWord": "sun"
+  },
+  {
+   "id": "en_bus",
+   "lang": "en",
+   "level": 2,
+   "text": "BUS",
+   "word": "BUS",
+   "pic": "🚌",
+   "say": "bus",
+   "sayWord": "bus"
+  },
+  {
+   "id": "en_cup",
+   "lang": "en",
+   "level": 2,
+   "text": "CUP",
+   "word": "CUP",
+   "pic": "☕",
+   "say": "cup",
+   "sayWord": "cup"
+  },
+  {
+   "id": "en_pan",
+   "lang": "en",
+   "level": 2,
+   "text": "PAN",
+   "word": "PAN",
+   "pic": "🍳",
+   "say": "pan",
+   "sayWord": "pan"
+  },
+  {
+   "id": "en_hat",
+   "lang": "en",
+   "level": 2,
+   "text": "HAT",
+   "word": "HAT",
+   "pic": "👒",
+   "say": "hat",
+   "sayWord": "hat"
+  },
+  {
+   "id": "en_bed",
+   "lang": "en",
+   "level": 2,
+   "text": "BED",
+   "word": "BED",
+   "pic": "🛏️",
+   "say": "bed",
+   "sayWord": "bed"
+  },
+  {
+   "id": "en_pig",
+   "lang": "en",
+   "level": 2,
+   "text": "PIG",
+   "word": "PIG",
+   "pic": "🐷",
+   "say": "pig",
+   "sayWord": "pig"
+  },
+  {
+   "id": "en_fox",
+   "lang": "en",
+   "level": 2,
+   "text": "FOX",
+   "word": "FOX",
+   "pic": "🦊",
+   "say": "fox",
+   "sayWord": "fox"
+  },
+  {
+   "id": "en_hen",
+   "lang": "en",
+   "level": 2,
+   "text": "HEN",
+   "word": "HEN",
+   "pic": "🐔",
+   "say": "hen",
+   "sayWord": "hen"
+  },
+  {
+   "id": "en_bug",
+   "lang": "en",
+   "level": 2,
+   "text": "BUG",
+   "word": "BUG",
+   "pic": "🐛",
+   "say": "bug",
+   "sayWord": "bug"
+  }
+ ]
+}

@@ -1,5 +1,3 @@
-import 'dart:math';
-
 import 'package:flutter/material.dart';
 import 'package:raef_playapp/core/app_state.dart';
 import 'package:raef_playapp/core/audio.dart';
@@ -56,7 +54,7 @@ class _ShelfScreenState extends State<ShelfScreen> {
       }
       if (next != null) break;
     }
-    final btn = 52 * sc.clamp(1.0, 1.3);
+    final btn = 48 * sc.clamp(1.0, 1.3);
     return Scaffold(
       body: SkyBackground(
         top: const Color(0xFFFFD9A0),
@@ -65,23 +63,25 @@ class _ShelfScreenState extends State<ShelfScreen> {
           child: Column(
             children: [
               Padding(
-                padding: EdgeInsets.fromLTRB(12 * sc, 10 * sc, 12 * sc, 6 * sc),
-                child: Row(
-                  children: [
-                    RoundButton(
-                      icon: Icons.home_rounded,
-                      color: Palette.yellow,
-                      size: btn,
-                      onTap: () => Navigator.of(context).pop(),
-                    ),
-                    const Spacer(),
-                    const FittedBox(child: LangSwitch()),
-                    SizedBox(width: 8 * sc),
-                    GiftButton(pending: st.giftsPending, size: btn, onTap: () => openGifts(context)),
-                  ],
+                padding: EdgeInsets.fromLTRB(12 * sc, 8 * sc, 12 * sc, 4 * sc),
+                child: SizedBox(
+                  height: btn,
+                  child: Row(
+                    children: [
+                      RoundButton(
+                        icon: Icons.home_rounded,
+                        color: Palette.yellow,
+                        size: btn,
+                        onTap: () => Navigator.of(context).pop(),
+                      ),
+                      const Spacer(),
+                      if (books.isNotEmpty) const GiftProgress(),
+                      const Spacer(),
+                      GiftButton(pending: st.giftsPending, size: btn, onTap: () => openGifts(context)),
+                    ],
+                  ),
                 ),
               ),
-              if (books.isNotEmpty) ...[const GiftProgress(), SizedBox(height: 6 * sc)],
               Expanded(
                 child: books.isEmpty
                     ? Center(
@@ -94,53 +94,47 @@ class _ShelfScreenState extends State<ShelfScreen> {
                         builder: (context, c) {
                           final gap = 12 * sc;
                           final pad = 14 * sc;
-                          final perRow = max(2, ((c.maxWidth - pad * 2) / (230 * sc.clamp(1.0, 1.2))).floor());
-                          final w = ((c.maxWidth - pad * 2 - gap * (perRow - 1)) / perRow).clamp(100.0, 300.0);
+                          // One row per level; covers scroll sideways. Cover size
+                          // follows the screen height so a whole row is visible.
+                          final w = ((c.maxHeight - 50 * sc) / 1.15).clamp(110.0, 260.0);
                           return ListView(
-                            padding: EdgeInsets.fromLTRB(pad, 4 * sc, pad, 20 * sc),
+                            padding: EdgeInsets.fromLTRB(pad, 4 * sc, pad, 16 * sc),
                             children: [
                               for (final l in levels) ...[
                                 _LevelHeader(level: l, open: st.levelOpen(l, lang), books: books),
-                                if (!st.levelOpen(l, lang))
-                                  Padding(
-                                    padding: EdgeInsets.only(top: 6 * sc),
-                                    child: Text(
-                                      tr(
-                                        'levelLocked',
-                                        lang,
-                                        args: {
-                                          'n': '${levels.lastWhere((x) => x < l, orElse: () => l)}',
-                                          'm': '${books.where((x) => x.level < l && !st.bookDone(x.id)).length}',
-                                        },
-                                      ),
-                                      style: txt(16 * sc, weight: 500, color: Palette.ink.withValues(alpha: 0.75)),
-                                    ),
-                                  ),
                                 SizedBox(height: 8 * sc),
-                                Wrap(
-                                  spacing: gap,
-                                  runSpacing: gap,
-                                  children: [
-                                    for (final b in books.where((b) => b.level == l))
-                                      Shake(
-                                        trigger: shakes[b.id] ?? 0,
-                                        child: _Cover(
-                                          book: b,
-                                          width: w,
-                                          open: st.levelOpen(l, lang),
-                                          done: st.bookDone(b.id),
-                                          stars: st.bookStars[b.id] ?? 0,
-                                          glow: b.id == next,
-                                          onTap: () {
-                                            final lower = levels.lastWhere((x) => x < l, orElse: () => l);
-                                            final left = books.where((x) => x.level < l && !st.bookDone(x.id)).length;
-                                            _open(b, st.levelOpen(l, lang), lower, left);
-                                          },
+                                SingleChildScrollView(
+                                  scrollDirection: Axis.horizontal,
+                                  clipBehavior: Clip.none,
+                                  child: Row(
+                                    crossAxisAlignment: CrossAxisAlignment.start,
+                                    children: [
+                                      for (final b in books.where((b) => b.level == l))
+                                        Padding(
+                                          padding: EdgeInsets.only(right: gap),
+                                          child: Shake(
+                                            trigger: shakes[b.id] ?? 0,
+                                            child: _Cover(
+                                              book: b,
+                                              width: w,
+                                              open: st.levelOpen(l, lang),
+                                              done: st.bookDone(b.id),
+                                              stars: st.bookStars[b.id] ?? 0,
+                                              glow: b.id == next,
+                                              onTap: () {
+                                                final lower = levels.lastWhere((x) => x < l, orElse: () => l);
+                                                final left = books
+                                                    .where((x) => x.level < l && !st.bookDone(x.id))
+                                                    .length;
+                                                _open(b, st.levelOpen(l, lang), lower, left);
+                                              },
+                                            ),
+                                          ),
                                         ),
-                                      ),
-                                  ],
+                                    ],
+                                  ),
                                 ),
-                                SizedBox(height: 18 * sc),
+                                SizedBox(height: 16 * sc),
                               ],
                             ],
                           );
@@ -168,7 +162,7 @@ class _LevelHeader extends StatelessWidget {
     final done = inLevel.where((b) => st.bookDone(b.id)).length;
     final name = resolveText(st.library.levelName(level), st.lang);
     return Container(
-      padding: EdgeInsets.symmetric(horizontal: 14 * sc, vertical: 8 * sc),
+      padding: EdgeInsets.symmetric(horizontal: 14 * sc, vertical: 5 * sc),
       decoration: BoxDecoration(
         color: open ? const Color(0xFFD7F5D0) : const Color(0xFFE6E6E6),
         borderRadius: BorderRadius.circular(18),
@@ -321,7 +315,8 @@ class _CoverState extends State<_Cover> with SingleTickerProviderStateMixin {
   }
 }
 
-/// Books toward the next gift: a row of book icons that fills up.
+/// Books toward the next gift: books that fill up, then the gift. No
+/// sentence to read; tapping it says how many books are left.
 class GiftProgress extends StatelessWidget {
   const GiftProgress({super.key});
   @override
@@ -330,33 +325,27 @@ class GiftProgress extends StatelessWidget {
     final sc = uiScale(context).clamp(1.0, 1.3);
     const per = AppState.booksPerGift;
     final have = st.booksDone % per;
-    return Padding(
-      padding: EdgeInsets.symmetric(horizontal: 14 * sc),
-      child: FittedBox(
-        fit: BoxFit.scaleDown,
-        child: Container(
-          padding: EdgeInsets.symmetric(horizontal: 14 * sc, vertical: 6 * sc),
-          decoration: BoxDecoration(
-            color: Colors.white.withValues(alpha: 0.9),
-            borderRadius: BorderRadius.circular(30),
-          ),
-          child: Row(
-            mainAxisSize: MainAxisSize.min,
-            children: [
-              Text('🎁', style: TextStyle(fontSize: 22 * sc)),
-              SizedBox(width: 4 * sc),
-              for (var i = 0; i < per; i++)
-                Padding(
-                  padding: EdgeInsets.symmetric(horizontal: 2 * sc),
-                  child: Opacity(
-                    opacity: i < have ? 1 : 0.25,
-                    child: Text('📕', style: TextStyle(fontSize: 22 * sc)),
-                  ),
+    final say = tr('giftBooks', st.lang, args: {'n': '${per - have}'});
+    return Bouncy(
+      onTap: () => Sound.I.say([Speech(say, st.lang)]),
+      child: Container(
+        padding: EdgeInsets.symmetric(horizontal: 14 * sc, vertical: 5 * sc),
+        decoration: BoxDecoration(color: Colors.white.withValues(alpha: 0.9), borderRadius: BorderRadius.circular(30)),
+        child: Row(
+          mainAxisSize: MainAxisSize.min,
+          children: [
+            for (var i = 0; i < per; i++)
+              Padding(
+                padding: EdgeInsets.symmetric(horizontal: 3 * sc),
+                child: Opacity(
+                  opacity: i < have ? 1 : 0.25,
+                  child: Text('📕', style: TextStyle(fontSize: 24 * sc)),
                 ),
-              SizedBox(width: 8 * sc),
-              Text(tr('giftBooks', st.lang, args: {'n': '${per - have}'}), style: txt(17 * sc, weight: 500)),
-            ],
-          ),
+              ),
+            Icon(Icons.arrow_forward_rounded, size: 22 * sc, color: Palette.ink.withValues(alpha: 0.5)),
+            SizedBox(width: 4 * sc),
+            Text('🎁', style: TextStyle(fontSize: 26 * sc)),
+          ],
         ),
       ),
     );

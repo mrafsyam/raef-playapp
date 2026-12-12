@@ -37,7 +37,8 @@ Widget _wrap(AppState s, Widget child) => AppScope(
 );
 
 void main() {
-  for (final size in [const Size(400, 860), const Size(1280, 800), const Size(820, 1180)]) {
+  // Landscape only: small phone, big phone, tablet.
+  for (final size in [const Size(760, 340), const Size(915, 412), const Size(1280, 800)]) {
     testWidgets('screens render at $size', (t) async {
       t.view.physicalSize = size;
       t.view.devicePixelRatio = 1;
@@ -100,6 +101,29 @@ void main() {
     });
   }
 
+  testWidgets('home in a game asks before leaving', (t) async {
+    t.view.physicalSize = const Size(800, 360);
+    t.view.devicePixelRatio = 1;
+    addTearDown(t.view.reset);
+    final s = await t.runAsync(() => _state());
+    await t.pumpWidget(_wrap(s!, GameScreen(pack: s.adventure.packs['kira']!)));
+    await t.pump(const Duration(milliseconds: 600));
+    await t.tap(find.byIcon(Icons.home_rounded).first);
+    await t.pump(const Duration(milliseconds: 400));
+    expect(find.byType(QuitDialog), findsOneWidget);
+    await t.pumpWidget(const SizedBox());
+    await t.pump(const Duration(seconds: 5));
+  });
+
+  test('next game: first unplayed game in an open place', () async {
+    TestWidgetsFlutterBinding.ensureInitialized();
+    final s = await _state(unlockAll: false);
+    final first = s.adventure.stops.first;
+    expect(s.nextGame?.pack.id, first.games.first);
+    s.recordStars(first.games.first, 3);
+    expect(s.nextGame?.pack.id, first.games[1]);
+  });
+
   test('books unlock level by level and earn gifts', () async {
     TestWidgetsFlutterBinding.ensureInitialized();
     final s = await _state(unlockAll: false);
@@ -117,6 +141,11 @@ void main() {
       expect(opened, contains(levels[1]));
       expect(s.levelOpen(levels[1], 'ms'), isTrue);
     }
+    // a level a child already reads stays open when new books land in a lower level
+    s.resetProgress();
+    final upper = books.firstWhere((b) => b.level == levels.last);
+    s.recordBook(upper.id, 1);
+    expect(s.levelOpen(levels.last, 'ms'), isTrue);
     for (var i = 0; i < AppState.booksPerGift; i++) {
       s.recordBook('extra$i', 1);
     }
