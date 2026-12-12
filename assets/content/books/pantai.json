@@ -1,0 +1,255 @@
+{
+  "id": "pantai",
+  "level": 1,
+  "ready": false,
+  "title": {
+    "ms": "Raef ke Pantai",
+    "en": "Raef at the Beach"
+  },
+  "cover": "images/books/pantai/cover.webp",
+  "pages": [
+    {
+      "image": "images/books/pantai/p01.webp",
+      "text": {
+        "ms": "Raef dan Papa pergi ke pantai.",
+        "en": "Raef and Papa go to the beach."
+      },
+      "syllables": {
+        "en": "Ra·ef and Pa·pa go to the beach."
+      }
+    },
+    {
+      "image": "images/books/pantai/p02.webp",
+      "text": {
+        "ms": "Pasir pantai halus dan putih.",
+        "en": "The sand is soft and white."
+      },
+      "syllables": {
+        "en": "The sand is soft and white."
+      }
+    },
+    {
+      "image": "images/books/pantai/p03.webp",
+      "text": {
+        "ms": "Raef buat istana pasir.",
+        "en": "Raef makes a sandcastle."
+      },
+      "syllables": {
+        "en": "Ra·ef makes a sand·cas·tle."
+      }
+    },
+    {
+      "image": "images/books/pantai/p04.webp",
+      "text": {
+        "ms": "Ombak datang. Istana pasir runtuh!",
+        "en": "A wave comes. The sandcastle falls down!"
+      },
+      "syllables": {
+        "en": "A wave comes. The sand·cas·tle falls down!"
+      }
+    },
+    {
+      "image": "images/books/pantai/p05.webp",
+      "text": {
+        "ms": "Raef nampak ketam kecil. Ketam jalan mengiring!",
+        "en": "Raef sees a little crab. It walks sideways!"
+      },
+      "syllables": {
+        "en": "Ra·ef sees a lit·tle crab. It walks side·ways!"
+      }
+    },
+    {
+      "image": "images/books/pantai/p06.webp",
+      "text": {
+        "ms": "Raef kutip kulit kerang.",
+        "en": "Raef picks up seashells."
+      },
+      "syllables": {
+        "en": "Ra·ef picks up sea·shells."
+      }
+    },
+    {
+      "image": "images/books/pantai/p07.webp",
+      "text": {
+        "ms": "Raef main air di tepi pantai.",
+        "en": "Raef plays in the water by the shore."
+      },
+      "syllables": {
+        "en": "Ra·ef plays in the wa·ter by the shore."
+      }
+    },
+    {
+      "image": "images/books/pantai/p08.webp",
+      "text": {
+        "ms": "Raef terbangkan layang-layang. Tinggi!",
+        "en": "Raef flies a kite. So high!"
+      },
+      "syllables": {
+        "en": "Ra·ef flies a kite. So high!"
+      }
+    },
+    {
+      "image": "images/books/pantai/p09.webp",
+      "text": {
+        "ms": "Papa beli air kelapa. Sedapnya!",
+        "en": "Papa buys coconut water. Yummy!"
+      },
+      "syllables": {
+        "en": "Pa·pa buys co·co·nut wa·ter. Yum·my!"
+      }
+    },
+    {
+      "image": "images/books/pantai/p10.webp",
+      "text": {
+        "ms": "Matahari terbenam. Cantiknya!",
+        "en": "The sun goes down. How pretty!"
+      },
+      "syllables": {
+        "en": "The sun goes down. How pret·ty!"
+      }
+    }
+  ],
+  "questions": [
+    {
+      "instruction": {
+        "ms": "Raef nampak apa di pantai?",
+        "en": "What did Raef see at the beach?"
+      },
+      "prompt": {
+        "image": "images/books/pantai/p05.webp"
+      },
+      "options": [
+        {
+          "emoji": "🦀",
+          "sub": {
+            "ms": "ketam",
+            "en": "crab"
+          }
+        },
+        {
+          "emoji": "🐘",
+          "sub": {
+            "ms": "gajah",
+            "en": "elephant"
+          }
+        },
+        {
+          "emoji": "🐄",
+          "sub": {
+            "ms": "lembu",
+            "en": "cow"
+          }
+        }
+      ],
+      "optionSay": [
+        {
+          "ms": "ketam",
+          "en": "crab"
+        },
+        {
+          "ms": "gajah",
+          "en": "elephant"
+        },
+        {
+          "ms": "lembu",
+          "en": "cow"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "instruction": {
+        "ms": "Raef buat apa dengan pasir?",
+        "en": "What did Raef make with sand?"
+      },
+      "prompt": {
+        "image": "images/books/pantai/p03.webp"
+      },
+      "options": [
+        {
+          "emoji": "🍰",
+          "sub": {
+            "ms": "kek",
+            "en": "cake"
+          }
+        },
+        {
+          "emoji": "🏰",
+          "sub": {
+            "ms": "istana pasir",
+            "en": "sandcastle"
+          }
+        },
+        {
+          "emoji": "🚗",
+          "sub": {
+            "ms": "kereta",
+            "en": "car"
+          }
+        }
+      ],
+      "optionSay": [
+        {
+          "ms": "kek",
+          "en": "cake"
+        },
+        {
+          "ms": "istana pasir",
+          "en": "sandcastle"
+        },
+        {
+          "ms": "kereta",
+          "en": "car"
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "instruction": {
+        "ms": "Papa beli air apa?",
+        "en": "What drink did Papa buy?"
+      },
+      "prompt": {
+        "image": "images/books/pantai/p09.webp"
+      },
+      "options": [
+        {
+          "emoji": "🍊",
+          "sub": {
+            "ms": "oren",
+            "en": "orange"
+          }
+        },
+        {
+          "emoji": "🍉",
+          "sub": {
+            "ms": "tembikai",
+            "en": "watermelon"
+          }
+        },
+        {
+          "emoji": "🥥",
+          "sub": {
+            "ms": "kelapa",
+            "en": "coconut"
+          }
+        }
+      ],
+      "optionSay": [
+        {
+          "ms": "oren",
+          "en": "orange"
+        },
+        {
+          "ms": "tembikai",
+          "en": "watermelon"
+        },
+        {
+          "ms": "kelapa",
+          "en": "coconut"
+        }
+      ],
+      "answer": 2
+    }
+  ]
+}

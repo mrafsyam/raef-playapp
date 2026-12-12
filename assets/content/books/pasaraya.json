@@ -1,0 +1,254 @@
+{
+  "id": "pasaraya",
+  "level": 1,
+  "title": {
+    "ms": "Raef ke Pasar Raya",
+    "en": "Raef at the Supermarket"
+  },
+  "cover": "images/books/pasaraya/cover.webp",
+  "pages": [
+    {
+      "image": "images/books/pasaraya/p01.webp",
+      "text": {
+        "ms": "Raef dan Papa pergi ke pasar raya.",
+        "en": "Raef and Papa go to the supermarket."
+      },
+      "syllables": {
+        "en": "Ra·ef and Pa·pa go to the su·per·mar·ket."
+      }
+    },
+    {
+      "image": "images/books/pasaraya/p02.webp",
+      "text": {
+        "ms": "Raef tolak troli.",
+        "en": "Raef pushes the trolley."
+      },
+      "syllables": {
+        "en": "Ra·ef push·es the trol·ley."
+      }
+    },
+    {
+      "image": "images/books/pasaraya/p03.webp",
+      "text": {
+        "ms": "Raef ambil epal merah.",
+        "en": "Raef takes red apples."
+      },
+      "syllables": {
+        "en": "Ra·ef takes red ap·ples."
+      }
+    },
+    {
+      "image": "images/books/pasaraya/p04.webp",
+      "text": {
+        "ms": "Papa beli sayur dan ikan.",
+        "en": "Papa buys vegetables and fish."
+      },
+      "syllables": {
+        "en": "Pa·pa buys veg·e·ta·bles and fish."
+      }
+    },
+    {
+      "image": "images/books/pasaraya/p05.webp",
+      "text": {
+        "ms": "Raef ambil susu dan roti.",
+        "en": "Raef takes milk and bread."
+      },
+      "syllables": {
+        "en": "Ra·ef takes milk and bread."
+      }
+    },
+    {
+      "image": "images/books/pasaraya/p06.webp",
+      "text": {
+        "ms": "\"Papa, boleh beli biskut?\"",
+        "en": "\"Papa, can we buy biscuits?\""
+      },
+      "syllables": {
+        "en": "\"Pa·pa, can we buy bis·cuits?\""
+      }
+    },
+    {
+      "image": "images/books/pasaraya/p07.webp",
+      "text": {
+        "ms": "Papa kata, \"Boleh, satu sahaja.\"",
+        "en": "Papa says, \"Yes, just one.\""
+      },
+      "syllables": {
+        "en": "Pa·pa says, \"Yes, just one.\""
+      }
+    },
+    {
+      "image": "images/books/pasaraya/p08.webp",
+      "text": {
+        "ms": "Mereka beratur di kaunter.",
+        "en": "They line up at the counter."
+      },
+      "syllables": {
+        "en": "They line up at the coun·ter."
+      }
+    },
+    {
+      "image": "images/books/pasaraya/p09.webp",
+      "text": {
+        "ms": "Raef bantu Papa bayar.",
+        "en": "Raef helps Papa pay."
+      },
+      "syllables": {
+        "en": "Ra·ef helps Pa·pa pay."
+      }
+    },
+    {
+      "image": "images/books/pasaraya/p10.webp",
+      "text": {
+        "ms": "Raef bawa beg pulang. Terima kasih, Raef!",
+        "en": "Raef carries the bag home. Thank you, Raef!"
+      },
+      "syllables": {
+        "en": "Ra·ef car·ries the bag home. Thank you, Ra·ef!"
+      }
+    }
+  ],
+  "questions": [
+    {
+      "instruction": {
+        "ms": "Raef ambil buah apa?",
+        "en": "What fruit did Raef take?"
+      },
+      "prompt": {
+        "image": "images/books/pasaraya/p03.webp"
+      },
+      "options": [
+        {
+          "emoji": "🍌",
+          "sub": {
+            "ms": "pisang",
+            "en": "banana"
+          }
+        },
+        {
+          "emoji": "🍎",
+          "sub": {
+            "ms": "epal",
+            "en": "apple"
+          }
+        },
+        {
+          "emoji": "🍇",
+          "sub": {
+            "ms": "anggur",
+            "en": "grapes"
+          }
+        }
+      ],
+      "optionSay": [
+        {
+          "ms": "pisang",
+          "en": "banana"
+        },
+        {
+          "ms": "epal",
+          "en": "apple"
+        },
+        {
+          "ms": "anggur",
+          "en": "grapes"
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "instruction": {
+        "ms": "Raef tolak apa?",
+        "en": "What does Raef push?"
+      },
+      "prompt": {
+        "image": "images/books/pasaraya/p02.webp"
+      },
+      "options": [
+        {
+          "emoji": "🛒",
+          "sub": {
+            "ms": "troli",
+            "en": "trolley"
+          }
+        },
+        {
+          "emoji": "🚲",
+          "sub": {
+            "ms": "basikal",
+            "en": "bicycle"
+          }
+        },
+        {
+          "emoji": "🛴",
+          "sub": {
+            "ms": "skuter",
+            "en": "scooter"
+          }
+        }
+      ],
+      "optionSay": [
+        {
+          "ms": "troli",
+          "en": "trolley"
+        },
+        {
+          "ms": "basikal",
+          "en": "bicycle"
+        },
+        {
+          "ms": "skuter",
+          "en": "scooter"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "instruction": {
+        "ms": "Papa benarkan Raef beli apa?",
+        "en": "What can Raef buy?"
+      },
+      "prompt": {
+        "image": "images/books/pasaraya/p07.webp"
+      },
+      "options": [
+        {
+          "emoji": "🍦",
+          "sub": {
+            "ms": "aiskrim",
+            "en": "ice cream"
+          }
+        },
+        {
+          "emoji": "🍬",
+          "sub": {
+            "ms": "gula-gula",
+            "en": "sweets"
+          }
+        },
+        {
+          "emoji": "🍪",
+          "sub": {
+            "ms": "biskut",
+            "en": "biscuits"
+          }
+        }
+      ],
+      "optionSay": [
+        {
+          "ms": "aiskrim",
+          "en": "ice cream"
+        },
+        {
+          "ms": "gula-gula",
+          "en": "sweets"
+        },
+        {
+          "ms": "biskut",
+          "en": "biscuits"
+        }
+      ],
+      "answer": 2
+    }
+  ]
+}

@@ -50,6 +50,7 @@ class ContentRepo {
       final books = <Book>[];
       for (final id in (idx['books'] as List? ?? const [])) {
         final j = jsonDecode(await b.loadString('assets/content/books/$id.json')) as Map<String, dynamic>;
+        if (j['ready'] == false) continue; // pictures not done yet: kept off the shelf
         books.add(Book.fromJson(j));
       }
       return Library(levels, books);
