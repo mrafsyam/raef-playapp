@@ -107,6 +107,24 @@ for f in glob.glob('lib/**/*.dart', recursive=True):
             if '$' not in t:
                 lines[l].add(clean(t))
 
+# ---- puzzles: Brain Teaser + Jom Tulis (mirrors lib/apps/brain_teaser, jom_tulis) ----
+for f in sorted(glob.glob('assets/content/puzzles/*.json')):
+    d = json.load(open(f))
+    for lv in d.get('levels') or []:
+        add(lv.get('name'))
+    for k in ('puzzles', 'mazes'):
+        for z in d.get(k) or []:
+            add(z.get('title'))
+            add(z.get('name'))
+            add(z.get('say'))
+            for it in z.get('items') or []:
+                add({l: it.get(l) for l in LANGS})
+            for w in z.get('words') or []:
+                add(w.get('say'), z.get('lang'))
+    for it in d.get('items') or []:
+        add(it.get('say'), it.get('lang'))
+        add(it.get('sayWord'), it.get('lang'))
+
 # ---- numbers as words, for the voice only ----
 MS_U = ['kosong', 'satu', 'dua', 'tiga', 'empat', 'lima', 'enam', 'tujuh', 'lapan', 'sembilan']
 EN_U = ['zero', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten', 'eleven', 'twelve',

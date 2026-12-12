@@ -180,6 +180,12 @@
 "say": "dua belas"
 },
 {
+"id": "ms_3a06be1fb94a",
+"lang": "ms",
+"text": "12 keping",
+"say": "dua belas keping"
+},
+{
 "id": "ms_e43798f5c0c3",
 "lang": "ms",
 "text": "12 ringgit",
@@ -286,6 +292,12 @@
 "lang": "ms",
 "text": "16",
 "say": "enam belas"
+},
+{
+"id": "ms_6fa7ca288b3f",
+"lang": "ms",
+"text": "16 keping",
+"say": "enam belas keping"
 },
 {
 "id": "ms_5d977e51a7c7",
@@ -618,6 +630,12 @@
 "say": "empat puluh tiga"
 },
 {
+"id": "ms_14e8809a15bc",
+"lang": "ms",
+"text": "4×4 · 3 perkataan",
+"say": "empat×empat · tiga perkataan"
+},
+{
 "id": "ms_fb7b24228fdd",
 "lang": "ms",
 "text": "5",
@@ -702,10 +720,22 @@
 "say": "lima puluh enam"
 },
 {
+"id": "ms_d078dff5c13b",
+"lang": "ms",
+"text": "5×5 · 3–4 perkataan",
+"say": "lima×lima · tiga–empat perkataan"
+},
+{
 "id": "ms_495e025a59c4",
 "lang": "ms",
 "text": "6",
 "say": "enam"
+},
+{
+"id": "ms_0f58316dff63",
+"lang": "ms",
+"text": "6 keping",
+"say": "enam keping"
 },
 {
 "id": "ms_c1ed994fad74",
@@ -814,6 +844,12 @@
 "lang": "ms",
 "text": "68",
 "say": "enam puluh lapan"
+},
+{
+"id": "ms_076f40b667fd",
+"lang": "ms",
+"text": "6×6 · 4 perkataan",
+"say": "enam×enam · empat perkataan"
 },
 {
 "id": "ms_12143c0e1515",
@@ -1158,6 +1194,18 @@
 "say": "Ais krim itu sejuk."
 },
 {
+"id": "ms_151c7b23593d",
+"lang": "ms",
+"text": "Aiskrim",
+"say": "Aiskrim"
+},
+{
+"id": "ms_d3a515aa9b7f",
+"lang": "ms",
+"text": "Alat Pemadam Api",
+"say": "Alat Pemadam Api"
+},
+{
 "id": "ms_4fa305efbefc",
 "lang": "ms",
 "text": "Ali membaca buku.",
@@ -1168,6 +1216,12 @@
 "lang": "ms",
 "text": "Ali menendang bola.",
 "say": "Ali menendang bola."
+},
+{
+"id": "ms_8c6fe5dba01c",
+"lang": "ms",
+"text": "Ambulans",
+"say": "Ambulans"
 },
 {
 "id": "ms_f13cf957304c",
@@ -1210,6 +1264,18 @@
 "lang": "ms",
 "text": "Amir menyikat rambut.",
 "say": "Amir menyikat rambut."
+},
+{
+"id": "ms_57faa954b783",
+"lang": "ms",
+"text": "Anggur",
+"say": "Anggur"
+},
+{
+"id": "ms_773091ca4549",
+"lang": "ms",
+"text": "Angkasa Lepas",
+"say": "Angkasa Lepas"
 },
 {
 "id": "ms_08acad1e4cf7",
@@ -1392,6 +1458,12 @@
 "say": "Baca suku kata Jawi. Pilih bacaan rumi!"
 },
 {
+"id": "ms_db7981c94fa9",
+"lang": "ms",
+"text": "Badak",
+"say": "Badak"
+},
+{
 "id": "ms_436a4103c278",
 "lang": "ms",
 "text": "Bagus!",
@@ -1410,16 +1482,34 @@
 "say": "Baju"
 },
 {
+"id": "ms_595acad6c1a5",
+"lang": "ms",
+"text": "Balai Bomba",
+"say": "Balai Bomba"
+},
+{
 "id": "ms_d302372e782a",
 "lang": "ms",
 "text": "Bangkok ialah ibu negara…",
 "say": "Bangkok ialah ibu negara…"
 },
 {
+"id": "ms_d21c3109afab",
+"lang": "ms",
+"text": "Bangun pagi",
+"say": "Bangun pagi"
+},
+{
 "id": "ms_363f3f049866",
 "lang": "ms",
 "text": "Bas",
 "say": "Bas"
+},
+{
+"id": "ms_8e49402f8857",
+"lang": "ms",
+"text": "Bas sekolah",
+"say": "Bas sekolah"
 },
 {
 "id": "ms_ab68626511bf",
@@ -1446,6 +1536,18 @@
 "say": "Beg Ajaib Ra-iif"
 },
 {
+"id": "ms_a06efcc05f82",
+"lang": "ms",
+"text": "Beg Pakaian",
+"say": "Beg Pakaian"
+},
+{
+"id": "ms_b858f20a4607",
+"lang": "ms",
+"text": "Beg Sekolah",
+"say": "Beg Sekolah"
+},
+{
 "id": "ms_8c796b6fc71b",
 "lang": "ms",
 "text": "Beg Sekolah Roket",
@@ -1456,6 +1558,12 @@
 "lang": "ms",
 "text": "Belanda",
 "say": "Belanda"
+},
+{
+"id": "ms_e5e0f18bfb1d",
+"lang": "ms",
+"text": "Belon",
+"say": "Belon"
 },
 {
 "id": "ms_54d08d1331ce",
@@ -1584,6 +1692,42 @@
 "say": "Bilang. Ada berapa"
 },
 {
+"id": "ms_f59c49e0717b",
+"lang": "ms",
+"text": "Bilik Main 1",
+"say": "Bilik Main satu"
+},
+{
+"id": "ms_6e963741dedc",
+"lang": "ms",
+"text": "Bilik Main 2",
+"say": "Bilik Main dua"
+},
+{
+"id": "ms_f02db2250c8f",
+"lang": "ms",
+"text": "Bilik Main 3",
+"say": "Bilik Main tiga"
+},
+{
+"id": "ms_6959ee0abf9f",
+"lang": "ms",
+"text": "Bilik Main 4",
+"say": "Bilik Main empat"
+},
+{
+"id": "ms_de739a2c4ca4",
+"lang": "ms",
+"text": "Bilik Main 5",
+"say": "Bilik Main lima"
+},
+{
+"id": "ms_504db88d3568",
+"lang": "ms",
+"text": "Bilik Main 6",
+"say": "Bilik Main enam"
+},
+{
 "id": "ms_2e5690faa662",
 "lang": "ms",
 "text": "Bin, tang",
@@ -1620,16 +1764,40 @@
 "say": "Bola Keranjang"
 },
 {
+"id": "ms_01c141d7357b",
+"lang": "ms",
+"text": "Bola Sepak",
+"say": "Bola Sepak"
+},
+{
 "id": "ms_1697bfbe4b17",
 "lang": "ms",
 "text": "Bola itu merah.",
 "say": "Bola itu merah."
 },
 {
+"id": "ms_740f2658f769",
+"lang": "ms",
+"text": "Bot",
+"say": "Bot"
+},
+{
 "id": "ms_771ea43861fb",
 "lang": "ms",
 "text": "Botol Air",
 "say": "Botol Air"
+},
+{
+"id": "ms_8dec6a7917e0",
+"lang": "ms",
+"text": "Brain Teaser",
+"say": "Brain Teaser"
+},
+{
+"id": "ms_3d68f76f9f01",
+"lang": "ms",
+"text": "Brain Teaser! Jom fikir!",
+"say": "Brain Teaser! Jom fikir!"
 },
 {
 "id": "ms_53a12bd78796",
@@ -1660,6 +1828,12 @@
 "lang": "ms",
 "text": "Bu, nga",
 "say": "Bu, nga"
+},
+{
+"id": "ms_3037a3cc07b9",
+"lang": "ms",
+"text": "Buaian",
+"say": "Buaian"
 },
 {
 "id": "ms_d43a81682942",
@@ -1716,6 +1890,18 @@
 "say": "Bunga"
 },
 {
+"id": "ms_3d991017b9a3",
+"lang": "ms",
+"text": "Bunga Matahari",
+"say": "Bunga Matahari"
+},
+{
+"id": "ms_3592bd0ee69e",
+"lang": "ms",
+"text": "Bunga Ros",
+"say": "Bunga Ros"
+},
+{
 "id": "ms_9690304fc435",
 "lang": "ms",
 "text": "Bunyi",
@@ -1726,6 +1912,18 @@
 "lang": "ms",
 "text": "Bunyi & suara",
 "say": "Bunyi & suara"
+},
+{
+"id": "ms_1ca42d3b7487",
+"lang": "ms",
+"text": "Burung",
+"say": "Burung"
+},
+{
+"id": "ms_9b9425fb384e",
+"lang": "ms",
+"text": "Burung Kakak Tua",
+"say": "Burung Kakak Tua"
 },
 {
 "id": "ms_af189053d1cc",
@@ -1758,10 +1956,46 @@
 "say": "Burung di dalam kotak."
 },
 {
+"id": "ms_98f533ef06ae",
+"lang": "ms",
+"text": "Cabaran Umur 5",
+"say": "Cabaran Umur lima"
+},
+{
 "id": "ms_8ac95351612c",
 "lang": "ms",
 "text": "Cantumkan suku kata. Pilih perkataan yang betul!",
 "say": "Cantumkan suku kata. Pilih perkataan yang betul!"
+},
+{
+"id": "ms_87376869950e",
+"lang": "ms",
+"text": "Cari Jalan",
+"say": "Cari Jalan"
+},
+{
+"id": "ms_89d831e1475e",
+"lang": "ms",
+"text": "Cari Kata",
+"say": "Cari Kata"
+},
+{
+"id": "ms_77faa2dcaa70",
+"lang": "ms",
+"text": "Cari bayang yang sama!",
+"say": "Cari bayang yang sama!"
+},
+{
+"id": "ms_dfbf82a9824b",
+"lang": "ms",
+"text": "Cari perkataan dalam kotak!",
+"say": "Cari perkataan dalam kotak!"
+},
+{
+"id": "ms_027bb2058d08",
+"lang": "ms",
+"text": "Cawan",
+"say": "Cawan"
 },
 {
 "id": "ms_f851df5c4d88",
@@ -1806,10 +2040,22 @@
 "say": "Dadu"
 },
 {
+"id": "ms_52abcceb93d2",
+"lang": "ms",
+"text": "Dalam kelas",
+"say": "Dalam kelas"
+},
+{
 "id": "ms_248ca1866951",
 "lang": "ms",
 "text": "Dapatkan bintang untuk kumpul pelekat!",
 "say": "Dapatkan bintang untuk kumpul pelekat!"
+},
+{
+"id": "ms_4bda3164760c",
+"lang": "ms",
+"text": "Dasar Laut",
+"say": "Dasar Laut"
 },
 {
 "id": "ms_f30cd4e4f83a",
@@ -1878,16 +2124,52 @@
 "say": "Di Cyberjaya, Ra-iif jumpa robot pintar! Jom eja dan buat ujian latihan."
 },
 {
+"id": "ms_842fae891f6d",
+"lang": "ms",
+"text": "Di Dapur",
+"say": "Di Dapur"
+},
+{
 "id": "ms_d6c9af139cc3",
 "lang": "ms",
 "text": "Di Gelang Patah, Nenek perlukan bantuan label barang di kedai runcit. Jom eja perkataan!",
 "say": "Di Gelang Patah, Nenek perlukan bantuan label barang di kedai runcit. Jom eja perkataan!"
 },
 {
+"id": "ms_4323f0a9a31d",
+"lang": "ms",
+"text": "Di Hutan",
+"say": "Di Hutan"
+},
+{
+"id": "ms_4836ea252a9e",
+"lang": "ms",
+"text": "Di Kelas",
+"say": "Di Kelas"
+},
+{
+"id": "ms_f4de073e5b90",
+"lang": "ms",
+"text": "Di Ladang",
+"say": "Di Ladang"
+},
+{
+"id": "ms_d1716fd42fd7",
+"lang": "ms",
+"text": "Di Langit",
+"say": "Di Langit"
+},
+{
 "id": "ms_5e4cb44e2e5c",
 "lang": "ms",
 "text": "Di Nilai, Raef ikut Ibu membeli-belah. Jom kira duit dan nombor!",
 "say": "Di Nilai, Ra-iif ikut Ibu membeli-belah. Jom kira duit dan nombor!"
+},
+{
+"id": "ms_fe5c79b0859f",
+"lang": "ms",
+"text": "Di Pantai",
+"say": "Di Pantai"
 },
 {
 "id": "ms_30ced662fb34",
@@ -1902,10 +2184,22 @@
 "say": "Di Putrajaya, Ra-iif melawat masjid merah jambu dan tasik. Jom belajar lagi!"
 },
 {
+"id": "ms_5c59c8fd6563",
+"lang": "ms",
+"text": "Di Rumah",
+"say": "Di Rumah"
+},
+{
 "id": "ms_205fd212d670",
 "lang": "ms",
 "text": "Di Seremban, Raef ke perpustakaan dan baca buku cerita. Jom baca!",
 "say": "Di Seremban, Ra-iif ke perpustakaan dan baca buku cerita. Jom baca!"
+},
+{
+"id": "ms_0c0c8358fdee",
+"lang": "ms",
+"text": "Di Zoo",
+"say": "Di Zoo"
 },
 {
 "id": "ms_70a4a9617aaa",
@@ -1942,6 +2236,12 @@
 "lang": "ms",
 "text": "Didu",
 "say": "Didu"
+},
+{
+"id": "ms_89a83e591eec",
+"lang": "ms",
+"text": "Dinosaur",
+"say": "Dinosaur"
 },
 {
 "id": "ms_6712e13661ad",
@@ -2082,10 +2382,22 @@
 "say": "Gambar mana bermula dengan huruf ini (English)"
 },
 {
+"id": "ms_e837a0a82522",
+"lang": "ms",
+"text": "Garpu",
+"say": "Garpu"
+},
+{
 "id": "ms_401bbdcaa315",
 "lang": "ms",
 "text": "Gelang Patah",
 "say": "Gelang Patah"
+},
+{
+"id": "ms_a3870ebb168d",
+"lang": "ms",
+"text": "Gelongsor",
+"say": "Gelongsor"
 },
 {
 "id": "ms_b86035bd22c0",
@@ -2098,6 +2410,24 @@
 "lang": "ms",
 "text": "Gigi",
 "say": "Gigi"
+},
+{
+"id": "ms_b0fdd8583859",
+"lang": "ms",
+"text": "Gol!",
+"say": "Gol!"
+},
+{
+"id": "ms_b6a4804ba971",
+"lang": "ms",
+"text": "Gosok gigi",
+"say": "Gosok gigi"
+},
+{
+"id": "ms_16fae48dee52",
+"lang": "ms",
+"text": "Gunting",
+"say": "Gunting"
 },
 {
 "id": "ms_d297dd5aa1a8",
@@ -2122,6 +2452,12 @@
 "lang": "ms",
 "text": "Hari cerah.",
 "say": "Hari cerah."
+},
+{
+"id": "ms_86b58d7fdfac",
+"lang": "ms",
+"text": "Hari cuti",
+"say": "Hari cuti"
 },
 {
 "id": "ms_fa65b95474ca",
@@ -2274,6 +2610,12 @@
 "say": "Hebat! Trofi Juara!"
 },
 {
+"id": "ms_5c7357053d40",
+"lang": "ms",
+"text": "Helikopter",
+"say": "Helikopter"
+},
+{
 "id": "ms_ff3205cfd098",
 "lang": "ms",
 "text": "How does Siti go to school",
@@ -2328,6 +2670,30 @@
 "say": "Ikan"
 },
 {
+"id": "ms_938d9d43e9a2",
+"lang": "ms",
+"text": "Ikan Buntal",
+"say": "Ikan Buntal"
+},
+{
+"id": "ms_11aa5269e9ba",
+"lang": "ms",
+"text": "Ikan Lumba-lumba",
+"say": "Ikan Lumba-lumba"
+},
+{
+"id": "ms_383e68ddcc07",
+"lang": "ms",
+"text": "Ikan Paus",
+"say": "Ikan Paus"
+},
+{
+"id": "ms_1856d9dd7877",
+"lang": "ms",
+"text": "Ikan Tropika",
+"say": "Ikan Tropika"
+},
+{
 "id": "ms_2c1ebc967283",
 "lang": "ms",
 "text": "Ikan berenang di dalam air.",
@@ -2356,6 +2722,12 @@
 "lang": "ms",
 "text": "Ikan terbang di langit.",
 "say": "Ikan terbang di langit."
+},
+{
+"id": "ms_7c54371b1f8f",
+"lang": "ms",
+"text": "Ikut garisan dengan jari!",
+"say": "Ikut garisan dengan jari!"
 },
 {
 "id": "ms_93edb1fa55ac",
@@ -2436,6 +2808,12 @@
 "say": "Ini pokok."
 },
 {
+"id": "ms_545f2a34ca43",
+"lang": "ms",
+"text": "Intai",
+"say": "Intai"
+},
+{
 "id": "ms_a36efb706fe0",
 "lang": "ms",
 "text": "Isi huruf Jawi dari kanan ke kiri!",
@@ -2466,6 +2844,12 @@
 "say": "Jakarta ialah ibu negara…"
 },
 {
+"id": "ms_cec505d3f7d0",
+"lang": "ms",
+"text": "Jalan Raya",
+"say": "Jalan Raya"
+},
+{
 "id": "ms_5901e67bec13",
 "lang": "ms",
 "text": "Jam",
@@ -2490,16 +2874,40 @@
 "say": "Jerman"
 },
 {
+"id": "ms_b13a9296e476",
+"lang": "ms",
+"text": "Jerung",
+"say": "Jerung"
+},
+{
+"id": "ms_69cf8f82039f",
+"lang": "ms",
+"text": "Jigsaw",
+"say": "Jigsaw"
+},
+{
 "id": "ms_11db05a68f82",
 "lang": "ms",
 "text": "Johor",
 "say": "Johor"
 },
 {
+"id": "ms_5cbf56878e91",
+"lang": "ms",
+"text": "Jom Tulis",
+"say": "Jom Tulis"
+},
+{
 "id": "ms_ac7c1c7f575c",
 "lang": "ms",
 "text": "Jom mula!",
 "say": "Jom mula!"
+},
+{
+"id": "ms_d3479e5f1c71",
+"lang": "ms",
+"text": "Jom tulis!",
+"say": "Jom tulis!"
 },
 {
 "id": "ms_66b2b2da328c",
@@ -2580,6 +2988,12 @@
 "say": "Kapal Roket"
 },
 {
+"id": "ms_5a63fcd9e71c",
+"lang": "ms",
+"text": "Kapal Terbang",
+"say": "Kapal Terbang"
+},
+{
 "id": "ms_86a073d398e8",
 "lang": "ms",
 "text": "Kapal di langit.",
@@ -2628,6 +3042,12 @@
 "say": "Katak terbang."
 },
 {
+"id": "ms_fef03bee9007",
+"lang": "ms",
+"text": "Katil",
+"say": "Katil"
+},
+{
 "id": "ms_3c676e2963a7",
 "lang": "ms",
 "text": "Kawan Robot",
@@ -2644,6 +3064,12 @@
 "lang": "ms",
 "text": "Kedah",
 "say": "Kedah"
+},
+{
+"id": "ms_3c3376629896",
+"lang": "ms",
+"text": "Kedai",
+"say": "Kedai"
 },
 {
 "id": "ms_8d446e641a64",
@@ -2694,10 +3120,52 @@
 "say": "Kereta"
 },
 {
+"id": "ms_ba5f93483b11",
+"lang": "ms",
+"text": "Kereta Api",
+"say": "Kereta Api"
+},
+{
+"id": "ms_e5de7c5fcd50",
+"lang": "ms",
+"text": "Kereta Api Wap",
+"say": "Kereta Api Wap"
+},
+{
+"id": "ms_d43da1c70cd2",
+"lang": "ms",
+"text": "Kereta Bomba",
+"say": "Kereta Bomba"
+},
+{
 "id": "ms_9c91e3d07957",
 "lang": "ms",
 "text": "Kereta Lumba",
 "say": "Kereta Lumba"
+},
+{
+"id": "ms_7a52b7d3b89e",
+"lang": "ms",
+"text": "Kereta Polis",
+"say": "Kereta Polis"
+},
+{
+"id": "ms_aaf825ccceb3",
+"lang": "ms",
+"text": "Kereta api",
+"say": "Kereta api"
+},
+{
+"id": "ms_833c9f60a54e",
+"lang": "ms",
+"text": "Kerusi",
+"say": "Kerusi"
+},
+{
+"id": "ms_eef3857d43e4",
+"lang": "ms",
+"text": "Ketam",
+"say": "Ketam"
 },
 {
 "id": "ms_7ed1b4ed5b82",
@@ -2754,6 +3222,12 @@
 "say": "Kuala Lumpur ialah ibu negara…"
 },
 {
+"id": "ms_5270976def30",
+"lang": "ms",
+"text": "Kuali",
+"say": "Kuali"
+},
+{
 "id": "ms_c94a91c3d927",
 "lang": "ms",
 "text": "Kucing",
@@ -2802,6 +3276,12 @@
 "say": "Kuku"
 },
 {
+"id": "ms_d3332b9b92ac",
+"lang": "ms",
+"text": "Kumbang",
+"say": "Kumbang"
+},
+{
 "id": "ms_0191b234fca5",
 "lang": "ms",
 "text": "Kun, ci",
@@ -2812,6 +3292,12 @@
 "lang": "ms",
 "text": "Kunci",
 "say": "Kunci"
+},
+{
+"id": "ms_b53b62df3801",
+"lang": "ms",
+"text": "Kurita",
+"say": "Kurita"
 },
 {
 "id": "ms_f1ffe791a259",
@@ -2868,6 +3354,12 @@
 "say": "Laos"
 },
 {
+"id": "ms_7af6d4e6462a",
+"lang": "ms",
+"text": "Layang-layang",
+"say": "Layang-layang"
+},
+{
 "id": "ms_51ae761e2390",
 "lang": "ms",
 "text": "Le, bah",
@@ -2920,6 +3412,12 @@
 "lang": "ms",
 "text": "Lengkapkan perkataan ikut gambar!",
 "say": "Lengkapkan perkataan ikut gambar!"
+},
+{
+"id": "ms_1e5c67dc87d2",
+"lang": "ms",
+"text": "Letak setiap gambar pada bayangnya!",
+"say": "Letak setiap gambar pada bayangnya!"
 },
 {
 "id": "ms_f60ba5a24669",
@@ -3046,6 +3544,18 @@
 "lang": "ms",
 "text": "Ma, ta",
 "say": "Ma, ta"
+},
+{
+"id": "ms_acbf34670116",
+"lang": "ms",
+"text": "Main bola",
+"say": "Main bola"
+},
+{
+"id": "ms_bc6b3fdff9e3",
+"lang": "ms",
+"text": "Main ini!",
+"say": "Main ini!"
 },
 {
 "id": "ms_be3841ecb9f4",
@@ -3396,6 +3906,12 @@
 "say": "Mana bendera Vietnam"
 },
 {
+"id": "ms_d2da54b1bba6",
+"lang": "ms",
+"text": "Mangga",
+"say": "Mangga"
+},
+{
 "id": "ms_f73636e74cc2",
 "lang": "ms",
 "text": "Manila ialah ibu negara…",
@@ -3480,6 +3996,12 @@
 "say": "Mesir"
 },
 {
+"id": "ms_a432366df8d0",
+"lang": "ms",
+"text": "Mewarna",
+"say": "Mewarna"
+},
+{
 "id": "ms_75eddf755ec5",
 "lang": "ms",
 "text": "Mexico",
@@ -3498,10 +4020,34 @@
 "say": "Mimu"
 },
 {
+"id": "ms_d73bc81a2921",
+"lang": "ms",
+"text": "Monorel",
+"say": "Monorel"
+},
+{
+"id": "ms_38c8c889c214",
+"lang": "ms",
+"text": "Monyet",
+"say": "Monyet"
+},
+{
+"id": "ms_94249bbee66a",
+"lang": "ms",
+"text": "Motosikal",
+"say": "Motosikal"
+},
+{
 "id": "ms_f64282b11eed",
 "lang": "ms",
 "text": "Muar",
 "say": "Muar"
+},
+{
+"id": "ms_97867fe9db18",
+"lang": "ms",
+"text": "Mudah",
+"say": "Mudah"
 },
 {
 "id": "ms_e25e50a935e7",
@@ -3552,6 +4098,18 @@
 "say": "Na, nas"
 },
 {
+"id": "ms_5288cbe40594",
+"lang": "ms",
+"text": "Naik kereta",
+"say": "Naik kereta"
+},
+{
+"id": "ms_1809d1ed6e6d",
+"lang": "ms",
+"text": "Nak berhenti",
+"say": "Nak berhenti"
+},
+{
 "id": "ms_7779475b5872",
 "lang": "ms",
 "text": "Nak ke mana hari ini",
@@ -3562,6 +4120,12 @@
 "lang": "ms",
 "text": "Nak main apa hari ini",
 "say": "Nak main apa hari ini"
+},
+{
+"id": "ms_218bfb194dcb",
+"lang": "ms",
+"text": "Nak main teka-teki apa",
+"say": "Nak main teka-teki apa"
 },
 {
 "id": "ms_485ffcb1a92d",
@@ -3598,6 +4162,12 @@
 "lang": "ms",
 "text": "Negeri Sembilan",
 "say": "Negeri Sembilan"
+},
+{
+"id": "ms_f6e68015efb8",
+"lang": "ms",
+"text": "Nenek",
+"say": "Nenek"
 },
 {
 "id": "ms_d0c4dfa5e92a",
@@ -3750,6 +4320,12 @@
 "say": "Oceania"
 },
 {
+"id": "ms_c580d79951e9",
+"lang": "ms",
+"text": "Orang Utan",
+"say": "Orang Utan"
+},
+{
 "id": "ms_1632d10dd983",
 "lang": "ms",
 "text": "P",
@@ -3772,6 +4348,12 @@
 "lang": "ms",
 "text": "Padam semua bintang dan mula semula",
 "say": "Padam semua bintang dan mula semula"
+},
+{
+"id": "ms_9bd7012aeb42",
+"lang": "ms",
+"text": "Padanan Bayang",
+"say": "Padanan Bayang"
 },
 {
 "id": "ms_d58276c214b6",
@@ -3822,6 +4404,30 @@
 "say": "Pak Abu memberi ayam makan."
 },
 {
+"id": "ms_68f9ffcb62c1",
+"lang": "ms",
+"text": "Panjat jaring",
+"say": "Panjat jaring"
+},
+{
+"id": "ms_fcb6e4c2ec9d",
+"lang": "ms",
+"text": "Pantai",
+"say": "Pantai"
+},
+{
+"id": "ms_cf16d50b4bd1",
+"lang": "ms",
+"text": "Papan Luncur",
+"say": "Papan Luncur"
+},
+{
+"id": "ms_a00f3474c1b0",
+"lang": "ms",
+"text": "Pasar Buah",
+"say": "Pasar Buah"
+},
+{
 "id": "ms_a327e09471c5",
 "lang": "ms",
 "text": "Payung",
@@ -3834,10 +4440,40 @@
 "say": "Pekan Nanas"
 },
 {
+"id": "ms_97e5db2d16ae",
+"lang": "ms",
+"text": "Pelangi",
+"say": "Pelangi"
+},
+{
+"id": "ms_086839906b8e",
+"lang": "ms",
+"text": "Pembaris",
+"say": "Pembaris"
+},
+{
+"id": "ms_3a0e232607ef",
+"lang": "ms",
+"text": "Pen",
+"say": "Pen"
+},
+{
 "id": "ms_d00b10325001",
 "lang": "ms",
 "text": "Pengembaraan bermula di rumah Raef di Setia Eco Garden. Jom kenal alam sekeliling!",
 "say": "Pengembaraan bermula di rumah Ra-iif di Setia Eco Garden. Jom kenal alam sekeliling!"
+},
+{
+"id": "ms_9d9f2782348c",
+"lang": "ms",
+"text": "Pensel",
+"say": "Pensel"
+},
+{
+"id": "ms_fdba9a3dba6c",
+"lang": "ms",
+"text": "Penyu",
+"say": "Penyu"
 },
 {
 "id": "ms_97da6d47b090",
@@ -3852,6 +4488,12 @@
 "say": "Perancis"
 },
 {
+"id": "ms_2c2247d3f2e0",
+"lang": "ms",
+"text": "Perkataan Pendek",
+"say": "Perkataan Pendek"
+},
+{
 "id": "ms_8500c94e6b7e",
 "lang": "ms",
 "text": "Perlis",
@@ -3862,6 +4504,12 @@
 "lang": "ms",
 "text": "Permainan",
 "say": "Permainan"
+},
+{
+"id": "ms_8708df8ab781",
+"lang": "ms",
+"text": "Petunjuk",
+"say": "Petunjuk"
 },
 {
 "id": "ms_3af1191632c9",
@@ -3936,10 +4584,28 @@
 "say": "Pilih satu buku!"
 },
 {
+"id": "ms_6f8773c74081",
+"lang": "ms",
+"text": "Pilih satu gambar!",
+"say": "Pilih satu gambar!"
+},
+{
 "id": "ms_ab0d6199f5d0",
 "lang": "ms",
 "text": "Pilih satu hadiah!",
 "say": "Pilih satu hadiah!"
+},
+{
+"id": "ms_d8d9c06b4642",
+"lang": "ms",
+"text": "Pilih satu jalan!",
+"say": "Pilih satu jalan!"
+},
+{
+"id": "ms_3d3385443657",
+"lang": "ms",
+"text": "Pilih satu untuk ditulis!",
+"say": "Pilih satu untuk ditulis!"
 },
 {
 "id": "ms_728fc566715f",
@@ -3970,6 +4636,18 @@
 "lang": "ms",
 "text": "Pisang itu merah.",
 "say": "Pisang itu merah."
+},
+{
+"id": "ms_2fefaaea257f",
+"lang": "ms",
+"text": "Pisau",
+"say": "Pisau"
+},
+{
+"id": "ms_f8da2c8f2b7b",
+"lang": "ms",
+"text": "Planet",
+"say": "Planet"
 },
 {
 "id": "ms_ef8e132b36cc",
@@ -4018,6 +4696,12 @@
 "lang": "ms",
 "text": "Planet manakah paling panas",
 "say": "Planet manakah paling panas"
+},
+{
+"id": "ms_26e8b0f7d177",
+"lang": "ms",
+"text": "Pokok",
+"say": "Pokok"
 },
 {
 "id": "ms_41e41229f774",
@@ -4102,6 +4786,12 @@
 "lang": "ms",
 "text": "Pukul 9",
 "say": "Pukul sembilan"
+},
+{
+"id": "ms_d4b13860a1fa",
+"lang": "ms",
+"text": "Pulang",
+"say": "Pulang"
 },
 {
 "id": "ms_ec83c739f4a7",
@@ -4314,10 +5004,22 @@
 "say": "Ra-iif dari Johor. Negara jiran di seberang tambak"
 },
 {
+"id": "ms_144ab507aded",
+"lang": "ms",
+"text": "Rama-rama",
+"say": "Rama-rama"
+},
+{
 "id": "ms_341a1782efe8",
 "lang": "ms",
 "text": "Ro, ti",
 "say": "Ro, ti"
+},
+{
+"id": "ms_28d46798f95c",
+"lang": "ms",
+"text": "Roket",
+"say": "Roket"
 },
 {
 "id": "ms_c9e9c9f29f3a",
@@ -4374,10 +5076,22 @@
 "say": "Sabah"
 },
 {
+"id": "ms_3c39d4273c45",
+"lang": "ms",
+"text": "Sambung",
+"say": "Sambung"
+},
+{
 "id": "ms_88a0e401e49a",
 "lang": "ms",
 "text": "Sambungkan bahagian ayat ikut gambar!",
 "say": "Sambungkan bahagian ayat ikut gambar!"
+},
+{
+"id": "ms_8fb1deac24cb",
+"lang": "ms",
+"text": "Sarapan",
+"say": "Sarapan"
 },
 {
 "id": "ms_23b8f0300bf1",
@@ -4396,6 +5110,12 @@
 "lang": "ms",
 "text": "Sasi",
 "say": "Sasi"
+},
+{
+"id": "ms_ad509dcfae22",
+"lang": "ms",
+"text": "Satelit",
+"say": "Satelit"
 },
 {
 "id": "ms_1bba46489004",
@@ -4512,6 +5232,30 @@
 "say": "Sebut nama gambar. Pilih suku kata awal yang betul!"
 },
 {
+"id": "ms_eb020a727891",
+"lang": "ms",
+"text": "Sederhana",
+"say": "Sederhana"
+},
+{
+"id": "ms_b7d31e58f57d",
+"lang": "ms",
+"text": "Sekarang tulis sendiri!",
+"say": "Sekarang tulis sendiri!"
+},
+{
+"id": "ms_8d8475e0df10",
+"lang": "ms",
+"text": "Sekolah",
+"say": "Sekolah"
+},
+{
+"id": "ms_45a367597d29",
+"lang": "ms",
+"text": "Sekolah Raef",
+"say": "Sekolah Ra-iif"
+},
+{
 "id": "ms_5a53fbdfac33",
 "lang": "ms",
 "text": "Selangor",
@@ -4558,6 +5302,12 @@
 "lang": "ms",
 "text": "Singapura",
 "say": "Singapura"
+},
+{
+"id": "ms_49d6751254bd",
+"lang": "ms",
+"text": "Siput",
+"say": "Siput"
 },
 {
 "id": "ms_aacdd9f3cb16",
@@ -4614,10 +5364,28 @@
 "say": "Soalan"
 },
 {
+"id": "ms_1649e4fa5b92",
+"lang": "ms",
+"text": "Sofa",
+"say": "Sofa"
+},
+{
+"id": "ms_3775fbd909be",
+"lang": "ms",
+"text": "Sotong",
+"say": "Sotong"
+},
+{
 "id": "ms_f7f33267e536",
 "lang": "ms",
 "text": "Spot is a  .",
 "say": "Spot is a ."
+},
+{
+"id": "ms_6374acfc53a8",
+"lang": "ms",
+"text": "Stesen Kereta Api",
+"say": "Stesen Kereta Api"
 },
 {
 "id": "ms_a55e8122650f",
@@ -4644,6 +5412,12 @@
 "say": "Sudu"
 },
 {
+"id": "ms_d034fb375125",
+"lang": "ms",
+"text": "Suku Kata",
+"say": "Suku Kata"
+},
+{
 "id": "ms_1479d3d4d1c2",
 "lang": "ms",
 "text": "Suku kata mana yang hilang  Pilih yang betul!",
@@ -4654,6 +5428,12 @@
 "lang": "ms",
 "text": "Susa",
 "say": "Susa"
+},
+{
+"id": "ms_3e45aba52bb3",
+"lang": "ms",
+"text": "Susah",
+"say": "Susah"
 },
 {
 "id": "ms_3837600776ad",
@@ -4684,6 +5464,12 @@
 "lang": "ms",
 "text": "Susun huruf untuk eja perkataan (English).",
 "say": "Susun huruf untuk eja perkataan (English)."
+},
+{
+"id": "ms_e5ed58db2477",
+"lang": "ms",
+"text": "Susun kepingan gambar!",
+"say": "Susun kepingan gambar!"
 },
 {
 "id": "ms_bf8043e2d6f9",
@@ -4720,6 +5506,24 @@
 "lang": "ms",
 "text": "Tahniah! Kamu sudah bersedia untuk tahun pertama tadika!",
 "say": "Tahniah! Kamu sudah bersedia untuk tahun pertama tadika!"
+},
+{
+"id": "ms_5ee41f2f11f6",
+"lang": "ms",
+"text": "Taman",
+"say": "Taman"
+},
+{
+"id": "ms_fa6ca180557d",
+"lang": "ms",
+"text": "Taman Bunga",
+"say": "Taman Bunga"
+},
+{
+"id": "ms_c64cb9a08208",
+"lang": "ms",
+"text": "Taman Permainan",
+"say": "Taman Permainan"
 },
 {
 "id": "ms_bf0ffbc17cbc",
@@ -4980,6 +5784,12 @@
 "say": "Tekan benua Oceania!"
 },
 {
+"id": "ms_a2a2ad2e9261",
+"lang": "ms",
+"text": "Tekan butang pusing!",
+"say": "Tekan butang pusing!"
+},
+{
 "id": "ms_e017e9360c5e",
 "lang": "ms",
 "text": "Tekan dan tahan untuk buka",
@@ -5154,10 +5964,28 @@
 "say": "Tekan warna ungu!"
 },
 {
+"id": "ms_50e71a58037e",
+"lang": "ms",
+"text": "Teko",
+"say": "Teko"
+},
+{
+"id": "ms_96b9dd298a6e",
+"lang": "ms",
+"text": "Teksi",
+"say": "Teksi"
+},
+{
 "id": "ms_1455ff85d3e2",
 "lang": "ms",
 "text": "Telur",
 "say": "Telur"
+},
+{
+"id": "ms_08ac58b8e65d",
+"lang": "ms",
+"text": "Tembikai",
+"say": "Tembikai"
 },
 {
 "id": "ms_6207ecbd838c",
@@ -5250,10 +6078,124 @@
 "say": "To, pi"
 },
 {
+"id": "ms_af333fd7889e",
+"lang": "ms",
+"text": "Tolong Raef cari aiskrim!",
+"say": "Tolong Ra-iif cari aiskrim!"
+},
+{
+"id": "ms_db35036a84a3",
+"lang": "ms",
+"text": "Tolong Raef cari bas sekolah!",
+"say": "Tolong Ra-iif cari bas sekolah!"
+},
+{
+"id": "ms_185271fd332a",
+"lang": "ms",
+"text": "Tolong Raef cari basikal!",
+"say": "Tolong Ra-iif cari basikal!"
+},
+{
+"id": "ms_1b8f267e6e23",
+"lang": "ms",
+"text": "Tolong Raef cari bola!",
+"say": "Tolong Ra-iif cari bola!"
+},
+{
+"id": "ms_5fc98d084509",
+"lang": "ms",
+"text": "Tolong Raef cari buku!",
+"say": "Tolong Ra-iif cari buku!"
+},
+{
+"id": "ms_3ccaa4eb12ee",
+"lang": "ms",
+"text": "Tolong Raef cari dinosaur!",
+"say": "Tolong Ra-iif cari dinosaur!"
+},
+{
+"id": "ms_f7eb7212880c",
+"lang": "ms",
+"text": "Tolong Raef cari epal!",
+"say": "Tolong Ra-iif cari epal!"
+},
+{
+"id": "ms_fd88068ea618",
+"lang": "ms",
+"text": "Tolong Raef cari kedai!",
+"say": "Tolong Ra-iif cari kedai!"
+},
+{
+"id": "ms_ff15515a9672",
+"lang": "ms",
+"text": "Tolong Raef cari kek!",
+"say": "Tolong Ra-iif cari kek!"
+},
+{
+"id": "ms_390fce0e244d",
+"lang": "ms",
+"text": "Tolong Raef cari kereta api!",
+"say": "Tolong Ra-iif cari kereta api!"
+},
+{
+"id": "ms_3b5e0191bbf6",
+"lang": "ms",
+"text": "Tolong Raef cari kucing!",
+"say": "Tolong Ra-iif cari kucing!"
+},
+{
+"id": "ms_c8e84857610e",
+"lang": "ms",
+"text": "Tolong Raef cari nenek!",
+"say": "Tolong Ra-iif cari nenek!"
+},
+{
+"id": "ms_ebdbbd355162",
+"lang": "ms",
+"text": "Tolong Raef cari pantai!",
+"say": "Tolong Ra-iif cari pantai!"
+},
+{
+"id": "ms_4dc86eafd695",
+"lang": "ms",
+"text": "Tolong Raef cari pelangi!",
+"say": "Tolong Ra-iif cari pelangi!"
+},
+{
+"id": "ms_886a205014f1",
+"lang": "ms",
+"text": "Tolong Raef cari roket!",
+"say": "Tolong Ra-iif cari roket!"
+},
+{
+"id": "ms_8691eaf1072f",
+"lang": "ms",
+"text": "Tolong Raef cari rumah!",
+"say": "Tolong Ra-iif cari rumah!"
+},
+{
+"id": "ms_1c017a0d7f3d",
+"lang": "ms",
+"text": "Tolong Raef cari sekolah!",
+"say": "Tolong Ra-iif cari sekolah!"
+},
+{
+"id": "ms_08ea675d7646",
+"lang": "ms",
+"text": "Tolong Raef cari taman!",
+"say": "Tolong Ra-iif cari taman!"
+},
+{
 "id": "ms_225f61fff312",
 "lang": "ms",
 "text": "Tom is a  .",
 "say": "Tom is a ."
+},
+{
+"id": "ms_14569d4a759c",
+"lang": "ms",
+"text": "Tomato",
+"say": "Tomato"
 },
 {
 "id": "ms_f44b42db3989",
@@ -5274,6 +6216,12 @@
 "say": "Trak Bomba"
 },
 {
+"id": "ms_8731f4c608f4",
+"lang": "ms",
+"text": "Traktor",
+"say": "Traktor"
+},
+{
 "id": "ms_561d85e178ef",
 "lang": "ms",
 "text": "Trofi Juara",
@@ -5290,6 +6238,12 @@
 "lang": "ms",
 "text": "Tulis dalam perkataan. Pilih!",
 "say": "Tulis dalam perkataan. Pilih!"
+},
+{
+"id": "ms_03513f20476d",
+"lang": "ms",
+"text": "Tupai",
+"say": "Tupai"
 },
 {
 "id": "ms_969bccc52864",
@@ -5322,16 +6276,40 @@
 "say": "U, lar"
 },
 {
+"id": "ms_7a9ef3f25539",
+"lang": "ms",
+"text": "UFO",
+"say": "UFO"
+},
+{
+"id": "ms_6332123af06c",
+"lang": "ms",
+"text": "Udang",
+"say": "Udang"
+},
+{
 "id": "ms_5f22271597f8",
 "lang": "ms",
 "text": "Ular",
 "say": "Ular"
 },
 {
+"id": "ms_880ced30ed95",
+"lang": "ms",
+"text": "Umur 4",
+"say": "Umur empat"
+},
+{
 "id": "ms_b20343c8b3c2",
 "lang": "ms",
 "text": "United Kingdom",
 "say": "United Kingdom"
+},
+{
+"id": "ms_860a3b1a7eb9",
+"lang": "ms",
+"text": "Unta",
+"say": "Unta"
 },
 {
 "id": "ms_0c8005672dc5",
@@ -5344,6 +6322,12 @@
 "lang": "ms",
 "text": "Utarid",
 "say": "Utarid"
+},
+{
+"id": "ms_e4dd6d1ee3e6",
+"lang": "ms",
+"text": "Van",
+"say": "Van"
 },
 {
 "id": "ms_e3698f55b980",
@@ -5568,6 +6552,12 @@
 "say": "Yang mana bintang yang memberi kita cahaya"
 },
 {
+"id": "ms_9e28e1718d86",
+"lang": "ms",
+"text": "Zirafah",
+"say": "Zirafah"
+},
+{
 "id": "ms_867790df62ab",
 "lang": "ms",
 "text": "Zuhal",
@@ -5620,6 +6610,12 @@
 "lang": "ms",
 "text": "anggur",
 "say": "anggur"
+},
+{
+"id": "ms_9edd76a4dec3",
+"lang": "ms",
+"text": "api",
+"say": "api"
 },
 {
 "id": "ms_f634c16a0f94",
@@ -5782,6 +6778,12 @@
 "lang": "ms",
 "text": "be",
 "say": "be"
+},
+{
+"id": "ms_d590e4d6224c",
+"lang": "ms",
+"text": "beg",
+"say": "beg"
 },
 {
 "id": "ms_1aaf2d1133f2",
@@ -6466,6 +7468,12 @@
 "lang": "ms",
 "text": "i",
 "say": "i"
+},
+{
+"id": "ms_170f96a84090",
+"lang": "ms",
+"text": "ibu",
+"say": "ibu"
 },
 {
 "id": "ms_bc95c302436f",
@@ -7704,6 +8712,12 @@
 "say": "panas"
 },
 {
+"id": "ms_3e1fdd539068",
+"lang": "ms",
+"text": "panda",
+"say": "panda"
+},
+{
 "id": "ms_e7d74eda6f50",
 "lang": "ms",
 "text": "pandu",
@@ -8400,6 +9414,12 @@
 "say": "tar"
 },
 {
+"id": "ms_a1c136199b14",
+"lang": "ms",
+"text": "tari",
+"say": "tari"
+},
+{
 "id": "ms_b400a8a04bd1",
 "lang": "ms",
 "text": "tata",
@@ -8422,6 +9442,12 @@
 "lang": "ms",
 "text": "te",
 "say": "te"
+},
+{
+"id": "ms_5b4b726e067a",
+"lang": "ms",
+"text": "teh",
+"say": "teh"
 },
 {
 "id": "ms_4f7ddac01190",
@@ -8688,6 +9714,12 @@
 "say": "u"
 },
 {
+"id": "ms_05773cc5767a",
+"lang": "ms",
+"text": "ubi",
+"say": "ubi"
+},
+{
 "id": "ms_05394b7ccd06",
 "lang": "ms",
 "text": "udang",
@@ -8728,6 +9760,12 @@
 "lang": "ms",
 "text": "up",
 "say": "up"
+},
+{
+"id": "ms_2377d356da5b",
+"lang": "ms",
+"text": "van",
+"say": "van"
 },
 {
 "id": "ms_a1e79edbf539",
@@ -9042,6 +10080,12 @@
 "say": "twelve o'clock"
 },
 {
+"id": "en_c3881c228aa8",
+"lang": "en",
+"text": "12 pieces",
+"say": "twelve pieces"
+},
+{
 "id": "en_e565a5bb4382",
 "lang": "en",
 "text": "12 plus 2",
@@ -9148,6 +10192,12 @@
 "lang": "en",
 "text": "16",
 "say": "sixteen"
+},
+{
+"id": "en_70e1df8171dd",
+"lang": "en",
+"text": "16 pieces",
+"say": "sixteen pieces"
 },
 {
 "id": "en_4122455c4327",
@@ -9510,6 +10560,12 @@
 "say": "forty-three"
 },
 {
+"id": "en_d782d8bb4b70",
+"lang": "en",
+"text": "4×4 · 3 words",
+"say": "four×four · three words"
+},
+{
 "id": "en_19b9acefd5da",
 "lang": "en",
 "text": "5",
@@ -9606,6 +10662,12 @@
 "say": "fifty-six"
 },
 {
+"id": "en_5b172aac9cd8",
+"lang": "en",
+"text": "5×5 · 3–4 words",
+"say": "five×five · three–four words"
+},
+{
 "id": "en_8f86a6f0f5d3",
 "lang": "en",
 "text": "6",
@@ -9628,6 +10690,12 @@
 "lang": "en",
 "text": "6 o'clock",
 "say": "six o'clock"
+},
+{
+"id": "en_0d4d217bf1e1",
+"lang": "en",
+"text": "6 pieces",
+"say": "six pieces"
 },
 {
 "id": "en_0c5ddc025d2f",
@@ -9736,6 +10804,12 @@
 "lang": "en",
 "text": "68",
 "say": "sixty-eight"
+},
+{
+"id": "en_50d97951fb2d",
+"lang": "en",
+"text": "6×6 · 4 words",
+"say": "six×six · four words"
 },
 {
 "id": "en_305c91bee588",
@@ -10026,6 +11100,24 @@
 "say": "Africa"
 },
 {
+"id": "en_e9521596f0ee",
+"lang": "en",
+"text": "Age 4",
+"say": "Age four"
+},
+{
+"id": "en_16756f562bdb",
+"lang": "en",
+"text": "Age 5 Challenge",
+"say": "Age five Challenge"
+},
+{
+"id": "en_2480255b6fa1",
+"lang": "en",
+"text": "Airplane",
+"say": "Airplane"
+},
+{
 "id": "en_8cb224378b84",
 "lang": "en",
 "text": "Ali",
@@ -10036,6 +11128,18 @@
 "lang": "en",
 "text": "Ali has a red ball. He plays with Abu in the garden. The sun is hot.",
 "say": "Ali has a red ball. He plays with Abu in the garden. The sun is hot."
+},
+{
+"id": "en_c8fd5631ef9e",
+"lang": "en",
+"text": "Ambulance",
+"say": "Ambulance"
+},
+{
+"id": "en_4725d0597571",
+"lang": "en",
+"text": "Apple",
+"say": "Apple"
 },
 {
 "id": "en_596ab63629b2",
@@ -10050,10 +11154,28 @@
 "say": "Asia"
 },
 {
+"id": "en_eb4099a79454",
+"lang": "en",
+"text": "At Home",
+"say": "At Home"
+},
+{
+"id": "en_b21504374897",
+"lang": "en",
+"text": "At the Beach",
+"say": "At the Beach"
+},
+{
 "id": "en_4adefd7c9f83",
 "lang": "en",
 "text": "At the Pontian jetty, Raef meets visitors who speak English. Let's learn English!",
 "say": "At the Pontian jetty, Ra-iif meets visitors who speak English. Let's learn English!"
+},
+{
+"id": "en_1d7236274be2",
+"lang": "en",
+"text": "At the Zoo",
+"say": "At the Zoo"
 },
 {
 "id": "en_797e73fd25ef",
@@ -10188,6 +11310,24 @@
 "say": "Background music"
 },
 {
+"id": "en_bf64c487ec5f",
+"lang": "en",
+"text": "Ball",
+"say": "Ball"
+},
+{
+"id": "en_5633fb64e442",
+"lang": "en",
+"text": "Balloon",
+"say": "Balloon"
+},
+{
+"id": "en_da147fb97172",
+"lang": "en",
+"text": "Banana",
+"say": "Banana"
+},
+{
 "id": "en_9f94b2270a98",
 "lang": "en",
 "text": "Bangkok is the capital of…",
@@ -10198,6 +11338,18 @@
 "lang": "en",
 "text": "Batu Pahat",
 "say": "Batu Pahat"
+},
+{
+"id": "en_f4c2e114758d",
+"lang": "en",
+"text": "Bed",
+"say": "Bed"
+},
+{
+"id": "en_1d8106dadfe0",
+"lang": "en",
+"text": "Bee",
+"say": "Bee"
 },
 {
 "id": "en_a38e62e82b09",
@@ -10224,10 +11376,40 @@
 "say": "Binoculars"
 },
 {
+"id": "en_f0dc8c77a65e",
+"lang": "en",
+"text": "Bird",
+"say": "Bird"
+},
+{
+"id": "en_7ef82b8e6a24",
+"lang": "en",
+"text": "Boat",
+"say": "Boat"
+},
+{
+"id": "en_ad66a3186845",
+"lang": "en",
+"text": "Books",
+"say": "Books"
+},
+{
 "id": "en_5c909d857281",
 "lang": "en",
 "text": "Books in this language are coming soon!",
 "say": "Books in this language are coming soon!"
+},
+{
+"id": "en_ccb45547e42b",
+"lang": "en",
+"text": "Brain Teaser",
+"say": "Brain Teaser"
+},
+{
+"id": "en_84123a78f367",
+"lang": "en",
+"text": "Brain Teaser! Let's think!",
+"say": "Brain Teaser! Let's think!"
 },
 {
 "id": "en_63eb417e6b92",
@@ -10236,10 +11418,34 @@
 "say": "Brazil"
 },
 {
+"id": "en_9709c0c1a2d0",
+"lang": "en",
+"text": "Breakfast",
+"say": "Breakfast"
+},
+{
 "id": "en_c332c4e2f77c",
 "lang": "en",
 "text": "Brunei",
 "say": "Brunei"
+},
+{
+"id": "en_6ff6239e9789",
+"lang": "en",
+"text": "Brushing teeth",
+"say": "Brushing teeth"
+},
+{
+"id": "en_883742cd3ba3",
+"lang": "en",
+"text": "Bus",
+"say": "Bus"
+},
+{
+"id": "en_10e6b5ce729e",
+"lang": "en",
+"text": "Butterfly",
+"say": "Butterfly"
 },
 {
 "id": "en_d9c131585864",
@@ -10260,6 +11466,12 @@
 "say": "Cambodia"
 },
 {
+"id": "en_1f7b53c7df3b",
+"lang": "en",
+"text": "Camel",
+"say": "Camel"
+},
+{
 "id": "en_6eb60934a94f",
 "lang": "en",
 "text": "Camping Tent",
@@ -10278,10 +11490,46 @@
 "say": "Cancel"
 },
 {
+"id": "en_c244f61c8d62",
+"lang": "en",
+"text": "Car",
+"say": "Car"
+},
+{
+"id": "en_dcc81603508b",
+"lang": "en",
+"text": "Cat",
+"say": "Cat"
+},
+{
+"id": "en_84836de67e5e",
+"lang": "en",
+"text": "Chair",
+"say": "Chair"
+},
+{
+"id": "en_390ce8bbe747",
+"lang": "en",
+"text": "Chicken",
+"say": "Chicken"
+},
+{
 "id": "en_ae9217635c41",
 "lang": "en",
 "text": "China",
 "say": "China"
+},
+{
+"id": "en_5c10a351f921",
+"lang": "en",
+"text": "Clock",
+"say": "Clock"
+},
+{
+"id": "en_8e71918e5784",
+"lang": "en",
+"text": "Colouring",
+"say": "Colouring"
 },
 {
 "id": "en_e2cf0ab02de6",
@@ -10308,6 +11556,18 @@
 "say": "Count them. How many"
 },
 {
+"id": "en_b123a041f9cb",
+"lang": "en",
+"text": "Crab",
+"say": "Crab"
+},
+{
+"id": "en_c2e16c080ab8",
+"lang": "en",
+"text": "Cup",
+"say": "Cup"
+},
+{
 "id": "en_ca73455b79ec",
 "lang": "en",
 "text": "Cyberjaya",
@@ -10332,10 +11592,28 @@
 "say": "Dad has a blue car. Dad and Amir go to the shop. They buy apples."
 },
 {
+"id": "en_1f1af794bf5a",
+"lang": "en",
+"text": "Deer",
+"say": "Deer"
+},
+{
 "id": "en_8ca849d5d5e1",
 "lang": "en",
 "text": "Delete all stars and start over",
 "say": "Delete all stars and start over"
+},
+{
+"id": "en_1c93bf47a5c6",
+"lang": "en",
+"text": "Dolphin",
+"say": "Dolphin"
+},
+{
+"id": "en_8b0e69e7c9ad",
+"lang": "en",
+"text": "Duck",
+"say": "Duck"
 },
 {
 "id": "en_e15ca1669dd1",
@@ -10356,10 +11634,22 @@
 "say": "Earth"
 },
 {
+"id": "en_1d5f6924e2e1",
+"lang": "en",
+"text": "Easy",
+"say": "Easy"
+},
+{
 "id": "en_5047b6bf4140",
 "lang": "en",
 "text": "Egypt",
 "say": "Egypt"
+},
+{
+"id": "en_737370a45429",
+"lang": "en",
+"text": "Elephant",
+"say": "Elephant"
 },
 {
 "id": "en_0099cdc00168",
@@ -10392,10 +11682,28 @@
 "say": "Final stop: Kuala Lumpur! Do the tests and earn your First Year Kindergarten certificate."
 },
 {
+"id": "en_b4f35326dc5b",
+"lang": "en",
+"text": "Find the matching shadow!",
+"say": "Find the matching shadow!"
+},
+{
+"id": "en_ced76f185c3c",
+"lang": "en",
+"text": "Find the words in the box!",
+"say": "Find the words in the box!"
+},
+{
 "id": "en_fc04065ead1d",
 "lang": "en",
 "text": "Finish the Malay word for the picture!",
 "say": "Finish the Malay word for the picture!"
+},
+{
+"id": "en_894f1a0ddc2e",
+"lang": "en",
+"text": "Fire Station",
+"say": "Fire Station"
 },
 {
 "id": "en_a1af63bcbbbb",
@@ -10404,10 +11712,64 @@
 "say": "Fire Truck"
 },
 {
+"id": "en_d8f25f548660",
+"lang": "en",
+"text": "Fire engine",
+"say": "Fire engine"
+},
+{
+"id": "en_df24298a2938",
+"lang": "en",
+"text": "Fire extinguisher",
+"say": "Fire extinguisher"
+},
+{
+"id": "en_7fe1aee911ad",
+"lang": "en",
+"text": "Fish",
+"say": "Fish"
+},
+{
+"id": "en_75cc3f157888",
+"lang": "en",
+"text": "Flower Garden",
+"say": "Flower Garden"
+},
+{
+"id": "en_adaf60b0bef1",
+"lang": "en",
+"text": "Follow the line with your finger!",
+"say": "Follow the line with your finger!"
+},
+{
+"id": "en_3a8defd9b757",
+"lang": "en",
+"text": "Football",
+"say": "Football"
+},
+{
+"id": "en_9380034d2fd7",
+"lang": "en",
+"text": "Fork",
+"say": "Fork"
+},
+{
 "id": "en_8b3c14c9f0d5",
 "lang": "en",
 "text": "France",
 "say": "France"
+},
+{
+"id": "en_c44c2785ee44",
+"lang": "en",
+"text": "Fruit Market",
+"say": "Fruit Market"
+},
+{
+"id": "en_93c5f7f14809",
+"lang": "en",
+"text": "Frying pan",
+"say": "Frying pan"
 },
 {
 "id": "en_6812d0edbe79",
@@ -10434,10 +11796,34 @@
 "say": "Gifts you skip come back later"
 },
 {
+"id": "en_ea1ac60cd690",
+"lang": "en",
+"text": "Giraffe",
+"say": "Giraffe"
+},
+{
+"id": "en_e00b2aac6057",
+"lang": "en",
+"text": "Goal!",
+"say": "Goal!"
+},
+{
+"id": "en_6777550afadf",
+"lang": "en",
+"text": "Going home",
+"say": "Going home"
+},
+{
 "id": "en_8ba62e8e9a25",
 "lang": "en",
 "text": "Good job!",
 "say": "Good job!"
+},
+{
+"id": "en_3e0f305cc83f",
+"lang": "en",
+"text": "Good morning",
+"say": "Good morning"
 },
 {
 "id": "en_704f41b095aa",
@@ -10452,6 +11838,12 @@
 "say": "Grandma has a hen. The hen lays eggs. Grandma cooks the eggs."
 },
 {
+"id": "en_ff29b292cd71",
+"lang": "en",
+"text": "Grapes",
+"say": "Grapes"
+},
+{
 "id": "en_ce8ca5c5e814",
 "lang": "en",
 "text": "Great! You finished this book!",
@@ -10462,6 +11854,12 @@
 "lang": "en",
 "text": "H",
 "say": "H"
+},
+{
+"id": "en_8628f831c65a",
+"lang": "en",
+"text": "Hard",
+"say": "Hard"
 },
 {
 "id": "en_e47ef50f4964",
@@ -10500,10 +11898,166 @@
 "say": "He takes a bus."
 },
 {
+"id": "en_c299e7b8be87",
+"lang": "en",
+"text": "Helicopter",
+"say": "Helicopter"
+},
+{
+"id": "en_b2d6ce107ce9",
+"lang": "en",
+"text": "Help Raef find Grandma!",
+"say": "Help Ra-iif find Grandma!"
+},
+{
+"id": "en_68f2b780c855",
+"lang": "en",
+"text": "Help Raef find his bike!",
+"say": "Help Ra-iif find his bike!"
+},
+{
+"id": "en_ecf0f321b37c",
+"lang": "en",
+"text": "Help Raef find his books!",
+"say": "Help Ra-iif find his books!"
+},
+{
+"id": "en_1503e069d7cc",
+"lang": "en",
+"text": "Help Raef find his house!",
+"say": "Help Ra-iif find his house!"
+},
+{
+"id": "en_ae4ff71e930e",
+"lang": "en",
+"text": "Help Raef find the apple!",
+"say": "Help Ra-iif find the apple!"
+},
+{
+"id": "en_d0ce9d15eb3f",
+"lang": "en",
+"text": "Help Raef find the ball!",
+"say": "Help Ra-iif find the ball!"
+},
+{
+"id": "en_8804a6e774bb",
+"lang": "en",
+"text": "Help Raef find the beach!",
+"say": "Help Ra-iif find the beach!"
+},
+{
+"id": "en_20a4c2075d82",
+"lang": "en",
+"text": "Help Raef find the cake!",
+"say": "Help Ra-iif find the cake!"
+},
+{
+"id": "en_fd3224c189f3",
+"lang": "en",
+"text": "Help Raef find the cat!",
+"say": "Help Ra-iif find the cat!"
+},
+{
+"id": "en_34badf61dbdc",
+"lang": "en",
+"text": "Help Raef find the dinosaur!",
+"say": "Help Ra-iif find the dinosaur!"
+},
+{
+"id": "en_b8119b445120",
+"lang": "en",
+"text": "Help Raef find the ice cream!",
+"say": "Help Ra-iif find the ice cream!"
+},
+{
+"id": "en_bf6bc041ccf0",
+"lang": "en",
+"text": "Help Raef find the park!",
+"say": "Help Ra-iif find the park!"
+},
+{
+"id": "en_5862f7b2524b",
+"lang": "en",
+"text": "Help Raef find the rainbow!",
+"say": "Help Ra-iif find the rainbow!"
+},
+{
+"id": "en_6496bd67eab8",
+"lang": "en",
+"text": "Help Raef find the rocket!",
+"say": "Help Ra-iif find the rocket!"
+},
+{
+"id": "en_a61a2efbc17c",
+"lang": "en",
+"text": "Help Raef find the school bus!",
+"say": "Help Ra-iif find the school bus!"
+},
+{
+"id": "en_b18bfac28c65",
+"lang": "en",
+"text": "Help Raef find the school!",
+"say": "Help Ra-iif find the school!"
+},
+{
+"id": "en_a64f716d3f8e",
+"lang": "en",
+"text": "Help Raef find the shop!",
+"say": "Help Ra-iif find the shop!"
+},
+{
+"id": "en_ade205ae53e1",
+"lang": "en",
+"text": "Help Raef find the train!",
+"say": "Help Ra-iif find the train!"
+},
+{
 "id": "en_d2a5c60fd02d",
 "lang": "en",
 "text": "Hi! I'm Raef. This is my magic dinosaur backpack!",
 "say": "Hi! I'm Ra-iif. This is my magic dinosaur backpack!"
+},
+{
+"id": "en_b53f73548fe3",
+"lang": "en",
+"text": "Hint",
+"say": "Hint"
+},
+{
+"id": "en_7a0386f201ec",
+"lang": "en",
+"text": "His bike",
+"say": "His bike"
+},
+{
+"id": "en_679c4b85b466",
+"lang": "en",
+"text": "His books",
+"say": "His books"
+},
+{
+"id": "en_87d34c4005be",
+"lang": "en",
+"text": "His house",
+"say": "His house"
+},
+{
+"id": "en_47e249ed54cb",
+"lang": "en",
+"text": "Holiday",
+"say": "Holiday"
+},
+{
+"id": "en_5c541d6d096d",
+"lang": "en",
+"text": "Horse",
+"say": "Horse"
+},
+{
+"id": "en_829845336c15",
+"lang": "en",
+"text": "House",
+"say": "House"
 },
 {
 "id": "en_075055767531",
@@ -10638,6 +12192,12 @@
 "say": "I kick the cup."
 },
 {
+"id": "en_cbfcc87ba9b8",
+"lang": "en",
+"text": "Ice cream",
+"say": "Ice cream"
+},
+{
 "id": "en_7b766bafd09c",
 "lang": "en",
 "text": "In Batu Pahat, a panda friend at the coffee shop wants to teach Raef some Chinese. Ni hao!",
@@ -10678,6 +12238,42 @@
 "lang": "en",
 "text": "In Seremban, Raef visits the library and reads story books. Let's read!",
 "say": "In Seremban, Ra-iif visits the library and reads story books. Let's read!"
+},
+{
+"id": "en_09e699007476",
+"lang": "en",
+"text": "In class",
+"say": "In class"
+},
+{
+"id": "en_3f0d429cb451",
+"lang": "en",
+"text": "In the Classroom",
+"say": "In the Classroom"
+},
+{
+"id": "en_b617974a20c4",
+"lang": "en",
+"text": "In the Jungle",
+"say": "In the Jungle"
+},
+{
+"id": "en_29aa4993a529",
+"lang": "en",
+"text": "In the Kitchen",
+"say": "In the Kitchen"
+},
+{
+"id": "en_3f0c89cfb139",
+"lang": "en",
+"text": "In the Sky",
+"say": "In the Sky"
+},
+{
+"id": "en_9d9f38ce656b",
+"lang": "en",
+"text": "In the car",
+"say": "In the car"
 },
 {
 "id": "en_50730ace4591",
@@ -10770,6 +12366,12 @@
 "say": "Japan"
 },
 {
+"id": "en_372e682ec3bd",
+"lang": "en",
+"text": "Jigsaw",
+"say": "Jigsaw"
+},
+{
 "id": "en_ab4b55f033e2",
 "lang": "en",
 "text": "Johor",
@@ -10806,6 +12408,12 @@
 "say": "Kedah"
 },
 {
+"id": "en_a30b2e2b7056",
+"lang": "en",
+"text": "Keep playing",
+"say": "Keep playing"
+},
+{
 "id": "en_b170be2e40b1",
 "lang": "en",
 "text": "Kelantan",
@@ -10818,10 +12426,28 @@
 "say": "Kenya"
 },
 {
+"id": "en_1812420317da",
+"lang": "en",
+"text": "Key",
+"say": "Key"
+},
+{
 "id": "en_7d82876bff0a",
 "lang": "en",
 "text": "Kick Scooter",
 "say": "Kick Scooter"
+},
+{
+"id": "en_eadb96ed3482",
+"lang": "en",
+"text": "Kite",
+"say": "Kite"
+},
+{
+"id": "en_1bd83ac992ad",
+"lang": "en",
+"text": "Knife",
+"say": "Knife"
 },
 {
 "id": "en_3b633c7493cd",
@@ -10848,6 +12474,18 @@
 "say": "Labuan"
 },
 {
+"id": "en_5770eb3bd17d",
+"lang": "en",
+"text": "Ladybird",
+"say": "Ladybird"
+},
+{
+"id": "en_4994754e763f",
+"lang": "en",
+"text": "Lamp",
+"say": "Lamp"
+},
+{
 "id": "en_4418ab725b9c",
 "lang": "en",
 "text": "Language",
@@ -10866,6 +12504,12 @@
 "say": "Learn&Play"
 },
 {
+"id": "en_a7a4e434855d",
+"lang": "en",
+"text": "Let's Write",
+"say": "Let's Write"
+},
+{
 "id": "en_4c1db88c6929",
 "lang": "en",
 "text": "Let's go!",
@@ -10876,6 +12520,12 @@
 "lang": "en",
 "text": "Let's read a book!",
 "say": "Let's read a book!"
+},
+{
+"id": "en_7d5a1cd09c0e",
+"lang": "en",
+"text": "Let's write!",
+"say": "Let's write!"
 },
 {
 "id": "en_6b3ef3256d17",
@@ -10980,6 +12630,12 @@
 "say": "Look at the pictures. Match the sentence parts!"
 },
 {
+"id": "en_89a4598de0b2",
+"lang": "en",
+"text": "Lorry",
+"say": "Lorry"
+},
+{
 "id": "en_671fb404ba1c",
 "lang": "en",
 "text": "M",
@@ -10996,6 +12652,12 @@
 "lang": "en",
 "text": "Malaysia",
 "say": "Malaysia"
+},
+{
+"id": "en_185d6ff47075",
+"lang": "en",
+"text": "Mango",
+"say": "Mango"
 },
 {
 "id": "en_0515f25a943f",
@@ -11040,6 +12702,18 @@
 "say": "Match the Malay word to its Jawi spelling!"
 },
 {
+"id": "en_4fcef8af69b2",
+"lang": "en",
+"text": "Maze",
+"say": "Maze"
+},
+{
+"id": "en_cab0fe28d413",
+"lang": "en",
+"text": "Medium",
+"say": "Medium"
+},
+{
 "id": "en_9e1b7d5c7d72",
 "lang": "en",
 "text": "Melaka",
@@ -11074,6 +12748,30 @@
 "lang": "en",
 "text": "Mini Basketball",
 "say": "Mini Basketball"
+},
+{
+"id": "en_e72c5faa28cf",
+"lang": "en",
+"text": "Monkey",
+"say": "Monkey"
+},
+{
+"id": "en_026e487bd71f",
+"lang": "en",
+"text": "Monorail",
+"say": "Monorail"
+},
+{
+"id": "en_ffef13b97485",
+"lang": "en",
+"text": "Moon",
+"say": "Moon"
+},
+{
+"id": "en_6495ba99f903",
+"lang": "en",
+"text": "Motorcycle",
+"say": "Motorcycle"
 },
 {
 "id": "en_009477c4cae7",
@@ -11172,6 +12870,12 @@
 "say": "North America"
 },
 {
+"id": "en_3a26ea6951a2",
+"lang": "en",
+"text": "Now write it yourself!",
+"say": "Now write it yourself!"
+},
+{
 "id": "en_93b6cbe5a396",
 "lang": "en",
 "text": "O",
@@ -11184,10 +12888,34 @@
 "say": "Oceania"
 },
 {
+"id": "en_43acda4d010b",
+"lang": "en",
+"text": "Octopus",
+"say": "Octopus"
+},
+{
+"id": "en_578af1aea541",
+"lang": "en",
+"text": "On the Farm",
+"say": "On the Farm"
+},
+{
+"id": "en_9877469b1e0c",
+"lang": "en",
+"text": "On the Road",
+"say": "On the Road"
+},
+{
 "id": "en_4ceca739aa84",
 "lang": "en",
 "text": "On the beach at Port Dickson, a teacher shows Raef Jawi writing. Let's read Jawi!",
 "say": "On the beach at Port Dickson, a teacher shows Ra-iif Jawi writing. Let's read Jawi!"
+},
+{
+"id": "en_c87bd24c56b2",
+"lang": "en",
+"text": "Orangutan",
+"say": "Orangutan"
 },
 {
 "id": "en_3429310b84ed",
@@ -11200,6 +12928,12 @@
 "lang": "en",
 "text": "Order from smallest to biggest!",
 "say": "Order from smallest to biggest!"
+},
+{
+"id": "en_06e7d6deafcf",
+"lang": "en",
+"text": "Outer Space",
+"say": "Outer Space"
 },
 {
 "id": "en_f75d21704265",
@@ -11220,16 +12954,40 @@
 "say": "Parent Settings"
 },
 {
+"id": "en_ef7e15ab43dd",
+"lang": "en",
+"text": "Parrot",
+"say": "Parrot"
+},
+{
+"id": "en_ff4f88fda1ba",
+"lang": "en",
+"text": "Peek",
+"say": "Peek"
+},
+{
 "id": "en_d4ab09113e89",
 "lang": "en",
 "text": "Pekan Nanas",
 "say": "Pekan Nanas"
 },
 {
+"id": "en_e67c930928ba",
+"lang": "en",
+"text": "Pen",
+"say": "Pen"
+},
+{
 "id": "en_69ebd692460b",
 "lang": "en",
 "text": "Penang",
 "say": "Penang"
+},
+{
+"id": "en_4011b01ea071",
+"lang": "en",
+"text": "Pencil",
+"say": "Pencil"
 },
 {
 "id": "en_554e939e84cd",
@@ -11262,10 +13020,28 @@
 "say": "Pick a gift!"
 },
 {
+"id": "en_6c51d1ea217e",
+"lang": "en",
+"text": "Pick a maze!",
+"say": "Pick a maze!"
+},
+{
+"id": "en_fdf1d6967346",
+"lang": "en",
+"text": "Pick a picture!",
+"say": "Pick a picture!"
+},
+{
 "id": "en_f8b1267a8f87",
 "lang": "en",
 "text": "Pick one gift!",
 "say": "Pick one gift!"
+},
+{
+"id": "en_3d99e9acf50e",
+"lang": "en",
+"text": "Pick one to write!",
+"say": "Pick one to write!"
 },
 {
 "id": "en_8c46afc66a6a",
@@ -11322,6 +13098,18 @@
 "say": "Pick the syllable to finish the Malay word!"
 },
 {
+"id": "en_a862df76a2ad",
+"lang": "en",
+"text": "Pineapple",
+"say": "Pineapple"
+},
+{
+"id": "en_6cf6b47d4177",
+"lang": "en",
+"text": "Planet",
+"say": "Planet"
+},
+{
 "id": "en_fdc1bf2c18cb",
 "lang": "en",
 "text": "Play",
@@ -11346,6 +13134,60 @@
 "say": "Play games, collect stars and open new places. Let's go!"
 },
 {
+"id": "en_94af0ae41a9c",
+"lang": "en",
+"text": "Play this!",
+"say": "Play this!"
+},
+{
+"id": "en_4bb8527efdec",
+"lang": "en",
+"text": "Playground",
+"say": "Playground"
+},
+{
+"id": "en_21a9e0fe9c53",
+"lang": "en",
+"text": "Playroom 1",
+"say": "Playroom one"
+},
+{
+"id": "en_44b5d2df4028",
+"lang": "en",
+"text": "Playroom 2",
+"say": "Playroom two"
+},
+{
+"id": "en_10c373ae1564",
+"lang": "en",
+"text": "Playroom 3",
+"say": "Playroom three"
+},
+{
+"id": "en_55a789309df1",
+"lang": "en",
+"text": "Playroom 4",
+"say": "Playroom four"
+},
+{
+"id": "en_5e9a99549dea",
+"lang": "en",
+"text": "Playroom 5",
+"say": "Playroom five"
+},
+{
+"id": "en_dd690430d327",
+"lang": "en",
+"text": "Playroom 6",
+"say": "Playroom six"
+},
+{
+"id": "en_453a65b80e66",
+"lang": "en",
+"text": "Police car",
+"say": "Police car"
+},
+{
 "id": "en_578fb589552a",
 "lang": "en",
 "text": "Pontian",
@@ -11356,6 +13198,12 @@
 "lang": "en",
 "text": "Port Dickson",
 "say": "Port Dickson"
+},
+{
+"id": "en_c1d1eec35814",
+"lang": "en",
+"text": "Prawn",
+"say": "Prawn"
 },
 {
 "id": "en_f97dcd3d7b3b",
@@ -11370,10 +13218,28 @@
 "say": "Progress"
 },
 {
+"id": "en_f800cef687eb",
+"lang": "en",
+"text": "Pufferfish",
+"say": "Pufferfish"
+},
+{
+"id": "en_ae375d69ef1a",
+"lang": "en",
+"text": "Put each picture on its shadow!",
+"say": "Put each picture on its shadow!"
+},
+{
 "id": "en_b8320c1241a7",
 "lang": "en",
 "text": "Put the letters in order to spell the word.",
 "say": "Put the letters in order to spell the word."
+},
+{
+"id": "en_326bcb662d4f",
+"lang": "en",
+"text": "Put the pieces together!",
+"say": "Put the pieces together!"
 },
 {
 "id": "en_e0770537d51e",
@@ -11616,6 +13482,12 @@
 "say": "Ra-iif's Magic Backpack"
 },
 {
+"id": "en_fef8ddb020d7",
+"lang": "en",
+"text": "Raef's school",
+"say": "Ra-iif's school"
+},
+{
 "id": "en_e373ba380fde",
 "lang": "en",
 "text": "Read a Book",
@@ -11664,6 +13536,12 @@
 "say": "Reset all stars"
 },
 {
+"id": "en_b557335743be",
+"lang": "en",
+"text": "Rhino",
+"say": "Rhino"
+},
+{
 "id": "en_732b837c51cd",
 "lang": "en",
 "text": "Robot Buddy",
@@ -11676,6 +13554,12 @@
 "say": "Robot Watch"
 },
 {
+"id": "en_4bfdf8815834",
+"lang": "en",
+"text": "Rocket",
+"say": "Rocket"
+},
+{
 "id": "en_6a2f173d941e",
 "lang": "en",
 "text": "Rocket School Bag",
@@ -11686,6 +13570,18 @@
 "lang": "en",
 "text": "Rocket Ship",
 "say": "Rocket Ship"
+},
+{
+"id": "en_169cff9b8719",
+"lang": "en",
+"text": "Rose",
+"say": "Rose"
+},
+{
+"id": "en_1c8253178366",
+"lang": "en",
+"text": "Ruler",
+"say": "Ruler"
 },
 {
 "id": "en_4d8d8f703b9d",
@@ -11724,6 +13620,12 @@
 "say": "Sarawak"
 },
 {
+"id": "en_e726512f3f4d",
+"lang": "en",
+"text": "Satellite",
+"say": "Satellite"
+},
+{
 "id": "en_f43831fbc38f",
 "lang": "en",
 "text": "Saturn",
@@ -11740,6 +13642,24 @@
 "lang": "en",
 "text": "Say the Malay word. Pick the first syllable!",
 "say": "Say the Malay word. Pick the first syllable!"
+},
+{
+"id": "en_845e0d7bf3ad",
+"lang": "en",
+"text": "School bag",
+"say": "School bag"
+},
+{
+"id": "en_a33bc93eee30",
+"lang": "en",
+"text": "Scissors",
+"say": "Scissors"
+},
+{
+"id": "en_8d8cebdeca89",
+"lang": "en",
+"text": "Scooter",
+"say": "Scooter"
 },
 {
 "id": "en_4ac0e56d9f3b",
@@ -11772,6 +13692,18 @@
 "say": "Setia Eco Garden"
 },
 {
+"id": "en_1960bebb14c7",
+"lang": "en",
+"text": "Shadow Match",
+"say": "Shadow Match"
+},
+{
+"id": "en_e30e10c9960f",
+"lang": "en",
+"text": "Shark",
+"say": "Shark"
+},
+{
 "id": "en_5112089de013",
 "lang": "en",
 "text": "She reads a book.",
@@ -11790,6 +13722,18 @@
 "say": "She rides a horse."
 },
 {
+"id": "en_53501913f088",
+"lang": "en",
+"text": "Shoe",
+"say": "Shoe"
+},
+{
+"id": "en_36a6f0e8ae6f",
+"lang": "en",
+"text": "Short Words",
+"say": "Short Words"
+},
+{
 "id": "en_68a53fa4e33d",
 "lang": "en",
 "text": "Singapore",
@@ -11802,10 +13746,40 @@
 "say": "Siti goes to school by bus. She has a pink bag. She sees a bird."
 },
 {
+"id": "en_b3d1edc1f5b5",
+"lang": "en",
+"text": "Skateboard",
+"say": "Skateboard"
+},
+{
 "id": "en_ba3efabddd7e",
 "lang": "en",
 "text": "Skip",
 "say": "Skip"
+},
+{
+"id": "en_ac0a6feae619",
+"lang": "en",
+"text": "Slide",
+"say": "Slide"
+},
+{
+"id": "en_a6a41015c249",
+"lang": "en",
+"text": "Snail",
+"say": "Snail"
+},
+{
+"id": "en_ee0db306c148",
+"lang": "en",
+"text": "Snake",
+"say": "Snake"
+},
+{
+"id": "en_2ab079c37654",
+"lang": "en",
+"text": "Sofa",
+"say": "Sofa"
 },
 {
 "id": "en_8624919e86f5",
@@ -11856,6 +13830,12 @@
 "say": "Spell the word!"
 },
 {
+"id": "en_064a690dc049",
+"lang": "en",
+"text": "Spoon",
+"say": "Spoon"
+},
+{
 "id": "en_c5825b42fbe2",
 "lang": "en",
 "text": "Spot",
@@ -11868,16 +13848,58 @@
 "say": "Spot is a ."
 },
 {
+"id": "en_93b0504a9f48",
+"lang": "en",
+"text": "Squid",
+"say": "Squid"
+},
+{
+"id": "en_b584abc77d71",
+"lang": "en",
+"text": "Squirrel",
+"say": "Squirrel"
+},
+{
+"id": "en_c53e0e7c323b",
+"lang": "en",
+"text": "Star",
+"say": "Star"
+},
+{
 "id": "en_47c81b5a5b42",
 "lang": "en",
 "text": "Star Trophy",
 "say": "Star Trophy"
 },
 {
+"id": "en_552edbe26ba0",
+"lang": "en",
+"text": "Steam train",
+"say": "Steam train"
+},
+{
+"id": "en_555fc5c72ea9",
+"lang": "en",
+"text": "Stop playing",
+"say": "Stop playing"
+},
+{
+"id": "en_41ce66baa559",
+"lang": "en",
+"text": "Suitcase",
+"say": "Suitcase"
+},
+{
 "id": "en_8322cb276428",
 "lang": "en",
 "text": "Sun",
 "say": "Sun"
+},
+{
+"id": "en_fb370e3ace49",
+"lang": "en",
+"text": "Sunflower",
+"say": "Sunflower"
 },
 {
 "id": "en_0258a457b8f3",
@@ -12324,6 +14346,24 @@
 "say": "Tap the triangle!"
 },
 {
+"id": "en_0ab5ce820b06",
+"lang": "en",
+"text": "Tap the turn button!",
+"say": "Tap the turn button!"
+},
+{
+"id": "en_02e37e51afc4",
+"lang": "en",
+"text": "Taxi",
+"say": "Taxi"
+},
+{
+"id": "en_466e00ac07aa",
+"lang": "en",
+"text": "Teapot",
+"say": "Teapot"
+},
+{
 "id": "en_00b66d482310",
 "lang": "en",
 "text": "Terengganu",
@@ -12360,6 +14400,12 @@
 "say": "The ant is small."
 },
 {
+"id": "en_18ca78420131",
+"lang": "en",
+"text": "The apple",
+"say": "The apple"
+},
+{
 "id": "en_3b7e569af157",
 "lang": "en",
 "text": "The apple is blue.",
@@ -12382,6 +14428,12 @@
 "lang": "en",
 "text": "The baby",
 "say": "The baby"
+},
+{
+"id": "en_e7397b1c645f",
+"lang": "en",
+"text": "The ball",
+"say": "The ball"
 },
 {
 "id": "en_77576d539fbc",
@@ -12418,6 +14470,12 @@
 "lang": "en",
 "text": "The banana is yellow.",
 "say": "The banana is yellow."
+},
+{
+"id": "en_58cb1fddb05d",
+"lang": "en",
+"text": "The beach",
+"say": "The beach"
 },
 {
 "id": "en_d899c1eaf583",
@@ -12468,6 +14526,18 @@
 "say": "The boy is sleeping."
 },
 {
+"id": "en_c19c10f64d35",
+"lang": "en",
+"text": "The butterfly",
+"say": "The butterfly"
+},
+{
+"id": "en_435ba82ada11",
+"lang": "en",
+"text": "The cake",
+"say": "The cake"
+},
+{
 "id": "en_9fdb5b665f6d",
 "lang": "en",
 "text": "The cake is  .",
@@ -12504,6 +14574,12 @@
 "say": "The children"
 },
 {
+"id": "en_f2e60781433f",
+"lang": "en",
+"text": "The climbing net",
+"say": "The climbing net"
+},
+{
 "id": "en_747db627460d",
 "lang": "en",
 "text": "The cow can fly.",
@@ -12532,6 +14608,12 @@
 "lang": "en",
 "text": "The cows",
 "say": "The cows"
+},
+{
+"id": "en_6d998a1472cf",
+"lang": "en",
+"text": "The dinosaur",
+"say": "The dinosaur"
 },
 {
 "id": "en_032bdd4e19cd",
@@ -12630,6 +14712,12 @@
 "say": "The hen reads books."
 },
 {
+"id": "en_f8465dc9fbee",
+"lang": "en",
+"text": "The ice cream",
+"say": "The ice cream"
+},
+{
 "id": "en_5b82e12ce2f2",
 "lang": "en",
 "text": "The ice cream is cold.",
@@ -12672,6 +14760,12 @@
 "say": "The moon is hot."
 },
 {
+"id": "en_f90a839c07cf",
+"lang": "en",
+"text": "The park",
+"say": "The park"
+},
+{
 "id": "en_476e269f8f98",
 "lang": "en",
 "text": "The plane is in the sea.",
@@ -12684,10 +14778,34 @@
 "say": "The plane is in the sky."
 },
 {
+"id": "en_15882547fa06",
+"lang": "en",
+"text": "The rainbow",
+"say": "The rainbow"
+},
+{
+"id": "en_02ff5c6bd04c",
+"lang": "en",
+"text": "The rocket",
+"say": "The rocket"
+},
+{
 "id": "en_ea72c60ba5cf",
 "lang": "en",
 "text": "The runner",
 "say": "The runner"
+},
+{
+"id": "en_1ed05989626c",
+"lang": "en",
+"text": "The school",
+"say": "The school"
+},
+{
+"id": "en_c2a5e236588e",
+"lang": "en",
+"text": "The school bus",
+"say": "The school bus"
 },
 {
 "id": "en_e46dd4710279",
@@ -12702,10 +14820,22 @@
 "say": "The ship is on the sea."
 },
 {
+"id": "en_a7d531cfed02",
+"lang": "en",
+"text": "The shop",
+"say": "The shop"
+},
+{
 "id": "en_c5e30bb69cce",
 "lang": "en",
 "text": "The singer",
 "say": "The singer"
+},
+{
+"id": "en_93604dee3781",
+"lang": "en",
+"text": "The slide",
+"say": "The slide"
 },
 {
 "id": "en_3c3945ecf29d",
@@ -12724,6 +14854,18 @@
 "lang": "en",
 "text": "The sun is hot.",
 "say": "The sun is hot."
+},
+{
+"id": "en_a6720287d116",
+"lang": "en",
+"text": "The swing",
+"say": "The swing"
+},
+{
+"id": "en_c60e0efc00ca",
+"lang": "en",
+"text": "The train",
+"say": "The train"
 },
 {
 "id": "en_f77ee408c462",
@@ -12840,6 +14982,12 @@
 "say": "This is an egg."
 },
 {
+"id": "en_ba43af513128",
+"lang": "en",
+"text": "Tiger",
+"say": "Tiger"
+},
+{
 "id": "en_ade3b8fa8aa3",
 "lang": "en",
 "text": "Tim",
@@ -12870,6 +15018,42 @@
 "say": "Tom is a ."
 },
 {
+"id": "en_5d7a69e8d9ce",
+"lang": "en",
+"text": "Tomato",
+"say": "Tomato"
+},
+{
+"id": "en_9091526d6df5",
+"lang": "en",
+"text": "Tractor",
+"say": "Tractor"
+},
+{
+"id": "en_2dad4af80069",
+"lang": "en",
+"text": "Train",
+"say": "Train"
+},
+{
+"id": "en_4d9a407e44f2",
+"lang": "en",
+"text": "Train Station",
+"say": "Train Station"
+},
+{
+"id": "en_c7b60ac351da",
+"lang": "en",
+"text": "Tree",
+"say": "Tree"
+},
+{
+"id": "en_7ee5d25552a4",
+"lang": "en",
+"text": "Tropical fish",
+"say": "Tropical fish"
+},
+{
 "id": "en_34996ebcaeb4",
 "lang": "en",
 "text": "Try again!",
@@ -12882,10 +15066,34 @@
 "say": "Turkey"
 },
 {
+"id": "en_ddeffe5aac01",
+"lang": "en",
+"text": "Turtle",
+"say": "Turtle"
+},
+{
 "id": "en_f79f9aa2fad8",
 "lang": "en",
 "text": "U",
 "say": "U"
+},
+{
+"id": "en_24dd1b349340",
+"lang": "en",
+"text": "UFO",
+"say": "UFO"
+},
+{
+"id": "en_4d1b05e2620c",
+"lang": "en",
+"text": "Umbrella",
+"say": "Umbrella"
+},
+{
+"id": "en_acbc8d3c0269",
+"lang": "en",
+"text": "Under the Sea",
+"say": "Under the Sea"
 },
 {
 "id": "en_da0fb7d0c6db",
@@ -12924,6 +15132,12 @@
 "say": "V"
 },
 {
+"id": "en_7b5f3374ff92",
+"lang": "en",
+"text": "Van",
+"say": "Van"
+},
+{
 "id": "en_1542f01a348c",
 "lang": "en",
 "text": "Venus",
@@ -12960,10 +15174,22 @@
 "say": "Water Bottle"
 },
 {
+"id": "en_d56e84b3fca2",
+"lang": "en",
+"text": "Watermelon",
+"say": "Watermelon"
+},
+{
 "id": "en_947d8573e425",
 "lang": "en",
 "text": "Well done!",
 "say": "Well done!"
+},
+{
+"id": "en_1d45f1b3a64b",
+"lang": "en",
+"text": "Whale",
+"say": "Whale"
 },
 {
 "id": "en_c8e064eaf460",
@@ -13704,6 +15930,12 @@
 "say": "Which planet is the hottest"
 },
 {
+"id": "en_d9e7bba1c77f",
+"lang": "en",
+"text": "Which puzzle shall we play",
+"say": "Which puzzle shall we play"
+},
+{
 "id": "en_dee0d54f685f",
 "lang": "en",
 "text": "Which star gives us light",
@@ -13774,6 +16006,18 @@
 "lang": "en",
 "text": "Whose flag is this",
 "say": "Whose flag is this"
+},
+{
+"id": "en_d2fc86313dfe",
+"lang": "en",
+"text": "Word Endings",
+"say": "Word Endings"
+},
+{
+"id": "en_a56b89ff05ab",
+"lang": "en",
+"text": "Word Search",
+"say": "Word Search"
 },
 {
 "id": "en_4d3399f2209e",
@@ -13866,6 +16110,12 @@
 "say": "a star"
 },
 {
+"id": "en_edf9ab5d2c65",
+"lang": "en",
+"text": "an",
+"say": "an"
+},
+{
 "id": "en_b4324d0b7592",
 "lang": "en",
 "text": "an egg",
@@ -13924,6 +16174,12 @@
 "lang": "en",
 "text": "are swimming.",
 "say": "are swimming."
+},
+{
+"id": "en_d1cd7479a583",
+"lang": "en",
+"text": "at",
+"say": "at"
 },
 {
 "id": "en_d9579cccb27b",
@@ -14316,6 +16572,12 @@
 "say": "eat"
 },
 {
+"id": "en_15dee0b5cf5b",
+"lang": "en",
+"text": "ed",
+"say": "ed"
+},
+{
 "id": "en_c21b1707ed41",
 "lang": "en",
 "text": "egg",
@@ -14356,6 +16618,12 @@
 "lang": "en",
 "text": "empty",
 "say": "empty"
+},
+{
+"id": "en_e3c34aa12eef",
+"lang": "en",
+"text": "en",
+"say": "en"
 },
 {
 "id": "en_6be1ec41d157",
@@ -14548,6 +16816,12 @@
 "lang": "en",
 "text": "ice cream",
 "say": "ice cream"
+},
+{
+"id": "en_e9ce43eeb5df",
+"lang": "en",
+"text": "ig",
+"say": "ig"
 },
 {
 "id": "en_ead87a7ce36c",
@@ -14802,6 +17076,12 @@
 "say": "moon"
 },
 {
+"id": "en_07fd286b74df",
+"lang": "en",
+"text": "mop",
+"say": "mop"
+},
+{
 "id": "en_c45531b7c68d",
 "lang": "en",
 "text": "mouse",
@@ -14862,6 +17142,12 @@
 "say": "o"
 },
 {
+"id": "en_ada75030a148",
+"lang": "en",
+"text": "og",
+"say": "og"
+},
+{
 "id": "en_43d46066c083",
 "lang": "en",
 "text": "old",
@@ -14878,6 +17164,12 @@
 "lang": "en",
 "text": "one o'clock",
 "say": "one o'clock"
+},
+{
+"id": "en_bdeff0aa35f0",
+"lang": "en",
+"text": "op",
+"say": "op"
 },
 {
 "id": "en_482e0de5a2d6",
@@ -14908,6 +17200,12 @@
 "lang": "en",
 "text": "owl",
 "say": "owl"
+},
+{
+"id": "en_18a480716055",
+"lang": "en",
+"text": "ox",
+"say": "ox"
 },
 {
 "id": "en_0a2361277c3a",
@@ -14968,6 +17266,12 @@
 "lang": "en",
 "text": "pillow",
 "say": "pillow"
+},
+{
+"id": "en_20fa317611fa",
+"lang": "en",
+"text": "pin",
+"say": "pin"
 },
 {
 "id": "en_92a79723d7c6",
@@ -15612,10 +17916,22 @@
 "say": "u"
 },
 {
+"id": "en_31d722a0b53c",
+"lang": "en",
+"text": "ug",
+"say": "ug"
+},
+{
 "id": "en_d0c109152631",
 "lang": "en",
 "text": "umbrella",
 "say": "umbrella"
+},
+{
+"id": "en_668fbb868646",
+"lang": "en",
+"text": "un",
+"say": "un"
 },
 {
 "id": "en_7bc045395f56",
