@@ -125,6 +125,71 @@ for f in sorted(glob.glob('assets/content/puzzles/*.json')):
         add(it.get('say'), it.get('lang'))
         add(it.get('sayWord'), it.get('lang'))
 
+# ---- Baca Buku books: titles, page text (read with an estimated word highlight), questions ----
+for f in sorted(glob.glob('assets/content/books/*.json')):
+    if f.endswith('index.json'):
+        continue
+    b = json.load(open(f))
+    add(b.get('title'))
+    for pg in b.get('pages') or []:
+        add(pg.get('text'))
+    for q in b.get('questions') or []:
+        add(q.get('instruction'))
+        for o in q.get('optionSay') or []:
+            add(o)
+        for o in q.get('options') or []:
+            if isinstance(o, dict):
+                add(o.get('sub'))
+
+# ---- praise words, templated UI lines with every value they can take, book word taps ----
+pm = re.search(r"const praise = \{(.*?)\n\};", src, re.S).group(1)
+for l in LANGS:
+    m = re.search(r"'%s':\s*\[(.*?)\]" % l, pm)
+    for t in re.findall(r"'((?:[^'\\]|\\.)*)'", m.group(1)):
+        lines[l].add(clean(t))
+TPL = {}
+for m in re.finditer(r"'(\w+)':\s*\{\s*'ms':\s*'((?:[^'\\]|\\.)*)'\s*,\s*'en':\s*(['\"])((?:(?!\3).)*)\3", src):
+    TPL[m.group(1)] = {'ms': m.group(2).replace("\\'", "'"), 'en': m.group(4).replace("\\'", "'")}
+pack_titles = {l: set() for l in LANGS}
+for f in glob.glob('assets/content/packs/*.json'):
+    t = json.load(open(f)).get('title')
+    for l in LANGS:
+        if text_of(t, l):
+            pack_titles[l].add(text_of(t, l))
+for k, v in TPL.items():
+    for l in LANGS:
+        t = v[l]
+        if '{' not in t:
+            continue
+        if '{game}' in t:
+            vals = [{'game': g} for g in pack_titles[l]]
+        elif '{n}' in t and '{m}' in t:
+            vals = [{'n': str(n), 'm': str(m)} for n in range(1, 3) for m in range(1, 13)]
+        elif k == 'locked':
+            vals = [{'n': str(n)} for n in range(1, 41)]
+        elif '{n}' in t:
+            vals = [{'n': str(n)} for n in range(1, 13)]
+        else:
+            continue
+        for a in vals:
+            u = t
+            for kk, vv in a.items():
+                u = u.replace('{%s}' % kk, vv)
+            lines[l].add(clean(u))
+for st in adv['stops']:
+    for l in LANGS:
+        if text_of(st.get('title'), l):
+            lines[l].add(clean(TPL['newPlace'][l] + ' ' + text_of(st.get('title'), l)))
+for f in sorted(glob.glob('assets/content/books/*.json')):
+    if f.endswith('index.json'):
+        continue
+    for pg in json.load(open(f)).get('pages') or []:
+        for l in LANGS:
+            for w in text_of(pg.get('text'), l).split():
+                w = re.sub(r"[^\w'-]", '', w)
+                if w and not w.isdigit():
+                    lines[l].add(w)
+
 # ---- numbers as words, for the voice only ----
 MS_U = ['kosong', 'satu', 'dua', 'tiga', 'empat', 'lima', 'enam', 'tujuh', 'lapan', 'sembilan']
 EN_U = ['zero', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten', 'eleven', 'twelve',
