@@ -1,9 +1,8 @@
 import 'dart:async';
+import 'dart:convert';
 import 'dart:math';
 
 import 'package:audioplayers/audioplayers.dart';
-import 'dart:convert';
-
 import 'package:flutter/foundation.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_tts/flutter_tts.dart';
@@ -231,6 +230,15 @@ class Sound {
       }
       return;
     }
+    final clip = clipFor(Speech(text, lang));
+    if (clip != null) {
+      try {
+        if (await _readClip(clip, text, token, onWord)) return;
+      } catch (e) {
+        debugPrint('clip failed, using phone voice: $e');
+      }
+      if (token != _speakToken) return;
+    }
     try {
       final l = await _pickVoiceLang(lang);
       if (l != null) await _tts.setLanguage(l);
@@ -251,6 +259,48 @@ class Sound {
   }
 
   AudioPlayer? _narrator;
+
+  /// Plays a recorded page and lights up each word in turn. The recording has
+  /// no word times, so each word gets a share of the clip by its length (plus a
+  /// little for the pause after a comma or full stop). Returns false if the
+  /// clip could not play, so the caller falls back to the phone voice.
+  Future<bool> _readClip(String clip, String text, int token, void Function(int, int)? onWord) async {
+    final pl = _narrator ??= AudioPlayer(playerId: 'narrator');
+    await pl.stop();
+    if (token != _speakToken) return true;
+    await pl.setSource(AssetSource('voice/$clip'));
+    final total = await pl.getDuration();
+    final words = RegExp(r"[\p{L}\p{N}'’-]+", unicode: true).allMatches(text).toList();
+    final weights = [
+      for (final w in words)
+        w.group(0)!.length + 2.0 + (RegExp(r'^\s*[,.!?;:]').hasMatch(text.substring(w.end)) ? 3 : 0),
+    ];
+    final sum = weights.fold<double>(0, (a, b) => a + b);
+    final timers = <Timer>[];
+    if (onWord != null && total != null && sum > 0) {
+      // Leave out the short lead-in and the pad at the end of each clip.
+      final ms = (total.inMilliseconds - 220).clamp(300, 1 << 30);
+      var at = 60.0;
+      for (var i = 0; i < words.length; i++) {
+        final w = words[i];
+        timers.add(
+          Timer(Duration(milliseconds: at.round()), () {
+            if (token == _speakToken) onWord(w.start, w.end);
+          }),
+        );
+        at += ms * weights[i] / sum;
+      }
+    }
+    try {
+      await pl.resume();
+      await pl.onPlayerComplete.first.timeout(Duration(milliseconds: (total?.inMilliseconds ?? 30000) + 5000));
+    } finally {
+      for (final t in timers) {
+        t.cancel();
+      }
+    }
+    return true;
+  }
 
   /// Raf: "Raef" is said "ra-eef", not "ra-f". Respell it for the phone voice.
   static String sayName(String t, String lang) => t.replaceAll(RegExp(r'\bRaef\b'), lang == 'ms' ? 'Ra-iif' : 'Ra-eef');
