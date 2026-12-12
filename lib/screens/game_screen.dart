@@ -2,6 +2,7 @@ import 'dart:async';
 import 'dart:math';
 
 import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
 
 import '../core/app_state.dart';
 import '../core/audio.dart';
@@ -122,7 +123,9 @@ class _GameScreenState extends State<GameScreen> {
   }
 
   void _wrong(Speech? said) {
-    final lang = AppScope.read(context).lang;
+    final st = AppScope.read(context);
+    final lang = st.lang;
+    if (st.sfx) HapticFeedback.selectionClick();
     Sound.I.play(Sfx.wrong);
     final t = tr('tryAgain', lang);
     _setBubble(t, RaefMood.oops);
@@ -135,7 +138,9 @@ class _GameScreenState extends State<GameScreen> {
   }
 
   void _done(int mistakes, Speech? said) {
-    final lang = AppScope.read(context).lang;
+    final st = AppScope.read(context);
+    final lang = st.lang;
+    if (st.sfx) HapticFeedback.mediumImpact();
     totalMistakes += mistakes;
     if (mistakes == 0) firstTry++;
     roundDone = true;
@@ -158,6 +163,18 @@ class _GameScreenState extends State<GameScreen> {
       roundDone = false;
     });
     _introRound();
+  }
+
+  /// Home in a game asks first, so an accidental tap doesn't lose the round.
+  Future<void> _askQuit() async {
+    final lang = AppScope.read(context).lang;
+    Sound.I.say([Speech(tr('quitAsk', lang), lang)]);
+    final quit = await showDialog<bool>(
+      context: context,
+      barrierColor: const Color(0x99203040),
+      builder: (_) => const QuitDialog(),
+    );
+    if (quit == true && mounted) Navigator.of(context).pop();
   }
 
   void _finish() {
@@ -198,57 +215,74 @@ class _GameScreenState extends State<GameScreen> {
     final r = rounds[index];
     final builder = templates[r.pack.template];
     final instruction = ctx.instruction();
-    return Scaffold(
-      body: SkyBackground(
-        child: Stack(
-          children: [
-            SafeArea(
-              child: Padding(
-                padding: EdgeInsets.all(12 * sc),
-                child: Column(
-                  children: [
-                    Row(
-                      children: [
-                        RoundButton(
-                          icon: Icons.home_rounded,
-                          color: Palette.yellow,
-                          onTap: () => Navigator.of(context).pop(),
-                        ),
-                        SizedBox(width: 12 * sc),
-                        Expanded(
-                          child: _Progress(total: rounds.length, index: index, done: roundDone),
-                        ),
-                      ],
-                    ),
-                    SizedBox(height: 10 * sc),
-                    RaefGuide(
-                      message: bubble ?? instruction,
-                      mood: mood,
-                      moodTick: moodTick,
-                      maxLines: 3,
-                      onTap: () => Sound.I.say([Speech(instruction, st.lang), ctx.speech(r.item['say'])]),
-                    ),
-                    SizedBox(height: 12 * sc),
-                    Expanded(
-                      child: AnimatedSwitcher(
-                        duration: const Duration(milliseconds: 350),
-                        transitionBuilder: (child, a) => FadeTransition(
-                          opacity: a,
-                          child: ScaleTransition(scale: Tween(begin: 0.92, end: 1.0).animate(a), child: child),
-                        ),
-                        child: builder == null
-                            ? Center(child: Text('Unknown game: ${r.pack.template}', style: txt(20)))
-                            : builder(ctx, ValueKey('round$index')),
+    return PopScope(
+      canPop: false,
+      onPopInvokedWithResult: (didPop, _) {
+        if (!didPop) _askQuit();
+      },
+      child: Scaffold(
+        body: SkyBackground(
+          child: Stack(
+            children: [
+              SafeArea(
+                child: Padding(
+                  padding: EdgeInsets.fromLTRB(12 * sc, 8 * sc, 12 * sc, 12 * sc),
+                  child: Column(
+                    children: [
+                      Row(
+                        children: [
+                          RoundButton(
+                            icon: Icons.home_rounded,
+                            color: Palette.yellow,
+                            size: 48 * sc.clamp(1.0, 1.3),
+                            onTap: _askQuit,
+                          ),
+                          SizedBox(width: 10 * sc),
+                          // Raef's instruction shares the top bar, so the game gets the height.
+                          Expanded(
+                            flex: 3,
+                            child: Align(
+                              alignment: Alignment.centerLeft,
+                              child: RaefGuide(
+                                message: bubble ?? instruction,
+                                mood: mood,
+                                moodTick: moodTick,
+                                maxLines: 2,
+                                compact: true,
+                                avatarSize: 52 * sc.clamp(1.0, 1.3),
+                                onTap: () => Sound.I.say([Speech(instruction, st.lang), ctx.speech(r.item['say'])]),
+                              ),
+                            ),
+                          ),
+                          SizedBox(width: 10 * sc),
+                          Expanded(
+                            flex: 2,
+                            child: _Progress(total: rounds.length, index: index, done: roundDone),
+                          ),
+                        ],
                       ),
-                    ),
-                  ],
+                      SizedBox(height: 10 * sc),
+                      Expanded(
+                        child: AnimatedSwitcher(
+                          duration: const Duration(milliseconds: 350),
+                          transitionBuilder: (child, a) => FadeTransition(
+                            opacity: a,
+                            child: ScaleTransition(scale: Tween(begin: 0.92, end: 1.0).animate(a), child: child),
+                          ),
+                          child: builder == null
+                              ? Center(child: Text('Unknown game: ${r.pack.template}', style: txt(20)))
+                              : builder(ctx, ValueKey('round$index')),
+                        ),
+                      ),
+                    ],
+                  ),
                 ),
               ),
-            ),
-            Positioned.fill(
-              child: RaefCelebratePop(tick: celebrateTick, height: 200 * sc),
-            ),
-          ],
+              Positioned.fill(
+                child: RaefCelebratePop(tick: celebrateTick, height: 200 * sc),
+              ),
+            ],
+          ),
         ),
       ),
     );
@@ -290,6 +324,63 @@ class _Progress extends StatelessWidget {
           SizedBox(width: 8 * sc),
           Text('${min(index + 1, total)}/$total', style: txt(18 * sc)),
         ],
+      ),
+    );
+  }
+}
+
+/// "Nak berhenti?": a big green button to keep playing, a small home button to leave.
+class QuitDialog extends StatelessWidget {
+  const QuitDialog({super.key});
+  @override
+  Widget build(BuildContext context) {
+    final lang = AppScope.of(context).lang;
+    final sc = uiScale(context);
+    return Dialog(
+      backgroundColor: Colors.white,
+      shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(28 * sc)),
+      child: Padding(
+        padding: EdgeInsets.all(18 * sc),
+        child: Row(
+          mainAxisSize: MainAxisSize.min,
+          children: [
+            RaefAvatar(size: 110 * sc, mood: RaefMood.oops),
+            SizedBox(width: 16 * sc),
+            Column(
+              mainAxisSize: MainAxisSize.min,
+              children: [
+                Text(tr('quitAsk', lang), style: txt(26 * sc)),
+                SizedBox(height: 12 * sc),
+                Bouncy(
+                  onTap: () => Navigator.of(context).pop(false),
+                  child: Container(
+                    padding: EdgeInsets.symmetric(horizontal: 28 * sc, vertical: 14 * sc),
+                    decoration: BoxDecoration(
+                      color: Palette.green,
+                      borderRadius: BorderRadius.circular(40),
+                      boxShadow: const [BoxShadow(color: Color(0x33000000), blurRadius: 6, offset: Offset(0, 3))],
+                    ),
+                    child: Row(
+                      mainAxisSize: MainAxisSize.min,
+                      children: [
+                        Icon(Icons.play_arrow_rounded, color: Colors.white, size: 38 * sc),
+                        SizedBox(width: 4 * sc),
+                        Text(tr('playOn', lang), style: txt(26 * sc, weight: 700, color: Colors.white)),
+                      ],
+                    ),
+                  ),
+                ),
+                SizedBox(height: 12 * sc),
+                RoundButton(
+                  icon: Icons.home_rounded,
+                  color: Palette.yellow,
+                  size: 46 * sc,
+                  onTap: () => Navigator.of(context).pop(true),
+                ),
+              ],
+            ),
+          ],
+        ),
       ),
     );
   }

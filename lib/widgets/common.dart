@@ -484,9 +484,12 @@ class _CloudsPainter extends CustomPainter {
       );
     }
 
-    cloud(size.width * 0.08, size.height * 0.12, 1);
-    cloud(size.width * 0.7, size.height * 0.07, 0.8);
-    cloud(size.width * 0.45, size.height * 0.3, 0.6);
+    // Clouds stay below the top bar (about the first 80 points) so they never
+    // sit behind a title, a progress bar or a button.
+    final top = max(96.0, size.height * 0.3);
+    cloud(size.width * 0.3, top, 0.9);
+    cloud(size.width * 0.66, top - 14, 0.75);
+    cloud(size.width * 0.88, top + size.height * 0.22, 0.6);
     final hill = Paint()..color = Palette.grass.withValues(alpha: 0.75);
     final path = Path()
       ..moveTo(0, size.height)

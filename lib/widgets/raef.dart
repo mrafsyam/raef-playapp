@@ -122,7 +122,11 @@ class RaefGuide extends StatelessWidget {
     this.onTap,
     this.avatarSize,
     this.maxLines = 3,
+    this.compact = false,
   });
+
+  /// Smaller text for slim top bars (landscape phones).
+  final bool compact;
   final String message;
   final RaefMood mood;
   final int moodTick;
@@ -145,7 +149,7 @@ class RaefGuide extends StatelessWidget {
           CustomPaint(painter: _TailPainter(), size: Size(14 * sc, 20 * sc)),
           Flexible(
             child: Container(
-              padding: EdgeInsets.symmetric(horizontal: 16 * sc, vertical: 10 * sc),
+              padding: EdgeInsets.symmetric(horizontal: (compact ? 12 : 16) * sc, vertical: (compact ? 6 : 10) * sc),
               decoration: BoxDecoration(
                 color: Colors.white,
                 borderRadius: BorderRadius.circular(22 * sc),
@@ -162,13 +166,13 @@ class RaefGuide extends StatelessWidget {
                         key: ValueKey(message),
                         maxLines: maxLines,
                         overflow: TextOverflow.ellipsis,
-                        style: txt(22 * sc, height: 1.2),
+                        style: txt((compact ? 18 : 22) * sc, height: 1.15),
                       ),
                     ),
                   ),
                   if (onTap != null) ...[
                     SizedBox(width: 6 * sc),
-                    Icon(Icons.volume_up_rounded, color: Palette.orange, size: 26 * sc),
+                    Icon(Icons.volume_up_rounded, color: Palette.orange, size: (compact ? 22 : 26) * sc),
                   ],
                 ],
               ),
