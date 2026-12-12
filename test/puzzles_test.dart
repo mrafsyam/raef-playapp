@@ -364,7 +364,7 @@ void main() {
     final s = await _state();
     final all = s.puzzles.shadows;
     expect(all.where((p) => p.level == 1).length, 6);
-    expect(all.where((p) => p.level == 2).length, 6);
+    expect(all.where((p) => p.level == 2).length, greaterThanOrEqualTo(6));
     for (final p in all) {
       final lv = s.puzzles.shadowLevel(p.level)!;
       expect(File(p.image).existsSync(), isTrue, reason: p.image);

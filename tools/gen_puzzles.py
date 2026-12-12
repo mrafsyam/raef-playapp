@@ -291,6 +291,50 @@ SH_SCENES = [
         ('⛵', 'Bot', 'Boat', 0.60, 0.50), ('🐢', 'Penyu', 'Turtle', 0.30, 0.86),
         ('🦀', 'Ketam', 'Crab', 0.52, 0.90), ('🦐', 'Udang', 'Prawn', 0.86, 0.92)]),
 ]
+
+# 10 more places Raf is drawing (2026-12-12). A place is only used once its
+# picture exists in assets/images/shadow/. Spots use a layout until the real
+# picture arrives and they can be fitted to its open areas.
+LAYOUTS = {
+    'ground': [(0.15, 0.62), (0.50, 0.60), (0.85, 0.62), (0.20, 0.86), (0.50, 0.88), (0.80, 0.86)],
+    'open': [(0.15, 0.30), (0.45, 0.25), (0.80, 0.35), (0.25, 0.70), (0.55, 0.65), (0.85, 0.75)],
+}
+SH_SCENES_MORE = [
+    ('dapur', 'Di Dapur', 'In the Kitchen', 'ground', [
+        ('🥄', 'Sudu', 'Spoon'), ('🍴', 'Garpu', 'Fork'), ('☕', 'Cawan', 'Cup'), ('🫖', 'Teko', 'Teapot'),
+        ('🍳', 'Kuali', 'Frying pan'), ('🔪', 'Pisau', 'Knife')]),
+    ('pasar', 'Pasar Buah', 'Fruit Market', 'ground', [
+        ('🍎', 'Epal', 'Apple'), ('🍅', 'Tomato', 'Tomato'), ('🥭', 'Mangga', 'Mango'), ('🍍', 'Nanas', 'Pineapple'),
+        ('🍉', 'Tembikai', 'Watermelon'), ('🍇', 'Anggur', 'Grapes')]),
+    ('permainan', 'Taman Permainan', 'Playground', 'ground', [
+        ('⚽', 'Bola Sepak', 'Football'), ('🏀', 'Bola Keranjang', 'Basketball'), ('🪁', 'Layang-layang', 'Kite'),
+        ('🛝', 'Gelongsor', 'Slide'), ('🚲', 'Basikal', 'Bicycle'), ('🛴', 'Skuter', 'Scooter')]),
+    ('bunga', 'Taman Bunga', 'Flower Garden', 'ground', [
+        ('🌻', 'Bunga Matahari', 'Sunflower'), ('🌹', 'Bunga Ros', 'Rose'), ('🦋', 'Rama-rama', 'Butterfly'),
+        ('🐝', 'Lebah', 'Bee'), ('🐞', 'Kumbang', 'Ladybird'), ('🐌', 'Siput', 'Snail')]),
+    ('laut', 'Dasar Laut', 'Under the Sea', 'open', [
+        ('🦈', 'Jerung', 'Shark'), ('🐬', 'Ikan Lumba-lumba', 'Dolphin'), ('🐳', 'Ikan Paus', 'Whale'),
+        ('🦑', 'Sotong', 'Squid'), ('🐙', 'Kurita', 'Octopus'), ('🐠', 'Ikan Tropika', 'Tropical fish')]),
+    ('hutan', 'Di Hutan', 'In the Jungle', 'ground', [
+        ('🐒', 'Monyet', 'Monkey'), ('🦧', 'Orang Utan', 'Orangutan'), ('🐅', 'Harimau', 'Tiger'),
+        ('🐆', 'Harimau Bintang', 'Leopard'), ('🐍', 'Ular', 'Snake'), ('🦜', 'Burung Kakak Tua', 'Parrot')]),
+    ('kelas', 'Di Kelas', 'In the Classroom', 'ground', [
+        ('✏️', 'Pensel', 'Pencil'), ('🖊️', 'Pen', 'Pen'), ('🖍️', 'Krayon', 'Crayon'), ('📏', 'Pembaris', 'Ruler'),
+        ('✂️', 'Gunting', 'Scissors'), ('🎒', 'Beg Sekolah', 'School bag')]),
+    ('stesen', 'Stesen Kereta Api', 'Train Station', 'ground', [
+        ('🚂', 'Kereta Api Wap', 'Steam train'), ('🚆', 'Kereta Api', 'Train'), ('🚝', 'Monorel', 'Monorail'),
+        ('🚋', 'Trem', 'Tram'), ('🚌', 'Bas', 'Bus'), ('🚕', 'Teksi', 'Taxi')]),
+    ('angkasa', 'Angkasa Lepas', 'Outer Space', 'open', [
+        ('🚀', 'Roket', 'Rocket'), ('🛸', 'UFO', 'UFO'), ('🪐', 'Planet', 'Planet'), ('🌙', 'Bulan', 'Moon'),
+        ('⭐', 'Bintang', 'Star'), ('🛰️', 'Satelit', 'Satellite')]),
+    ('bomba', 'Balai Bomba', 'Fire Station', 'ground', [
+        ('🚒', 'Kereta Bomba', 'Fire engine'), ('🚓', 'Kereta Polis', 'Police car'), ('🚑', 'Ambulans', 'Ambulance'),
+        ('🚚', 'Lori', 'Lorry'), ('🚐', 'Van', 'Van'), ('🚕', 'Teksi', 'Taxi')]),
+]
+# Spots fitted to Raf's picture, once it is in: scene -> [(x, y)] in item order.
+SPOTS_FITTED = {}
+SHADOW_IMG = os.path.join(os.path.dirname(OUT), '..', 'images', 'shadow')
+
 TILTS = [90, 135, 180, -90, -135, 45]
 
 
@@ -302,7 +346,14 @@ def shadows():
                     'title': {'ms': f'Bilik Main {i + 1}', 'en': f'Playroom {i + 1}'},
                     'items': [{'e': e, 'ms': ms, 'en': en, 'x': x, 'y': y, 'tilt': 0}
                               for (e, ms, en), (x, y) in zip(items, spots)]})
-    for i, (scene, ms_t, en_t, items) in enumerate(SH_SCENES):
+    scenes = list(SH_SCENES)
+    for scene, ms_t, en_t, layout, items in SH_SCENES_MORE:
+        if not os.path.exists(os.path.join(SHADOW_IMG, f'{scene}.webp')):
+            print('  shadow scene waiting for its picture:', scene)
+            continue
+        spots = SPOTS_FITTED.get(scene, LAYOUTS[layout])
+        scenes.append((scene, ms_t, en_t, [(e, ms, en, x, y) for (e, ms, en), (x, y) in zip(items, spots)]))
+    for i, (scene, ms_t, en_t, items) in enumerate(scenes):
         rnd = random.Random(900 + i)
         tilts = TILTS[:]
         rnd.shuffle(tilts)
