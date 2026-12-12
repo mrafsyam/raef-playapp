@@ -27,7 +27,20 @@ class _ReaderScreenState extends State<ReaderScreen> {
   bool readDone = false;
   int _readToken = 0;
 
+  /// The language this book is read in. Starts as the app language; the BM/EN
+  /// switch in the top bar changes it for the rest of the book only.
+  String? _lang;
+
   Book get book => widget.book;
+
+  /// Languages this book has text in, in switch order (BM first).
+  List<String> get _langs {
+    final t = book.title;
+    if (t is! Map) return const [];
+    return ['ms', 'en', 'zh'].where((l) => t.containsKey(l)).toList();
+  }
+
+  String get lang => _lang ?? AppScope.read(context).lang;
 
   @override
   void initState() {
@@ -35,21 +48,28 @@ class _ReaderScreenState extends State<ReaderScreen> {
     WidgetsBinding.instance.addPostFrameCallback((_) => _read());
   }
 
+  void _setLang(String l) {
+    if (l == lang) return;
+    Sound.I.play(Sfx.tap);
+    setState(() => _lang = l);
+    _read();
+  }
+
   String _text(String lang) => resolveText(book.pages[page].text, lang);
 
   Future<void> _read() async {
     if (!mounted) return;
-    final st = AppScope.read(context);
     final token = ++_readToken;
     setState(() {
       readDone = false;
       hlStart = hlEnd = null;
     });
     final audio = book.pages[page].audio;
+    final lang = this.lang;
     await Sound.I.readAloud(
-      _text(st.lang),
-      st.lang,
-      audioAsset: audio == null ? null : resolveText(audio, st.lang),
+      _text(lang),
+      lang,
+      audioAsset: audio == null ? null : resolveText(audio, lang),
       onWord: (s, e) {
         if (!mounted || token != _readToken) return;
         setState(() {
@@ -79,7 +99,7 @@ class _ReaderScreenState extends State<ReaderScreen> {
   }
 
   void _questions() {
-    final st = AppScope.read(context);
+    final lang = this.lang;
     _readToken++;
     Sound.I.stopSpeaking();
     if (book.questions.isEmpty) {
@@ -89,7 +109,7 @@ class _ReaderScreenState extends State<ReaderScreen> {
     Navigator.of(context).pushReplacement(
       MaterialPageRoute(
         builder: (_) => GameScreen(
-          pack: book.questionPack(st.lang),
+          pack: book.questionPack(lang),
           onFinish: (ctx, stars, firstTry, total) => Navigator.of(ctx).pushReplacement(
             MaterialPageRoute(
               builder: (_) => BookDoneScreen(book: book, stars: stars),
@@ -109,7 +129,8 @@ class _ReaderScreenState extends State<ReaderScreen> {
 
   @override
   Widget build(BuildContext context) {
-    final st = AppScope.of(context);
+    AppScope.of(context);
+    final lang = this.lang;
     final sc = uiScale(context);
     final p = book.pages[page];
     final last = page == book.pages.length - 1;
@@ -121,9 +142,9 @@ class _ReaderScreenState extends State<ReaderScreen> {
             child: Image.asset('assets/${p.image}', fit: BoxFit.contain),
           );
     final words = _WordsCard(
-      text: _text(st.lang),
-      marked: p.syllables is Map ? (p.syllables as Map)[st.lang] as String? : null,
-      lang: st.lang,
+      text: _text(lang),
+      marked: p.syllables is Map ? (p.syllables as Map)[lang] as String? : null,
+      lang: lang,
       hlStart: hlStart,
       hlEnd: hlEnd,
     );
@@ -149,7 +170,10 @@ class _ReaderScreenState extends State<ReaderScreen> {
                       child: _PageDots(total: book.pages.length, index: page),
                     ),
                     SizedBox(width: 12 * sc),
-                    SizedBox(width: 46 * sc.clamp(1.0, 1.3)),
+                    if (_langs.length > 1)
+                      _LangSwitch(langs: _langs, current: lang, height: 46 * sc.clamp(1.0, 1.3), onPick: _setLang)
+                    else
+                      SizedBox(width: 46 * sc.clamp(1.0, 1.3)),
                   ],
                 ),
                 SizedBox(height: 8 * sc),
@@ -202,6 +226,65 @@ class _ReaderScreenState extends State<ReaderScreen> {
             ),
           ),
         ),
+      ),
+    );
+  }
+}
+
+/// Big BM | EN switch in the reader's top bar. The chosen side is filled in;
+/// tapping the other side reads the page again in that language.
+class _LangSwitch extends StatelessWidget {
+  const _LangSwitch({required this.langs, required this.current, required this.height, required this.onPick});
+  final List<String> langs;
+  final String current;
+  final double height;
+  final ValueChanged<String> onPick;
+
+  static const _labels = {'ms': 'BM', 'en': 'EN', 'zh': '中文'};
+
+  @override
+  Widget build(BuildContext context) {
+    return Container(
+      height: height,
+      padding: const EdgeInsets.all(4),
+      decoration: BoxDecoration(
+        color: Colors.white,
+        borderRadius: BorderRadius.circular(height / 2),
+        border: Border.all(color: const Color(0xFF5A4030), width: 2.5),
+        boxShadow: const [BoxShadow(color: Color(0x33000000), blurRadius: 6, offset: Offset(0, 3))],
+      ),
+      child: Row(
+        mainAxisSize: MainAxisSize.min,
+        children: [
+          for (final l in langs)
+            Semantics(
+              button: true,
+              selected: l == current,
+              label: l == 'ms' ? 'Bahasa Melayu' : (l == 'en' ? 'English' : l),
+              child: GestureDetector(
+                behavior: HitTestBehavior.opaque,
+                onTap: () => onPick(l),
+                child: AnimatedContainer(
+                  duration: const Duration(milliseconds: 180),
+                  constraints: BoxConstraints(minWidth: height * 1.25),
+                  alignment: Alignment.center,
+                  padding: EdgeInsets.symmetric(horizontal: height * 0.22),
+                  decoration: BoxDecoration(
+                    color: l == current ? Palette.yellow : Colors.transparent,
+                    borderRadius: BorderRadius.circular(height / 2),
+                  ),
+                  child: Text(
+                    _labels[l] ?? l.toUpperCase(),
+                    style: TextStyle(
+                      fontSize: height * 0.42,
+                      fontWeight: FontWeight.w900,
+                      color: l == current ? const Color(0xFF5A4030) : const Color(0xFFA89080),
+                    ),
+                  ),
+                ),
+              ),
+            ),
+        ],
       ),
     );
   }
