@@ -141,6 +141,11 @@ void main() {
       expect(opened, contains(levels[1]));
       expect(s.levelOpen(levels[1], 'ms'), isTrue);
     }
+    // a level a child already reads stays open when new books land in a lower level
+    s.resetProgress();
+    final upper = books.firstWhere((b) => b.level == levels.last);
+    s.recordBook(upper.id, 1);
+    expect(s.levelOpen(levels.last, 'ms'), isTrue);
     for (var i = 0; i < AppState.booksPerGift; i++) {
       s.recordBook('extra$i', 1);
     }

@@ -1,0 +1,254 @@
+{
+  "id": "pasarmalam",
+  "level": 1,
+  "title": {
+    "ms": "Raef ke Pasar Malam",
+    "en": "Raef at the Night Market"
+  },
+  "cover": "images/books/pasarmalam/cover.webp",
+  "pages": [
+    {
+      "image": "images/books/pasarmalam/p01.webp",
+      "text": {
+        "ms": "Malam ini Raef pergi ke pasar malam.",
+        "en": "Tonight Raef goes to the night market."
+      },
+      "syllables": {
+        "en": "To·night Ra·ef goes to the night mar·ket."
+      }
+    },
+    {
+      "image": "images/books/pasarmalam/p02.webp",
+      "text": {
+        "ms": "Ada banyak lampu dan gerai.",
+        "en": "There are many lights and stalls."
+      },
+      "syllables": {
+        "en": "There are ma·ny lights and stalls."
+      }
+    },
+    {
+      "image": "images/books/pasarmalam/p03.webp",
+      "text": {
+        "ms": "Raef pegang tangan Papa.",
+        "en": "Raef holds Papa's hand."
+      },
+      "syllables": {
+        "en": "Ra·ef holds Pa·pa's hand."
+      }
+    },
+    {
+      "image": "images/books/pasarmalam/p04.webp",
+      "text": {
+        "ms": "Bau sate sedap sekali!",
+        "en": "The satay smells so good!"
+      },
+      "syllables": {
+        "en": "The sa·tay smells so good!"
+      }
+    },
+    {
+      "image": "images/books/pasarmalam/p05.webp",
+      "text": {
+        "ms": "Raef makan apam balik.",
+        "en": "Raef eats a peanut pancake."
+      },
+      "syllables": {
+        "en": "Ra·ef eats a pea·nut pan·cake."
+      }
+    },
+    {
+      "image": "images/books/pasarmalam/p06.webp",
+      "text": {
+        "ms": "Raef minum air tebu. Manisnya!",
+        "en": "Raef drinks sugarcane juice. So sweet!"
+      },
+      "syllables": {
+        "en": "Ra·ef drinks su·gar·cane juice. So sweet!"
+      }
+    },
+    {
+      "image": "images/books/pasarmalam/p07.webp",
+      "text": {
+        "ms": "Raef nampak belon besar.",
+        "en": "Raef sees big balloons."
+      },
+      "syllables": {
+        "en": "Ra·ef sees big bal·loons."
+      }
+    },
+    {
+      "image": "images/books/pasarmalam/p08.webp",
+      "text": {
+        "ms": "Papa belikan Raef satu belon biru.",
+        "en": "Papa buys Raef a blue balloon."
+      },
+      "syllables": {
+        "en": "Pa·pa buys Ra·ef a blue bal·loon."
+      }
+    },
+    {
+      "image": "images/books/pasarmalam/p09.webp",
+      "text": {
+        "ms": "Raef mengantuk. Papa dukung Raef.",
+        "en": "Raef is sleepy. Papa carries him."
+      },
+      "syllables": {
+        "en": "Ra·ef is slee·py. Pa·pa car·ries him."
+      }
+    },
+    {
+      "image": "images/books/pasarmalam/p10.webp",
+      "text": {
+        "ms": "Selamat malam, pasar malam!",
+        "en": "Good night, night market!"
+      },
+      "syllables": {
+        "en": "Good night, night mar·ket!"
+      }
+    }
+  ],
+  "questions": [
+    {
+      "instruction": {
+        "ms": "Raef minum air apa?",
+        "en": "What did Raef drink?"
+      },
+      "prompt": {
+        "image": "images/books/pasarmalam/p06.webp"
+      },
+      "options": [
+        {
+          "emoji": "☕",
+          "sub": {
+            "ms": "kopi",
+            "en": "coffee"
+          }
+        },
+        {
+          "emoji": "🥤",
+          "sub": {
+            "ms": "air tebu",
+            "en": "sugarcane juice"
+          }
+        },
+        {
+          "emoji": "🥛",
+          "sub": {
+            "ms": "susu",
+            "en": "milk"
+          }
+        }
+      ],
+      "optionSay": [
+        {
+          "ms": "kopi",
+          "en": "coffee"
+        },
+        {
+          "ms": "air tebu",
+          "en": "sugarcane juice"
+        },
+        {
+          "ms": "susu",
+          "en": "milk"
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "instruction": {
+        "ms": "Belon Raef warna apa?",
+        "en": "What colour is Raef's balloon?"
+      },
+      "prompt": {
+        "image": "images/books/pasarmalam/p08.webp"
+      },
+      "options": [
+        {
+          "emoji": "🔵",
+          "sub": {
+            "ms": "biru",
+            "en": "blue"
+          }
+        },
+        {
+          "emoji": "🔴",
+          "sub": {
+            "ms": "merah",
+            "en": "red"
+          }
+        },
+        {
+          "emoji": "🟢",
+          "sub": {
+            "ms": "hijau",
+            "en": "green"
+          }
+        }
+      ],
+      "optionSay": [
+        {
+          "ms": "biru",
+          "en": "blue"
+        },
+        {
+          "ms": "merah",
+          "en": "red"
+        },
+        {
+          "ms": "hijau",
+          "en": "green"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "instruction": {
+        "ms": "Apa yang baunya sedap?",
+        "en": "What smells so good?"
+      },
+      "prompt": {
+        "image": "images/books/pasarmalam/p04.webp"
+      },
+      "options": [
+        {
+          "emoji": "🍕",
+          "sub": {
+            "ms": "piza",
+            "en": "pizza"
+          }
+        },
+        {
+          "emoji": "🍦",
+          "sub": {
+            "ms": "aiskrim",
+            "en": "ice cream"
+          }
+        },
+        {
+          "emoji": "🍢",
+          "sub": {
+            "ms": "sate",
+            "en": "satay"
+          }
+        }
+      ],
+      "optionSay": [
+        {
+          "ms": "piza",
+          "en": "pizza"
+        },
+        {
+          "ms": "aiskrim",
+          "en": "ice cream"
+        },
+        {
+          "ms": "sate",
+          "en": "satay"
+        }
+      ],
+      "answer": 2
+    }
+  ]
+}

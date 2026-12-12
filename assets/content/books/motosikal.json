@@ -1,0 +1,254 @@
+{
+  "id": "motosikal",
+  "level": 2,
+  "title": {
+    "ms": "Raef Naik Motosikal",
+    "en": "Raef's Motorbike Ride"
+  },
+  "cover": "images/books/motosikal/cover.webp",
+  "pages": [
+    {
+      "image": "images/books/motosikal/p01.webp",
+      "text": {
+        "ms": "Papa ada motosikal skuter yang besar.",
+        "en": "Papa has a big maxi scooter."
+      },
+      "syllables": {
+        "en": "Pa·pa has a big max·i scoo·ter."
+      }
+    },
+    {
+      "image": "images/books/motosikal/p02.webp",
+      "text": {
+        "ms": "\"Jom naik motosikal, Raef!\" kata Papa.",
+        "en": "\"Let's ride, Raef!\" says Papa."
+      },
+      "syllables": {
+        "en": "\"Let's ride, Ra·ef!\" says Pa·pa."
+      }
+    },
+    {
+      "image": "images/books/motosikal/p03.webp",
+      "text": {
+        "ms": "Raef pakai topi keledar. Klik! Selamat!",
+        "en": "Raef puts on his helmet. Click! Safe!"
+      },
+      "syllables": {
+        "en": "Ra·ef puts on his hel·met. Click! Safe!"
+      }
+    },
+    {
+      "image": "images/books/motosikal/p04.webp",
+      "text": {
+        "ms": "Raef duduk di belakang dan peluk Papa erat-erat.",
+        "en": "Raef sits behind and hugs Papa tight."
+      },
+      "syllables": {
+        "en": "Ra·ef sits be·hind and hugs Pa·pa tight."
+      }
+    },
+    {
+      "image": "images/books/motosikal/p05.webp",
+      "text": {
+        "ms": "Vroom! Angin bertiup. Seronoknya!",
+        "en": "Vroom! The wind blows. What fun!"
+      },
+      "syllables": {
+        "en": "Vroom! The wind blows. What fun!"
+      }
+    },
+    {
+      "image": "images/books/motosikal/p06.webp",
+      "text": {
+        "ms": "Lampu isyarat merah. Papa berhenti.",
+        "en": "The traffic light is red. Papa stops."
+      },
+      "syllables": {
+        "en": "The traf·fic light is red. Pa·pa stops."
+      }
+    },
+    {
+      "image": "images/books/motosikal/p07.webp",
+      "text": {
+        "ms": "Lampu hijau. Jalan!",
+        "en": "The light is green. Go!"
+      },
+      "syllables": {
+        "en": "The light is green. Go!"
+      }
+    },
+    {
+      "image": "images/books/motosikal/p08.webp",
+      "text": {
+        "ms": "Raef nampak kereta polis. Ninu ninu!",
+        "en": "Raef sees a police car. Nee-naw!"
+      },
+      "syllables": {
+        "en": "Ra·ef sees a po·lice car. Nee-naw!"
+      }
+    },
+    {
+      "image": "images/books/motosikal/p09.webp",
+      "text": {
+        "ms": "Ambulans lalu dengan laju. Papa beri laluan.",
+        "en": "An ambulance rushes by. Papa makes way."
+      },
+      "syllables": {
+        "en": "An am·bu·lance rush·es by. Pa·pa makes way."
+      }
+    },
+    {
+      "image": "images/books/motosikal/p10.webp",
+      "text": {
+        "ms": "Mereka sampai di rumah. \"Terima kasih, Papa!\"",
+        "en": "They arrive home. \"Thank you, Papa!\""
+      },
+      "syllables": {
+        "en": "They ar·rive home. \"Thank you, Pa·pa!\""
+      }
+    }
+  ],
+  "questions": [
+    {
+      "instruction": {
+        "ms": "Lampu merah, Papa buat apa?",
+        "en": "The light is red. What does Papa do?"
+      },
+      "prompt": {
+        "image": "images/books/motosikal/p06.webp"
+      },
+      "options": [
+        {
+          "emoji": "💨",
+          "sub": {
+            "ms": "laju",
+            "en": "go fast"
+          }
+        },
+        {
+          "emoji": "🛑",
+          "sub": {
+            "ms": "berhenti",
+            "en": "stop"
+          }
+        },
+        {
+          "emoji": "😴",
+          "sub": {
+            "ms": "tidur",
+            "en": "sleep"
+          }
+        }
+      ],
+      "optionSay": [
+        {
+          "ms": "laju",
+          "en": "go fast"
+        },
+        {
+          "ms": "berhenti",
+          "en": "stop"
+        },
+        {
+          "ms": "tidur",
+          "en": "sleep"
+        }
+      ],
+      "answer": 1
+    },
+    {
+      "instruction": {
+        "ms": "Raef pakai apa di kepala?",
+        "en": "What does Raef wear on his head?"
+      },
+      "prompt": {
+        "image": "images/books/motosikal/p03.webp"
+      },
+      "options": [
+        {
+          "emoji": "⛑️",
+          "sub": {
+            "ms": "topi keledar",
+            "en": "helmet"
+          }
+        },
+        {
+          "emoji": "👑",
+          "sub": {
+            "ms": "mahkota",
+            "en": "crown"
+          }
+        },
+        {
+          "emoji": "🎀",
+          "sub": {
+            "ms": "reben",
+            "en": "ribbon"
+          }
+        }
+      ],
+      "optionSay": [
+        {
+          "ms": "topi keledar",
+          "en": "helmet"
+        },
+        {
+          "ms": "mahkota",
+          "en": "crown"
+        },
+        {
+          "ms": "reben",
+          "en": "ribbon"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "instruction": {
+        "ms": "Apa yang lalu dengan laju?",
+        "en": "What rushes by?"
+      },
+      "prompt": {
+        "image": "images/books/motosikal/p09.webp"
+      },
+      "options": [
+        {
+          "emoji": "🚜",
+          "sub": {
+            "ms": "traktor",
+            "en": "tractor"
+          }
+        },
+        {
+          "emoji": "🚲",
+          "sub": {
+            "ms": "basikal",
+            "en": "bicycle"
+          }
+        },
+        {
+          "emoji": "🚑",
+          "sub": {
+            "ms": "ambulans",
+            "en": "ambulance"
+          }
+        }
+      ],
+      "optionSay": [
+        {
+          "ms": "traktor",
+          "en": "tractor"
+        },
+        {
+          "ms": "basikal",
+          "en": "bicycle"
+        },
+        {
+          "ms": "ambulans",
+          "en": "ambulance"
+        }
+      ],
+      "answer": 2
+    }
+  ]
+}
