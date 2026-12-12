@@ -1,0 +1,612 @@
+{
+ "levels": [
+  {
+   "level": 1,
+   "name": {
+    "ms": "Umur 4",
+    "en": "Age 4"
+   },
+   "size": 0.3,
+   "glow": true
+  },
+  {
+   "level": 2,
+   "name": {
+    "ms": "Cabaran Umur 5",
+    "en": "Age 5 Challenge"
+   },
+   "size": 0.19,
+   "glow": false
+  }
+ ],
+ "puzzles": [
+  {
+   "id": "sh11",
+   "level": 1,
+   "scene": "bilik",
+   "title": {
+    "ms": "Bilik Main 1",
+    "en": "Playroom 1"
+   },
+   "items": [
+    {
+     "e": "⚽",
+     "ms": "Bola",
+     "en": "Ball",
+     "x": 0.22,
+     "y": 0.7,
+     "tilt": 0
+    },
+    {
+     "e": "⭐",
+     "ms": "Bintang",
+     "en": "Star",
+     "x": 0.5,
+     "y": 0.7,
+     "tilt": 0
+    },
+    {
+     "e": "🍌",
+     "ms": "Pisang",
+     "en": "Banana",
+     "x": 0.78,
+     "y": 0.7,
+     "tilt": 0
+    }
+   ]
+  },
+  {
+   "id": "sh12",
+   "level": 1,
+   "scene": "bilik",
+   "title": {
+    "ms": "Bilik Main 2",
+    "en": "Playroom 2"
+   },
+   "items": [
+    {
+     "e": "🚗",
+     "ms": "Kereta",
+     "en": "Car",
+     "x": 0.17,
+     "y": 0.64,
+     "tilt": 0
+    },
+    {
+     "e": "🥄",
+     "ms": "Sudu",
+     "en": "Spoon",
+     "x": 0.39,
+     "y": 0.8,
+     "tilt": 0
+    },
+    {
+     "e": "🐱",
+     "ms": "Kucing",
+     "en": "Cat",
+     "x": 0.61,
+     "y": 0.64,
+     "tilt": 0
+    },
+    {
+     "e": "☂️",
+     "ms": "Payung",
+     "en": "Umbrella",
+     "x": 0.83,
+     "y": 0.8,
+     "tilt": 0
+    }
+   ]
+  },
+  {
+   "id": "sh13",
+   "level": 1,
+   "scene": "bilik",
+   "title": {
+    "ms": "Bilik Main 3",
+    "en": "Playroom 3"
+   },
+   "items": [
+    {
+     "e": "🍎",
+     "ms": "Epal",
+     "en": "Apple",
+     "x": 0.22,
+     "y": 0.7,
+     "tilt": 0
+    },
+    {
+     "e": "🔑",
+     "ms": "Kunci",
+     "en": "Key",
+     "x": 0.5,
+     "y": 0.7,
+     "tilt": 0
+    },
+    {
+     "e": "🐟",
+     "ms": "Ikan",
+     "en": "Fish",
+     "x": 0.78,
+     "y": 0.7,
+     "tilt": 0
+    }
+   ]
+  },
+  {
+   "id": "sh14",
+   "level": 1,
+   "scene": "bilik",
+   "title": {
+    "ms": "Bilik Main 4",
+    "en": "Playroom 4"
+   },
+   "items": [
+    {
+     "e": "🏠",
+     "ms": "Rumah",
+     "en": "House",
+     "x": 0.17,
+     "y": 0.64,
+     "tilt": 0
+    },
+    {
+     "e": "🌙",
+     "ms": "Bulan",
+     "en": "Moon",
+     "x": 0.39,
+     "y": 0.8,
+     "tilt": 0
+    },
+    {
+     "e": "✂️",
+     "ms": "Gunting",
+     "en": "Scissors",
+     "x": 0.61,
+     "y": 0.64,
+     "tilt": 0
+    },
+    {
+     "e": "🦋",
+     "ms": "Rama-rama",
+     "en": "Butterfly",
+     "x": 0.83,
+     "y": 0.8,
+     "tilt": 0
+    }
+   ]
+  },
+  {
+   "id": "sh15",
+   "level": 1,
+   "scene": "bilik",
+   "title": {
+    "ms": "Bilik Main 5",
+    "en": "Playroom 5"
+   },
+   "items": [
+    {
+     "e": "🎈",
+     "ms": "Belon",
+     "en": "Balloon",
+     "x": 0.22,
+     "y": 0.7,
+     "tilt": 0
+    },
+    {
+     "e": "👟",
+     "ms": "Kasut",
+     "en": "Shoe",
+     "x": 0.5,
+     "y": 0.7,
+     "tilt": 0
+    },
+    {
+     "e": "🐢",
+     "ms": "Penyu",
+     "en": "Turtle",
+     "x": 0.78,
+     "y": 0.7,
+     "tilt": 0
+    }
+   ]
+  },
+  {
+   "id": "sh16",
+   "level": 1,
+   "scene": "bilik",
+   "title": {
+    "ms": "Bilik Main 6",
+    "en": "Playroom 6"
+   },
+   "items": [
+    {
+     "e": "🌳",
+     "ms": "Pokok",
+     "en": "Tree",
+     "x": 0.17,
+     "y": 0.64,
+     "tilt": 0
+    },
+    {
+     "e": "✈️",
+     "ms": "Kapal Terbang",
+     "en": "Airplane",
+     "x": 0.39,
+     "y": 0.8,
+     "tilt": 0
+    },
+    {
+     "e": "🍦",
+     "ms": "Aiskrim",
+     "en": "Ice cream",
+     "x": 0.61,
+     "y": 0.64,
+     "tilt": 0
+    },
+    {
+     "e": "🦒",
+     "ms": "Zirafah",
+     "en": "Giraffe",
+     "x": 0.83,
+     "y": 0.8,
+     "tilt": 0
+    }
+   ]
+  },
+  {
+   "id": "sh21",
+   "level": 2,
+   "scene": "ladang",
+   "title": {
+    "ms": "Di Ladang",
+    "en": "On the Farm"
+   },
+   "items": [
+    {
+     "e": "🚜",
+     "ms": "Traktor",
+     "en": "Tractor",
+     "x": 0.15,
+     "y": 0.82,
+     "tilt": 45
+    },
+    {
+     "e": "🚚",
+     "ms": "Lori",
+     "en": "Lorry",
+     "x": 0.38,
+     "y": 0.84,
+     "tilt": -90
+    },
+    {
+     "e": "🐔",
+     "ms": "Ayam",
+     "en": "Chicken",
+     "x": 0.56,
+     "y": 0.74,
+     "tilt": 90
+    },
+    {
+     "e": "🦆",
+     "ms": "Itik",
+     "en": "Duck",
+     "x": 0.72,
+     "y": 0.86,
+     "tilt": 180
+    },
+    {
+     "e": "🐱",
+     "ms": "Kucing",
+     "en": "Cat",
+     "x": 0.89,
+     "y": 0.8,
+     "tilt": 135
+    },
+    {
+     "e": "🐿️",
+     "ms": "Tupai",
+     "en": "Squirrel",
+     "x": 0.45,
+     "y": 0.62,
+     "tilt": -135
+    }
+   ]
+  },
+  {
+   "id": "sh22",
+   "level": 2,
+   "scene": "jalan",
+   "title": {
+    "ms": "Jalan Raya",
+    "en": "On the Road"
+   },
+   "items": [
+    {
+     "e": "🚌",
+     "ms": "Bas",
+     "en": "Bus",
+     "x": 0.12,
+     "y": 0.88,
+     "tilt": 135
+    },
+    {
+     "e": "🚗",
+     "ms": "Kereta",
+     "en": "Car",
+     "x": 0.35,
+     "y": 0.88,
+     "tilt": 45
+    },
+    {
+     "e": "🚕",
+     "ms": "Teksi",
+     "en": "Taxi",
+     "x": 0.58,
+     "y": 0.88,
+     "tilt": -135
+    },
+    {
+     "e": "🏍️",
+     "ms": "Motosikal",
+     "en": "Motorcycle",
+     "x": 0.84,
+     "y": 0.88,
+     "tilt": 90
+    },
+    {
+     "e": "🚲",
+     "ms": "Basikal",
+     "en": "Bicycle",
+     "x": 0.24,
+     "y": 0.6,
+     "tilt": 180
+    },
+    {
+     "e": "🛴",
+     "ms": "Skuter",
+     "en": "Scooter",
+     "x": 0.62,
+     "y": 0.6,
+     "tilt": -90
+    }
+   ]
+  },
+  {
+   "id": "sh23",
+   "level": 2,
+   "scene": "langit",
+   "title": {
+    "ms": "Di Langit",
+    "en": "In the Sky"
+   },
+   "items": [
+    {
+     "e": "✈️",
+     "ms": "Kapal Terbang",
+     "en": "Airplane",
+     "x": 0.2,
+     "y": 0.3,
+     "tilt": 135
+    },
+    {
+     "e": "🚁",
+     "ms": "Helikopter",
+     "en": "Helicopter",
+     "x": 0.48,
+     "y": 0.22,
+     "tilt": 45
+    },
+    {
+     "e": "🐦",
+     "ms": "Burung",
+     "en": "Bird",
+     "x": 0.76,
+     "y": 0.44,
+     "tilt": 90
+    },
+    {
+     "e": "🚀",
+     "ms": "Roket",
+     "en": "Rocket",
+     "x": 0.6,
+     "y": 0.64,
+     "tilt": -135
+    },
+    {
+     "e": "🎈",
+     "ms": "Belon",
+     "en": "Balloon",
+     "x": 0.34,
+     "y": 0.64,
+     "tilt": -90
+    },
+    {
+     "e": "🦋",
+     "ms": "Rama-rama",
+     "en": "Butterfly",
+     "x": 0.1,
+     "y": 0.7,
+     "tilt": 180
+    }
+   ]
+  },
+  {
+   "id": "sh24",
+   "level": 2,
+   "scene": "zoo",
+   "title": {
+    "ms": "Di Zoo",
+    "en": "At the Zoo"
+   },
+   "items": [
+    {
+     "e": "🐘",
+     "ms": "Gajah",
+     "en": "Elephant",
+     "x": 0.2,
+     "y": 0.8,
+     "tilt": -90
+    },
+    {
+     "e": "🦏",
+     "ms": "Badak",
+     "en": "Rhino",
+     "x": 0.4,
+     "y": 0.88,
+     "tilt": -135
+    },
+    {
+     "e": "🦌",
+     "ms": "Rusa",
+     "en": "Deer",
+     "x": 0.6,
+     "y": 0.86,
+     "tilt": 135
+    },
+    {
+     "e": "🐎",
+     "ms": "Kuda",
+     "en": "Horse",
+     "x": 0.34,
+     "y": 0.6,
+     "tilt": 180
+    },
+    {
+     "e": "🦒",
+     "ms": "Zirafah",
+     "en": "Giraffe",
+     "x": 0.55,
+     "y": 0.57,
+     "tilt": 45
+    },
+    {
+     "e": "🐫",
+     "ms": "Unta",
+     "en": "Camel",
+     "x": 0.8,
+     "y": 0.74,
+     "tilt": 90
+    }
+   ]
+  },
+  {
+   "id": "sh25",
+   "level": 2,
+   "scene": "rumah",
+   "title": {
+    "ms": "Di Rumah",
+    "en": "At Home"
+   },
+   "items": [
+    {
+     "e": "🛋️",
+     "ms": "Sofa",
+     "en": "Sofa",
+     "x": 0.12,
+     "y": 0.86,
+     "tilt": 90
+    },
+    {
+     "e": "🪑",
+     "ms": "Kerusi",
+     "en": "Chair",
+     "x": 0.32,
+     "y": 0.82,
+     "tilt": 135
+    },
+    {
+     "e": "🛏️",
+     "ms": "Katil",
+     "en": "Bed",
+     "x": 0.55,
+     "y": 0.86,
+     "tilt": -90
+    },
+    {
+     "e": "💡",
+     "ms": "Lampu",
+     "en": "Lamp",
+     "x": 0.27,
+     "y": 0.58,
+     "tilt": 180
+    },
+    {
+     "e": "⏰",
+     "ms": "Jam",
+     "en": "Clock",
+     "x": 0.68,
+     "y": 0.28,
+     "tilt": -135
+    },
+    {
+     "e": "☂️",
+     "ms": "Payung",
+     "en": "Umbrella",
+     "x": 0.85,
+     "y": 0.9,
+     "tilt": 45
+    }
+   ]
+  },
+  {
+   "id": "sh26",
+   "level": 2,
+   "scene": "pantai",
+   "title": {
+    "ms": "Di Pantai",
+    "en": "At the Beach"
+   },
+   "items": [
+    {
+     "e": "🐟",
+     "ms": "Ikan",
+     "en": "Fish",
+     "x": 0.25,
+     "y": 0.56,
+     "tilt": 90
+    },
+    {
+     "e": "🐡",
+     "ms": "Ikan Buntal",
+     "en": "Pufferfish",
+     "x": 0.45,
+     "y": 0.6,
+     "tilt": 135
+    },
+    {
+     "e": "⛵",
+     "ms": "Bot",
+     "en": "Boat",
+     "x": 0.6,
+     "y": 0.5,
+     "tilt": -90
+    },
+    {
+     "e": "🐢",
+     "ms": "Penyu",
+     "en": "Turtle",
+     "x": 0.3,
+     "y": 0.86,
+     "tilt": -135
+    },
+    {
+     "e": "🦀",
+     "ms": "Ketam",
+     "en": "Crab",
+     "x": 0.52,
+     "y": 0.9,
+     "tilt": 180
+    },
+    {
+     "e": "🦐",
+     "ms": "Udang",
+     "en": "Prawn",
+     "x": 0.86,
+     "y": 0.92,
+     "tilt": 45
+    }
+   ]
+  }
+ ]
+}

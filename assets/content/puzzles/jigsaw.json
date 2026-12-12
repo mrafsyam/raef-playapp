@@ -1,0 +1,186 @@
+{
+ "levels": [
+  {
+   "level": 1,
+   "name": {
+    "ms": "6 keping",
+    "en": "6 pieces"
+   },
+   "cols": 3,
+   "rows": 2,
+   "ghost": 0.25
+  },
+  {
+   "level": 2,
+   "name": {
+    "ms": "12 keping",
+    "en": "12 pieces"
+   },
+   "cols": 4,
+   "rows": 3,
+   "ghost": 0.15
+  },
+  {
+   "level": 3,
+   "name": {
+    "ms": "16 keping",
+    "en": "16 pieces"
+   },
+   "cols": 4,
+   "rows": 4,
+   "ghost": 0.0
+  }
+ ],
+ "puzzles": [
+  {
+   "id": "j11",
+   "level": 1,
+   "image": "images/books/sekolah/p06.webp",
+   "title": {
+    "ms": "Sekolah Raef",
+    "en": "Raef's school"
+   },
+   "seed": 531
+  },
+  {
+   "id": "j12",
+   "level": 1,
+   "image": "images/books/taman/p04.webp",
+   "title": {
+    "ms": "Gelongsor",
+    "en": "The slide"
+   },
+   "seed": 538
+  },
+  {
+   "id": "j13",
+   "level": 1,
+   "image": "images/books/sekolah/p03.webp",
+   "title": {
+    "ms": "Sarapan",
+    "en": "Breakfast"
+   },
+   "seed": 545
+  },
+  {
+   "id": "j14",
+   "level": 1,
+   "image": "images/books/taman/p05.webp",
+   "title": {
+    "ms": "Buaian",
+    "en": "The swing"
+   },
+   "seed": 552
+  },
+  {
+   "id": "j15",
+   "level": 1,
+   "image": "images/books/sekolah/p09.webp",
+   "title": {
+    "ms": "Main bola",
+    "en": "Football"
+   },
+   "seed": 559
+  },
+  {
+   "id": "j21",
+   "level": 2,
+   "image": "images/books/sekolah/p01.webp",
+   "title": {
+    "ms": "Bangun pagi",
+    "en": "Good morning"
+   },
+   "seed": 562
+  },
+  {
+   "id": "j22",
+   "level": 2,
+   "image": "images/books/sekolah/p05.webp",
+   "title": {
+    "ms": "Naik kereta",
+    "en": "In the car"
+   },
+   "seed": 569
+  },
+  {
+   "id": "j23",
+   "level": 2,
+   "image": "images/books/taman/p06.webp",
+   "title": {
+    "ms": "Panjat jaring",
+    "en": "The climbing net"
+   },
+   "seed": 576
+  },
+  {
+   "id": "j24",
+   "level": 2,
+   "image": "images/books/taman/p07.webp",
+   "title": {
+    "ms": "Rama-rama",
+    "en": "The butterfly"
+   },
+   "seed": 583
+  },
+  {
+   "id": "j25",
+   "level": 2,
+   "image": "images/books/sekolah/p08.webp",
+   "title": {
+    "ms": "Mewarna",
+    "en": "Colouring"
+   },
+   "seed": 590
+  },
+  {
+   "id": "j31",
+   "level": 3,
+   "image": "images/books/sekolah/p02.webp",
+   "title": {
+    "ms": "Gosok gigi",
+    "en": "Brushing teeth"
+   },
+   "seed": 593
+  },
+  {
+   "id": "j32",
+   "level": 3,
+   "image": "images/books/sekolah/p07.webp",
+   "title": {
+    "ms": "Dalam kelas",
+    "en": "In class"
+   },
+   "seed": 600
+  },
+  {
+   "id": "j33",
+   "level": 3,
+   "image": "images/books/taman/p02.webp",
+   "title": {
+    "ms": "Hari cuti",
+    "en": "Holiday"
+   },
+   "seed": 607
+  },
+  {
+   "id": "j34",
+   "level": 3,
+   "image": "images/books/taman/p09.webp",
+   "title": {
+    "ms": "Gol!",
+    "en": "Goal!"
+   },
+   "seed": 614
+  },
+  {
+   "id": "j35",
+   "level": 3,
+   "image": "images/books/taman/p10.webp",
+   "title": {
+    "ms": "Pulang",
+    "en": "Going home"
+   },
+   "seed": 621
+  }
+ ]
+}

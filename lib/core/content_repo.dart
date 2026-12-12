@@ -4,6 +4,7 @@ import 'package:flutter/services.dart';
 
 import 'books.dart';
 import 'models.dart';
+import 'puzzles.dart';
 
 /// Loads the adventure (stops) and every content pack listed in it.
 /// To add content: drop a new pack JSON into assets/content/packs/ and list
@@ -55,5 +56,51 @@ class ContentRepo {
     } catch (_) {
       return Library.empty;
     }
+  }
+
+  /// Loads Brain Teaser mazes and Jom Tulis tracing (assets/content/puzzles).
+  static Future<Puzzles> loadPuzzles({AssetBundle? bundle}) async {
+    final b = bundle ?? rootBundle;
+    Future<Map<String, dynamic>?> get(String f) async {
+      try {
+        return jsonDecode(await b.loadString('assets/content/puzzles/$f')) as Map<String, dynamic>;
+      } catch (_) {
+        return null;
+      }
+    }
+
+    final m = await get('mazes.json');
+    final l = await get('letters.json');
+    final t = await get('tracing.json');
+    final j = await get('jigsaw.json');
+    final w = await get('wordsearch.json');
+    final sh = await get('shadows.json');
+    return Puzzles(
+      mazeLevels: PuzzleLevel.listFrom(m?['levels']),
+      mazes: [for (final e in (m?['mazes'] as List? ?? const [])) MazeDef.fromJson((e as Map).cast<String, dynamic>())],
+      font: l == null ? StrokeFont.empty : StrokeFont.fromJson(l),
+      traceLevels: PuzzleLevel.listFrom(t?['levels']),
+      traces: [
+        for (final e in (t?['items'] as List? ?? const [])) TraceItem.fromJson((e as Map).cast<String, dynamic>()),
+      ],
+      traceRounds: (t?['rounds'] as num?)?.toInt() ?? 3,
+      jigsawLevels: [
+        for (final e in (j?['levels'] as List? ?? const [])) JigsawLevel.fromJson((e as Map).cast<String, dynamic>()),
+      ],
+      jigsaws: [
+        for (final e in (j?['puzzles'] as List? ?? const [])) JigsawDef.fromJson((e as Map).cast<String, dynamic>()),
+      ],
+      wordLevels: PuzzleLevel.listFrom(w?['levels']),
+      wordSearches: [
+        for (final e in (w?['puzzles'] as List? ?? const []))
+          WordSearchDef.fromJson((e as Map).cast<String, dynamic>()),
+      ],
+      shadowLevels: [
+        for (final e in (sh?['levels'] as List? ?? const [])) ShadowLevel.fromJson((e as Map).cast<String, dynamic>()),
+      ],
+      shadows: [
+        for (final e in (sh?['puzzles'] as List? ?? const [])) ShadowDef.fromJson((e as Map).cast<String, dynamic>()),
+      ],
+    );
   }
 }
