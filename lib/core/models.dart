@@ -171,13 +171,15 @@ class GiftPlace {
   final String icon; // id of the gift whose picture is the place's tab icon
   final String bg;
   final bool dark;
+  final double raefX; // where Raef stands, fraction of the stage width
   GiftPlace.fromJson(Map<String, dynamic> j)
     : id = j['id'] as String,
       name = j['name'],
       short = j['short'] ?? j['name'],
       icon = (j['icon'] ?? '') as String,
       bg = j['bg'] as String,
-      dark = j['dark'] == true;
+      dark = j['dark'] == true,
+      raefX = (j['raefX'] as num?)?.toDouble() ?? 0.5;
 }
 
 /// A collectible reward (assets/content/gifts.json).
