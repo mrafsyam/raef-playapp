@@ -158,6 +158,7 @@ class _SparklePainter extends CustomPainter {
 /// `layers` are pictures drawn to fit Raef's body exactly (the cap shaped to
 /// his head, the cape behind him): each has `img`, `fit` [left, top, width,
 /// height] as fractions of his picture, and `back` to draw it behind him.
+/// `hides` lists worn gifts this one replaces (the crown hides the cap).
 class RaefDressed extends StatelessWidget {
   const RaefDressed({super.key, required this.height, required this.worn});
   final double height;
@@ -167,7 +168,8 @@ class RaefDressed extends StatelessWidget {
 
   /// The worn gift under [p] (in Raef's own box, sized by [height]); the
   /// smallest one wins, so the sunglasses beat the cape behind them.
-  static Gift? wornAt(Offset p, double height, List<Gift> worn) {
+  static Gift? wornAt(Offset p, double height, List<Gift> allWorn) {
+    final worn = shown(allWorn);
     final h = height;
     final w = h * aspect;
     final ids = worn.map((g) => g.id).toSet();
@@ -207,8 +209,15 @@ class RaefDressed extends StatelessWidget {
     return best;
   }
 
+  /// Worn gifts minus the ones another worn gift `hides` (the crown takes the cap's place).
+  static List<Gift> shown(List<Gift> worn) {
+    final hidden = {for (final g in worn) ...((g.wear?['hides'] as List?) ?? const []).cast<String>()};
+    return hidden.isEmpty ? worn : worn.where((g) => !hidden.contains(g.id)).toList();
+  }
+
   @override
   Widget build(BuildContext context) {
+    final worn = shown(this.worn);
     final h = height;
     final w = h * aspect;
     final ids = worn.map((g) => g.id).toSet();

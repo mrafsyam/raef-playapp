@@ -158,7 +158,26 @@ class Adventure {
   final List<Stop> stops;
   final Map<String, Pack> packs;
   final List<Gift> gifts;
-  Adventure(this.stops, this.packs, [this.gifts = const []]);
+  final List<GiftPlace> places;
+  Adventure(this.stops, this.packs, [this.gifts = const [], this.places = const []]);
+}
+
+/// One place of Raef's Collection (gifts.json "places"): its own background,
+/// and the gifts whose `place.at` names it stand there.
+class GiftPlace {
+  final String id;
+  final dynamic name;
+  final dynamic short;
+  final String icon; // id of the gift whose picture is the place's tab icon
+  final String bg;
+  final bool dark;
+  GiftPlace.fromJson(Map<String, dynamic> j)
+    : id = j['id'] as String,
+      name = j['name'],
+      short = j['short'] ?? j['name'],
+      icon = (j['icon'] ?? '') as String,
+      bg = j['bg'] as String,
+      dark = j['dark'] == true;
 }
 
 /// A collectible reward (assets/content/gifts.json).
@@ -187,6 +206,9 @@ class Gift {
       wear = (j['wear'] as Map?)?.cast<String, dynamic>(),
       place = (j['place'] as Map?)?.cast<String, dynamic>(),
       info = j['info'];
+
+  /// The collection place this gift stands in (null for worn gifts).
+  String? get placeId => place?['at'] as String?;
 
   static const ranks = ['common', 'rare', 'epic', 'legendary'];
   int get rankIndex => ranks.indexOf(rank).clamp(0, 3);

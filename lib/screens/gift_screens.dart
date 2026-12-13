@@ -336,9 +336,9 @@ class _GiftPickScreenState extends State<GiftPickScreen> with TickerProviderStat
                                     text: _t(lang, 'Lihat koleksi', 'See collection', '看收藏'),
                                     icon: '🏆',
                                     color: Palette.yellow,
-                                    onTap: () => Navigator.of(
-                                      context,
-                                    ).pushReplacement(MaterialPageRoute(builder: (_) => const CollectionScreen())),
+                                    onTap: () => Navigator.of(context).pushReplacement(
+                                      MaterialPageRoute(builder: (_) => CollectionScreen(focus: picked?.id)),
+                                    ),
                                   ),
                                   if (st.giftsPending > 0)
                                     _Pill(
@@ -592,7 +592,10 @@ void showGiftInfo(BuildContext context, Gift g, bool owned) {
 /// gift, filling the screen. Pinch or the +/- buttons zoom; tapping a gift
 /// (on Raef or in the park) opens its info card. All cards are one tap away.
 class CollectionScreen extends StatefulWidget {
-  const CollectionScreen({super.key});
+  const CollectionScreen({super.key, this.focus});
+
+  /// Open at the place of this gift (the one just picked).
+  final String? focus;
   @override
   State<CollectionScreen> createState() => _CollectionScreenState();
 }
@@ -608,6 +611,12 @@ class _CollectionScreenState extends State<CollectionScreen> with TickerProvider
   Animation<Matrix4>? _zoomTween;
   Size _view = Size.zero;
   Size _stage = Size.zero;
+  int? _place;
+
+  // swipe left/right to change place (only when not zoomed in)
+  final _pointers = <int>{};
+  Offset? _swipeStart;
+  DateTime _swipeAt = DateTime.now();
 
   static const maxZoom = 4.0;
 
@@ -655,11 +664,40 @@ class _CollectionScreenState extends State<CollectionScreen> with TickerProvider
     _animateTo(_matrixFor(next, centre));
   }
 
+  /// Start with the bottom of the place in view (toys stand there); only sky is cut.
+  Matrix4 get _home => _matrixFor(1, Offset(_stage.width / 2, _stage.height));
+
   void _reset(Size view, Size stage) {
     _view = view;
     _stage = stage;
-    // start with the bottom of the park in view (toys stand there); only sky is cut
-    _zoom.value = _matrixFor(1, Offset(stage.width / 2, stage.height));
+    _zoom.value = _home;
+  }
+
+  void _goTo(int i, List<GiftPlace> places) {
+    if (places.isEmpty) return;
+    i = (i + places.length) % places.length;
+    final lang = AppScope.read(context).lang;
+    Sound.I.play(Sfx.tap);
+    Sound.I.say([Speech(resolveText(places[i].name, lang), lang)]);
+    _zoomAnim.stop();
+    setState(() {
+      _place = i;
+      _zoom.value = _home;
+    });
+  }
+
+  void _onUp(PointerUpEvent e, List<GiftPlace> places) {
+    final start = _swipeStart;
+    final multi = _pointers.length > 1;
+    _pointers.remove(e.pointer);
+    if (_pointers.isEmpty) _swipeStart = null;
+    if (start == null || multi) return;
+    if (_zoom.value.getMaxScaleOnAxis() > 1.05) return; // zoomed in: the finger pans instead
+    final d = e.position - start;
+    final quick = DateTime.now().difference(_swipeAt).inMilliseconds < 700;
+    if (quick && d.dx.abs() > max(60.0, _view.width * 0.1) && d.dx.abs() > d.dy.abs() * 2) {
+      _goTo((_place ?? 0) + (d.dx < 0 ? 1 : -1), places);
+    }
   }
 
   void _openAll(BuildContext context) {
@@ -704,7 +742,14 @@ class _CollectionScreenState extends State<CollectionScreen> with TickerProvider
     final lang = st.lang;
     final sc = uiScale(context);
     final all = st.adventure.gifts;
+    final places = st.adventure.places;
     final owned = all.where((g) => st.gifts.contains(g.id)).toList();
+    if (_place == null) {
+      final at = all.where((g) => g.id == widget.focus).firstOrNull?.placeId;
+      _place = max(0, places.indexWhere((p) => p.id == at));
+    }
+    final place = places.isEmpty ? null : places[_place!.clamp(0, places.length - 1)];
+    final here = owned.where((g) => g.placeId == place?.id).toList();
     final btn = 48 * sc.clamp(1.0, 1.3);
     return Scaffold(
       backgroundColor: const Color(0xFF0E1B4D),
@@ -720,25 +765,48 @@ class _CollectionScreenState extends State<CollectionScreen> with TickerProvider
             fit: StackFit.expand,
             children: [
               Positioned.fill(
-                child: InteractiveViewer(
-                  transformationController: _zoom,
-                  constrained: false,
-                  minScale: 1,
-                  maxScale: maxZoom,
-                  boundaryMargin: EdgeInsets.zero,
-                  child: SizedBox.fromSize(
-                    size: stage,
-                    child: _Scene(
-                      owned: owned,
-                      bob: _bob,
-                      onTap: (g) => showGiftInfo(context, g, true),
-                      onRaef: () =>
-                          Sound.I.say([Speech(_t(lang, 'Hai! Ini Ra-iif!', "Hi! I'm Raef!", '你好!我是Raef!'), lang)]),
+                child: Listener(
+                  onPointerDown: (e) {
+                    _pointers.add(e.pointer);
+                    if (_pointers.length == 1) {
+                      _swipeStart = e.position;
+                      _swipeAt = DateTime.now();
+                    }
+                  },
+                  onPointerUp: (e) => _onUp(e, places),
+                  onPointerCancel: (e) {
+                    _pointers.remove(e.pointer);
+                    if (_pointers.isEmpty) _swipeStart = null;
+                  },
+                  child: InteractiveViewer(
+                    transformationController: _zoom,
+                    constrained: false,
+                    minScale: 1,
+                    maxScale: maxZoom,
+                    boundaryMargin: EdgeInsets.zero,
+                    child: SizedBox.fromSize(
+                      size: stage,
+                      child: AnimatedSwitcher(
+                        duration: const Duration(milliseconds: 300),
+                        child: place == null
+                            ? const SizedBox.expand()
+                            : _Scene(
+                                key: ValueKey(place.id),
+                                place: place,
+                                here: here,
+                                worn: owned.where((g) => g.wear != null).toList(),
+                                bob: _bob,
+                                onTap: (g) => showGiftInfo(context, g, true),
+                                onRaef: () => Sound.I.say([
+                                  Speech(_t(lang, 'Hai! Ini Ra-iif!', "Hi! I'm Raef!", '你好!我是Raef!'), lang),
+                                ]),
+                              ),
+                      ),
                     ),
                   ),
                 ),
               ),
-              // top bar floats on the night sky
+              // top bar: back, the place tabs, gift button, all cards
               Positioned(
                 left: 0,
                 right: 0,
@@ -755,20 +823,30 @@ class _CollectionScreenState extends State<CollectionScreen> with TickerProvider
                           onTap: () => Navigator.of(context).pop(),
                         ),
                         SizedBox(width: 10 * sc),
-                        Flexible(
-                          child: Container(
-                            padding: EdgeInsets.symmetric(horizontal: 14 * sc, vertical: 6 * sc),
-                            decoration: BoxDecoration(color: Colors.black26, borderRadius: BorderRadius.circular(30)),
-                            child: FittedBox(
-                              fit: BoxFit.scaleDown,
-                              child: Text(
-                                '🏆 ${_t(lang, 'Koleksi Raef', "Raef's Collection", 'Raef的收藏')}  ${owned.length}/${all.length}',
-                                style: txt(22 * sc, color: Colors.white),
-                              ),
-                            ),
+                        Expanded(
+                          child: Row(
+                            mainAxisAlignment: MainAxisAlignment.center,
+                            children: [
+                              for (var i = 0; i < places.length; i++)
+                                Flexible(
+                                  child: Padding(
+                                    padding: EdgeInsets.symmetric(horizontal: 4 * sc),
+                                    child: _PlaceTab(
+                                      place: places[i],
+                                      icon: all.where((g) => g.id == places[i].icon).firstOrNull,
+                                      have: owned.where((g) => g.placeId == places[i].id).length,
+                                      total: all.where((g) => g.placeId == places[i].id).length,
+                                      selected: places[i] == place,
+                                      height: btn,
+                                      lang: lang,
+                                      onTap: () => _goTo(i, places),
+                                    ),
+                                  ),
+                                ),
+                            ],
                           ),
                         ),
-                        const Spacer(),
+                        SizedBox(width: 10 * sc),
                         GiftButton(
                           pending: st.giftsPending,
                           size: btn,
@@ -803,7 +881,7 @@ class _CollectionScreenState extends State<CollectionScreen> with TickerProvider
                   ),
                 ),
               ),
-              if (owned.isEmpty)
+              if (here.isEmpty)
                 Positioned(
                   left: 0,
                   right: 0,
@@ -813,12 +891,19 @@ class _CollectionScreenState extends State<CollectionScreen> with TickerProvider
                       padding: EdgeInsets.symmetric(horizontal: 16 * sc, vertical: 8 * sc),
                       decoration: BoxDecoration(color: Colors.black38, borderRadius: BorderRadius.circular(20)),
                       child: Text(
-                        _t(
-                          lang,
-                          '⭐⭐ = 🎁  Main dan baca untuk kumpul bintang!',
-                          '⭐⭐ = 🎁  Play and read to collect stars!',
-                          '⭐⭐ = 🎁  玩游戏、读书,收集星星!',
-                        ),
+                        owned.isEmpty
+                            ? _t(
+                                lang,
+                                '⭐⭐ = 🎁  Main dan baca untuk kumpul bintang!',
+                                '⭐⭐ = 🎁  Play and read to collect stars!',
+                                '⭐⭐ = 🎁  玩游戏、读书,收集星星!',
+                              )
+                            : _t(
+                                lang,
+                                '🎁  Hadiah untuk tempat ini akan datang!',
+                                '🎁  Gifts for this place are coming!',
+                                '🎁  这里的礼物快来了!',
+                              ),
                         style: txt(18 * sc, color: Colors.white),
                       ),
                     ),
@@ -832,31 +917,101 @@ class _CollectionScreenState extends State<CollectionScreen> with TickerProvider
   }
 }
 
-/// The night park. A 2:1 stage; the old 4:5 "core" (where gifts.json places
-/// things and Raef stands) sits in the middle, from x = 0.3 to 0.7.
+/// A place tab in the collection's top bar: its picture, short name and how
+/// many of its gifts Raef has.
+class _PlaceTab extends StatelessWidget {
+  const _PlaceTab({
+    required this.place,
+    required this.icon,
+    required this.have,
+    required this.total,
+    required this.selected,
+    required this.height,
+    required this.lang,
+    required this.onTap,
+  });
+  final GiftPlace place;
+  final Gift? icon;
+  final int have;
+  final int total;
+  final bool selected;
+  final double height;
+  final String lang;
+  final VoidCallback onTap;
+
+  @override
+  Widget build(BuildContext context) {
+    const ink = Color(0xFF4A2E1C);
+    return GestureDetector(
+      behavior: HitTestBehavior.opaque,
+      onTap: onTap,
+      child: AnimatedContainer(
+        duration: const Duration(milliseconds: 200),
+        height: height,
+        constraints: BoxConstraints(maxWidth: height * 3.4),
+        padding: EdgeInsets.symmetric(horizontal: height * 0.12),
+        decoration: BoxDecoration(
+          color: selected ? Palette.yellow : Colors.white.withValues(alpha: 0.85),
+          borderRadius: BorderRadius.circular(height / 2),
+          border: Border.all(color: selected ? ink : Colors.transparent, width: 3),
+          boxShadow: const [BoxShadow(color: Colors.black26, blurRadius: 6, offset: Offset(0, 2))],
+        ),
+        child: FittedBox(
+          fit: BoxFit.scaleDown,
+          child: Row(
+            mainAxisSize: MainAxisSize.min,
+            children: [
+              if (icon != null) GiftIcon(icon!, size: height * 0.72),
+              SizedBox(width: height * 0.1),
+              Column(
+                mainAxisSize: MainAxisSize.min,
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Text(resolveText(place.short, lang), style: txt(height * 0.34, color: ink)),
+                  Text('$have/$total', style: txt(height * 0.26, color: ink.withValues(alpha: 0.75))),
+                ],
+              ),
+            ],
+          ),
+        ),
+      ),
+    );
+  }
+}
+
+/// One place of the collection: a 2:1 stage with its own background. Raef
+/// stands in the middle; gifts stand where gifts.json `place` puts them
+/// (x = centre, y = bottom, both fractions of the stage; s = size, fraction of its height).
 class _Scene extends StatelessWidget {
-  const _Scene({required this.owned, required this.bob, required this.onTap, required this.onRaef});
-  final List<Gift> owned;
+  const _Scene({
+    super.key,
+    required this.place,
+    required this.here,
+    required this.worn,
+    required this.bob,
+    required this.onTap,
+    required this.onRaef,
+  });
+  final GiftPlace place;
+  final List<Gift> here;
+  final List<Gift> worn;
   final Animation<double> bob;
   final void Function(Gift) onTap;
   final VoidCallback onRaef;
 
   static const aspect = 2.0;
-  static const coreAspect = 0.8;
 
   @override
   Widget build(BuildContext context) {
     return LayoutBuilder(
       builder: (context, c) {
+        final w = c.maxWidth;
         final h = c.maxHeight;
-        final w = h * coreAspect; // core width
-        final left = (c.maxWidth - w) / 2;
-        // place: x = centre (core width), y = bottom (stage height), s = box size (stage height).
         Widget placed(Gift g) {
           final p = g.place!;
           final s = (p['s'] as num).toDouble() * h;
           return Positioned(
-            left: left + (p['x'] as num).toDouble() * w - s / 2,
+            left: (p['x'] as num).toDouble() * w - s / 2,
             top: (p['y'] as num).toDouble() * h - s,
             child: GestureDetector(
               behavior: HitTestBehavior.opaque,
@@ -866,23 +1021,21 @@ class _Scene extends StatelessWidget {
           );
         }
 
-        const raefFoot = 0.9;
-        final onGround = owned.where((g) => g.place != null).toList()
-          ..sort((a, b) => (a.place!['y'] as num).compareTo(b.place!['y'] as num));
-        final back = onGround.where((g) => (g.place!['y'] as num) <= raefFoot).toList();
-        final front = onGround.where((g) => (g.place!['y'] as num) > raefFoot).toList();
-        final raefH = h * 0.66;
-        final worn = owned.where((g) => g.wear != null).toList();
+        const raefFoot = 0.92;
+        final ground = [...here]..sort((a, b) => (a.place!['y'] as num).compareTo(b.place!['y'] as num));
+        final back = ground.where((g) => (g.place!['y'] as num) <= raefFoot).toList();
+        final front = ground.where((g) => (g.place!['y'] as num) > raefFoot).toList();
+        final raefH = h * 0.6;
         return Stack(
           clipBehavior: Clip.hardEdge,
           children: [
-            Positioned.fill(child: Image.asset('assets/images/gifts/scene_bg.jpg', fit: BoxFit.fill)),
-            Positioned(left: 0, right: 0, top: 0, height: h * 0.42, child: const Sparkles(count: 40)),
+            Positioned.fill(child: Image.asset('assets/${place.bg}', fit: BoxFit.fill)),
+            if (place.dark) Positioned(left: 0, right: 0, top: 0, height: h * 0.42, child: const Sparkles(count: 40)),
             for (final g in back) placed(g),
             AnimatedBuilder(
               animation: bob,
               builder: (context, child) => Positioned(
-                left: c.maxWidth / 2 - raefH * RaefDressed.aspect / 2,
+                left: w / 2 - raefH * RaefDressed.aspect / 2,
                 top: h * raefFoot - raefH - sin(bob.value * 2 * pi).abs() * h * 0.012,
                 child: child!,
               ),
@@ -892,7 +1045,7 @@ class _Scene extends StatelessWidget {
                   final g = RaefDressed.wornAt(d.localPosition, raefH, worn);
                   g != null ? onTap(g) : onRaef();
                 },
-                child: RaefDressed(height: raefH, worn: owned),
+                child: RaefDressed(height: raefH, worn: worn),
               ),
             ),
             for (final g in front) placed(g),

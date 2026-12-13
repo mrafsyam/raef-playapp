@@ -119,6 +119,18 @@ void main() {
         expect(File('assets/${l['img']}').existsSync(), isTrue, reason: g.id);
       }
     }
+    // 4 places, each with its own background and a fair share of gifts
+    final places = adv.places.map((p) => p.id).toSet();
+    expect(adv.places.length, 4);
+    for (final p in adv.places) {
+      expect(File('assets/${p.bg}').existsSync(), isTrue, reason: p.id);
+      expect(ids.contains(p.icon), isTrue, reason: '${p.id} icon');
+      final n = adv.gifts.where((g) => g.placeId == p.id).length;
+      expect(n, inInclusiveRange(8, 18), reason: '${p.id} has $n gifts');
+    }
+    for (final g in adv.gifts.where((g) => g.place != null)) {
+      expect(places.contains(g.placeId), isTrue, reason: '${g.id} stands in a known place');
+    }
   });
 
   test('version shown in settings matches pubspec', () {

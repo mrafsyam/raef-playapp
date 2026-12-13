@@ -1,4 +1,67 @@
 {
+ "places": [
+  {
+   "id": "taman",
+   "icon": "swing",
+   "bg": "images/gifts/place_taman.jpg",
+   "name": {
+    "ms": "Taman Permainan",
+    "en": "Playground",
+    "zh": "游乐场"
+   },
+   "short": {
+    "ms": "Taman",
+    "en": "Park",
+    "zh": "乐园"
+   }
+  },
+  {
+   "id": "bilik",
+   "icon": "teddy",
+   "bg": "images/gifts/place_bilik.jpg",
+   "name": {
+    "ms": "Bilik Mainan",
+    "en": "Toy Room",
+    "zh": "玩具房"
+   },
+   "short": {
+    "ms": "Bilik",
+    "en": "Toys",
+    "zh": "玩具"
+   }
+  },
+  {
+   "id": "bandar",
+   "icon": "firetruck",
+   "bg": "images/gifts/place_bandar.jpg",
+   "name": {
+    "ms": "Bandar",
+    "en": "Town",
+    "zh": "小镇"
+   },
+   "short": {
+    "ms": "Bandar",
+    "en": "Town",
+    "zh": "小镇"
+   }
+  },
+  {
+   "id": "kem",
+   "icon": "tent",
+   "dark": true,
+   "bg": "images/gifts/place_kem.jpg",
+   "name": {
+    "ms": "Kem Malam",
+    "en": "Night Camp",
+    "zh": "夜间露营"
+   },
+   "short": {
+    "ms": "Kem",
+    "en": "Camp",
+    "zh": "露营"
+   }
+  }
+ ],
  "gifts": [
   {
    "id": "bottle",
@@ -141,9 +204,10 @@
    },
    "image": "images/gifts/basketball.png",
    "place": {
-    "x": 0.47,
-    "y": 0.99,
-    "s": 0.08
+    "at": "taman",
+    "x": 0.64,
+    "y": 0.97,
+    "s": 0.09
    },
    "info": {
     "ms": "Lantun, lantun, masuk jaring!",
@@ -162,9 +226,10 @@
    },
    "image": "images/gifts/bag.png",
    "place": {
-    "x": 0.09,
-    "y": 0.615,
-    "s": 0.09
+    "at": "bilik",
+    "x": 0.79,
+    "y": 0.64,
+    "s": 0.15
    },
    "info": {
     "ms": "Beg untuk buku dan pensel Raef.",
@@ -266,8 +331,9 @@
    },
    "image": "images/gifts/dino.png",
    "place": {
-    "x": 0.25,
-    "y": 0.63,
+    "at": "bilik",
+    "x": 0.37,
+    "y": 0.97,
     "s": 0.13
    },
    "info": {
@@ -326,9 +392,10 @@
    },
    "image": "images/gifts/robot.png",
    "place": {
-    "x": 0.9,
-    "y": 0.8,
-    "s": 0.17
+    "at": "bilik",
+    "x": 0.19,
+    "y": 0.64,
+    "s": 0.16
    },
    "info": {
     "ms": "Kawan robot yang suka menari.",
@@ -347,9 +414,10 @@
    },
    "image": "images/gifts/racecar.png",
    "place": {
-    "x": 0.16,
-    "y": 0.83,
-    "s": 0.13
+    "at": "bandar",
+    "x": 0.17,
+    "y": 0.98,
+    "s": 0.1
    },
    "info": {
     "ms": "Vroom! Kereta paling laju.",
@@ -368,9 +436,10 @@
    },
    "image": "images/gifts/firetruck.png",
    "place": {
-    "x": 0.19,
-    "y": 0.75,
-    "s": 0.15
+    "at": "bandar",
+    "x": 0.24,
+    "y": 0.68,
+    "s": 0.16
    },
    "info": {
     "ms": "Nee-naw! Bomba datang membantu.",
@@ -389,9 +458,10 @@
    },
    "image": "images/gifts/scooter.png",
    "place": {
-    "x": 0.8,
-    "y": 0.985,
-    "s": 0.21
+    "at": "bandar",
+    "x": 0.62,
+    "y": 0.98,
+    "s": 0.15
    },
    "info": {
     "ms": "Tolak dan meluncur di taman.",
@@ -410,9 +480,10 @@
    },
    "image": "images/gifts/tent.png",
    "place": {
-    "x": 0.17,
-    "y": 0.545,
-    "s": 0.25
+    "at": "kem",
+    "x": 0.21,
+    "y": 0.7,
+    "s": 0.2
    },
    "info": {
     "ms": "Rumah kecil untuk berkhemah.",
@@ -431,9 +502,10 @@
    },
    "image": "images/gifts/bicycle.png",
    "place": {
-    "x": 0.18,
-    "y": 0.985,
-    "s": 0.25
+    "at": "bandar",
+    "x": 0.37,
+    "y": 0.98,
+    "s": 0.14
    },
    "info": {
     "ms": "Kayuh, kayuh, jom bersiar-siar!",
@@ -452,9 +524,10 @@
    },
    "image": "images/gifts/rocket.png",
    "place": {
-    "x": 0.83,
-    "y": 0.535,
-    "s": 0.22
+    "at": "kem",
+    "x": 0.08,
+    "y": 0.9,
+    "s": 0.3
    },
    "info": {
     "ms": "3, 2, 1... terbang ke bulan!",
@@ -502,9 +575,10 @@
    },
    "image": "images/gifts/kite.png",
    "place": {
-    "x": -0.5,
+    "at": "taman",
+    "x": 0.13,
     "y": 0.4,
-    "s": 0.15
+    "s": 0.14
    },
    "info": {
     "ms": "Terbang tinggi bila angin bertiup!",
@@ -523,9 +597,10 @@
    },
    "image": "images/gifts/bubbles.png",
    "place": {
-    "x": 1.22,
-    "y": 0.54,
-    "s": 0.1
+    "at": "taman",
+    "x": 0.82,
+    "y": 0.97,
+    "s": 0.11
    },
    "info": {
     "ms": "Tiup perlahan, buih pun terbang.",
@@ -544,9 +619,10 @@
    },
    "image": "images/gifts/football.png",
    "place": {
-    "x": -0.03,
+    "at": "taman",
+    "x": 0.34,
     "y": 0.97,
-    "s": 0.08
+    "s": 0.09
    },
    "info": {
     "ms": "Tendang dan masukkan gol!",
@@ -565,9 +641,10 @@
    },
    "image": "images/gifts/yoyo.png",
    "place": {
-    "x": 1.3,
-    "y": 0.97,
-    "s": 0.07
+    "at": "bilik",
+    "x": 0.88,
+    "y": 0.98,
+    "s": 0.1
    },
    "info": {
     "ms": "Turun, naik, turun, naik!",
@@ -586,9 +663,10 @@
    },
    "image": "images/gifts/crayons.png",
    "place": {
-    "x": 1.18,
-    "y": 0.88,
-    "s": 0.09
+    "at": "bilik",
+    "x": 0.7,
+    "y": 0.97,
+    "s": 0.11
    },
    "info": {
     "ms": "Warnakan gambar yang cantik.",
@@ -607,9 +685,10 @@
    },
    "image": "images/gifts/storybook.png",
    "place": {
-    "x": 1.72,
-    "y": 0.88,
-    "s": 0.08
+    "at": "bilik",
+    "x": 0.79,
+    "y": 0.97,
+    "s": 0.11
    },
    "info": {
     "ms": "Jom baca cerita sebelum tidur.",
@@ -628,9 +707,10 @@
    },
    "image": "images/gifts/teddy.png",
    "place": {
-    "x": -0.38,
-    "y": 0.86,
-    "s": 0.12
+    "at": "bilik",
+    "x": 0.16,
+    "y": 0.97,
+    "s": 0.13
    },
    "info": {
     "ms": "Kawan peluk yang lembut.",
@@ -649,9 +729,10 @@
    },
    "image": "images/gifts/duck.png",
    "place": {
-    "x": 1.36,
-    "y": 0.7,
-    "s": 0.08
+    "at": "kem",
+    "x": 0.79,
+    "y": 0.72,
+    "s": 0.07
    },
    "info": {
     "ms": "Kuek kuek! Kawan masa mandi.",
@@ -670,8 +751,9 @@
    },
    "image": "images/gifts/bucket.png",
    "place": {
-    "x": -0.68,
-    "y": 0.95,
+    "at": "taman",
+    "x": 0.24,
+    "y": 0.97,
     "s": 0.1
    },
    "info": {
@@ -734,9 +816,10 @@
    },
    "image": "images/gifts/umbrella.png",
    "place": {
-    "x": -0.22,
-    "y": 0.66,
-    "s": 0.16
+    "at": "kem",
+    "x": 0.82,
+    "y": 0.98,
+    "s": 0.14
    },
    "info": {
     "ms": "Hujan turun? Raef tak basah!",
@@ -755,9 +838,10 @@
    },
    "image": "images/gifts/lunchbox.png",
    "place": {
-    "x": 1.62,
-    "y": 0.8,
-    "s": 0.09
+    "at": "bilik",
+    "x": 0.06,
+    "y": 0.97,
+    "s": 0.1
    },
    "info": {
     "ms": "Bekal sedap untuk ke sekolah.",
@@ -776,9 +860,10 @@
    },
    "image": "images/gifts/drum.png",
    "place": {
-    "x": -0.12,
-    "y": 0.92,
-    "s": 0.1
+    "at": "bilik",
+    "x": 0.31,
+    "y": 0.64,
+    "s": 0.14
    },
    "info": {
     "ms": "Dum, dum, dum! Jom main muzik.",
@@ -797,9 +882,10 @@
    },
    "image": "images/gifts/pinwheel.png",
    "place": {
-    "x": -0.1,
-    "y": 0.8,
-    "s": 0.1
+    "at": "taman",
+    "x": 0.93,
+    "y": 0.97,
+    "s": 0.12
    },
    "info": {
     "ms": "Pusing, pusing ditiup angin.",
@@ -818,9 +904,10 @@
    },
    "image": "images/gifts/ukulele.png",
    "place": {
-    "x": 1.08,
-    "y": 0.74,
-    "s": 0.11
+    "at": "bilik",
+    "x": 0.7,
+    "y": 0.64,
+    "s": 0.15
    },
    "info": {
     "ms": "Petik tali, jom menyanyi!",
@@ -839,7 +926,8 @@
    },
    "image": "images/gifts/skateboard.png",
    "place": {
-    "x": 1.72,
+    "at": "bandar",
+    "x": 0.84,
     "y": 0.97,
     "s": 0.09
    },
@@ -860,9 +948,10 @@
    },
    "image": "images/gifts/skates.png",
    "place": {
-    "x": 1.42,
-    "y": 0.82,
-    "s": 0.09
+    "at": "bandar",
+    "x": 0.73,
+    "y": 0.97,
+    "s": 0.1
    },
    "info": {
     "ms": "Kasut yang boleh meluncur!",
@@ -881,9 +970,10 @@
    },
    "image": "images/gifts/xylophone.png",
    "place": {
-    "x": 1.56,
-    "y": 0.82,
-    "s": 0.1
+    "at": "bilik",
+    "x": 0.62,
+    "y": 0.62,
+    "s": 0.12
    },
    "info": {
     "ms": "Ting, ting, ting! Bunyi pelangi.",
@@ -902,9 +992,10 @@
    },
    "image": "images/gifts/magnifier.png",
    "place": {
-    "x": 1.1,
-    "y": 0.85,
-    "s": 0.07
+    "at": "kem",
+    "x": 0.37,
+    "y": 0.97,
+    "s": 0.09
    },
    "info": {
     "ms": "Semut kecil nampak besar!",
@@ -923,9 +1014,10 @@
    },
    "image": "images/gifts/globe.png",
    "place": {
-    "x": -0.38,
-    "y": 0.72,
-    "s": 0.1
+    "at": "kem",
+    "x": 0.18,
+    "y": 0.97,
+    "s": 0.11
    },
    "info": {
     "ms": "Cari Malaysia di dunia!",
@@ -944,8 +1036,9 @@
    },
    "image": "images/gifts/telescope.png",
    "place": {
-    "x": -0.06,
-    "y": 0.6,
+    "at": "kem",
+    "x": 0.37,
+    "y": 0.66,
     "s": 0.15
    },
    "info": {
@@ -965,9 +1058,10 @@
    },
    "image": "images/gifts/kitty.png",
    "place": {
-    "x": -0.24,
-    "y": 0.83,
-    "s": 0.1
+    "at": "bilik",
+    "x": 0.26,
+    "y": 0.97,
+    "s": 0.12
    },
    "info": {
     "ms": "Meow! Kucing comel yang lembut.",
@@ -986,9 +1080,10 @@
    },
    "image": "images/gifts/dinoegg.png",
    "place": {
-    "x": 1.7,
-    "y": 0.76,
-    "s": 0.09
+    "at": "kem",
+    "x": 0.71,
+    "y": 0.97,
+    "s": 0.1
    },
    "info": {
     "ms": "Krek! Bayi dinosaur menetas.",
@@ -1007,9 +1102,10 @@
    },
    "image": "images/gifts/walkie.png",
    "place": {
-    "x": 1.5,
-    "y": 0.72,
-    "s": 0.07
+    "at": "kem",
+    "x": 0.63,
+    "y": 0.97,
+    "s": 0.09
    },
    "info": {
     "ms": "Helo, helo! Boleh dengar?",
@@ -1028,9 +1124,10 @@
    },
    "image": "images/gifts/camera.png",
    "place": {
-    "x": -0.46,
-    "y": 0.96,
-    "s": 0.08
+    "at": "kem",
+    "x": 0.27,
+    "y": 0.97,
+    "s": 0.09
    },
    "info": {
     "ms": "Senyum! Klik!",
@@ -1049,9 +1146,10 @@
    },
    "image": "images/gifts/hoop.png",
    "place": {
-    "x": -0.57,
-    "y": 0.84,
-    "s": 0.11
+    "at": "taman",
+    "x": 0.73,
+    "y": 0.96,
+    "s": 0.12
    },
    "info": {
     "ms": "Pusing, pusing di pinggang.",
@@ -1070,8 +1168,9 @@
    },
    "image": "images/gifts/train.png",
    "place": {
-    "x": 1.0,
-    "y": 0.97,
+    "at": "bilik",
+    "x": 0.62,
+    "y": 0.96,
     "s": 0.08
    },
    "info": {
@@ -1091,8 +1190,9 @@
    },
    "image": "images/gifts/helicopter.png",
    "place": {
-    "x": 1.45,
-    "y": 0.36,
+    "at": "bandar",
+    "x": 0.14,
+    "y": 0.4,
     "s": 0.13
    },
    "info": {
@@ -1112,9 +1212,10 @@
    },
    "image": "images/gifts/easel.png",
    "place": {
-    "x": -0.68,
-    "y": 0.64,
-    "s": 0.18
+    "at": "bilik",
+    "x": 0.08,
+    "y": 0.66,
+    "s": 0.2
    },
    "info": {
     "ms": "Lukisan rumah Raef yang cantik.",
@@ -1133,9 +1234,10 @@
    },
    "image": "images/gifts/trampoline.png",
    "place": {
-    "x": -0.42,
-    "y": 0.6,
-    "s": 0.15
+    "at": "taman",
+    "x": 0.22,
+    "y": 0.64,
+    "s": 0.16
    },
    "info": {
     "ms": "Lompat, lompat, tinggi lagi!",
@@ -1154,8 +1256,9 @@
    },
    "image": "images/gifts/slide.png",
    "place": {
-    "x": 1.62,
-    "y": 0.6,
+    "at": "taman",
+    "x": 0.34,
+    "y": 0.64,
     "s": 0.15
    },
    "info": {
@@ -1175,8 +1278,9 @@
    },
    "image": "images/gifts/swing.png",
    "place": {
-    "x": 1.33,
-    "y": 0.58,
+    "at": "taman",
+    "x": 0.62,
+    "y": 0.62,
     "s": 0.17
    },
    "info": {
@@ -1196,9 +1300,10 @@
    },
    "image": "images/gifts/sandpit.png",
    "place": {
-    "x": -0.64,
-    "y": 0.76,
-    "s": 0.11
+    "at": "taman",
+    "x": 0.13,
+    "y": 0.97,
+    "s": 0.13
    },
    "info": {
     "ms": "Gali, gali pasir yang lembut.",
@@ -1217,9 +1322,10 @@
    },
    "image": "images/gifts/sailboat.png",
    "place": {
-    "x": 1.06,
-    "y": 0.6,
-    "s": 0.11
+    "at": "kem",
+    "x": 0.68,
+    "y": 0.66,
+    "s": 0.12
    },
    "info": {
     "ms": "Belayar dalam kolam kecil.",
@@ -1238,9 +1344,10 @@
    },
    "image": "images/gifts/digger.png",
    "place": {
-    "x": 1.58,
-    "y": 0.97,
-    "s": 0.11
+    "at": "bandar",
+    "x": 0.76,
+    "y": 0.68,
+    "s": 0.15
    },
    "info": {
     "ms": "Cedok tanah, angkat tinggi!",
@@ -1259,9 +1366,10 @@
    },
    "image": "images/gifts/police.png",
    "place": {
-    "x": -0.3,
-    "y": 0.97,
-    "s": 0.1
+    "at": "bandar",
+    "x": 0.35,
+    "y": 0.68,
+    "s": 0.12
    },
    "info": {
     "ms": "Wiu wiu! Polis jaga keselamatan.",
@@ -1280,9 +1388,10 @@
    },
    "image": "images/gifts/ambulance.png",
    "place": {
-    "x": 1.4,
-    "y": 0.9,
-    "s": 0.11
+    "at": "bandar",
+    "x": 0.64,
+    "y": 0.68,
+    "s": 0.13
    },
    "info": {
     "ms": "Cepat! Ambulans bantu orang sakit.",
@@ -1301,8 +1410,9 @@
    },
    "image": "images/gifts/drone.png",
    "place": {
-    "x": -0.7,
-    "y": 0.36,
+    "at": "kem",
+    "x": 0.3,
+    "y": 0.44,
     "s": 0.09
    },
    "info": {
@@ -1322,9 +1432,10 @@
    },
    "image": "images/gifts/gokart.png",
    "place": {
-    "x": 1.2,
-    "y": 0.97,
-    "s": 0.11
+    "at": "bandar",
+    "x": 0.27,
+    "y": 0.98,
+    "s": 0.1
    },
    "info": {
     "ms": "Pandu laju di litar!",
@@ -1343,8 +1454,9 @@
    },
    "image": "images/gifts/plane.png",
    "place": {
-    "x": 1.62,
-    "y": 0.4,
+    "at": "bandar",
+    "x": 0.84,
+    "y": 0.38,
     "s": 0.12
    },
    "info": {
@@ -1364,14 +1476,201 @@
    },
    "image": "images/gifts/balloon.png",
    "place": {
-    "x": -0.15,
+    "at": "kem",
+    "x": 0.8,
     "y": 0.42,
-    "s": 0.16
+    "s": 0.15
    },
    "info": {
     "ms": "Naik tinggi, nampak semua!",
     "en": "Float up high and see it all!",
     "zh": "飘得高高,什么都看见!"
+   }
+  },
+  {
+   "id": "treehouse",
+   "rank": "legendary",
+   "from": 10,
+   "name": {
+    "ms": "Rumah Pokok",
+    "en": "Treehouse",
+    "zh": "树屋"
+   },
+   "image": "images/gifts/treehouse.png",
+   "info": {
+    "ms": "Rumah kecil di atas pokok!",
+    "en": "A little house up in a tree!",
+    "zh": "树上的小房子!"
+   },
+   "place": {
+    "at": "taman",
+    "x": 0.08,
+    "y": 0.8,
+    "s": 0.32
+   }
+  },
+  {
+   "id": "castle",
+   "rank": "legendary",
+   "from": 10,
+   "name": {
+    "ms": "Istana Lompat",
+    "en": "Bouncy Castle",
+    "zh": "充气城堡"
+   },
+   "image": "images/gifts/castle.png",
+   "info": {
+    "ms": "Lompat, lompat, boing boing!",
+    "en": "Jump, jump, boing boing!",
+    "zh": "跳呀跳,蹦蹦蹦!"
+   },
+   "place": {
+    "at": "taman",
+    "x": 0.73,
+    "y": 0.72,
+    "s": 0.24
+   }
+  },
+  {
+   "id": "ridecar",
+   "rank": "legendary",
+   "from": 10,
+   "name": {
+    "ms": "Kereta Pandu",
+    "en": "Ride-on Car",
+    "zh": "儿童电动车"
+   },
+   "image": "images/gifts/ridecar.png",
+   "info": {
+    "ms": "Raef boleh pandu sendiri!",
+    "en": "Raef can drive it himself!",
+    "zh": "Raef可以自己开!"
+   },
+   "place": {
+    "at": "bandar",
+    "x": 0.1,
+    "y": 0.86,
+    "s": 0.22
+   }
+  },
+  {
+   "id": "dinorobot",
+   "rank": "legendary",
+   "from": 11,
+   "name": {
+    "ms": "Robot Dino",
+    "en": "Dino Robot",
+    "zh": "恐龙机器人"
+   },
+   "image": "images/gifts/dinorobot.png",
+   "info": {
+    "ms": "Rawrr! Dino besi yang baik.",
+    "en": "Rawr! A friendly metal dino.",
+    "zh": "嗷呜!友善的铁恐龙。"
+   },
+   "place": {
+    "at": "bilik",
+    "x": 0.86,
+    "y": 0.84,
+    "s": 0.3
+   }
+  },
+  {
+   "id": "submarine",
+   "rank": "legendary",
+   "from": 11,
+   "name": {
+    "ms": "Kapal Selam",
+    "en": "Submarine",
+    "zh": "潜水艇"
+   },
+   "image": "images/gifts/submarine.png",
+   "info": {
+    "ms": "Selam ke dasar laut, jumpa ikan!",
+    "en": "Dive deep and meet the fish!",
+    "zh": "潜到海底看小鱼!"
+   },
+   "place": {
+    "at": "kem",
+    "x": 0.89,
+    "y": 0.76,
+    "s": 0.22
+   }
+  },
+  {
+   "id": "ufo",
+   "rank": "legendary",
+   "from": 11,
+   "name": {
+    "ms": "Piring Terbang",
+    "en": "Flying Saucer",
+    "zh": "飞碟"
+   },
+   "image": "images/gifts/ufo.png",
+   "info": {
+    "ms": "Hai, kawan dari angkasa!",
+    "en": "Hello, friend from space!",
+    "zh": "你好,太空朋友!"
+   },
+   "place": {
+    "at": "kem",
+    "x": 0.12,
+    "y": 0.42,
+    "s": 0.11
+   }
+  },
+  {
+   "id": "carousel",
+   "rank": "legendary",
+   "from": 12,
+   "name": {
+    "ms": "Kuda Pusing",
+    "en": "Carousel",
+    "zh": "旋转木马"
+   },
+   "image": "images/gifts/carousel.png",
+   "info": {
+    "ms": "Pusing, pusing, naik kuda!",
+    "en": "Round and round on a horse!",
+    "zh": "转呀转,骑木马!"
+   },
+   "place": {
+    "at": "taman",
+    "x": 0.88,
+    "y": 0.78,
+    "s": 0.3
+   }
+  },
+  {
+   "id": "crown",
+   "rank": "legendary",
+   "from": 12,
+   "name": {
+    "ms": "Mahkota Juara",
+    "en": "Champion Crown",
+    "zh": "冠军皇冠"
+   },
+   "image": "images/gifts/crown.png",
+   "info": {
+    "ms": "Raja kecil yang rajin belajar!",
+    "en": "A little king who loves to learn!",
+    "zh": "爱学习的小国王!"
+   },
+   "wear": {
+    "hides": [
+     "hat"
+    ],
+    "layers": [
+     {
+      "img": "images/gifts/crown.png",
+      "fit": [
+       0.4,
+       -0.083,
+       0.48,
+       0.158
+      ]
+     }
+    ]
    }
   }
  ]
