@@ -16,7 +16,8 @@ BOOKS_DIR = os.path.join(ROOT, 'assets', 'content', 'books')
 CAST = """- **Raef**: Raf's son as in the other books (dino backpack, crocs). Draw him in clothes that suit each place.
 - **Papa**: Raef's father, in every book.
 - **Nenek & Atuk** (Grandma & Grandpa, Melaka book), **Oyen** (Nenek's orange house cat).
-- **Sepupu** (Raef's cousins, Cyberjaya book): two children, one a bit older, one about Raef's age, plus their Mak Cik (aunt)."""
+- **Sepupu** (Raef's cousins, Cyberjaya book): two children, one a bit older, one about Raef's age, plus their Mak Cik (aunt).
+- **Camp Hutan Challenge Junior** (kemhutan book): Raef in a camp T-shirt, shorts and his crocs, with a team of 4-5 friends his age (boys and girls) and two friendly Jurulatih (trainers) in green camp shirts and caps. Papa is not in this book."""
 
 # Books whose pictures are done. Any other book gets "ready": false and stays off the
 # shelf (the app skips it) until its pictures come in. Add the id here when they do.
@@ -356,6 +357,47 @@ BOOKS = [
              ('Mereka naik apa waktu petang?', 'What did they ride in the evening?', 9,
               [('🚂', 'kereta api', 'train'), ('🚁', 'helikopter', 'helicopter'), ('🛺', 'beca', 'trishaw')], 2),
          ]),
+    dict(id='kemhutan', level=3,
+         title=('Raef di Camp Hutan', 'Raef at Camp Hutan'),
+         cover='Raef and his camp friends in a jungle clearing, cheering with arms up; a small palm-leaf triangle tent, a stream and tall green trees behind them.',
+         pages=[
+             ('Hari ini Raef pergi ke Camp Hutan Challenge Junior! Mula-mula, Raef daftar nama dan makan sarapan.', 'To·day Ra·ef goes to Camp Hu·tan Chal·lenge Ju·nior! First, Ra·ef signs in and eats break·fast.',
+              'A camp registration table at the jungle edge; a Jurulatih writes Raef\'s name. Behind, kids eat breakfast (nasi lemak, bread, milk) at long tables.'),
+             ('Semua kawan berkumpul. Mereka berdiri tegak dan nyanyi lagu Negaraku.', 'All the friends gath·er to·geth·er. They stand tall and sing Ne·ga·ra·ku.',
+              'Opening: kids standing in neat lines, hands at their sides, singing; a Malaysian flag on a pole (no words).'),
+             ('Jom masuk hutan! Mereka berjalan dalam hutan selama lima belas minit.', 'Let\'s go in·to the jun·gle! They walk in the jun·gle for fif·teen min·utes.',
+              'The team walks in a line on a jungle trail, big leaves and tall trees all around; Raef in the middle with his dino backpack.'),
+             ('Jurulatih potong akar pokok yang tergantung. Air menitis keluar! Raef minum air itu.', 'The trai·ner cuts a hang·ing tree root. Wa·ter drips out! Ra·ef has a drink.',
+              'A long vine-like root hangs from a big tree; the Jurulatih has just cut it and clear water drips from the end into Raef\'s open mouth/cupped hands. Raef looks amazed.'),
+             ('Mereka buat khemah dengan kayu dan daun palma. Khemah itu bentuk segi tiga!', 'They make a tent with sticks and palm leaves. The tent is shaped like a tri·an·gle!',
+              'Kids help lean sticks into a triangle (A-frame) shelter and lay big palm leaves on top; Raef carries a palm leaf.'),
+             ('Kawan Raef pura-pura cedera. Mereka balut kakinya dengan daun buluh.', 'Ra·ef\'s friend pre·tends to be hurt. They wrap his leg with bam·boo leaves.',
+              'A friend sits on the ground smiling (pretend hurt); Raef and others gently wrap his leg with leaves and tie it with a strip of cloth.'),
+             ('Sekarang giliran Raef! Kawan-kawan buat pengusung dengan dua batang kayu dan kain pelikat. Mereka angkat Raef!', 'Now it is Ra·ef\'s turn! His friends make a stretch·er with two sticks and a sa·rong. They car·ry Ra·ef!',
+              'Four kids carry Raef lying on a stretcher made of two long poles and a checked kain pelikat (sarong); Raef giggling, a Jurulatih walking beside them.'),
+             ('Mereka seberang anak sungai. Semua pegang tali kuat-kuat.', 'They cross a stream. Ev·ery·one holds the rope tight.',
+              'A shallow, gentle stream with a rope tied across between two trees; kids walk through knee-deep water holding the rope, Jurulatih in the water helping.'),
+             ('Mereka jalan dalam anak sungai kecil sampai ke hujung, balik ke tempat mula.', 'They walk a·long a lit·tle stream all the way back to the start.',
+              'The team walks in a line in an ankle-deep little stream with smooth stones; the camp clearing is in sight ahead.'),
+             ('Masa rehat! Raef minum teh dan makan kuih.', 'Break time! Ra·ef drinks tea and eats some snacks.',
+              'Kids sit on logs under a tarp shelter; Raef holds a cup of tea and a piece of kuih, plates of kuih on a table.'),
+             ('Semua masuk kolam berlumpur dan tangkap ikan bersama-sama. Mereka dapat dua belas ekor ikan!', 'Ev·ery·one gets in·to a mud·dy pond to catch fish to·geth·er. They catch twelve fish!',
+              'Kids knee-deep in a brown muddy pond, very muddy and laughing; Raef holds up a wriggling fish; a basin on the bank with fish in it (12 if possible).'),
+             ('Jurulatih tunjuk cara buat api dengan alat pencetus api. Percikan api keluar!', 'The trai·ner shows how to make fire with a fire start·er. Sparks fly out!',
+              'The Jurulatih strikes a fire starter (ferro rod) over dry leaves and twigs; bright sparks; kids watch from a safe distance, Raef with wide eyes.'),
+             ('Mereka bakar ikan atas api. Raef tunjuk ikannya kepada semua, kemudian makan. Sedapnya!', 'They cook the fish on the fire. Ra·ef shows his fish to ev·ery·one, then eats it. Yum·my!',
+              'Fish on sticks roasting over a small campfire; Raef proudly holds up a cooked fish on a stick to the group, friends clapping.'),
+             ('Akhir sekali, semua makan tengah hari bersama-sama. Raef penat tapi sangat gembira!', 'Last of all, ev·ery·one has lunch to·geth·er. Ra·ef is tired but ve·ry hap·py!',
+              'Lunch on mats in the camp clearing; the team and Jurulatih eat together; Raef smiling, a bit muddy, giving a thumbs up.'),
+         ],
+         questions=[
+             ('Raef minum air dari mana?', 'Where did Raef get water to drink?', 4,
+              [('🌳', 'akar pokok', 'tree root'), ('🚰', 'paip', 'tap'), ('🥤', 'botol', 'bottle')], 0),
+             ('Khemah daun palma bentuk apa?', 'What shape is the palm leaf tent?', 5,
+              [('⭕', 'bulat', 'circle'), ('🟦', 'segi empat', 'square'), ('🔺', 'segi tiga', 'triangle')], 2),
+             ('Mereka tangkap apa dalam kolam berlumpur?', 'What did they catch in the muddy pond?', 11,
+              [('🐸', 'katak', 'frogs'), ('🐟', 'ikan', 'fish'), ('🦆', 'itik', 'ducks')], 1),
+         ]),
 ]
 
 
@@ -394,8 +436,8 @@ def picture_list():
            'Size: **1200 x 900 (landscape, 4:3)**, one picture per page plus a cover. '
            'No words inside the pictures (the app shows the text). '
            'Keep the same storybook style as the Sekolah and Taman books.', '',
-           'File names: `assets/images/books/<book id>/cover.webp`, `p01.webp` ... `p10.webp`. '
-           'A sheet per book (cover + 10 pages in a grid) is fine too; it gets cut into pages.', '',
+           'File names: `assets/images/books/<book id>/cover.webp`, `p01.webp` ... `p10.webp` (or more pages). '
+           'A sheet per book (cover + pages in a grid) is fine too; it gets cut into pages.', '',
            '## Characters', CAST, '']
     last = None
     for b in BOOKS:
@@ -412,7 +454,7 @@ def picture_list():
 
 def main():
     for b in BOOKS:
-        assert len(b['pages']) == 10, b['id']
+        assert 10 <= len(b['pages']) <= 14, b['id']
         with open(os.path.join(BOOKS_DIR, f'{b["id"]}.json'), 'w', encoding='utf-8') as f:
             json.dump(book_json(b), f, ensure_ascii=False, indent=2)
             f.write('\n')
