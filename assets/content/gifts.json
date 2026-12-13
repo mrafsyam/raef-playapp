@@ -59,7 +59,8 @@
     "ms": "Kem",
     "en": "Camp",
     "zh": "露营"
-   }
+   },
+   "raefX": 0.38
   }
  ],
  "gifts": [
@@ -438,7 +439,7 @@
    "place": {
     "at": "bandar",
     "x": 0.24,
-    "y": 0.68,
+    "y": 0.64,
     "s": 0.16
    },
    "info": {
@@ -481,8 +482,8 @@
    "image": "images/gifts/tent.png",
    "place": {
     "at": "kem",
-    "x": 0.21,
-    "y": 0.7,
+    "x": 0.2,
+    "y": 0.68,
     "s": 0.2
    },
    "info": {
@@ -730,8 +731,8 @@
    "image": "images/gifts/duck.png",
    "place": {
     "at": "kem",
-    "x": 0.79,
-    "y": 0.72,
+    "x": 0.93,
+    "y": 0.62,
     "s": 0.07
    },
    "info": {
@@ -817,7 +818,7 @@
    "image": "images/gifts/umbrella.png",
    "place": {
     "at": "kem",
-    "x": 0.82,
+    "x": 0.74,
     "y": 0.98,
     "s": 0.14
    },
@@ -993,7 +994,7 @@
    "image": "images/gifts/magnifier.png",
    "place": {
     "at": "kem",
-    "x": 0.37,
+    "x": 0.5,
     "y": 0.97,
     "s": 0.09
    },
@@ -1037,9 +1038,9 @@
    "image": "images/gifts/telescope.png",
    "place": {
     "at": "kem",
-    "x": 0.37,
-    "y": 0.66,
-    "s": 0.15
+    "x": 0.63,
+    "y": 0.64,
+    "s": 0.14
    },
    "info": {
     "ms": "Lihat bulan dan bintang dekat-dekat.",
@@ -1081,7 +1082,7 @@
    "image": "images/gifts/dinoegg.png",
    "place": {
     "at": "kem",
-    "x": 0.71,
+    "x": 0.66,
     "y": 0.97,
     "s": 0.1
    },
@@ -1103,7 +1104,7 @@
    "image": "images/gifts/walkie.png",
    "place": {
     "at": "kem",
-    "x": 0.63,
+    "x": 0.58,
     "y": 0.97,
     "s": 0.09
    },
@@ -1125,7 +1126,7 @@
    "image": "images/gifts/camera.png",
    "place": {
     "at": "kem",
-    "x": 0.27,
+    "x": 0.26,
     "y": 0.97,
     "s": 0.09
    },
@@ -1323,8 +1324,8 @@
    "image": "images/gifts/sailboat.png",
    "place": {
     "at": "kem",
-    "x": 0.68,
-    "y": 0.66,
+    "x": 0.82,
+    "y": 0.62,
     "s": 0.12
    },
    "info": {
@@ -1346,7 +1347,7 @@
    "place": {
     "at": "bandar",
     "x": 0.76,
-    "y": 0.68,
+    "y": 0.64,
     "s": 0.15
    },
    "info": {
@@ -1368,7 +1369,7 @@
    "place": {
     "at": "bandar",
     "x": 0.35,
-    "y": 0.68,
+    "y": 0.64,
     "s": 0.12
    },
    "info": {
@@ -1390,7 +1391,7 @@
    "place": {
     "at": "bandar",
     "x": 0.64,
-    "y": 0.68,
+    "y": 0.64,
     "s": 0.13
    },
    "info": {
@@ -1411,7 +1412,7 @@
    "image": "images/gifts/drone.png",
    "place": {
     "at": "kem",
-    "x": 0.3,
+    "x": 0.28,
     "y": 0.44,
     "s": 0.09
    },
@@ -1477,7 +1478,7 @@
    "image": "images/gifts/balloon.png",
    "place": {
     "at": "kem",
-    "x": 0.8,
+    "x": 0.58,
     "y": 0.42,
     "s": 0.15
    },
@@ -1592,9 +1593,9 @@
    },
    "place": {
     "at": "kem",
-    "x": 0.89,
-    "y": 0.76,
-    "s": 0.22
+    "x": 0.9,
+    "y": 0.8,
+    "s": 0.2
    }
   },
   {
