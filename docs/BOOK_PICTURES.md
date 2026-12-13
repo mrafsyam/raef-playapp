@@ -2,13 +2,14 @@
 
 Size: **1200 x 900 (landscape, 4:3)**, one picture per page plus a cover. No words inside the pictures (the app shows the text). Keep the same storybook style as the Sekolah and Taman books.
 
-File names: `assets/images/books/<book id>/cover.webp`, `p01.webp` ... `p10.webp`. A sheet per book (cover + 10 pages in a grid) is fine too; it gets cut into pages.
+File names: `assets/images/books/<book id>/cover.webp`, `p01.webp` ... `p10.webp` (or more pages). A sheet per book (cover + pages in a grid) is fine too; it gets cut into pages.
 
 ## Characters
 - **Raef**: Raf's son as in the other books (dino backpack, crocs). Draw him in clothes that suit each place.
 - **Papa**: Raef's father, in every book.
 - **Nenek & Atuk** (Grandma & Grandpa, Melaka book), **Oyen** (Nenek's orange house cat).
 - **Sepupu** (Raef's cousins, Cyberjaya book): two children, one a bit older, one about Raef's age, plus their Mak Cik (aunt).
+- **Camp Hutan Challenge Junior** (kemhutan book): Raef in a camp T-shirt, shorts and his crocs, with a team of 4-5 friends his age (boys and girls) and two friendly Jurulatih (trainers) in green camp shirts and caps. Papa is not in this book.
 
 ## Level 1 (Mudah)
 
@@ -155,4 +156,22 @@ File names: `assets/images/books/<book id>/cover.webp`, `p01.webp` ... `p10.webp
 - **p08** (Grandma cooks asam pedas and prawn fritters. Everyone eats together.): Family meal at the table: a pot of asam pedas, a plate of cucur udang; Nenek, Atuk, Papa and Raef eating.
 - **p09** (That evening, they ride a decorated trishaw. The trishaw has colourful lights!): Evening in Melaka town (red Stadthuys-style buildings). A trishaw decorated with flowers and colourful lights; Raef and Papa riding in it.
 - **p10** (That night, Raef sleeps next to Oyen. "Good night, Grandma and Grandpa!"): Night, Raef asleep in bed with Oyen curled up beside him; Nenek and Atuk at the door, smiling.
+
+### Raef at Camp Hutan / Raef di Camp Hutan  (`kemhutan`)
+
+- **Cover**: Raef and his camp friends in a jungle clearing, cheering with arms up; a small palm-leaf triangle tent, a stream and tall green trees behind them.
+- **p01** (Today Raef goes to Camp Hutan Challenge Junior! First, Raef signs in and eats breakfast.): A camp registration table at the jungle edge; a Jurulatih writes Raef's name. Behind, kids eat breakfast (nasi lemak, bread, milk) at long tables.
+- **p02** (All the friends gather together. They stand tall and sing Negaraku.): Opening: kids standing in neat lines, hands at their sides, singing; a Malaysian flag on a pole (no words).
+- **p03** (Let's go into the jungle! They walk in the jungle for fifteen minutes.): The team walks in a line on a jungle trail, big leaves and tall trees all around; Raef in the middle with his dino backpack.
+- **p04** (The trainer cuts a hanging tree root. Water drips out! Raef has a drink.): A long vine-like root hangs from a big tree; the Jurulatih has just cut it and clear water drips from the end into Raef's open mouth/cupped hands. Raef looks amazed.
+- **p05** (They make a tent with sticks and palm leaves. The tent is shaped like a triangle!): Kids help lean sticks into a triangle (A-frame) shelter and lay big palm leaves on top; Raef carries a palm leaf.
+- **p06** (Raef's friend pretends to be hurt. They wrap his leg with bamboo leaves.): A friend sits on the ground smiling (pretend hurt); Raef and others gently wrap his leg with leaves and tie it with a strip of cloth.
+- **p07** (Now it is Raef's turn! His friends make a stretcher with two sticks and a sarong. They carry Raef!): Four kids carry Raef lying on a stretcher made of two long poles and a checked kain pelikat (sarong); Raef giggling, a Jurulatih walking beside them.
+- **p08** (They cross a stream. Everyone holds the rope tight.): A shallow, gentle stream with a rope tied across between two trees; kids walk through knee-deep water holding the rope, Jurulatih in the water helping.
+- **p09** (They walk along a little stream all the way back to the start.): The team walks in a line in an ankle-deep little stream with smooth stones; the camp clearing is in sight ahead.
+- **p10** (Break time! Raef drinks tea and eats some snacks.): Kids sit on logs under a tarp shelter; Raef holds a cup of tea and a piece of kuih, plates of kuih on a table.
+- **p11** (Everyone gets into a muddy pond to catch fish together. They catch twelve fish!): Kids knee-deep in a brown muddy pond, very muddy and laughing; Raef holds up a wriggling fish; a basin on the bank with fish in it (12 if possible).
+- **p12** (The trainer shows how to make fire with a fire starter. Sparks fly out!): The Jurulatih strikes a fire starter (ferro rod) over dry leaves and twigs; bright sparks; kids watch from a safe distance, Raef with wide eyes.
+- **p13** (They cook the fish on the fire. Raef shows his fish to everyone, then eats it. Yummy!): Fish on sticks roasting over a small campfire; Raef proudly holds up a cooked fish on a stick to the group, friends clapping.
+- **p14** (Last of all, everyone has lunch together. Raef is tired but very happy!): Lunch on mats in the camp clearing; the team and Jurulatih eat together; Raef smiling, a bit muddy, giving a thumbs up.
 

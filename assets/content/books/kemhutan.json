@@ -1,0 +1,294 @@
+{
+  "id": "kemhutan",
+  "level": 3,
+  "title": {
+    "ms": "Raef di Camp Hutan",
+    "en": "Raef at Camp Hutan"
+  },
+  "cover": "images/books/kemhutan/cover.webp",
+  "pages": [
+    {
+      "image": "images/books/kemhutan/p01.webp",
+      "text": {
+        "ms": "Hari ini Raef pergi ke Camp Hutan Challenge Junior! Mula-mula, Raef daftar nama dan makan sarapan.",
+        "en": "Today Raef goes to Camp Hutan Challenge Junior! First, Raef signs in and eats breakfast."
+      },
+      "syllables": {
+        "en": "To·day Ra·ef goes to Camp Hu·tan Chal·lenge Ju·nior! First, Ra·ef signs in and eats break·fast."
+      }
+    },
+    {
+      "image": "images/books/kemhutan/p02.webp",
+      "text": {
+        "ms": "Semua kawan berkumpul. Mereka berdiri tegak dan nyanyi lagu Negaraku.",
+        "en": "All the friends gather together. They stand tall and sing Negaraku."
+      },
+      "syllables": {
+        "en": "All the friends gath·er to·geth·er. They stand tall and sing Ne·ga·ra·ku."
+      }
+    },
+    {
+      "image": "images/books/kemhutan/p03.webp",
+      "text": {
+        "ms": "Jom masuk hutan! Mereka berjalan dalam hutan selama lima belas minit.",
+        "en": "Let's go into the jungle! They walk in the jungle for fifteen minutes."
+      },
+      "syllables": {
+        "en": "Let's go in·to the jun·gle! They walk in the jun·gle for fif·teen min·utes."
+      }
+    },
+    {
+      "image": "images/books/kemhutan/p04.webp",
+      "text": {
+        "ms": "Jurulatih potong akar pokok yang tergantung. Air menitis keluar! Raef minum air itu.",
+        "en": "The trainer cuts a hanging tree root. Water drips out! Raef has a drink."
+      },
+      "syllables": {
+        "en": "The trai·ner cuts a hang·ing tree root. Wa·ter drips out! Ra·ef has a drink."
+      }
+    },
+    {
+      "image": "images/books/kemhutan/p05.webp",
+      "text": {
+        "ms": "Mereka buat khemah dengan kayu dan daun palma. Khemah itu bentuk segi tiga!",
+        "en": "They make a tent with sticks and palm leaves. The tent is shaped like a triangle!"
+      },
+      "syllables": {
+        "en": "They make a tent with sticks and palm leaves. The tent is shaped like a tri·an·gle!"
+      }
+    },
+    {
+      "image": "images/books/kemhutan/p06.webp",
+      "text": {
+        "ms": "Kawan Raef pura-pura cedera. Mereka balut kakinya dengan daun buluh.",
+        "en": "Raef's friend pretends to be hurt. They wrap his leg with bamboo leaves."
+      },
+      "syllables": {
+        "en": "Ra·ef's friend pre·tends to be hurt. They wrap his leg with bam·boo leaves."
+      }
+    },
+    {
+      "image": "images/books/kemhutan/p07.webp",
+      "text": {
+        "ms": "Sekarang giliran Raef! Kawan-kawan buat pengusung dengan dua batang kayu dan kain pelikat. Mereka angkat Raef!",
+        "en": "Now it is Raef's turn! His friends make a stretcher with two sticks and a sarong. They carry Raef!"
+      },
+      "syllables": {
+        "en": "Now it is Ra·ef's turn! His friends make a stretch·er with two sticks and a sa·rong. They car·ry Ra·ef!"
+      }
+    },
+    {
+      "image": "images/books/kemhutan/p08.webp",
+      "text": {
+        "ms": "Mereka seberang anak sungai. Semua pegang tali kuat-kuat.",
+        "en": "They cross a stream. Everyone holds the rope tight."
+      },
+      "syllables": {
+        "en": "They cross a stream. Ev·ery·one holds the rope tight."
+      }
+    },
+    {
+      "image": "images/books/kemhutan/p09.webp",
+      "text": {
+        "ms": "Mereka jalan dalam anak sungai kecil sampai ke hujung, balik ke tempat mula.",
+        "en": "They walk along a little stream all the way back to the start."
+      },
+      "syllables": {
+        "en": "They walk a·long a lit·tle stream all the way back to the start."
+      }
+    },
+    {
+      "image": "images/books/kemhutan/p10.webp",
+      "text": {
+        "ms": "Masa rehat! Raef minum teh dan makan kuih.",
+        "en": "Break time! Raef drinks tea and eats some snacks."
+      },
+      "syllables": {
+        "en": "Break time! Ra·ef drinks tea and eats some snacks."
+      }
+    },
+    {
+      "image": "images/books/kemhutan/p11.webp",
+      "text": {
+        "ms": "Semua masuk kolam berlumpur dan tangkap ikan bersama-sama. Mereka dapat dua belas ekor ikan!",
+        "en": "Everyone gets into a muddy pond to catch fish together. They catch twelve fish!"
+      },
+      "syllables": {
+        "en": "Ev·ery·one gets in·to a mud·dy pond to catch fish to·geth·er. They catch twelve fish!"
+      }
+    },
+    {
+      "image": "images/books/kemhutan/p12.webp",
+      "text": {
+        "ms": "Jurulatih tunjuk cara buat api dengan alat pencetus api. Percikan api keluar!",
+        "en": "The trainer shows how to make fire with a fire starter. Sparks fly out!"
+      },
+      "syllables": {
+        "en": "The trai·ner shows how to make fire with a fire start·er. Sparks fly out!"
+      }
+    },
+    {
+      "image": "images/books/kemhutan/p13.webp",
+      "text": {
+        "ms": "Mereka bakar ikan atas api. Raef tunjuk ikannya kepada semua, kemudian makan. Sedapnya!",
+        "en": "They cook the fish on the fire. Raef shows his fish to everyone, then eats it. Yummy!"
+      },
+      "syllables": {
+        "en": "They cook the fish on the fire. Ra·ef shows his fish to ev·ery·one, then eats it. Yum·my!"
+      }
+    },
+    {
+      "image": "images/books/kemhutan/p14.webp",
+      "text": {
+        "ms": "Akhir sekali, semua makan tengah hari bersama-sama. Raef penat tapi sangat gembira!",
+        "en": "Last of all, everyone has lunch together. Raef is tired but very happy!"
+      },
+      "syllables": {
+        "en": "Last of all, ev·ery·one has lunch to·geth·er. Ra·ef is tired but ve·ry hap·py!"
+      }
+    }
+  ],
+  "questions": [
+    {
+      "instruction": {
+        "ms": "Raef minum air dari mana?",
+        "en": "Where did Raef get water to drink?"
+      },
+      "prompt": {
+        "image": "images/books/kemhutan/p04.webp"
+      },
+      "options": [
+        {
+          "emoji": "🌳",
+          "sub": {
+            "ms": "akar pokok",
+            "en": "tree root"
+          }
+        },
+        {
+          "emoji": "🚰",
+          "sub": {
+            "ms": "paip",
+            "en": "tap"
+          }
+        },
+        {
+          "emoji": "🥤",
+          "sub": {
+            "ms": "botol",
+            "en": "bottle"
+          }
+        }
+      ],
+      "optionSay": [
+        {
+          "ms": "akar pokok",
+          "en": "tree root"
+        },
+        {
+          "ms": "paip",
+          "en": "tap"
+        },
+        {
+          "ms": "botol",
+          "en": "bottle"
+        }
+      ],
+      "answer": 0
+    },
+    {
+      "instruction": {
+        "ms": "Khemah daun palma bentuk apa?",
+        "en": "What shape is the palm leaf tent?"
+      },
+      "prompt": {
+        "image": "images/books/kemhutan/p05.webp"
+      },
+      "options": [
+        {
+          "emoji": "⭕",
+          "sub": {
+            "ms": "bulat",
+            "en": "circle"
+          }
+        },
+        {
+          "emoji": "🟦",
+          "sub": {
+            "ms": "segi empat",
+            "en": "square"
+          }
+        },
+        {
+          "emoji": "🔺",
+          "sub": {
+            "ms": "segi tiga",
+            "en": "triangle"
+          }
+        }
+      ],
+      "optionSay": [
+        {
+          "ms": "bulat",
+          "en": "circle"
+        },
+        {
+          "ms": "segi empat",
+          "en": "square"
+        },
+        {
+          "ms": "segi tiga",
+          "en": "triangle"
+        }
+      ],
+      "answer": 2
+    },
+    {
+      "instruction": {
+        "ms": "Mereka tangkap apa dalam kolam berlumpur?",
+        "en": "What did they catch in the muddy pond?"
+      },
+      "prompt": {
+        "image": "images/books/kemhutan/p11.webp"
+      },
+      "options": [
+        {
+          "emoji": "🐸",
+          "sub": {
+            "ms": "katak",
+            "en": "frogs"
+          }
+        },
+        {
+          "emoji": "🐟",
+          "sub": {
+            "ms": "ikan",
+            "en": "fish"
+          }
+        },
+        {
+          "emoji": "🦆",
+          "sub": {
+            "ms": "itik",
+            "en": "ducks"
+          }
+        }
+      ],
+      "optionSay": [
+        {
+          "ms": "katak",
+          "en": "frogs"
+        },
+        {
+          "ms": "ikan",
+          "en": "fish"
+        },
+        {
+          "ms": "itik",
+          "en": "ducks"
+        }
+      ],
+      "answer": 1
+    }
+  ]
+}

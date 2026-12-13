@@ -1,7 +1,7 @@
 """Imports book pictures (e.g. downloaded from Gemini) into assets/images/books/<book>/.
 
 Usage: python3 tools/import_book_pictures.py <book id> <folder>
-Looks in <folder> for book_<id>_cover.* and book_<id>_p01..p10.*, resizes to 1200x900 webp.
+Looks in <folder> for book_<id>_cover.* and book_<id>_p01..p14.*, resizes to 1200x900 webp.
 """
 import glob
 import os
@@ -29,7 +29,8 @@ def trim_white_frame(im):
 def main(book, folder):
     out = os.path.join(ROOT, 'assets', 'images', 'books', book)
     os.makedirs(out, exist_ok=True)
-    names = ['cover'] + [f'p{i:02d}' for i in range(1, 11)]
+    names = ['cover'] + [f'p{i:02d}' for i in range(1, 15)]
+    names = [n for n in names if n in ("cover", "p01", "p02", "p03", "p04", "p05", "p06", "p07", "p08", "p09", "p10") or glob.glob(os.path.join(folder, f"book_{book}_{n}.*"))]
     for n in names:
         found = glob.glob(os.path.join(folder, f'book_{book}_{n}.*'))
         if not found:
