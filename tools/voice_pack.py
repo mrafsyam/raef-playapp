@@ -4,7 +4,7 @@
 
 For every line in tools/voice/lines.json whose <id>.wav exists in wav_dir:
 slow to 75% (Raf's choice, pitch kept), trim silence at the ends, even out
-loudness, encode Opus 32 kbps mono -> assets/voice/<id>.ogg.
+loudness, encode Opus 20 kbps mono (keeps the APK under GitHub's 100 MB) -> assets/voice/<id>.ogg.
 Then writes assets/voice/manifest.json ("lang|text" -> file) for every clip
 present, so the app plays it instead of the phone voice.
 """
@@ -35,7 +35,7 @@ def encode(o):
     if not os.path.exists(out) or os.path.getmtime(out) < os.path.getmtime(w):
         subprocess.run(
             ['ffmpeg', '-hide_banner', '-loglevel', 'error', '-y', '-i', w, '-af', FILTER,
-             '-ar', '48000', '-ac', '1', '-c:a', 'libopus', '-b:a', '32k', out],
+             '-ar', '48000', '-ac', '1', '-c:a', 'libopus', '-application', 'voip', '-b:a', '20k', out],
             check=True,
         )
     return o
