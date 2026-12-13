@@ -1035,7 +1035,7 @@ class _Scene extends StatelessWidget {
             AnimatedBuilder(
               animation: bob,
               builder: (context, child) => Positioned(
-                left: w / 2 - raefH * RaefDressed.aspect / 2,
+                left: w * place.raefX - raefH * RaefDressed.aspect / 2,
                 top: h * raefFoot - raefH - sin(bob.value * 2 * pi).abs() * h * 0.012,
                 child: child!,
               ),
