@@ -658,7 +658,8 @@ class _CollectionScreenState extends State<CollectionScreen> with TickerProvider
   void _reset(Size view, Size stage) {
     _view = view;
     _stage = stage;
-    _zoom.value = _matrixFor(1, Offset(stage.width / 2, stage.height / 2));
+    // start with the bottom of the park in view (toys stand there); only sky is cut
+    _zoom.value = _matrixFor(1, Offset(stage.width / 2, stage.height));
   }
 
   void _openAll(BuildContext context) {

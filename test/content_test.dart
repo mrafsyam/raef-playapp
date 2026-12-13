@@ -107,12 +107,14 @@ void main() {
 
   test('gifts: 3 offered, skipped ones come back, legendary later', () async {
     final adv = await ContentRepo.load();
-    expect(adv.gifts.length, 19);
+    expect(adv.gifts.length, greaterThanOrEqualTo(19));
     final ids = adv.gifts.map((g) => g.id).toSet();
-    expect(ids.length, 19);
+    expect(ids.length, adv.gifts.length, reason: 'gift ids are unique');
     for (final g in adv.gifts) {
       expect(g.place != null || g.wear != null, isTrue, reason: g.id);
       if (g.image != null) expect(File('assets/${g.image}').existsSync(), isTrue, reason: g.id);
+      expect(resolveText(g.info, 'ms'), isNotEmpty, reason: '${g.id} info line');
+      expect(resolveText(g.info, 'en'), isNotEmpty, reason: '${g.id} info line');
       for (final l in [...(g.wear?['layers'] as List? ?? const []), ...(g.wear?['altLayers'] as List? ?? const [])]) {
         expect(File('assets/${l['img']}').existsSync(), isTrue, reason: g.id);
       }

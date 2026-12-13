@@ -490,6 +490,889 @@
     "en": "Champion! Raef learned so much.",
     "zh": "冠军!Raef学了好多。"
    }
+  },
+  {
+   "id": "kite",
+   "rank": "common",
+   "from": 2,
+   "name": {
+    "ms": "Layang-layang",
+    "en": "Kite",
+    "zh": "风筝"
+   },
+   "image": "images/gifts/kite.png",
+   "place": {
+    "x": -0.5,
+    "y": 0.4,
+    "s": 0.15
+   },
+   "info": {
+    "ms": "Terbang tinggi bila angin bertiup!",
+    "en": "Flies high when the wind blows!",
+    "zh": "风一吹就飞得高高!"
+   }
+  },
+  {
+   "id": "bubbles",
+   "rank": "common",
+   "from": 2,
+   "name": {
+    "ms": "Peniup Buih",
+    "en": "Bubble Wand",
+    "zh": "泡泡棒"
+   },
+   "image": "images/gifts/bubbles.png",
+   "place": {
+    "x": 1.22,
+    "y": 0.54,
+    "s": 0.1
+   },
+   "info": {
+    "ms": "Tiup perlahan, buih pun terbang.",
+    "en": "Blow softly and bubbles float away.",
+    "zh": "轻轻一吹,泡泡飞走了。"
+   }
+  },
+  {
+   "id": "football",
+   "rank": "common",
+   "from": 2,
+   "name": {
+    "ms": "Bola Sepak",
+    "en": "Football",
+    "zh": "足球"
+   },
+   "image": "images/gifts/football.png",
+   "place": {
+    "x": -0.03,
+    "y": 0.97,
+    "s": 0.08
+   },
+   "info": {
+    "ms": "Tendang dan masukkan gol!",
+    "en": "Kick it and score a goal!",
+    "zh": "踢一踢,射门得分!"
+   }
+  },
+  {
+   "id": "yoyo",
+   "rank": "common",
+   "from": 2,
+   "name": {
+    "ms": "Yo-yo",
+    "en": "Yo-yo",
+    "zh": "溜溜球"
+   },
+   "image": "images/gifts/yoyo.png",
+   "place": {
+    "x": 1.3,
+    "y": 0.97,
+    "s": 0.07
+   },
+   "info": {
+    "ms": "Turun, naik, turun, naik!",
+    "en": "Down and up, down and up!",
+    "zh": "下去,上来,下去,上来!"
+   }
+  },
+  {
+   "id": "crayons",
+   "rank": "common",
+   "from": 2,
+   "name": {
+    "ms": "Kotak Krayon",
+    "en": "Crayon Box",
+    "zh": "蜡笔盒"
+   },
+   "image": "images/gifts/crayons.png",
+   "place": {
+    "x": 1.18,
+    "y": 0.88,
+    "s": 0.09
+   },
+   "info": {
+    "ms": "Warnakan gambar yang cantik.",
+    "en": "Colour a pretty picture.",
+    "zh": "画一幅漂亮的画。"
+   }
+  },
+  {
+   "id": "storybook",
+   "rank": "common",
+   "from": 2,
+   "name": {
+    "ms": "Buku Cerita",
+    "en": "Storybook",
+    "zh": "故事书"
+   },
+   "image": "images/gifts/storybook.png",
+   "place": {
+    "x": 1.72,
+    "y": 0.88,
+    "s": 0.08
+   },
+   "info": {
+    "ms": "Jom baca cerita sebelum tidur.",
+    "en": "Let's read a story before bed.",
+    "zh": "睡前一起读故事。"
+   }
+  },
+  {
+   "id": "teddy",
+   "rank": "common",
+   "from": 2,
+   "name": {
+    "ms": "Teddy Bear",
+    "en": "Teddy Bear",
+    "zh": "泰迪熊"
+   },
+   "image": "images/gifts/teddy.png",
+   "place": {
+    "x": -0.38,
+    "y": 0.86,
+    "s": 0.12
+   },
+   "info": {
+    "ms": "Kawan peluk yang lembut.",
+    "en": "A soft friend to hug.",
+    "zh": "软软的,抱一抱。"
+   }
+  },
+  {
+   "id": "duck",
+   "rank": "common",
+   "from": 2,
+   "name": {
+    "ms": "Itik Getah",
+    "en": "Rubber Duck",
+    "zh": "小黄鸭"
+   },
+   "image": "images/gifts/duck.png",
+   "place": {
+    "x": 1.36,
+    "y": 0.7,
+    "s": 0.08
+   },
+   "info": {
+    "ms": "Kuek kuek! Kawan masa mandi.",
+    "en": "Quack quack! A bath-time friend.",
+    "zh": "嘎嘎!洗澡的好朋友。"
+   }
+  },
+  {
+   "id": "bucket",
+   "rank": "common",
+   "from": 2,
+   "name": {
+    "ms": "Baldi Pasir",
+    "en": "Sand Bucket",
+    "zh": "沙桶"
+   },
+   "image": "images/gifts/bucket.png",
+   "place": {
+    "x": -0.68,
+    "y": 0.95,
+    "s": 0.1
+   },
+   "info": {
+    "ms": "Jom buat istana pasir!",
+    "en": "Let's build a sandcastle!",
+    "zh": "一起堆沙堡!"
+   }
+  },
+  {
+   "id": "medal",
+   "rank": "common",
+   "from": 2,
+   "name": {
+    "ms": "Pingat Emas",
+    "en": "Gold Medal",
+    "zh": "金牌"
+   },
+   "image": "images/gifts/medal.png",
+   "wear": {
+    "x": 0.53,
+    "y": 0.42,
+    "w": 0.26
+   },
+   "info": {
+    "ms": "Pingat untuk budak yang rajin.",
+    "en": "A medal for working so hard.",
+    "zh": "给努力的孩子的奖牌。"
+   }
+  },
+  {
+   "id": "wristband",
+   "rank": "common",
+   "from": 2,
+   "name": {
+    "ms": "Gelang Bintang",
+    "en": "Star Wristband",
+    "zh": "星星护腕"
+   },
+   "image": "images/gifts/wristband.png",
+   "wear": {
+    "x": 0.74,
+    "y": 0.585,
+    "w": 0.17,
+    "r": 0.2
+   },
+   "info": {
+    "ms": "Gelang lembut untuk tangan yang kuat.",
+    "en": "A soft band for a strong arm.",
+    "zh": "软软的护腕,手臂好有力。"
+   }
+  },
+  {
+   "id": "umbrella",
+   "rank": "common",
+   "from": 2,
+   "name": {
+    "ms": "Payung",
+    "en": "Umbrella",
+    "zh": "雨伞"
+   },
+   "image": "images/gifts/umbrella.png",
+   "place": {
+    "x": -0.22,
+    "y": 0.66,
+    "s": 0.16
+   },
+   "info": {
+    "ms": "Hujan turun? Raef tak basah!",
+    "en": "Rain? Raef stays dry!",
+    "zh": "下雨了?Raef不会淋湿!"
+   }
+  },
+  {
+   "id": "lunchbox",
+   "rank": "common",
+   "from": 2,
+   "name": {
+    "ms": "Bekas Makanan",
+    "en": "Lunch Box",
+    "zh": "饭盒"
+   },
+   "image": "images/gifts/lunchbox.png",
+   "place": {
+    "x": 1.62,
+    "y": 0.8,
+    "s": 0.09
+   },
+   "info": {
+    "ms": "Bekal sedap untuk ke sekolah.",
+    "en": "Yummy food for school.",
+    "zh": "带去学校的美味午餐。"
+   }
+  },
+  {
+   "id": "drum",
+   "rank": "common",
+   "from": 2,
+   "name": {
+    "ms": "Dram Mainan",
+    "en": "Toy Drum",
+    "zh": "玩具鼓"
+   },
+   "image": "images/gifts/drum.png",
+   "place": {
+    "x": -0.12,
+    "y": 0.92,
+    "s": 0.1
+   },
+   "info": {
+    "ms": "Dum, dum, dum! Jom main muzik.",
+    "en": "Boom, boom, boom! Let's make music.",
+    "zh": "咚咚咚!一起玩音乐。"
+   }
+  },
+  {
+   "id": "pinwheel",
+   "rank": "common",
+   "from": 2,
+   "name": {
+    "ms": "Kincir Kertas",
+    "en": "Pinwheel",
+    "zh": "风车"
+   },
+   "image": "images/gifts/pinwheel.png",
+   "place": {
+    "x": -0.1,
+    "y": 0.8,
+    "s": 0.1
+   },
+   "info": {
+    "ms": "Pusing, pusing ditiup angin.",
+    "en": "Spin, spin in the wind.",
+    "zh": "风一吹,转呀转。"
+   }
+  },
+  {
+   "id": "ukulele",
+   "rank": "rare",
+   "from": 4,
+   "name": {
+    "ms": "Gitar Kecil",
+    "en": "Little Guitar",
+    "zh": "小吉他"
+   },
+   "image": "images/gifts/ukulele.png",
+   "place": {
+    "x": 1.08,
+    "y": 0.74,
+    "s": 0.11
+   },
+   "info": {
+    "ms": "Petik tali, jom menyanyi!",
+    "en": "Strum the strings and sing!",
+    "zh": "拨一拨,一起唱歌!"
+   }
+  },
+  {
+   "id": "skateboard",
+   "rank": "rare",
+   "from": 4,
+   "name": {
+    "ms": "Papan Selaju",
+    "en": "Skateboard",
+    "zh": "滑板"
+   },
+   "image": "images/gifts/skateboard.png",
+   "place": {
+    "x": 1.72,
+    "y": 0.97,
+    "s": 0.09
+   },
+   "info": {
+    "ms": "Meluncur laju atas roda.",
+    "en": "Roll fast on four wheels.",
+    "zh": "四个轮子滑得快。"
+   }
+  },
+  {
+   "id": "skates",
+   "rank": "rare",
+   "from": 4,
+   "name": {
+    "ms": "Kasut Roda",
+    "en": "Roller Skates",
+    "zh": "溜冰鞋"
+   },
+   "image": "images/gifts/skates.png",
+   "place": {
+    "x": 1.42,
+    "y": 0.82,
+    "s": 0.09
+   },
+   "info": {
+    "ms": "Kasut yang boleh meluncur!",
+    "en": "Shoes that can roll!",
+    "zh": "会滑的鞋子!"
+   }
+  },
+  {
+   "id": "xylophone",
+   "rank": "rare",
+   "from": 4,
+   "name": {
+    "ms": "Zilofon",
+    "en": "Xylophone",
+    "zh": "木琴"
+   },
+   "image": "images/gifts/xylophone.png",
+   "place": {
+    "x": 1.56,
+    "y": 0.82,
+    "s": 0.1
+   },
+   "info": {
+    "ms": "Ting, ting, ting! Bunyi pelangi.",
+    "en": "Ting, ting, ting! Rainbow sounds.",
+    "zh": "叮叮叮!彩虹的声音。"
+   }
+  },
+  {
+   "id": "magnifier",
+   "rank": "rare",
+   "from": 4,
+   "name": {
+    "ms": "Kanta Pembesar",
+    "en": "Magnifying Glass",
+    "zh": "放大镜"
+   },
+   "image": "images/gifts/magnifier.png",
+   "place": {
+    "x": 1.1,
+    "y": 0.85,
+    "s": 0.07
+   },
+   "info": {
+    "ms": "Semut kecil nampak besar!",
+    "en": "Tiny ants look big!",
+    "zh": "小蚂蚁变大了!"
+   }
+  },
+  {
+   "id": "globe",
+   "rank": "rare",
+   "from": 4,
+   "name": {
+    "ms": "Glob Dunia",
+    "en": "Globe",
+    "zh": "地球仪"
+   },
+   "image": "images/gifts/globe.png",
+   "place": {
+    "x": -0.38,
+    "y": 0.72,
+    "s": 0.1
+   },
+   "info": {
+    "ms": "Cari Malaysia di dunia!",
+    "en": "Find Malaysia on the world!",
+    "zh": "在地球上找马来西亚!"
+   }
+  },
+  {
+   "id": "telescope",
+   "rank": "rare",
+   "from": 4,
+   "name": {
+    "ms": "Teleskop",
+    "en": "Telescope",
+    "zh": "望远镜"
+   },
+   "image": "images/gifts/telescope.png",
+   "place": {
+    "x": -0.06,
+    "y": 0.6,
+    "s": 0.15
+   },
+   "info": {
+    "ms": "Lihat bulan dan bintang dekat-dekat.",
+    "en": "See the moon and stars up close.",
+    "zh": "近看月亮和星星。"
+   }
+  },
+  {
+   "id": "kitty",
+   "rank": "rare",
+   "from": 4,
+   "name": {
+    "ms": "Patung Kucing",
+    "en": "Kitty Plush",
+    "zh": "小猫玩偶"
+   },
+   "image": "images/gifts/kitty.png",
+   "place": {
+    "x": -0.24,
+    "y": 0.83,
+    "s": 0.1
+   },
+   "info": {
+    "ms": "Meow! Kucing comel yang lembut.",
+    "en": "Meow! A soft cute kitty.",
+    "zh": "喵!软软的小猫。"
+   }
+  },
+  {
+   "id": "dinoegg",
+   "rank": "rare",
+   "from": 4,
+   "name": {
+    "ms": "Telur Dinosaur",
+    "en": "Dino Egg",
+    "zh": "恐龙蛋"
+   },
+   "image": "images/gifts/dinoegg.png",
+   "place": {
+    "x": 1.7,
+    "y": 0.76,
+    "s": 0.09
+   },
+   "info": {
+    "ms": "Krek! Bayi dinosaur menetas.",
+    "en": "Crack! A baby dino hatches.",
+    "zh": "咔!小恐龙出壳了。"
+   }
+  },
+  {
+   "id": "walkie",
+   "rank": "rare",
+   "from": 4,
+   "name": {
+    "ms": "Walkie-talkie",
+    "en": "Walkie-talkies",
+    "zh": "对讲机"
+   },
+   "image": "images/gifts/walkie.png",
+   "place": {
+    "x": 1.5,
+    "y": 0.72,
+    "s": 0.07
+   },
+   "info": {
+    "ms": "Helo, helo! Boleh dengar?",
+    "en": "Hello, hello! Can you hear me?",
+    "zh": "喂喂!听得到吗?"
+   }
+  },
+  {
+   "id": "camera",
+   "rank": "rare",
+   "from": 4,
+   "name": {
+    "ms": "Kamera Mainan",
+    "en": "Toy Camera",
+    "zh": "玩具相机"
+   },
+   "image": "images/gifts/camera.png",
+   "place": {
+    "x": -0.46,
+    "y": 0.96,
+    "s": 0.08
+   },
+   "info": {
+    "ms": "Senyum! Klik!",
+    "en": "Smile! Click!",
+    "zh": "笑一笑!咔嚓!"
+   }
+  },
+  {
+   "id": "hoop",
+   "rank": "rare",
+   "from": 4,
+   "name": {
+    "ms": "Gelung Hula",
+    "en": "Hula Hoop",
+    "zh": "呼啦圈"
+   },
+   "image": "images/gifts/hoop.png",
+   "place": {
+    "x": -0.57,
+    "y": 0.84,
+    "s": 0.11
+   },
+   "info": {
+    "ms": "Pusing, pusing di pinggang.",
+    "en": "Spin it round your waist.",
+    "zh": "在腰上转呀转。"
+   }
+  },
+  {
+   "id": "train",
+   "rank": "rare",
+   "from": 4,
+   "name": {
+    "ms": "Kereta Api Mainan",
+    "en": "Toy Train",
+    "zh": "玩具火车"
+   },
+   "image": "images/gifts/train.png",
+   "place": {
+    "x": 1.0,
+    "y": 0.97,
+    "s": 0.08
+   },
+   "info": {
+    "ms": "Choo choo! Kereta api datang.",
+    "en": "Choo choo! Here comes the train.",
+    "zh": "呜呜!火车来了。"
+   }
+  },
+  {
+   "id": "helicopter",
+   "rank": "rare",
+   "from": 4,
+   "name": {
+    "ms": "Helikopter Mainan",
+    "en": "Toy Helicopter",
+    "zh": "玩具直升机"
+   },
+   "image": "images/gifts/helicopter.png",
+   "place": {
+    "x": 1.45,
+    "y": 0.36,
+    "s": 0.13
+   },
+   "info": {
+    "ms": "Kipas berpusing, naik ke langit!",
+    "en": "Blades spin, up to the sky!",
+    "zh": "螺旋桨转,飞上天!"
+   }
+  },
+  {
+   "id": "easel",
+   "rank": "rare",
+   "from": 4,
+   "name": {
+    "ms": "Kanvas Lukisan",
+    "en": "Painting Easel",
+    "zh": "画架"
+   },
+   "image": "images/gifts/easel.png",
+   "place": {
+    "x": -0.68,
+    "y": 0.64,
+    "s": 0.18
+   },
+   "info": {
+    "ms": "Lukisan rumah Raef yang cantik.",
+    "en": "Raef's lovely painting of home.",
+    "zh": "Raef画的漂亮房子。"
+   }
+  },
+  {
+   "id": "trampoline",
+   "rank": "epic",
+   "from": 8,
+   "name": {
+    "ms": "Trampolin",
+    "en": "Trampoline",
+    "zh": "蹦床"
+   },
+   "image": "images/gifts/trampoline.png",
+   "place": {
+    "x": -0.42,
+    "y": 0.6,
+    "s": 0.15
+   },
+   "info": {
+    "ms": "Lompat, lompat, tinggi lagi!",
+    "en": "Jump, jump, higher and higher!",
+    "zh": "跳呀跳,越跳越高!"
+   }
+  },
+  {
+   "id": "slide",
+   "rank": "epic",
+   "from": 8,
+   "name": {
+    "ms": "Gelongsor",
+    "en": "Slide",
+    "zh": "滑梯"
+   },
+   "image": "images/gifts/slide.png",
+   "place": {
+    "x": 1.62,
+    "y": 0.6,
+    "s": 0.15
+   },
+   "info": {
+    "ms": "Panjat ke atas, wheee ke bawah!",
+    "en": "Climb up and wheee down!",
+    "zh": "爬上去,呼——滑下来!"
+   }
+  },
+  {
+   "id": "swing",
+   "rank": "epic",
+   "from": 8,
+   "name": {
+    "ms": "Buaian",
+    "en": "Swing",
+    "zh": "秋千"
+   },
+   "image": "images/gifts/swing.png",
+   "place": {
+    "x": 1.33,
+    "y": 0.58,
+    "s": 0.17
+   },
+   "info": {
+    "ms": "Hayun ke depan, hayun ke belakang.",
+    "en": "Swing forward, swing back.",
+    "zh": "荡过去,荡回来。"
+   }
+  },
+  {
+   "id": "sandpit",
+   "rank": "epic",
+   "from": 8,
+   "name": {
+    "ms": "Kotak Pasir",
+    "en": "Sandpit",
+    "zh": "沙池"
+   },
+   "image": "images/gifts/sandpit.png",
+   "place": {
+    "x": -0.64,
+    "y": 0.76,
+    "s": 0.11
+   },
+   "info": {
+    "ms": "Gali, gali pasir yang lembut.",
+    "en": "Dig, dig in the soft sand.",
+    "zh": "挖呀挖软软的沙。"
+   }
+  },
+  {
+   "id": "sailboat",
+   "rank": "epic",
+   "from": 8,
+   "name": {
+    "ms": "Bot Layar",
+    "en": "Sailboat",
+    "zh": "帆船"
+   },
+   "image": "images/gifts/sailboat.png",
+   "place": {
+    "x": 1.06,
+    "y": 0.6,
+    "s": 0.11
+   },
+   "info": {
+    "ms": "Belayar dalam kolam kecil.",
+    "en": "Sailing in a little pool.",
+    "zh": "在小水池里航行。"
+   }
+  },
+  {
+   "id": "digger",
+   "rank": "epic",
+   "from": 8,
+   "name": {
+    "ms": "Jentolak",
+    "en": "Digger",
+    "zh": "挖掘机"
+   },
+   "image": "images/gifts/digger.png",
+   "place": {
+    "x": 1.58,
+    "y": 0.97,
+    "s": 0.11
+   },
+   "info": {
+    "ms": "Cedok tanah, angkat tinggi!",
+    "en": "Scoop the dirt and lift it high!",
+    "zh": "挖起泥土,举得高高!"
+   }
+  },
+  {
+   "id": "police",
+   "rank": "epic",
+   "from": 8,
+   "name": {
+    "ms": "Kereta Polis",
+    "en": "Police Car",
+    "zh": "警车"
+   },
+   "image": "images/gifts/police.png",
+   "place": {
+    "x": -0.3,
+    "y": 0.97,
+    "s": 0.1
+   },
+   "info": {
+    "ms": "Wiu wiu! Polis jaga keselamatan.",
+    "en": "Woo woo! Police keep us safe.",
+    "zh": "呜呜!警察保护我们。"
+   }
+  },
+  {
+   "id": "ambulance",
+   "rank": "epic",
+   "from": 8,
+   "name": {
+    "ms": "Ambulans",
+    "en": "Ambulance",
+    "zh": "救护车"
+   },
+   "image": "images/gifts/ambulance.png",
+   "place": {
+    "x": 1.4,
+    "y": 0.9,
+    "s": 0.11
+   },
+   "info": {
+    "ms": "Cepat! Ambulans bantu orang sakit.",
+    "en": "Quick! It helps people who are hurt.",
+    "zh": "快!救护车帮助病人。"
+   }
+  },
+  {
+   "id": "drone",
+   "rank": "epic",
+   "from": 8,
+   "name": {
+    "ms": "Dron",
+    "en": "Drone",
+    "zh": "无人机"
+   },
+   "image": "images/gifts/drone.png",
+   "place": {
+    "x": -0.7,
+    "y": 0.36,
+    "s": 0.09
+   },
+   "info": {
+    "ms": "Dron terbang dan ambil gambar.",
+    "en": "It flies and takes pictures.",
+    "zh": "会飞还会拍照。"
+   }
+  },
+  {
+   "id": "gokart",
+   "rank": "epic",
+   "from": 8,
+   "name": {
+    "ms": "Go-kart",
+    "en": "Go-kart",
+    "zh": "卡丁车"
+   },
+   "image": "images/gifts/gokart.png",
+   "place": {
+    "x": 1.2,
+    "y": 0.97,
+    "s": 0.11
+   },
+   "info": {
+    "ms": "Pandu laju di litar!",
+    "en": "Zoom around the track!",
+    "zh": "在赛道上飞驰!"
+   }
+  },
+  {
+   "id": "plane",
+   "rank": "epic",
+   "from": 8,
+   "name": {
+    "ms": "Kapal Terbang",
+    "en": "Toy Plane",
+    "zh": "玩具飞机"
+   },
+   "image": "images/gifts/plane.png",
+   "place": {
+    "x": 1.62,
+    "y": 0.4,
+    "s": 0.12
+   },
+   "info": {
+    "ms": "Terbang tinggi atas awan!",
+    "en": "Fly high above the clouds!",
+    "zh": "飞到云上面!"
+   }
+  },
+  {
+   "id": "balloon",
+   "rank": "epic",
+   "from": 8,
+   "name": {
+    "ms": "Belon Udara Panas",
+    "en": "Hot Air Balloon",
+    "zh": "热气球"
+   },
+   "image": "images/gifts/balloon.png",
+   "place": {
+    "x": -0.15,
+    "y": 0.42,
+    "s": 0.16
+   },
+   "info": {
+    "ms": "Naik tinggi, nampak semua!",
+    "en": "Float up high and see it all!",
+    "zh": "飘得高高,什么都看见!"
+   }
   }
  ]
 }
