@@ -281,8 +281,6 @@ class _JigsawScreenState extends State<JigsawScreen> with TickerProviderStateMix
         builder: (_) => PuzzleDoneScreen(
           title: resolveText(widget.def.title, lang),
           stars: stars,
-          giftIcon: '🧩',
-          doneCount: (s) => s.jigsawsDone,
           record: (s) => s.recordJigsaw(widget.def.id, stars).isNotEmpty ? tr('levelOpened', s.lang) : null,
           again: () => JigsawScreen(def: widget.def),
           next: next == null ? null : () => JigsawScreen(def: next),

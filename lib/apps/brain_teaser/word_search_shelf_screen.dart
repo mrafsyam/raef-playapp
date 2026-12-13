@@ -19,8 +19,6 @@ class WordSearchShelfScreen extends StatelessWidget {
       key: ValueKey(lang),
       title: tr('wordSearch', lang),
       hello: tr('wordHello', lang),
-      giftIcon: '🔤',
-      giftDone: st.wordSearchesDone,
       items: all,
       top: const Color(0xFF8EC5F5),
       bottom: const Color(0xFFDDEFFF),

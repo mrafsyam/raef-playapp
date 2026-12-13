@@ -52,11 +52,7 @@ class _MazeShelfScreenState extends State<MazeShelfScreen> {
         child: SafeArea(
           child: Column(
             children: [
-              ShelfTopBar(
-                title: tr('brainTeaser', lang),
-                middle: wide ? PuzzleGiftBar(done: st.mazesDone, icon: '🧩') : null,
-              ),
-              if (!wide) ...[PuzzleGiftBar(done: st.mazesDone, icon: '🧩'), SizedBox(height: 6 * sc)],
+              ShelfTopBar(title: tr('brainTeaser', lang)),
               Expanded(
                 child: LayoutBuilder(
                   builder: (context, c) {

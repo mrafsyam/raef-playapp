@@ -31,11 +31,15 @@ class ContentRepo {
       }
     }
     var gifts = <Gift>[];
+    var places = <GiftPlace>[];
     try {
       final g = jsonDecode(await b.loadString('assets/content/gifts.json')) as Map<String, dynamic>;
       gifts = (g['gifts'] as List).map((e) => Gift.fromJson((e as Map).cast<String, dynamic>())).toList();
+      places = ((g['places'] as List?) ?? const [])
+          .map((e) => GiftPlace.fromJson((e as Map).cast<String, dynamic>()))
+          .toList();
     } catch (_) {}
-    return Adventure(stops, packs, gifts);
+    return Adventure(stops, packs, gifts, places);
   }
 
   /// Loads the Baca Buku shelf (assets/content/books/index.json and each book).

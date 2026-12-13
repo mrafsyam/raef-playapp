@@ -11,6 +11,7 @@ import 'package:raef_playapp/widgets/common.dart';
 import 'package:raef_playapp/widgets/raef.dart';
 import 'package:raef_playapp/screens/game_screen.dart';
 import 'package:raef_playapp/screens/gift_screens.dart';
+import 'package:raef_playapp/widgets/gift_button.dart';
 
 class ResultScreen extends StatefulWidget {
   const ResultScreen({super.key, required this.pack, required this.stars, required this.score, required this.total});
@@ -25,6 +26,7 @@ class ResultScreen extends StatefulWidget {
 class _ResultScreenState extends State<ResultScreen> {
   int shown = 0;
   List<Stop> unlocked = [];
+  int gain = 0;
   final List<Timer> _timers = [];
 
   @override
@@ -33,6 +35,7 @@ class _ResultScreenState extends State<ResultScreen> {
     WidgetsBinding.instance.addPostFrameCallback((_) {
       final st = AppScope.read(context);
       unlocked = st.recordStars(widget.pack.id, widget.stars);
+      gain = st.lastGain;
       Sound.I.play(Sfx.win);
       final lang = st.lang;
       final words = [Speech(tr('wellDone', lang), lang)];
@@ -135,6 +138,10 @@ class _ResultScreenState extends State<ResultScreen> {
                                           ),
                                       ],
                                     ),
+                                    if (gain > 0 && shown >= widget.stars) ...[
+                                      SizedBox(height: 6 * sc),
+                                      StarGainChip(gain: gain),
+                                    ],
                                     if (isTest)
                                       Text(
                                         '${tr('score', lang)}: ${widget.score} / ${widget.total}',
@@ -186,6 +193,9 @@ class _ResultScreenState extends State<ResultScreen> {
                                     ),
                                   ),
                                 ),
+                              ] else ...[
+                                SizedBox(height: 12 * sc),
+                                const GiftStarBar(),
                               ],
                               SizedBox(height: 12 * sc),
                               Row(

@@ -390,8 +390,6 @@ class _ShadowScreenState extends State<ShadowScreen> with TickerProviderStateMix
         builder: (_) => PuzzleDoneScreen(
           title: resolveText(d.title, lang),
           stars: stars,
-          giftIcon: '👤',
-          doneCount: (s) => s.shadowsDone,
           record: (s) => s.recordShadow(d.id, stars).isNotEmpty ? tr('levelOpened', s.lang) : null,
           again: () => ShadowScreen(def: d),
           next: next == null ? null : () => ShadowScreen(def: next),

@@ -18,8 +18,6 @@ class JigsawShelfScreen extends StatelessWidget {
     return PuzzleShelf<JigsawDef>(
       title: tr('jigsaw', lang),
       hello: tr('jigsawHello', lang),
-      giftIcon: '🧩',
-      giftDone: st.jigsawsDone,
       items: all,
       top: const Color(0xFFE2B77A),
       bottom: const Color(0xFFF8E9CF),

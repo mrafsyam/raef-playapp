@@ -600,6 +600,12 @@
 "say": "tiga tolak dua"
 },
 {
+"id": "ms_72b7b552dea1",
+"lang": "ms",
+"text": "3, 2, 1... terbang ke bulan!",
+"say": "tiga, dua, satu... terbang ke bulan!"
+},
+{
 "id": "ms_4fddb08eea02",
 "lang": "ms",
 "text": "30",
@@ -1692,6 +1698,12 @@
 "say": "Balai Bomba"
 },
 {
+"id": "ms_0dd75e1bdc95",
+"lang": "ms",
+"text": "Baldi Pasir",
+"say": "Baldi Pasir"
+},
+{
 "id": "ms_d302372e782a",
 "lang": "ms",
 "text": "Bangkok ialah ibu negara…",
@@ -1764,12 +1776,6 @@
 "say": "Beca"
 },
 {
-"id": "ms_4114b26cce29",
-"lang": "ms",
-"text": "Beg Ajaib Raef",
-"say": "Beg Ajaib Ra-iif"
-},
-{
 "id": "ms_a06efcc05f82",
 "lang": "ms",
 "text": "Beg Pakaian",
@@ -1788,10 +1794,34 @@
 "say": "Beg Sekolah Roket"
 },
 {
+"id": "ms_0e73f51ec10e",
+"lang": "ms",
+"text": "Beg untuk buku dan pensel Raef.",
+"say": "Beg untuk buku dan pensel Ra-iif."
+},
+{
+"id": "ms_dc6e78057d3f",
+"lang": "ms",
+"text": "Bekal sedap untuk ke sekolah.",
+"say": "Bekal sedap untuk ke sekolah."
+},
+{
+"id": "ms_039de9904ed6",
+"lang": "ms",
+"text": "Bekas Makanan",
+"say": "Bekas Makanan"
+},
+{
 "id": "ms_054f711ecdaa",
 "lang": "ms",
 "text": "Belanda",
 "say": "Belanda"
+},
+{
+"id": "ms_1a7a9094315f",
+"lang": "ms",
+"text": "Belayar dalam kolam kecil.",
+"say": "Belayar dalam kolam kecil."
 },
 {
 "id": "ms_e5e0f18bfb1d",
@@ -1804,6 +1834,12 @@
 "lang": "ms",
 "text": "Belon Raef warna apa",
 "say": "Belon Ra-iif warna apa"
+},
+{
+"id": "ms_047a13ad1247",
+"lang": "ms",
+"text": "Belon Udara Panas",
+"say": "Belon Udara Panas"
 },
 {
 "id": "ms_54d08d1331ce",
@@ -2052,6 +2088,12 @@
 "say": "Bot"
 },
 {
+"id": "ms_e4a3ca37491b",
+"lang": "ms",
+"text": "Bot Layar",
+"say": "Bot Layar"
+},
+{
 "id": "ms_771ea43861fb",
 "lang": "ms",
 "text": "Botol Air",
@@ -2122,6 +2164,12 @@
 "lang": "ms",
 "text": "Buku",
 "say": "Buku"
+},
+{
+"id": "ms_778bb5cbf82e",
+"lang": "ms",
+"text": "Buku Cerita",
+"say": "Buku Cerita"
 },
 {
 "id": "ms_81b0a6bc5128",
@@ -2262,6 +2310,12 @@
 "say": "Cari Kata"
 },
 {
+"id": "ms_5252c147f4c4",
+"lang": "ms",
+"text": "Cari Malaysia di dunia!",
+"say": "Cari Malaysia di dunia!"
+},
+{
 "id": "ms_77faa2dcaa70",
 "lang": "ms",
 "text": "Cari bayang yang sama!",
@@ -2280,10 +2334,22 @@
 "say": "Cawan"
 },
 {
+"id": "ms_8ee39a45df4a",
+"lang": "ms",
+"text": "Cedok tanah, angkat tinggi!",
+"say": "Cedok tanah, angkat tinggi!"
+},
+{
 "id": "ms_7563a4a83053",
 "lang": "ms",
 "text": "Cepat",
 "say": "Cepat"
+},
+{
+"id": "ms_11843fb6c067",
+"lang": "ms",
+"text": "Cepat! Ambulans bantu orang sakit.",
+"say": "Cepat! Ambulans bantu orang sakit."
 },
 {
 "id": "ms_f851df5c4d88",
@@ -2296,6 +2362,12 @@
 "lang": "ms",
 "text": "China",
 "say": "China"
+},
+{
+"id": "ms_28968cb0e07d",
+"lang": "ms",
+"text": "Choo choo! Kereta api datang.",
+"say": "Choo choo! Kereta api datang."
 },
 {
 "id": "ms_2c76ccb2e2da",
@@ -2362,12 +2434,6 @@
 "lang": "ms",
 "text": "Dalam kelas",
 "say": "Dalam kelas"
-},
-{
-"id": "ms_248ca1866951",
-"lang": "ms",
-"text": "Dapatkan bintang untuk kumpul pelekat!",
-"say": "Dapatkan bintang untuk kumpul pelekat!"
 },
 {
 "id": "ms_223c64e2e29d",
@@ -2604,6 +2670,24 @@
 "say": "Dinosaur"
 },
 {
+"id": "ms_6664dde2bac1",
+"lang": "ms",
+"text": "Dram Mainan",
+"say": "Dram Mainan"
+},
+{
+"id": "ms_d0fcf1944c6c",
+"lang": "ms",
+"text": "Dron",
+"say": "Dron"
+},
+{
+"id": "ms_e3f1e351c43d",
+"lang": "ms",
+"text": "Dron terbang dan ambil gambar.",
+"say": "Dron terbang dan ambil gambar."
+},
+{
 "id": "ms_6712e13661ad",
 "lang": "ms",
 "text": "Duda",
@@ -2626,6 +2710,12 @@
 "lang": "ms",
 "text": "Dulu kapal dari seluruh dunia datang ke pelabuhan Melaka. Jom kenal dunia!",
 "say": "Dulu kapal dari seluruh dunia datang ke pelabuhan Melaka. Jom kenal dunia!"
+},
+{
+"id": "ms_2d4b2db74fa3",
+"lang": "ms",
+"text": "Dum, dum, dum! Jom main muzik.",
+"say": "Dum, dum, dum! Jom main muzik."
 },
 {
 "id": "ms_a73476bb7306",
@@ -2742,6 +2832,12 @@
 "say": "Gajah itu kecil."
 },
 {
+"id": "ms_a0f2f7f5d7bf",
+"lang": "ms",
+"text": "Gali, gali pasir yang lembut.",
+"say": "Gali, gali pasir yang lembut."
+},
+{
 "id": "ms_8380f330758f",
 "lang": "ms",
 "text": "Gambar mana bermula dengan huruf ini",
@@ -2760,16 +2856,40 @@
 "say": "Garpu"
 },
 {
+"id": "ms_7f63e40ad467",
+"lang": "ms",
+"text": "Gaya! Mata tak silau lagi.",
+"say": "Gaya! Mata tak silau lagi."
+},
+{
+"id": "ms_3dae476666e0",
+"lang": "ms",
+"text": "Gelang Bintang",
+"say": "Gelang Bintang"
+},
+{
 "id": "ms_401bbdcaa315",
 "lang": "ms",
 "text": "Gelang Patah",
 "say": "Gelang Patah"
 },
 {
+"id": "ms_45094fb24103",
+"lang": "ms",
+"text": "Gelang lembut untuk tangan yang kuat.",
+"say": "Gelang lembut untuk tangan yang kuat."
+},
+{
 "id": "ms_a3870ebb168d",
 "lang": "ms",
 "text": "Gelongsor",
 "say": "Gelongsor"
+},
+{
+"id": "ms_01ba39b8e21c",
+"lang": "ms",
+"text": "Gelung Hula",
+"say": "Gelung Hula"
 },
 {
 "id": "ms_86b73f4c2e75",
@@ -2788,6 +2908,24 @@
 "lang": "ms",
 "text": "Gigi",
 "say": "Gigi"
+},
+{
+"id": "ms_fa44570cf4b0",
+"lang": "ms",
+"text": "Gitar Kecil",
+"say": "Gitar Kecil"
+},
+{
+"id": "ms_f4c601274e84",
+"lang": "ms",
+"text": "Glob Dunia",
+"say": "Glob Dunia"
+},
+{
+"id": "ms_1b345f797390",
+"lang": "ms",
+"text": "Go-kart",
+"say": "Go-kart"
 },
 {
 "id": "ms_b02dc953af60",
@@ -3108,16 +3246,22 @@
 "say": "Habiskan semua buku Tahap dua dulu! Lagi sembilan buku."
 },
 {
-"id": "ms_037ec36805a6",
+"id": "ms_2fb39e565229",
 "lang": "ms",
-"text": "Hadiah yang tak dipilih akan muncul lagi nanti",
-"say": "Hadiah yang tak dipilih akan muncul lagi nanti"
+"text": "Hai! Ini Ra-iif!",
+"say": "Hai! Ini Ra-iif!"
 },
 {
 "id": "ms_c35e963eb263",
 "lang": "ms",
 "text": "Hai! Saya Raef. Ini beg dinosaur ajaib saya!",
 "say": "Hai! Saya Ra-iif. Ini beg dinosaur ajaib saya!"
+},
+{
+"id": "ms_0d90b728e87a",
+"lang": "ms",
+"text": "Hai, kawan dari angkasa!",
+"say": "Hai, kawan dari angkasa!"
 },
 {
 "id": "ms_c15984d1173b",
@@ -3198,52 +3342,16 @@
 "say": "Harimau"
 },
 {
+"id": "ms_f6941f9efb1a",
+"lang": "ms",
+"text": "Hayun ke depan, hayun ke belakang.",
+"say": "Hayun ke depan, hayun ke belakang."
+},
+{
 "id": "ms_134dfd79f120",
 "lang": "ms",
 "text": "Hebat!",
 "say": "Hebat!"
-},
-{
-"id": "ms_24b9fc9522bb",
-"lang": "ms",
-"text": "Hebat! Basikal!",
-"say": "Hebat! Basikal!"
-},
-{
-"id": "ms_b2957dd36552",
-"lang": "ms",
-"text": "Hebat! Beg Sekolah Roket!",
-"say": "Hebat! Beg Sekolah Roket!"
-},
-{
-"id": "ms_55eeb7c2c221",
-"lang": "ms",
-"text": "Hebat! Bola Keranjang!",
-"say": "Hebat! Bola Keranjang!"
-},
-{
-"id": "ms_4b35929b4c0d",
-"lang": "ms",
-"text": "Hebat! Botol Air!",
-"say": "Hebat! Botol Air!"
-},
-{
-"id": "ms_ef1dc2770119",
-"lang": "ms",
-"text": "Hebat! Cermin Mata Hitam!",
-"say": "Hebat! Cermin Mata Hitam!"
-},
-{
-"id": "ms_b1ffdac81983",
-"lang": "ms",
-"text": "Hebat! Jam Robot!",
-"say": "Hebat! Jam Robot!"
-},
-{
-"id": "ms_62231bd07905",
-"lang": "ms",
-"text": "Hebat! Jubah Wira!",
-"say": "Hebat! Jubah Wira!"
 },
 {
 "id": "ms_3cd82bc08e52",
@@ -3252,82 +3360,22 @@
 "say": "Hebat! Kamu habis baca buku ini!"
 },
 {
-"id": "ms_bcde79d9e02e",
-"lang": "ms",
-"text": "Hebat! Kapal Roket!",
-"say": "Hebat! Kapal Roket!"
-},
-{
-"id": "ms_4bc7604b4559",
-"lang": "ms",
-"text": "Hebat! Kasut Berlampu!",
-"say": "Hebat! Kasut Berlampu!"
-},
-{
-"id": "ms_e685633064f8",
-"lang": "ms",
-"text": "Hebat! Kawan Robot!",
-"say": "Hebat! Kawan Robot!"
-},
-{
-"id": "ms_4ac1bdc69461",
-"lang": "ms",
-"text": "Hebat! Kereta Lumba!",
-"say": "Hebat! Kereta Lumba!"
-},
-{
-"id": "ms_b479b0552475",
-"lang": "ms",
-"text": "Hebat! Khemah!",
-"say": "Hebat! Khemah!"
-},
-{
-"id": "ms_3acf13f0c801",
-"lang": "ms",
-"text": "Hebat! Lampu Suluh!",
-"say": "Hebat! Lampu Suluh!"
-},
-{
-"id": "ms_d7f4b8c1a859",
-"lang": "ms",
-"text": "Hebat! Skuter!",
-"say": "Hebat! Skuter!"
-},
-{
-"id": "ms_5e6fb2031da7",
-"lang": "ms",
-"text": "Hebat! T-Rex Toy!",
-"say": "Hebat! T-Rex Toy!"
-},
-{
-"id": "ms_f60251c7f8d6",
-"lang": "ms",
-"text": "Hebat! Teropong!",
-"say": "Hebat! Teropong!"
-},
-{
-"id": "ms_917f107489ce",
-"lang": "ms",
-"text": "Hebat! Topi Penjelajah!",
-"say": "Hebat! Topi Penjelajah!"
-},
-{
-"id": "ms_b561258761e1",
-"lang": "ms",
-"text": "Hebat! Trak Bomba!",
-"say": "Hebat! Trak Bomba!"
-},
-{
-"id": "ms_5a1abd14ab44",
-"lang": "ms",
-"text": "Hebat! Trofi Juara!",
-"say": "Hebat! Trofi Juara!"
-},
-{
 "id": "ms_5c7357053d40",
 "lang": "ms",
 "text": "Helikopter",
 "say": "Helikopter"
+},
+{
+"id": "ms_359850f1e3f8",
+"lang": "ms",
+"text": "Helikopter Mainan",
+"say": "Helikopter Mainan"
+},
+{
+"id": "ms_a3eb6976ed77",
+"lang": "ms",
+"text": "Helo, helo! Boleh dengar",
+"say": "Helo, helo! Boleh dengar"
 },
 {
 "id": "ms_47b3a4f978d3",
@@ -3364,6 +3412,12 @@
 "lang": "ms",
 "text": "Hujan sudah berhenti. Papa susun meja dan pasang lampu.",
 "say": "Hujan sudah berhenti. Papa susun meja dan pasang lampu."
+},
+{
+"id": "ms_e564620d97d4",
+"lang": "ms",
+"text": "Hujan turun  Raef tak basah!",
+"say": "Hujan turun Ra-iif tak basah!"
 },
 {
 "id": "ms_92c12471d63b",
@@ -3576,6 +3630,12 @@
 "say": "Istana"
 },
 {
+"id": "ms_3390c6530b5b",
+"lang": "ms",
+"text": "Istana Lompat",
+"say": "Istana Lompat"
+},
+{
 "id": "ms_8655f96723b9",
 "lang": "ms",
 "text": "Itali",
@@ -3586,6 +3646,12 @@
 "lang": "ms",
 "text": "Itik",
 "say": "Itik"
+},
+{
+"id": "ms_4fa9d7a899ee",
+"lang": "ms",
+"text": "Itik Getah",
+"say": "Itik Getah"
 },
 {
 "id": "ms_6132829c4b69",
@@ -3648,6 +3714,18 @@
 "say": "Jam Robot"
 },
 {
+"id": "ms_5ccb5e1a59c1",
+"lang": "ms",
+"text": "Jam ini beritahu masa bermain.",
+"say": "Jam ini beritahu masa bermain."
+},
+{
+"id": "ms_f80cfb711d62",
+"lang": "ms",
+"text": "Jentolak",
+"say": "Jentolak"
+},
+{
 "id": "ms_46ca144cae16",
 "lang": "ms",
 "text": "Jepun",
@@ -3688,6 +3766,18 @@
 "lang": "ms",
 "text": "Jom Tulis",
 "say": "Jom Tulis"
+},
+{
+"id": "ms_ce053ab8392a",
+"lang": "ms",
+"text": "Jom baca cerita sebelum tidur.",
+"say": "Jom baca cerita sebelum tidur."
+},
+{
+"id": "ms_92fb6cf76d24",
+"lang": "ms",
+"text": "Jom buat istana pasir!",
+"say": "Jom buat istana pasir!"
 },
 {
 "id": "ms_d7c515523ad8",
@@ -4206,6 +4296,12 @@
 "say": "Jom tulis!"
 },
 {
+"id": "ms_b836616a24fd",
+"lang": "ms",
+"text": "Juara! Raef rajin belajar.",
+"say": "Juara! Ra-iif rajin belajar."
+},
+{
 "id": "ms_66b2b2da328c",
 "lang": "ms",
 "text": "Jubah Wira",
@@ -4272,10 +4368,28 @@
 "say": "Kaku"
 },
 {
+"id": "ms_44c74e9587ef",
+"lang": "ms",
+"text": "Kamera Mainan",
+"say": "Kamera Mainan"
+},
+{
 "id": "ms_c5e8c2ffa503",
 "lang": "ms",
 "text": "Kanada",
 "say": "Kanada"
+},
+{
+"id": "ms_2d48343b6278",
+"lang": "ms",
+"text": "Kanta Pembesar",
+"say": "Kanta Pembesar"
+},
+{
+"id": "ms_138a96637f9f",
+"lang": "ms",
+"text": "Kanvas Lukisan",
+"say": "Kanvas Lukisan"
 },
 {
 "id": "ms_c96658e36f65",
@@ -4288,6 +4402,12 @@
 "lang": "ms",
 "text": "Kapal Roket",
 "say": "Kapal Roket"
+},
+{
+"id": "ms_7a70af210185",
+"lang": "ms",
+"text": "Kapal Selam",
+"say": "Kapal Selam"
 },
 {
 "id": "ms_5a63fcd9e71c",
@@ -4326,6 +4446,18 @@
 "say": "Kasut Berlampu"
 },
 {
+"id": "ms_b59ff4caae7a",
+"lang": "ms",
+"text": "Kasut Roda",
+"say": "Kasut Roda"
+},
+{
+"id": "ms_cbeedeb0c7f4",
+"lang": "ms",
+"text": "Kasut yang boleh meluncur!",
+"say": "Kasut yang boleh meluncur!"
+},
+{
 "id": "ms_4b88ecbf224c",
 "lang": "ms",
 "text": "Katak melompat.",
@@ -4354,6 +4486,24 @@
 "lang": "ms",
 "text": "Kawan Robot",
 "say": "Kawan Robot"
+},
+{
+"id": "ms_8305e9843f2a",
+"lang": "ms",
+"text": "Kawan peluk yang lembut.",
+"say": "Kawan peluk yang lembut."
+},
+{
+"id": "ms_155297052fd3",
+"lang": "ms",
+"text": "Kawan robot yang suka menari.",
+"say": "Kawan robot yang suka menari."
+},
+{
+"id": "ms_12c4a4fcd0ce",
+"lang": "ms",
+"text": "Kayuh, kayuh, jom bersiar-siar!",
+"say": "Kayuh, kayuh, jom bersiar-siar!"
 },
 {
 "id": "ms_ebde777f80a9",
@@ -4440,6 +4590,12 @@
 "say": "Kereta Api"
 },
 {
+"id": "ms_29054518b539",
+"lang": "ms",
+"text": "Kereta Api Mainan",
+"say": "Kereta Api Mainan"
+},
+{
 "id": "ms_e5de7c5fcd50",
 "lang": "ms",
 "text": "Kereta Api Wap",
@@ -4456,6 +4612,12 @@
 "lang": "ms",
 "text": "Kereta Lumba",
 "say": "Kereta Lumba"
+},
+{
+"id": "ms_b07a4b5c122a",
+"lang": "ms",
+"text": "Kereta Pandu",
+"say": "Kereta Pandu"
 },
 {
 "id": "ms_7a52b7d3b89e",
@@ -4512,6 +4674,18 @@
 "say": "Kiku"
 },
 {
+"id": "ms_62be6dedeed8",
+"lang": "ms",
+"text": "Kincir Kertas",
+"say": "Kincir Kertas"
+},
+{
+"id": "ms_fe9ff3711c6e",
+"lang": "ms",
+"text": "Kipas berpusing, naik ke langit!",
+"say": "Kipas berpusing, naik ke langit!"
+},
+{
 "id": "ms_4e988283d531",
 "lang": "ms",
 "text": "Kita tinggal di planet mana",
@@ -4528,6 +4702,24 @@
 "lang": "ms",
 "text": "Korea Selatan",
 "say": "Korea Selatan"
+},
+{
+"id": "ms_583fa1d44d31",
+"lang": "ms",
+"text": "Kotak Krayon",
+"say": "Kotak Krayon"
+},
+{
+"id": "ms_01117c3e287b",
+"lang": "ms",
+"text": "Kotak Pasir",
+"say": "Kotak Pasir"
+},
+{
+"id": "ms_02f4f7386988",
+"lang": "ms",
+"text": "Krek! Bayi dinosaur menetas.",
+"say": "Krek! Bayi dinosaur menetas."
 },
 {
 "id": "ms_3c21cadcedad",
@@ -4594,6 +4786,18 @@
 "lang": "ms",
 "text": "Kuda",
 "say": "Kuda"
+},
+{
+"id": "ms_94bf46e51582",
+"lang": "ms",
+"text": "Kuda Pusing",
+"say": "Kuda Pusing"
+},
+{
+"id": "ms_cd5ab3211f73",
+"lang": "ms",
+"text": "Kuek kuek! Kawan masa mandi.",
+"say": "Kuek kuek! Kawan masa mandi."
 },
 {
 "id": "ms_524b9ae38f3c",
@@ -4854,6 +5058,12 @@
 "say": "Kumpul sembilan bintang lagi untuk buka tempat ini!"
 },
 {
+"id": "ms_ea00e77b16b1",
+"lang": "ms",
+"text": "Kumpul bintang untuk dapat hadiah ini!",
+"say": "Kumpul bintang untuk dapat hadiah ini!"
+},
+{
 "id": "ms_0191b234fca5",
 "lang": "ms",
 "text": "Kun, ci",
@@ -4884,148 +5094,16 @@
 "say": "Labuan"
 },
 {
-"id": "ms_d4c251610787",
+"id": "ms_33144654eb8f",
 "lang": "ms",
-"text": "Lagi 1 buku untuk dapat hadiah!",
-"say": "Lagi satu buku untuk dapat hadiah!"
+"text": "Lagi dua bintang, dapat hadiah!",
+"say": "Lagi dua bintang, dapat hadiah!"
 },
 {
-"id": "ms_909f0aa3b0b1",
+"id": "ms_7d456719ada2",
 "lang": "ms",
-"text": "Lagi 1 untuk dapat hadiah!",
-"say": "Lagi satu untuk dapat hadiah!"
-},
-{
-"id": "ms_b52cc0503de5",
-"lang": "ms",
-"text": "Lagi 10 buku untuk dapat hadiah!",
-"say": "Lagi sepuluh buku untuk dapat hadiah!"
-},
-{
-"id": "ms_2fcaedf364d8",
-"lang": "ms",
-"text": "Lagi 10 untuk dapat hadiah!",
-"say": "Lagi sepuluh untuk dapat hadiah!"
-},
-{
-"id": "ms_2f0807ad7f73",
-"lang": "ms",
-"text": "Lagi 11 buku untuk dapat hadiah!",
-"say": "Lagi sebelas buku untuk dapat hadiah!"
-},
-{
-"id": "ms_43ad15e77afa",
-"lang": "ms",
-"text": "Lagi 11 untuk dapat hadiah!",
-"say": "Lagi sebelas untuk dapat hadiah!"
-},
-{
-"id": "ms_573225007ac2",
-"lang": "ms",
-"text": "Lagi 12 buku untuk dapat hadiah!",
-"say": "Lagi dua belas buku untuk dapat hadiah!"
-},
-{
-"id": "ms_fb29f97f3eaf",
-"lang": "ms",
-"text": "Lagi 12 untuk dapat hadiah!",
-"say": "Lagi dua belas untuk dapat hadiah!"
-},
-{
-"id": "ms_136253ec706e",
-"lang": "ms",
-"text": "Lagi 2 buku untuk dapat hadiah!",
-"say": "Lagi dua buku untuk dapat hadiah!"
-},
-{
-"id": "ms_13bf7b4305f7",
-"lang": "ms",
-"text": "Lagi 2 untuk dapat hadiah!",
-"say": "Lagi dua untuk dapat hadiah!"
-},
-{
-"id": "ms_d4c293ec03a0",
-"lang": "ms",
-"text": "Lagi 3 buku untuk dapat hadiah!",
-"say": "Lagi tiga buku untuk dapat hadiah!"
-},
-{
-"id": "ms_70db71c4c0d3",
-"lang": "ms",
-"text": "Lagi 3 untuk dapat hadiah!",
-"say": "Lagi tiga untuk dapat hadiah!"
-},
-{
-"id": "ms_3ee9861af908",
-"lang": "ms",
-"text": "Lagi 4 buku untuk dapat hadiah!",
-"say": "Lagi empat buku untuk dapat hadiah!"
-},
-{
-"id": "ms_8355deb5f5b6",
-"lang": "ms",
-"text": "Lagi 4 untuk dapat hadiah!",
-"say": "Lagi empat untuk dapat hadiah!"
-},
-{
-"id": "ms_9d749c882597",
-"lang": "ms",
-"text": "Lagi 5 buku untuk dapat hadiah!",
-"say": "Lagi lima buku untuk dapat hadiah!"
-},
-{
-"id": "ms_6fe6b7340198",
-"lang": "ms",
-"text": "Lagi 5 untuk dapat hadiah!",
-"say": "Lagi lima untuk dapat hadiah!"
-},
-{
-"id": "ms_7cbb2dc6c3ee",
-"lang": "ms",
-"text": "Lagi 6 buku untuk dapat hadiah!",
-"say": "Lagi enam buku untuk dapat hadiah!"
-},
-{
-"id": "ms_249f77a7ae85",
-"lang": "ms",
-"text": "Lagi 6 untuk dapat hadiah!",
-"say": "Lagi enam untuk dapat hadiah!"
-},
-{
-"id": "ms_8c451f259206",
-"lang": "ms",
-"text": "Lagi 7 buku untuk dapat hadiah!",
-"say": "Lagi tujuh buku untuk dapat hadiah!"
-},
-{
-"id": "ms_8be552ac982b",
-"lang": "ms",
-"text": "Lagi 7 untuk dapat hadiah!",
-"say": "Lagi tujuh untuk dapat hadiah!"
-},
-{
-"id": "ms_a38569daacd3",
-"lang": "ms",
-"text": "Lagi 8 buku untuk dapat hadiah!",
-"say": "Lagi lapan buku untuk dapat hadiah!"
-},
-{
-"id": "ms_9e742920f08a",
-"lang": "ms",
-"text": "Lagi 8 untuk dapat hadiah!",
-"say": "Lagi lapan untuk dapat hadiah!"
-},
-{
-"id": "ms_19544dd54b04",
-"lang": "ms",
-"text": "Lagi 9 buku untuk dapat hadiah!",
-"say": "Lagi sembilan buku untuk dapat hadiah!"
-},
-{
-"id": "ms_51e3b8bd9da2",
-"lang": "ms",
-"text": "Lagi 9 untuk dapat hadiah!",
-"say": "Lagi sembilan untuk dapat hadiah!"
+"text": "Lagi satu bintang, dapat hadiah!",
+"say": "Lagi satu bintang, dapat hadiah!"
 },
 {
 "id": "ms_85c6e0967d1d",
@@ -5100,6 +5178,12 @@
 "say": "Lantai pasar basah dan licin. Ra-iif jalan perlahan-lahan."
 },
 {
+"id": "ms_e385cc9cd50e",
+"lang": "ms",
+"text": "Lantun, lantun, masuk jaring!",
+"say": "Lantun, lantun, masuk jaring!"
+},
+{
 "id": "ms_315941c4ceae",
 "lang": "ms",
 "text": "Laos",
@@ -5170,6 +5254,12 @@
 "lang": "ms",
 "text": "Letak setiap gambar pada bayangnya!",
 "say": "Letak setiap gambar pada bayangnya!"
+},
+{
+"id": "ms_29c0b0dfb42a",
+"lang": "ms",
+"text": "Lihat bulan dan bintang dekat-dekat.",
+"say": "Lihat bulan dan bintang dekat-dekat."
 },
 {
 "id": "ms_f60ba5a24669",
@@ -5280,10 +5370,28 @@
 "say": "Loceng berbunyi. Ra-iif pulang dengan gembira."
 },
 {
+"id": "ms_6713f9cd44f9",
+"lang": "ms",
+"text": "Lompat, lompat, boing boing!",
+"say": "Lompat, lompat, boing boing!"
+},
+{
+"id": "ms_9395836f9f62",
+"lang": "ms",
+"text": "Lompat, lompat, tinggi lagi!",
+"say": "Lompat, lompat, tinggi lagi!"
+},
+{
 "id": "ms_b30a0e521a51",
 "lang": "ms",
 "text": "Lori",
 "say": "Lori"
+},
+{
+"id": "ms_0eab94ec2415",
+"lang": "ms",
+"text": "Lukisan rumah Raef yang cantik.",
+"say": "Lukisan rumah Ra-iif yang cantik."
 },
 {
 "id": "ms_a982fcb5f942",
@@ -5308,6 +5416,12 @@
 "lang": "ms",
 "text": "Ma, ta",
 "say": "Ma, ta"
+},
+{
+"id": "ms_ec2869786923",
+"lang": "ms",
+"text": "Mahkota Juara",
+"say": "Mahkota Juara"
 },
 {
 "id": "ms_acbf34670116",
@@ -5742,12 +5856,6 @@
 "say": "Masjid Omar Ali Saifuddien ada di negara mana"
 },
 {
-"id": "ms_ab9ca6e9007e",
-"lang": "ms",
-"text": "Masuk koleksi Raef!",
-"say": "Masuk koleksi Ra-iif!"
-},
-{
 "id": "ms_0091e453f20f",
 "lang": "ms",
 "text": "Mata",
@@ -5790,6 +5898,12 @@
 "say": "Melaka"
 },
 {
+"id": "ms_d9fca5deb443",
+"lang": "ms",
+"text": "Meluncur laju atas roda.",
+"say": "Meluncur laju atas roda."
+},
+{
 "id": "ms_c449f7869664",
 "lang": "ms",
 "text": "Menara Berkembar Petronas ada di negara mana",
@@ -5800,6 +5914,12 @@
 "lang": "ms",
 "text": "Meow",
 "say": "Meow"
+},
+{
+"id": "ms_6fb9f4cc0fc1",
+"lang": "ms",
+"text": "Meow! Kucing comel yang lembut.",
+"say": "Meow! Kucing comel yang lembut."
 },
 {
 "id": "ms_60c76c69211c",
@@ -5928,6 +6048,12 @@
 "say": "Mimu"
 },
 {
+"id": "ms_97acc52bf687",
+"lang": "ms",
+"text": "Minum air supaya kuat bermain.",
+"say": "Minum air supaya kuat bermain."
+},
+{
 "id": "ms_d73bc81a2921",
 "lang": "ms",
 "text": "Monorel",
@@ -6012,6 +6138,12 @@
 "say": "Naik kereta"
 },
 {
+"id": "ms_b5bd514d5f33",
+"lang": "ms",
+"text": "Naik tinggi, nampak semua!",
+"say": "Naik tinggi, nampak semua!"
+},
+{
 "id": "ms_1809d1ed6e6d",
 "lang": "ms",
 "text": "Nak berhenti",
@@ -6042,10 +6174,22 @@
 "say": "Namanya"
 },
 {
+"id": "ms_3050f5113868",
+"lang": "ms",
+"text": "Nampak burung jauh di atas pokok.",
+"say": "Nampak burung jauh di atas pokok."
+},
+{
 "id": "ms_485ffcb1a92d",
 "lang": "ms",
 "text": "Nanas",
 "say": "Nanas"
+},
+{
+"id": "ms_b53346115768",
+"lang": "ms",
+"text": "Nee-naw! Bomba datang membantu.",
+"say": "Nee-naw! Bomba datang membantu."
 },
 {
 "id": "ms_36af22f0834f",
@@ -6390,10 +6534,22 @@
 "say": "Pandai!"
 },
 {
+"id": "ms_e02c704a7b92",
+"lang": "ms",
+"text": "Pandu laju di litar!",
+"say": "Pandu laju di litar!"
+},
+{
 "id": "ms_68f9ffcb62c1",
 "lang": "ms",
 "text": "Panjat jaring",
 "say": "Panjat jaring"
+},
+{
+"id": "ms_71bf4fe4d304",
+"lang": "ms",
+"text": "Panjat ke atas, wheee ke bawah!",
+"say": "Panjat ke atas, wheee ke bawah!"
 },
 {
 "id": "ms_fcb6e4c2ec9d",
@@ -6504,6 +6660,12 @@
 "say": "Papan Luncur"
 },
 {
+"id": "ms_bc1bc14ae7a5",
+"lang": "ms",
+"text": "Papan Selaju",
+"say": "Papan Selaju"
+},
+{
 "id": "ms_a00f3474c1b0",
 "lang": "ms",
 "text": "Pasar Buah",
@@ -6520,6 +6682,12 @@
 "lang": "ms",
 "text": "Pasir pantai halus dan putih.",
 "say": "Pasir pantai halus dan putih."
+},
+{
+"id": "ms_fed9d5805fb4",
+"lang": "ms",
+"text": "Patung Kucing",
+"say": "Patung Kucing"
 },
 {
 "id": "ms_a327e09471c5",
@@ -6556,6 +6724,12 @@
 "lang": "ms",
 "text": "Pengembaraan bermula di rumah Raef di Setia Eco Garden. Jom kenal alam sekeliling!",
 "say": "Pengembaraan bermula di rumah Ra-iif di Setia Eco Garden. Jom kenal alam sekeliling!"
+},
+{
+"id": "ms_ca77262d0602",
+"lang": "ms",
+"text": "Peniup Buih",
+"say": "Peniup Buih"
 },
 {
 "id": "ms_9d9f2782348c",
@@ -6622,6 +6796,12 @@
 "lang": "ms",
 "text": "Petang itu, mereka naik beca berhias. Beca itu ada lampu berwarna-warni!",
 "say": "Petang itu, mereka naik beca berhias. Beca itu ada lampu berwarna-warni!"
+},
+{
+"id": "ms_c41e4174b50f",
+"lang": "ms",
+"text": "Petik tali, jom menyanyi!",
+"say": "Petik tali, jom menyanyi!"
 },
 {
 "id": "ms_8708df8ab781",
@@ -6708,16 +6888,16 @@
 "say": "Pilih satu gambar!"
 },
 {
-"id": "ms_ab0d6199f5d0",
-"lang": "ms",
-"text": "Pilih satu hadiah!",
-"say": "Pilih satu hadiah!"
-},
-{
 "id": "ms_d8d9c06b4642",
 "lang": "ms",
 "text": "Pilih satu jalan!",
 "say": "Pilih satu jalan!"
+},
+{
+"id": "ms_e9e355a4018d",
+"lang": "ms",
+"text": "Pilih satu kotak hadiah!",
+"say": "Pilih satu kotak hadiah!"
 },
 {
 "id": "ms_3d3385443657",
@@ -6730,6 +6910,24 @@
 "lang": "ms",
 "text": "Pilih suku kata untuk lengkapkan perkataan!",
 "say": "Pilih suku kata untuk lengkapkan perkataan!"
+},
+{
+"id": "ms_e0ffabba6406",
+"lang": "ms",
+"text": "Pingat Emas",
+"say": "Pingat Emas"
+},
+{
+"id": "ms_93cd8021f4fb",
+"lang": "ms",
+"text": "Pingat untuk budak yang rajin.",
+"say": "Pingat untuk budak yang rajin."
+},
+{
+"id": "ms_39403746384d",
+"lang": "ms",
+"text": "Piring Terbang",
+"say": "Piring Terbang"
 },
 {
 "id": "ms_e1764636368d",
@@ -6916,6 +7114,24 @@
 "lang": "ms",
 "text": "Pulau Pinang",
 "say": "Pulau Pinang"
+},
+{
+"id": "ms_d0bc24f189fe",
+"lang": "ms",
+"text": "Pusing, pusing di pinggang.",
+"say": "Pusing, pusing di pinggang."
+},
+{
+"id": "ms_4f2499f9274c",
+"lang": "ms",
+"text": "Pusing, pusing ditiup angin.",
+"say": "Pusing, pusing ditiup angin."
+},
+{
+"id": "ms_cf72161b360f",
+"lang": "ms",
+"text": "Pusing, pusing, naik kuda!",
+"say": "Pusing, pusing, naik kuda!"
 },
 {
 "id": "ms_00183fdb1901",
@@ -7188,6 +7404,12 @@
 "say": "Ra-iif belanja duit yang dipangkah. Berapa baki"
 },
 {
+"id": "ms_0718a226c643",
+"lang": "ms",
+"text": "Raef boleh pandu sendiri!",
+"say": "Ra-iif boleh pandu sendiri!"
+},
+{
 "id": "ms_7a2cd517e26d",
 "lang": "ms",
 "text": "Raef buat apa dengan pasir",
@@ -7198,6 +7420,12 @@
 "lang": "ms",
 "text": "Raef buat istana pasir.",
 "say": "Ra-iif buat istana pasir."
+},
+{
+"id": "ms_d6e23d75d943",
+"lang": "ms",
+"text": "Raef dah ada semua hadiah!",
+"say": "Ra-iif dah ada semua hadiah!"
 },
 {
 "id": "ms_d6d387ec171b",
@@ -7258,6 +7486,12 @@
 "lang": "ms",
 "text": "Raef gosok gigi. Gigi Raef bersih!",
 "say": "Ra-iif gosok gigi. Gigi Ra-iif bersih!"
+},
+{
+"id": "ms_18bacbd10a63",
+"lang": "ms",
+"text": "Raef jadi wira yang baik hati.",
+"say": "Ra-iif jadi wira yang baik hati."
 },
 {
 "id": "ms_2a04cc4cd7be",
@@ -7566,16 +7800,40 @@
 "say": "Ra-iif usap bulu Oyen perlahan-lahan. Oyen suka dan berdengkur."
 },
 {
+"id": "ms_36a901b71777",
+"lang": "ms",
+"text": "Raja kecil yang rajin belajar!",
+"say": "Raja kecil yang rajin belajar!"
+},
+{
 "id": "ms_144ab507aded",
 "lang": "ms",
 "text": "Rama-rama",
 "say": "Rama-rama"
 },
 {
+"id": "ms_029dc18f2e16",
+"lang": "ms",
+"text": "Rawr! Kawan dinosaur Raef.",
+"say": "Rawr! Kawan dinosaur Ra-iif."
+},
+{
+"id": "ms_1ad5bca130f0",
+"lang": "ms",
+"text": "Rawrr! Dino besi yang baik.",
+"say": "Rawrr! Dino besi yang baik."
+},
+{
 "id": "ms_341a1782efe8",
 "lang": "ms",
 "text": "Ro, ti",
 "say": "Ro, ti"
+},
+{
+"id": "ms_761f5b184c56",
+"lang": "ms",
+"text": "Robot Dino",
+"say": "Robot Dino"
 },
 {
 "id": "ms_28d46798f95c",
@@ -7606,6 +7864,24 @@
 "lang": "ms",
 "text": "Rumah",
 "say": "Rumah"
+},
+{
+"id": "ms_0c1e82f6a583",
+"lang": "ms",
+"text": "Rumah Pokok",
+"say": "Rumah Pokok"
+},
+{
+"id": "ms_4f22aff86a4c",
+"lang": "ms",
+"text": "Rumah kecil di atas pokok!",
+"say": "Rumah kecil di atas pokok!"
+},
+{
+"id": "ms_c6340ddf5915",
+"lang": "ms",
+"text": "Rumah kecil untuk berkhemah.",
+"say": "Rumah kecil untuk berkhemah."
 },
 {
 "id": "ms_72ef5b73e26b",
@@ -7836,6 +8112,12 @@
 "say": "Sekolah Ra-iif"
 },
 {
+"id": "ms_705b6eb88f36",
+"lang": "ms",
+"text": "Selam ke dasar laut, jumpa ikan!",
+"say": "Selam ke dasar laut, jumpa ikan!"
+},
+{
 "id": "ms_31edb3420986",
 "lang": "ms",
 "text": "Selamat",
@@ -7860,6 +8142,12 @@
 "say": "Semua"
 },
 {
+"id": "ms_5ba14a241d41",
+"lang": "ms",
+"text": "Semua hadiah",
+"say": "Semua hadiah"
+},
+{
 "id": "ms_c45cbc36f96e",
 "lang": "ms",
 "text": "Semut itu besar.",
@@ -7870,6 +8158,18 @@
 "lang": "ms",
 "text": "Semut itu kecil.",
 "say": "Semut itu kecil."
+},
+{
+"id": "ms_c2a2ea103157",
+"lang": "ms",
+"text": "Semut kecil nampak besar!",
+"say": "Semut kecil nampak besar!"
+},
+{
+"id": "ms_2d10fee7cb97",
+"lang": "ms",
+"text": "Senyum! Klik!",
+"say": "Senyum! Klik!"
 },
 {
 "id": "ms_da4bad2b321e",
@@ -7912,6 +8212,12 @@
 "lang": "ms",
 "text": "Setia Eco Garden",
 "say": "Setia Eco Garden"
+},
+{
+"id": "ms_8a1fca8db45e",
+"lang": "ms",
+"text": "Setiap langkah, kasut ini menyala!",
+"say": "Setiap langkah, kasut ini menyala!"
 },
 {
 "id": "ms_a50ddf926261",
@@ -8346,6 +8652,12 @@
 "say": "Suku kata mana yang hilang Pilih yang betul!"
 },
 {
+"id": "ms_c43f514109d6",
+"lang": "ms",
+"text": "Suluh jalan bila malam gelap.",
+"say": "Suluh jalan bila malam gelap."
+},
+{
 "id": "ms_568199e23835",
 "lang": "ms",
 "text": "Susa",
@@ -8548,6 +8860,12 @@
 "lang": "ms",
 "text": "Te, lur",
 "say": "Te, lur"
+},
+{
+"id": "ms_a37a21d9c7b7",
+"lang": "ms",
+"text": "Teddy Bear",
+"say": "Teddy Bear"
 },
 {
 "id": "ms_848122b063b9",
@@ -8970,10 +9288,22 @@
 "say": "Teksi"
 },
 {
+"id": "ms_d07d4e799669",
+"lang": "ms",
+"text": "Teleskop",
+"say": "Teleskop"
+},
+{
 "id": "ms_1455ff85d3e2",
 "lang": "ms",
 "text": "Telur",
 "say": "Telur"
+},
+{
+"id": "ms_701b2e49b18a",
+"lang": "ms",
+"text": "Telur Dinosaur",
+"say": "Telur Dinosaur"
 },
 {
 "id": "ms_08ac58b8e65d",
@@ -9064,6 +9394,24 @@
 "lang": "ms",
 "text": "Tempat baru dibuka! Setia Eco Garden",
 "say": "Tempat baru dibuka! Setia Eco Garden"
+},
+{
+"id": "ms_acc1d0682682",
+"lang": "ms",
+"text": "Tendang dan masukkan gol!",
+"say": "Tendang dan masukkan gol!"
+},
+{
+"id": "ms_c5e5b57626aa",
+"lang": "ms",
+"text": "Terbang tinggi atas awan!",
+"say": "Terbang tinggi atas awan!"
+},
+{
+"id": "ms_f6b4ccc3c4cd",
+"lang": "ms",
+"text": "Terbang tinggi bila angin bertiup!",
+"say": "Terbang tinggi bila angin bertiup!"
 },
 {
 "id": "ms_00f397d5399e",
@@ -9168,6 +9516,12 @@
 "say": "Ting"
 },
 {
+"id": "ms_668c8e8271ad",
+"lang": "ms",
+"text": "Ting, ting, ting! Bunyi pelangi.",
+"say": "Ting, ting, ting! Bunyi pelangi."
+},
+{
 "id": "ms_403a8f96eafa",
 "lang": "ms",
 "text": "Tinggi",
@@ -9186,10 +9540,22 @@
 "say": "Titu"
 },
 {
+"id": "ms_85963a1cb8d5",
+"lang": "ms",
+"text": "Tiup perlahan, buih pun terbang.",
+"say": "Tiup perlahan, buih pun terbang."
+},
+{
 "id": "ms_4207ebb5c131",
 "lang": "ms",
 "text": "To, pi",
 "say": "To, pi"
+},
+{
+"id": "ms_9af98f48ca84",
+"lang": "ms",
+"text": "Tolak dan meluncur di taman.",
+"say": "Tolak dan meluncur di taman."
 },
 {
 "id": "ms_af333fd7889e",
@@ -9324,6 +9690,12 @@
 "say": "Topi Penjelajah"
 },
 {
+"id": "ms_912552203bd9",
+"lang": "ms",
+"text": "Topi ini lindungi Raef dari panas.",
+"say": "Topi ini lindungi Ra-iif dari panas."
+},
+{
 "id": "ms_ec829d7b30e4",
 "lang": "ms",
 "text": "Trak Bomba",
@@ -9334,6 +9706,12 @@
 "lang": "ms",
 "text": "Traktor",
 "say": "Traktor"
+},
+{
+"id": "ms_ef345e6354be",
+"lang": "ms",
+"text": "Trampolin",
+"say": "Trampolin"
 },
 {
 "id": "ms_561d85e178ef",
@@ -9364,6 +9742,12 @@
 "lang": "ms",
 "text": "Turki",
 "say": "Turki"
+},
+{
+"id": "ms_ec0449429a6d",
+"lang": "ms",
+"text": "Turun, naik, turun, naik!",
+"say": "Turun, naik, turun, naik!"
 },
 {
 "id": "ms_277c48a7229e",
@@ -9462,10 +9846,430 @@
 "say": "Vroom! Angin bertiup. Seronoknya!"
 },
 {
+"id": "ms_80456a1f6fa7",
+"lang": "ms",
+"text": "Vroom! Kereta paling laju.",
+"say": "Vroom! Kereta paling laju."
+},
+{
 "id": "ms_45506ebdad6f",
 "lang": "ms",
 "text": "W",
 "say": "W"
+},
+{
+"id": "ms_b8e6ccc6927b",
+"lang": "ms",
+"text": "Wah! Ambulans!",
+"say": "Wah! Ambulans!"
+},
+{
+"id": "ms_b54fd715b11a",
+"lang": "ms",
+"text": "Wah! Baldi Pasir!",
+"say": "Wah! Baldi Pasir!"
+},
+{
+"id": "ms_b98545b963d9",
+"lang": "ms",
+"text": "Wah! Basikal!",
+"say": "Wah! Basikal!"
+},
+{
+"id": "ms_695e1aca0070",
+"lang": "ms",
+"text": "Wah! Beg Sekolah Roket!",
+"say": "Wah! Beg Sekolah Roket!"
+},
+{
+"id": "ms_313256c95e97",
+"lang": "ms",
+"text": "Wah! Bekas Makanan!",
+"say": "Wah! Bekas Makanan!"
+},
+{
+"id": "ms_b275030f4c10",
+"lang": "ms",
+"text": "Wah! Belon Udara Panas!",
+"say": "Wah! Belon Udara Panas!"
+},
+{
+"id": "ms_47cc4d4c0dac",
+"lang": "ms",
+"text": "Wah! Bola Keranjang!",
+"say": "Wah! Bola Keranjang!"
+},
+{
+"id": "ms_d3b06c129d62",
+"lang": "ms",
+"text": "Wah! Bola Sepak!",
+"say": "Wah! Bola Sepak!"
+},
+{
+"id": "ms_dda2b5042b41",
+"lang": "ms",
+"text": "Wah! Bot Layar!",
+"say": "Wah! Bot Layar!"
+},
+{
+"id": "ms_e3a0209a2f1c",
+"lang": "ms",
+"text": "Wah! Botol Air!",
+"say": "Wah! Botol Air!"
+},
+{
+"id": "ms_0bc93b5f671a",
+"lang": "ms",
+"text": "Wah! Buaian!",
+"say": "Wah! Buaian!"
+},
+{
+"id": "ms_010a87131dd9",
+"lang": "ms",
+"text": "Wah! Buku Cerita!",
+"say": "Wah! Buku Cerita!"
+},
+{
+"id": "ms_6f18e2cabe58",
+"lang": "ms",
+"text": "Wah! Cermin Mata Hitam!",
+"say": "Wah! Cermin Mata Hitam!"
+},
+{
+"id": "ms_4f6dc7c7beae",
+"lang": "ms",
+"text": "Wah! Dram Mainan!",
+"say": "Wah! Dram Mainan!"
+},
+{
+"id": "ms_32c3f0b1095b",
+"lang": "ms",
+"text": "Wah! Dron!",
+"say": "Wah! Dron!"
+},
+{
+"id": "ms_330d8cdfcc82",
+"lang": "ms",
+"text": "Wah! Gelang Bintang!",
+"say": "Wah! Gelang Bintang!"
+},
+{
+"id": "ms_e4788220df35",
+"lang": "ms",
+"text": "Wah! Gelongsor!",
+"say": "Wah! Gelongsor!"
+},
+{
+"id": "ms_08caa4bc7065",
+"lang": "ms",
+"text": "Wah! Gelung Hula!",
+"say": "Wah! Gelung Hula!"
+},
+{
+"id": "ms_f2d1737232ce",
+"lang": "ms",
+"text": "Wah! Gitar Kecil!",
+"say": "Wah! Gitar Kecil!"
+},
+{
+"id": "ms_98de0820f0a2",
+"lang": "ms",
+"text": "Wah! Glob Dunia!",
+"say": "Wah! Glob Dunia!"
+},
+{
+"id": "ms_5208f44e28b4",
+"lang": "ms",
+"text": "Wah! Go-kart!",
+"say": "Wah! Go-kart!"
+},
+{
+"id": "ms_dbc5da94c81d",
+"lang": "ms",
+"text": "Wah! Helikopter Mainan!",
+"say": "Wah! Helikopter Mainan!"
+},
+{
+"id": "ms_0cedaa02c786",
+"lang": "ms",
+"text": "Wah! Istana Lompat!",
+"say": "Wah! Istana Lompat!"
+},
+{
+"id": "ms_c6578efb1f38",
+"lang": "ms",
+"text": "Wah! Itik Getah!",
+"say": "Wah! Itik Getah!"
+},
+{
+"id": "ms_87ab1913e564",
+"lang": "ms",
+"text": "Wah! Jam Robot!",
+"say": "Wah! Jam Robot!"
+},
+{
+"id": "ms_bc2f3d27c4ac",
+"lang": "ms",
+"text": "Wah! Jentolak!",
+"say": "Wah! Jentolak!"
+},
+{
+"id": "ms_184ee77f9fe1",
+"lang": "ms",
+"text": "Wah! Jubah Wira!",
+"say": "Wah! Jubah Wira!"
+},
+{
+"id": "ms_f61b1269ae16",
+"lang": "ms",
+"text": "Wah! Kamera Mainan!",
+"say": "Wah! Kamera Mainan!"
+},
+{
+"id": "ms_8e9df0305364",
+"lang": "ms",
+"text": "Wah! Kanta Pembesar!",
+"say": "Wah! Kanta Pembesar!"
+},
+{
+"id": "ms_bce9690da55d",
+"lang": "ms",
+"text": "Wah! Kanvas Lukisan!",
+"say": "Wah! Kanvas Lukisan!"
+},
+{
+"id": "ms_0d56045f825e",
+"lang": "ms",
+"text": "Wah! Kapal Roket!",
+"say": "Wah! Kapal Roket!"
+},
+{
+"id": "ms_3f080ebce7d9",
+"lang": "ms",
+"text": "Wah! Kapal Selam!",
+"say": "Wah! Kapal Selam!"
+},
+{
+"id": "ms_36fa2ece53ff",
+"lang": "ms",
+"text": "Wah! Kapal Terbang!",
+"say": "Wah! Kapal Terbang!"
+},
+{
+"id": "ms_885524035864",
+"lang": "ms",
+"text": "Wah! Kasut Berlampu!",
+"say": "Wah! Kasut Berlampu!"
+},
+{
+"id": "ms_807c3db78c34",
+"lang": "ms",
+"text": "Wah! Kasut Roda!",
+"say": "Wah! Kasut Roda!"
+},
+{
+"id": "ms_762270a04edf",
+"lang": "ms",
+"text": "Wah! Kawan Robot!",
+"say": "Wah! Kawan Robot!"
+},
+{
+"id": "ms_27e816120cd7",
+"lang": "ms",
+"text": "Wah! Kereta Api Mainan!",
+"say": "Wah! Kereta Api Mainan!"
+},
+{
+"id": "ms_c6846b3883be",
+"lang": "ms",
+"text": "Wah! Kereta Lumba!",
+"say": "Wah! Kereta Lumba!"
+},
+{
+"id": "ms_429982bece40",
+"lang": "ms",
+"text": "Wah! Kereta Pandu!",
+"say": "Wah! Kereta Pandu!"
+},
+{
+"id": "ms_9325f03e7fbb",
+"lang": "ms",
+"text": "Wah! Kereta Polis!",
+"say": "Wah! Kereta Polis!"
+},
+{
+"id": "ms_e7c2b958b43f",
+"lang": "ms",
+"text": "Wah! Khemah!",
+"say": "Wah! Khemah!"
+},
+{
+"id": "ms_1f76f334b4b5",
+"lang": "ms",
+"text": "Wah! Kincir Kertas!",
+"say": "Wah! Kincir Kertas!"
+},
+{
+"id": "ms_5a7810da1a0d",
+"lang": "ms",
+"text": "Wah! Kotak Krayon!",
+"say": "Wah! Kotak Krayon!"
+},
+{
+"id": "ms_babb42eb651f",
+"lang": "ms",
+"text": "Wah! Kotak Pasir!",
+"say": "Wah! Kotak Pasir!"
+},
+{
+"id": "ms_69ac19f9d340",
+"lang": "ms",
+"text": "Wah! Kuda Pusing!",
+"say": "Wah! Kuda Pusing!"
+},
+{
+"id": "ms_5f2e225e6bb7",
+"lang": "ms",
+"text": "Wah! Lampu Suluh!",
+"say": "Wah! Lampu Suluh!"
+},
+{
+"id": "ms_a56088abb918",
+"lang": "ms",
+"text": "Wah! Layang-layang!",
+"say": "Wah! Layang-layang!"
+},
+{
+"id": "ms_606d8c37df5b",
+"lang": "ms",
+"text": "Wah! Mahkota Juara!",
+"say": "Wah! Mahkota Juara!"
+},
+{
+"id": "ms_b3bd7ed67b5b",
+"lang": "ms",
+"text": "Wah! Papan Selaju!",
+"say": "Wah! Papan Selaju!"
+},
+{
+"id": "ms_3c58881a327f",
+"lang": "ms",
+"text": "Wah! Patung Kucing!",
+"say": "Wah! Patung Kucing!"
+},
+{
+"id": "ms_4a3276ed0de0",
+"lang": "ms",
+"text": "Wah! Payung!",
+"say": "Wah! Payung!"
+},
+{
+"id": "ms_daf06155b38d",
+"lang": "ms",
+"text": "Wah! Peniup Buih!",
+"say": "Wah! Peniup Buih!"
+},
+{
+"id": "ms_691753ba8359",
+"lang": "ms",
+"text": "Wah! Pingat Emas!",
+"say": "Wah! Pingat Emas!"
+},
+{
+"id": "ms_3de8712bf0e1",
+"lang": "ms",
+"text": "Wah! Piring Terbang!",
+"say": "Wah! Piring Terbang!"
+},
+{
+"id": "ms_12367cc186b8",
+"lang": "ms",
+"text": "Wah! Robot Dino!",
+"say": "Wah! Robot Dino!"
+},
+{
+"id": "ms_efaa0efcae0e",
+"lang": "ms",
+"text": "Wah! Rumah Pokok!",
+"say": "Wah! Rumah Pokok!"
+},
+{
+"id": "ms_4941b6b9eb19",
+"lang": "ms",
+"text": "Wah! Skuter!",
+"say": "Wah! Skuter!"
+},
+{
+"id": "ms_a5864c60f7fd",
+"lang": "ms",
+"text": "Wah! T-Rex Toy!",
+"say": "Wah! T-Rex Toy!"
+},
+{
+"id": "ms_dab6dc529aea",
+"lang": "ms",
+"text": "Wah! Teddy Bear!",
+"say": "Wah! Teddy Bear!"
+},
+{
+"id": "ms_feb5e3470d47",
+"lang": "ms",
+"text": "Wah! Teleskop!",
+"say": "Wah! Teleskop!"
+},
+{
+"id": "ms_2fe38f900706",
+"lang": "ms",
+"text": "Wah! Telur Dinosaur!",
+"say": "Wah! Telur Dinosaur!"
+},
+{
+"id": "ms_95c5a2ac61b6",
+"lang": "ms",
+"text": "Wah! Teropong!",
+"say": "Wah! Teropong!"
+},
+{
+"id": "ms_a52a8c50d678",
+"lang": "ms",
+"text": "Wah! Topi Penjelajah!",
+"say": "Wah! Topi Penjelajah!"
+},
+{
+"id": "ms_71e18de8bc76",
+"lang": "ms",
+"text": "Wah! Trak Bomba!",
+"say": "Wah! Trak Bomba!"
+},
+{
+"id": "ms_d8e89b560460",
+"lang": "ms",
+"text": "Wah! Trampolin!",
+"say": "Wah! Trampolin!"
+},
+{
+"id": "ms_3bd6de61f940",
+"lang": "ms",
+"text": "Wah! Trofi Juara!",
+"say": "Wah! Trofi Juara!"
+},
+{
+"id": "ms_4dfacdf568aa",
+"lang": "ms",
+"text": "Wah! Walkie-talkie!",
+"say": "Wah! Walkie-talkie!"
+},
+{
+"id": "ms_03f31c3b8b48",
+"lang": "ms",
+"text": "Wah! Yo-yo!",
+"say": "Wah! Yo-yo!"
+},
+{
+"id": "ms_bf8469fab67a",
+"lang": "ms",
+"text": "Wah! Zilofon!",
+"say": "Wah! Zilofon!"
 },
 {
 "id": "ms_fd1917341972",
@@ -9480,10 +10284,22 @@
 "say": "Waktu rehat! Ra-iif main bola."
 },
 {
+"id": "ms_7dccf9c612bc",
+"lang": "ms",
+"text": "Walkie-talkie",
+"say": "Walkie-talkie"
+},
+{
 "id": "ms_3bf36fccef30",
 "lang": "ms",
 "text": "Warna apa ini",
 "say": "Warna apa ini"
+},
+{
+"id": "ms_e113b454d12f",
+"lang": "ms",
+"text": "Warnakan gambar yang cantik.",
+"say": "Warnakan gambar yang cantik."
 },
 {
 "id": "ms_5931bf1dd326",
@@ -9684,6 +10500,12 @@
 "say": "Wiii"
 },
 {
+"id": "ms_73ba8f08f3d0",
+"lang": "ms",
+"text": "Wiu wiu! Polis jaga keselamatan.",
+"say": "Wiu wiu! Polis jaga keselamatan."
+},
+{
 "id": "ms_5b2cc9022c7b",
 "lang": "ms",
 "text": "Ya",
@@ -9694,6 +10516,18 @@
 "lang": "ms",
 "text": "Yang mana bintang yang memberi kita cahaya",
 "say": "Yang mana bintang yang memberi kita cahaya"
+},
+{
+"id": "ms_08a642d7de8b",
+"lang": "ms",
+"text": "Yo-yo",
+"say": "Yo-yo"
+},
+{
+"id": "ms_dcd8938d4af3",
+"lang": "ms",
+"text": "Zilofon",
+"say": "Zilofon"
 },
 {
 "id": "ms_9e28e1718d86",
@@ -14412,16 +15246,16 @@
 "say": "❌ Bukan hidup"
 },
 {
-"id": "ms_a892c45920ba",
+"id": "ms_3d16d6e94f9e",
 "lang": "ms",
-"text": "🎁 Pilih 1 hadiah!",
-"say": "🎁 Pilih satu hadiah!"
+"text": "⭐⭐   🎁  Main dan baca untuk kumpul bintang!",
+"say": "⭐⭐ 🎁 Main dan baca untuk kumpul bintang!"
 },
 {
-"id": "ms_df450845d93d",
+"id": "ms_3fa1610bf594",
 "lang": "ms",
-"text": "🏆 Koleksi Raef",
-"say": "🏆 Koleksi Ra-iif"
+"text": "🎁  Hadiah untuk tempat ini akan datang!",
+"say": "🎁 Hadiah untuk tempat ini akan datang!"
 },
 {
 "id": "en_f1d16ccdb278",
@@ -14488,18 +15322,6 @@
 "lang": "en",
 "text": "1 books",
 "say": "one books"
-},
-{
-"id": "en_c4d286b5bec0",
-"lang": "en",
-"text": "1 more books to get a gift!",
-"say": "one more books to get a gift!"
-},
-{
-"id": "en_8ad424eda006",
-"lang": "en",
-"text": "1 more to get a gift!",
-"say": "one more to get a gift!"
 },
 {
 "id": "en_d76bdb994143",
@@ -14586,18 +15408,6 @@
 "say": "ten minus nine"
 },
 {
-"id": "en_55db795bbeff",
-"lang": "en",
-"text": "10 more books to get a gift!",
-"say": "ten more books to get a gift!"
-},
-{
-"id": "en_9f29616234e3",
-"lang": "en",
-"text": "10 more to get a gift!",
-"say": "ten more to get a gift!"
-},
-{
 "id": "en_3d58f6682870",
 "lang": "en",
 "text": "10 o'clock",
@@ -14664,18 +15474,6 @@
 "say": "eleven books"
 },
 {
-"id": "en_e77b0034155d",
-"lang": "en",
-"text": "11 more books to get a gift!",
-"say": "eleven more books to get a gift!"
-},
-{
-"id": "en_f32b58944fec",
-"lang": "en",
-"text": "11 more to get a gift!",
-"say": "eleven more to get a gift!"
-},
-{
 "id": "en_d77bd6033681",
 "lang": "en",
 "text": "11 o'clock",
@@ -14716,18 +15514,6 @@
 "lang": "en",
 "text": "12 books",
 "say": "twelve books"
-},
-{
-"id": "en_4a3282e2febc",
-"lang": "en",
-"text": "12 more books to get a gift!",
-"say": "twelve more books to get a gift!"
-},
-{
-"id": "en_30ac8fb77786",
-"lang": "en",
-"text": "12 more to get a gift!",
-"say": "twelve more to get a gift!"
 },
 {
 "id": "en_03657d3ef42e",
@@ -14916,18 +15702,6 @@
 "say": "two books"
 },
 {
-"id": "en_0c676ab9b3e1",
-"lang": "en",
-"text": "2 more books to get a gift!",
-"say": "two more books to get a gift!"
-},
-{
-"id": "en_7334d981803b",
-"lang": "en",
-"text": "2 more to get a gift!",
-"say": "two more to get a gift!"
-},
-{
 "id": "en_b8b9cfff424d",
 "lang": "en",
 "text": "2 o'clock",
@@ -15084,18 +15858,6 @@
 "say": "three minus two"
 },
 {
-"id": "en_4b5e7d2acc1d",
-"lang": "en",
-"text": "3 more books to get a gift!",
-"say": "three more books to get a gift!"
-},
-{
-"id": "en_c0146e7e61fa",
-"lang": "en",
-"text": "3 more to get a gift!",
-"say": "three more to get a gift!"
-},
-{
 "id": "en_aeae8c4092dc",
 "lang": "en",
 "text": "3 o'clock",
@@ -15144,6 +15906,12 @@
 "say": "three take away two"
 },
 {
+"id": "en_d4ec68adc939",
+"lang": "en",
+"text": "3, 2, 1... off to the moon!",
+"say": "three, two, one... off to the moon!"
+},
+{
 "id": "en_62fdad96c2ad",
 "lang": "en",
 "text": "30",
@@ -15190,18 +15958,6 @@
 "lang": "en",
 "text": "4 minus 3",
 "say": "four minus three"
-},
-{
-"id": "en_133b6b73ca84",
-"lang": "en",
-"text": "4 more books to get a gift!",
-"say": "four more books to get a gift!"
-},
-{
-"id": "en_93cfc0b88893",
-"lang": "en",
-"text": "4 more to get a gift!",
-"say": "four more to get a gift!"
 },
 {
 "id": "en_75f6e0374c6f",
@@ -15292,18 +16048,6 @@
 "lang": "en",
 "text": "5 minus 4",
 "say": "five minus four"
-},
-{
-"id": "en_b08d689bdb51",
-"lang": "en",
-"text": "5 more books to get a gift!",
-"say": "five more books to get a gift!"
-},
-{
-"id": "en_ce8e410d95a7",
-"lang": "en",
-"text": "5 more to get a gift!",
-"say": "five more to get a gift!"
 },
 {
 "id": "en_96b5818b49a2",
@@ -15418,18 +16162,6 @@
 "lang": "en",
 "text": "6 minus 5",
 "say": "six minus five"
-},
-{
-"id": "en_b7ff190948e2",
-"lang": "en",
-"text": "6 more books to get a gift!",
-"say": "six more books to get a gift!"
-},
-{
-"id": "en_f09591d17c35",
-"lang": "en",
-"text": "6 more to get a gift!",
-"say": "six more to get a gift!"
 },
 {
 "id": "en_d110914a83fb",
@@ -15576,18 +16308,6 @@
 "say": "seven minus five"
 },
 {
-"id": "en_f9784b8aa8f2",
-"lang": "en",
-"text": "7 more books to get a gift!",
-"say": "seven more books to get a gift!"
-},
-{
-"id": "en_6a6e33563814",
-"lang": "en",
-"text": "7 more to get a gift!",
-"say": "seven more to get a gift!"
-},
-{
 "id": "en_d78fa1103e8b",
 "lang": "en",
 "text": "7 o'clock",
@@ -15676,18 +16396,6 @@
 "lang": "en",
 "text": "8 minus 7",
 "say": "eight minus seven"
-},
-{
-"id": "en_fbb075ecac0e",
-"lang": "en",
-"text": "8 more books to get a gift!",
-"say": "eight more books to get a gift!"
-},
-{
-"id": "en_b4ca7c429420",
-"lang": "en",
-"text": "8 more to get a gift!",
-"say": "eight more to get a gift!"
 },
 {
 "id": "en_075f2bc08012",
@@ -15786,18 +16494,6 @@
 "say": "nine minus three"
 },
 {
-"id": "en_f67bb02e8a88",
-"lang": "en",
-"text": "9 more books to get a gift!",
-"say": "nine more books to get a gift!"
-},
-{
-"id": "en_df531e7e9a66",
-"lang": "en",
-"text": "9 more to get a gift!",
-"say": "nine more to get a gift!"
-},
-{
 "id": "en_c271f07bf609",
 "lang": "en",
 "text": "9 o'clock",
@@ -15858,6 +16554,12 @@
 "say": "A"
 },
 {
+"id": "en_9f803485bc47",
+"lang": "en",
+"text": "A bag for Raef's books and pencils.",
+"say": "A bag for Ra-iif's books and pencils."
+},
+{
 "id": "en_755828ee8009",
 "lang": "en",
 "text": "A dog runs fast.",
@@ -15888,6 +16590,48 @@
 "say": "A light rain starts to fall. Papa opens a big umbrella."
 },
 {
+"id": "en_31e42c4f1a14",
+"lang": "en",
+"text": "A little house for camping.",
+"say": "A little house for camping."
+},
+{
+"id": "en_613af6feb133",
+"lang": "en",
+"text": "A little house up in a tree!",
+"say": "A little house up in a tree!"
+},
+{
+"id": "en_48b2dc954beb",
+"lang": "en",
+"text": "A little king who loves to learn!",
+"say": "A little king who loves to learn!"
+},
+{
+"id": "en_abe99aae92d9",
+"lang": "en",
+"text": "A medal for working so hard.",
+"say": "A medal for working so hard."
+},
+{
+"id": "en_e08782b73964",
+"lang": "en",
+"text": "A robot friend who loves to dance.",
+"say": "A robot friend who loves to dance."
+},
+{
+"id": "en_9bd00bea2fb7",
+"lang": "en",
+"text": "A soft band for a strong arm.",
+"say": "A soft band for a strong arm."
+},
+{
+"id": "en_bce1905b5fc3",
+"lang": "en",
+"text": "A soft friend to hug.",
+"say": "A soft friend to hug."
+},
+{
 "id": "en_f99bb39718c3",
 "lang": "en",
 "text": "A squid has many what",
@@ -15904,12 +16648,6 @@
 "lang": "en",
 "text": "Abu",
 "say": "Abu"
-},
-{
-"id": "en_98ae3b600702",
-"lang": "en",
-"text": "Added to Raef's collection!",
-"say": "Added to Ra-iif's collection!"
 },
 {
 "id": "en_6dc99012e02d",
@@ -15952,6 +16690,12 @@
 "lang": "en",
 "text": "All",
 "say": "All"
+},
+{
+"id": "en_8eba2a2f467c",
+"lang": "en",
+"text": "All gifts",
+"say": "All gifts"
 },
 {
 "id": "en_c8fd5631ef9e",
@@ -16062,120 +16806,6 @@
 "say": "Awesome!"
 },
 {
-"id": "en_05a278cafdfe",
-"lang": "en",
-"text": "Awesome! Bicycle!",
-"say": "Awesome! Bicycle!"
-},
-{
-"id": "en_75cb189fda91",
-"lang": "en",
-"text": "Awesome! Binoculars!",
-"say": "Awesome! Binoculars!"
-},
-{
-"id": "en_a3adca446836",
-"lang": "en",
-"text": "Awesome! Camping Tent!",
-"say": "Awesome! Camping Tent!"
-},
-{
-"id": "en_b45047ed74ba",
-"lang": "en",
-"text": "Awesome! Cool Sunglasses!",
-"say": "Awesome! Cool Sunglasses!"
-},
-{
-"id": "en_771be844df3f",
-"lang": "en",
-"text": "Awesome! Explorer Cap!",
-"say": "Awesome! Explorer Cap!"
-},
-{
-"id": "en_f8fe06f2a082",
-"lang": "en",
-"text": "Awesome! Fire Truck!",
-"say": "Awesome! Fire Truck!"
-},
-{
-"id": "en_bc1abd990fad",
-"lang": "en",
-"text": "Awesome! Kick Scooter!",
-"say": "Awesome! Kick Scooter!"
-},
-{
-"id": "en_b02d1b28f46b",
-"lang": "en",
-"text": "Awesome! Light-up Sneakers!",
-"say": "Awesome! Light-up Sneakers!"
-},
-{
-"id": "en_461e16577d6f",
-"lang": "en",
-"text": "Awesome! Mini Basketball!",
-"say": "Awesome! Mini Basketball!"
-},
-{
-"id": "en_4bda973cc52f",
-"lang": "en",
-"text": "Awesome! Night Flashlight!",
-"say": "Awesome! Night Flashlight!"
-},
-{
-"id": "en_805edd9d1095",
-"lang": "en",
-"text": "Awesome! Race Car!",
-"say": "Awesome! Race Car!"
-},
-{
-"id": "en_ca5091afd6b6",
-"lang": "en",
-"text": "Awesome! Robot Buddy!",
-"say": "Awesome! Robot Buddy!"
-},
-{
-"id": "en_3022a36b13a9",
-"lang": "en",
-"text": "Awesome! Robot Watch!",
-"say": "Awesome! Robot Watch!"
-},
-{
-"id": "en_a7edd67378e9",
-"lang": "en",
-"text": "Awesome! Rocket School Bag!",
-"say": "Awesome! Rocket School Bag!"
-},
-{
-"id": "en_d72e1a387810",
-"lang": "en",
-"text": "Awesome! Rocket Ship!",
-"say": "Awesome! Rocket Ship!"
-},
-{
-"id": "en_8e731feb7779",
-"lang": "en",
-"text": "Awesome! Star Trophy!",
-"say": "Awesome! Star Trophy!"
-},
-{
-"id": "en_4dfce49e891b",
-"lang": "en",
-"text": "Awesome! Superhero Cape!",
-"say": "Awesome! Superhero Cape!"
-},
-{
-"id": "en_b04dd349659d",
-"lang": "en",
-"text": "Awesome! T-Rex Toy!",
-"say": "Awesome! T-Rex Toy!"
-},
-{
-"id": "en_f7ed522d278f",
-"lang": "en",
-"text": "Awesome! Water Bottle!",
-"say": "Awesome! Water Bottle!"
-},
-{
 "id": "en_9f2edafd30d8",
 "lang": "en",
 "text": "B",
@@ -16260,6 +16890,18 @@
 "say": "Bird"
 },
 {
+"id": "en_4e12293f9784",
+"lang": "en",
+"text": "Blades spin, up to the sky!",
+"say": "Blades spin, up to the sky!"
+},
+{
+"id": "en_96b01768291d",
+"lang": "en",
+"text": "Blow softly and bubbles float away.",
+"say": "Blow softly and bubbles float away."
+},
+{
 "id": "en_db7461ff5773",
 "lang": "en",
 "text": "Blub",
@@ -16282,6 +16924,24 @@
 "lang": "en",
 "text": "Books in this language are coming soon!",
 "say": "Books in this language are coming soon!"
+},
+{
+"id": "en_e7ea87e670b6",
+"lang": "en",
+"text": "Boom, boom, boom! Let's make music.",
+"say": "Boom, boom, boom! Let's make music."
+},
+{
+"id": "en_6c473208d9ef",
+"lang": "en",
+"text": "Bounce, bounce, into the hoop!",
+"say": "Bounce, bounce, into the hoop!"
+},
+{
+"id": "en_a75b357a78cf",
+"lang": "en",
+"text": "Bouncy Castle",
+"say": "Bouncy Castle"
 },
 {
 "id": "en_ccb45547e42b",
@@ -16330,6 +16990,12 @@
 "lang": "en",
 "text": "Brushing teeth",
 "say": "Brushing teeth"
+},
+{
+"id": "en_82f3bc9382a4",
+"lang": "en",
+"text": "Bubble Wand",
+"say": "Bubble Wand"
 },
 {
 "id": "en_883742cd3ba3",
@@ -16398,6 +17064,12 @@
 "say": "Car"
 },
 {
+"id": "en_c7b937ec54f3",
+"lang": "en",
+"text": "Carousel",
+"say": "Carousel"
+},
+{
 "id": "en_dcc81603508b",
 "lang": "en",
 "text": "Cat",
@@ -16408,6 +17080,18 @@
 "lang": "en",
 "text": "Chair",
 "say": "Chair"
+},
+{
+"id": "en_196d4369ede2",
+"lang": "en",
+"text": "Champion Crown",
+"say": "Champion Crown"
+},
+{
+"id": "en_c46c7cb1c095",
+"lang": "en",
+"text": "Champion! Raef learned so much.",
+"say": "Champion! Ra-iif learned so much."
 },
 {
 "id": "en_390ce8bbe747",
@@ -16428,10 +17112,22 @@
 "say": "Choo"
 },
 {
+"id": "en_59640dafffe2",
+"lang": "en",
+"text": "Choo choo! Here comes the train.",
+"say": "Choo choo! Here comes the train."
+},
+{
 "id": "en_61d36968a7ab",
 "lang": "en",
 "text": "Click",
 "say": "Click"
+},
+{
+"id": "en_3f8db21f66f5",
+"lang": "en",
+"text": "Climb up and wheee down!",
+"say": "Climb up and wheee down!"
 },
 {
 "id": "en_5c10a351f921",
@@ -16680,6 +17376,18 @@
 "say": "Collect nine more stars to open this place!"
 },
 {
+"id": "en_018c03526c6e",
+"lang": "en",
+"text": "Collect stars to get this gift!",
+"say": "Collect stars to get this gift!"
+},
+{
+"id": "en_efcca2e196b8",
+"lang": "en",
+"text": "Colour a pretty picture.",
+"say": "Colour a pretty picture."
+},
+{
 "id": "en_8e71918e5784",
 "lang": "en",
 "text": "Colouring",
@@ -16720,6 +17428,18 @@
 "lang": "en",
 "text": "Crab",
 "say": "Crab"
+},
+{
+"id": "en_6164bbe344c2",
+"lang": "en",
+"text": "Crack! A baby dino hatches.",
+"say": "Crack! A baby dino hatches."
+},
+{
+"id": "en_85c18a68e381",
+"lang": "en",
+"text": "Crayon Box",
+"say": "Crayon Box"
 },
 {
 "id": "en_c2e16c080ab8",
@@ -16770,16 +17490,64 @@
 "say": "Delicious"
 },
 {
+"id": "en_e0449581e270",
+"lang": "en",
+"text": "Dig, dig in the soft sand.",
+"say": "Dig, dig in the soft sand."
+},
+{
+"id": "en_3abec488fda4",
+"lang": "en",
+"text": "Digger",
+"say": "Digger"
+},
+{
 "id": "en_2668045ff8f2",
 "lang": "en",
 "text": "Ding",
 "say": "Ding"
 },
 {
+"id": "en_10431ad505b0",
+"lang": "en",
+"text": "Dino Egg",
+"say": "Dino Egg"
+},
+{
+"id": "en_435c99351603",
+"lang": "en",
+"text": "Dino Robot",
+"say": "Dino Robot"
+},
+{
+"id": "en_9eedb3f7878f",
+"lang": "en",
+"text": "Dive deep and meet the fish!",
+"say": "Dive deep and meet the fish!"
+},
+{
 "id": "en_1c93bf47a5c6",
 "lang": "en",
 "text": "Dolphin",
 "say": "Dolphin"
+},
+{
+"id": "en_dade18ea3862",
+"lang": "en",
+"text": "Down and up, down and up!",
+"say": "Down and up, down and up!"
+},
+{
+"id": "en_7bfe5752570c",
+"lang": "en",
+"text": "Drink water to stay strong at play.",
+"say": "Drink water to stay strong at play."
+},
+{
+"id": "en_d5af665ce77e",
+"lang": "en",
+"text": "Drone",
+"say": "Drone"
 },
 {
 "id": "en_8b0e69e7c9ad",
@@ -16804,12 +17572,6 @@
 "lang": "en",
 "text": "Early in the morning, Papa takes Raef to the wet market.",
 "say": "Early in the morning, Papa takes Ra-iif to the wet market."
-},
-{
-"id": "en_39bc2709bf1b",
-"lang": "en",
-"text": "Earn stars to collect stickers!",
-"say": "Earn stars to collect stickers!"
 },
 {
 "id": "en_94314cb61a29",
@@ -16842,6 +17604,12 @@
 "say": "Europe"
 },
 {
+"id": "en_ecf06a1c2f88",
+"lang": "en",
+"text": "Every step makes them light up!",
+"say": "Every step makes them light up!"
+},
+{
 "id": "en_52ac1ac16b46",
 "lang": "en",
 "text": "Everyone",
@@ -16870,6 +17638,12 @@
 "lang": "en",
 "text": "Final stop: Kuala Lumpur! Do the tests and earn your First Year Kindergarten certificate.",
 "say": "Final stop: Kuala Lumpur! Do the tests and earn your First Year Kindergarten certificate."
+},
+{
+"id": "en_807d4548c071",
+"lang": "en",
+"text": "Find Malaysia on the world!",
+"say": "Find Malaysia on the world!"
 },
 {
 "id": "en_b4f35326dc5b",
@@ -17352,10 +18126,34 @@
 "say": "Fish"
 },
 {
+"id": "en_ef5bb9b24182",
+"lang": "en",
+"text": "Flies high when the wind blows!",
+"say": "Flies high when the wind blows!"
+},
+{
+"id": "en_f04e616ec106",
+"lang": "en",
+"text": "Float up high and see it all!",
+"say": "Float up high and see it all!"
+},
+{
 "id": "en_75cc3f157888",
 "lang": "en",
 "text": "Flower Garden",
 "say": "Flower Garden"
+},
+{
+"id": "en_0c6ad4ca9874",
+"lang": "en",
+"text": "Fly high above the clouds!",
+"say": "Fly high above the clouds!"
+},
+{
+"id": "en_d1a65e8db321",
+"lang": "en",
+"text": "Flying Saucer",
+"say": "Flying Saucer"
 },
 {
 "id": "en_adaf60b0bef1",
@@ -17430,22 +18228,28 @@
 "say": "Germany"
 },
 {
-"id": "en_9c6bde3008a9",
-"lang": "en",
-"text": "Gifts you skip come back later",
-"say": "Gifts you skip come back later"
-},
-{
 "id": "en_ea1ac60cd690",
 "lang": "en",
 "text": "Giraffe",
 "say": "Giraffe"
 },
 {
+"id": "en_e988bb350e0b",
+"lang": "en",
+"text": "Globe",
+"say": "Globe"
+},
+{
 "id": "en_d631dabe33e5",
 "lang": "en",
 "text": "Go",
 "say": "Go"
+},
+{
+"id": "en_60632b8d9597",
+"lang": "en",
+"text": "Go-kart",
+"say": "Go-kart"
 },
 {
 "id": "en_aa26bd5c73b0",
@@ -17464,6 +18268,12 @@
 "lang": "en",
 "text": "Going home",
 "say": "Going home"
+},
+{
+"id": "en_d0c8ac7e7923",
+"lang": "en",
+"text": "Gold Medal",
+"say": "Gold Medal"
 },
 {
 "id": "en_a7d9cbb3a128",
@@ -17622,6 +18432,18 @@
 "say": "Helicopter"
 },
 {
+"id": "en_af3f20b521ea",
+"lang": "en",
+"text": "Hello, friend from space!",
+"say": "Hello, friend from space!"
+},
+{
+"id": "en_bcee664fd0a4",
+"lang": "en",
+"text": "Hello, hello! Can you hear me",
+"say": "Hello, hello! Can you hear me"
+},
+{
 "id": "en_b2d6ce107ce9",
 "lang": "en",
 "text": "Help Raef find Grandma!",
@@ -17730,6 +18552,12 @@
 "say": "Help Ra-iif find the train!"
 },
 {
+"id": "en_08818ef342f4",
+"lang": "en",
+"text": "Hi! I'm Raef!",
+"say": "Hi! I'm Ra-iif!"
+},
+{
 "id": "en_d2a5c60fd02d",
 "lang": "en",
 "text": "Hi! I'm Raef. This is my magic dinosaur backpack!",
@@ -17782,6 +18610,12 @@
 "lang": "en",
 "text": "Horse",
 "say": "Horse"
+},
+{
+"id": "en_28d40c6ec72a",
+"lang": "en",
+"text": "Hot Air Balloon",
+"say": "Hot Air Balloon"
 },
 {
 "id": "en_829845336c15",
@@ -17848,6 +18682,12 @@
 "lang": "en",
 "text": "How much money is this",
 "say": "How much money is this"
+},
+{
+"id": "en_37a772fd2bc9",
+"lang": "en",
+"text": "Hula Hoop",
+"say": "Hula Hoop"
 },
 {
 "id": "en_710fd56aa576",
@@ -18066,6 +18906,12 @@
 "say": "It"
 },
 {
+"id": "en_73567a135b30",
+"lang": "en",
+"text": "It flies and takes pictures.",
+"say": "It flies and takes pictures."
+},
+{
 "id": "en_fe921f6e7fb0",
 "lang": "en",
 "text": "It is a beautiful dress.",
@@ -18174,6 +19020,18 @@
 "say": "Join the syllables. Pick the right word!"
 },
 {
+"id": "en_ff19e77ef586",
+"lang": "en",
+"text": "Jump, jump, boing boing!",
+"say": "Jump, jump, boing boing!"
+},
+{
+"id": "en_e1d130b2e859",
+"lang": "en",
+"text": "Jump, jump, higher and higher!",
+"say": "Jump, jump, higher and higher!"
+},
+{
 "id": "en_981e8131c201",
 "lang": "en",
 "text": "Jupiter",
@@ -18222,10 +19080,22 @@
 "say": "Kick Scooter"
 },
 {
+"id": "en_df388e84aecc",
+"lang": "en",
+"text": "Kick it and score a goal!",
+"say": "Kick it and score a goal!"
+},
+{
 "id": "en_eadb96ed3482",
 "lang": "en",
 "text": "Kite",
 "say": "Kite"
+},
+{
+"id": "en_f7fe307b5932",
+"lang": "en",
+"text": "Kitty Plush",
+"say": "Kitty Plush"
 },
 {
 "id": "en_1bd83ac992ad",
@@ -18304,6 +19174,12 @@
 "lang": "en",
 "text": "Let's Write",
 "say": "Let's Write"
+},
+{
+"id": "en_0db26dd4d93d",
+"lang": "en",
+"text": "Let's build a sandcastle!",
+"say": "Let's build a sandcastle!"
 },
 {
 "id": "en_4c1db88c6929",
@@ -18822,6 +19698,12 @@
 "say": "Let's read a book!"
 },
 {
+"id": "en_5fb98b608cce",
+"lang": "en",
+"text": "Let's read a story before bed.",
+"say": "Let's read a story before bed."
+},
+{
 "id": "en_7d5a1cd09c0e",
 "lang": "en",
 "text": "Let's write!",
@@ -18906,6 +19788,12 @@
 "say": "Light-up Sneakers"
 },
 {
+"id": "en_c290d771b9e2",
+"lang": "en",
+"text": "Lights the way on a dark night.",
+"say": "Lights the way on a dark night."
+},
+{
 "id": "en_eea16d1bfd5d",
 "lang": "en",
 "text": "Lina",
@@ -18946,6 +19834,12 @@
 "lang": "en",
 "text": "Listen. Tap the right picture!",
 "say": "Listen. Tap the right picture!"
+},
+{
+"id": "en_59a26a34c303",
+"lang": "en",
+"text": "Little Guitar",
+"say": "Little Guitar"
 },
 {
 "id": "en_e19682b1661d",
@@ -19008,10 +19902,22 @@
 "say": "Lorry"
 },
 {
+"id": "en_1ac86c3b6dce",
+"lang": "en",
+"text": "Lunch Box",
+"say": "Lunch Box"
+},
+{
 "id": "en_671fb404ba1c",
 "lang": "en",
 "text": "M",
 "say": "M"
+},
+{
+"id": "en_559831443e0a",
+"lang": "en",
+"text": "Magnifying Glass",
+"say": "Magnifying Glass"
 },
 {
 "id": "en_5394d492ad52",
@@ -19098,6 +20004,12 @@
 "say": "Meow"
 },
 {
+"id": "en_2ee8d918f106",
+"lang": "en",
+"text": "Meow! A soft cute kitty.",
+"say": "Meow! A soft cute kitty."
+},
+{
 "id": "en_0d971450912a",
 "lang": "en",
 "text": "Mercury",
@@ -19180,6 +20092,12 @@
 "lang": "en",
 "text": "Nee-naw",
 "say": "Nee-naw"
+},
+{
+"id": "en_f99c81cb5d91",
+"lang": "en",
+"text": "Nee-naw! Here to help.",
+"say": "Nee-naw! Here to help."
 },
 {
 "id": "en_f493c2ec2d01",
@@ -19392,6 +20310,12 @@
 "say": "One"
 },
 {
+"id": "en_234a2c6567e9",
+"lang": "en",
+"text": "One more star for a gift!",
+"say": "One more star for a gift!"
+},
+{
 "id": "en_c87bd24c56b2",
 "lang": "en",
 "text": "Orangutan",
@@ -19444,6 +20368,12 @@
 "lang": "en",
 "text": "Pahang",
 "say": "Pahang"
+},
+{
+"id": "en_b0048e9930d1",
+"lang": "en",
+"text": "Painting Easel",
+"say": "Painting Easel"
 },
 {
 "id": "en_b97adb88ff41",
@@ -19536,6 +20466,12 @@
 "say": "Parrot"
 },
 {
+"id": "en_47e97fbbf34f",
+"lang": "en",
+"text": "Pedal, pedal, let's go for a ride!",
+"say": "Pedal, pedal, let's go for a ride!"
+},
+{
 "id": "en_ff4f88fda1ba",
 "lang": "en",
 "text": "Peek",
@@ -19590,6 +20526,12 @@
 "say": "Pick a book!"
 },
 {
+"id": "en_4311890ecc29",
+"lang": "en",
+"text": "Pick a gift box!",
+"say": "Pick a gift box!"
+},
+{
 "id": "en_c64dde805924",
 "lang": "en",
 "text": "Pick a gift!",
@@ -19606,12 +20548,6 @@
 "lang": "en",
 "text": "Pick a picture!",
 "say": "Pick a picture!"
-},
-{
-"id": "en_f8b1267a8f87",
-"lang": "en",
-"text": "Pick one gift!",
-"say": "Pick one gift!"
 },
 {
 "id": "en_3d99e9acf50e",
@@ -19678,6 +20614,12 @@
 "lang": "en",
 "text": "Pineapple",
 "say": "Pineapple"
+},
+{
+"id": "en_efd6f0952b0c",
+"lang": "en",
+"text": "Pinwheel",
+"say": "Pinwheel"
 },
 {
 "id": "en_6cf6b47d4177",
@@ -19758,6 +20700,12 @@
 "say": "Playroom six"
 },
 {
+"id": "en_992e3fd65f3c",
+"lang": "en",
+"text": "Police Car",
+"say": "Police Car"
+},
+{
 "id": "en_453a65b80e66",
 "lang": "en",
 "text": "Police car",
@@ -19806,6 +20754,12 @@
 "say": "Pufferfish"
 },
 {
+"id": "en_a97b4b1e6856",
+"lang": "en",
+"text": "Push and glide in the park.",
+"say": "Push and glide in the park."
+},
+{
 "id": "en_ae375d69ef1a",
 "lang": "en",
 "text": "Put each picture on its shadow!",
@@ -19836,6 +20790,12 @@
 "say": "Q"
 },
 {
+"id": "en_1c4b7dad2bc9",
+"lang": "en",
+"text": "Quack quack! A bath-time friend.",
+"say": "Quack quack! A bath-time friend."
+},
+{
 "id": "en_c18a986b61f5",
 "lang": "en",
 "text": "Question",
@@ -19858,6 +20818,12 @@
 "lang": "en",
 "text": "Quick Game! Let's play!",
 "say": "Quick Game! Let's play!"
+},
+{
+"id": "en_9c5270735ca2",
+"lang": "en",
+"text": "Quick! It helps people who are hurt.",
+"say": "Quick! It helps people who are hurt."
 },
 {
 "id": "en_c323ec62b7de",
@@ -20094,6 +21060,12 @@
 "say": "Ra-iif brushes his teeth. His teeth are clean!"
 },
 {
+"id": "en_d0d230860596",
+"lang": "en",
+"text": "Raef can drive it himself!",
+"say": "Ra-iif can drive it himself!"
+},
+{
 "id": "en_b0040ab92963",
 "lang": "en",
 "text": "Raef carries the bag home. Thank you, Raef!",
@@ -20236,6 +21208,12 @@
 "lang": "en",
 "text": "Raef has RM5. He buys bread. How much is left",
 "say": "Ra-iif has five ringgit. He buys bread. How much is left"
+},
+{
+"id": "en_06af109fe12c",
+"lang": "en",
+"text": "Raef has every gift!",
+"say": "Ra-iif has every gift!"
 },
 {
 "id": "en_0c73b0e8d4b1",
@@ -20406,6 +21384,12 @@
 "say": "Ra-iif takes red apples."
 },
 {
+"id": "en_e3cf11e04767",
+"lang": "en",
+"text": "Raef the kind little hero.",
+"say": "Ra-iif the kind little hero."
+},
+{
 "id": "en_31902efedc18",
 "lang": "en",
 "text": "Raef walks to the park.",
@@ -20416,12 +21400,6 @@
 "lang": "en",
 "text": "Raef's",
 "say": "Ra-iif's"
-},
-{
-"id": "en_771675a5f25b",
-"lang": "en",
-"text": "Raef's Magic Backpack",
-"say": "Ra-iif's Magic Backpack"
 },
 {
 "id": "en_87ce26494bab",
@@ -20436,10 +21414,34 @@
 "say": "Ra-iif's cousins live at Lakefront Cyberjaya apartments."
 },
 {
+"id": "en_1b3597cf5fc1",
+"lang": "en",
+"text": "Raef's lovely painting of home.",
+"say": "Ra-iif's lovely painting of home."
+},
+{
 "id": "en_fef8ddb020d7",
 "lang": "en",
 "text": "Raef's school",
 "say": "Ra-iif's school"
+},
+{
+"id": "en_3de0af572c16",
+"lang": "en",
+"text": "Rain  Raef stays dry!",
+"say": "Rain Ra-iif stays dry!"
+},
+{
+"id": "en_87e6aff72e7a",
+"lang": "en",
+"text": "Rawr! A friendly metal dino.",
+"say": "Rawr! A friendly metal dino."
+},
+{
+"id": "en_d2c3240e8f6b",
+"lang": "en",
+"text": "Rawr! Raef's dinosaur friend.",
+"say": "Rawr! Ra-iif's dinosaur friend."
 },
 {
 "id": "en_e373ba380fde",
@@ -20496,6 +21498,12 @@
 "say": "Rhino"
 },
 {
+"id": "en_799c38ddf257",
+"lang": "en",
+"text": "Ride-on Car",
+"say": "Ride-on Car"
+},
+{
 "id": "en_732b837c51cd",
 "lang": "en",
 "text": "Robot Buddy",
@@ -20526,10 +21534,34 @@
 "say": "Rocket Ship"
 },
 {
+"id": "en_f8dcd63b86ff",
+"lang": "en",
+"text": "Roll fast on four wheels.",
+"say": "Roll fast on four wheels."
+},
+{
+"id": "en_634e7ac26f92",
+"lang": "en",
+"text": "Roller Skates",
+"say": "Roller Skates"
+},
+{
 "id": "en_169cff9b8719",
 "lang": "en",
 "text": "Rose",
 "say": "Rose"
+},
+{
+"id": "en_08d7d7f837dd",
+"lang": "en",
+"text": "Round and round on a horse!",
+"say": "Round and round on a horse!"
+},
+{
+"id": "en_4b03a168078d",
+"lang": "en",
+"text": "Rubber Duck",
+"say": "Rubber Duck"
 },
 {
 "id": "en_1c8253178366",
@@ -20562,6 +21594,18 @@
 "say": "Safe"
 },
 {
+"id": "en_8f8ddad3ff7e",
+"lang": "en",
+"text": "Sailboat",
+"say": "Sailboat"
+},
+{
+"id": "en_a80aeee63f11",
+"lang": "en",
+"text": "Sailing in a little pool.",
+"say": "Sailing in a little pool."
+},
+{
 "id": "en_4d4575c6c08d",
 "lang": "en",
 "text": "Sam",
@@ -20572,6 +21616,18 @@
 "lang": "en",
 "text": "Sam has a kite. The kite is yellow. It flies in the sky.",
 "say": "Sam has a kite. The kite is yellow. It flies in the sky."
+},
+{
+"id": "en_d54eb7ab2fba",
+"lang": "en",
+"text": "Sand Bucket",
+"say": "Sand Bucket"
+},
+{
+"id": "en_84f017104711",
+"lang": "en",
+"text": "Sandpit",
+"say": "Sandpit"
 },
 {
 "id": "en_eef3e89969c0",
@@ -20616,6 +21672,12 @@
 "say": "Scissors"
 },
 {
+"id": "en_85550a4dc777",
+"lang": "en",
+"text": "Scoop the dirt and lift it high!",
+"say": "Scoop the dirt and lift it high!"
+},
+{
 "id": "en_8d8cebdeca89",
 "lang": "en",
 "text": "Scooter",
@@ -20634,10 +21696,22 @@
 "say": "See"
 },
 {
+"id": "en_fa7ef996b4d4",
+"lang": "en",
+"text": "See birds far up in the trees.",
+"say": "See birds far up in the trees."
+},
+{
 "id": "en_5def76b4f402",
 "lang": "en",
 "text": "See collection",
 "say": "See collection"
+},
+{
+"id": "en_30b33d1b64d3",
+"lang": "en",
+"text": "See the moon and stars up close.",
+"say": "See the moon and stars up close."
 },
 {
 "id": "en_41a8c540b25f",
@@ -20700,6 +21774,12 @@
 "say": "Shoe"
 },
 {
+"id": "en_dbefdd757e62",
+"lang": "en",
+"text": "Shoes that can roll!",
+"say": "Shoes that can roll!"
+},
+{
 "id": "en_36a6f0e8ae6f",
 "lang": "en",
 "text": "Short Words",
@@ -20742,6 +21822,12 @@
 "say": "Slide"
 },
 {
+"id": "en_b0bf4386cfe2",
+"lang": "en",
+"text": "Smile! Click!",
+"say": "Smile! Click!"
+},
+{
 "id": "en_a6a41015c249",
 "lang": "en",
 "text": "Snail",
@@ -20758,6 +21844,12 @@
 "lang": "en",
 "text": "So",
 "say": "So"
+},
+{
+"id": "en_6baa86c977a2",
+"lang": "en",
+"text": "So cool! No more sun in his eyes.",
+"say": "So cool! No more sun in his eyes."
 },
 {
 "id": "en_2ab079c37654",
@@ -20814,6 +21906,18 @@
 "say": "Spell the word!"
 },
 {
+"id": "en_9faa2d5be5be",
+"lang": "en",
+"text": "Spin it round your waist.",
+"say": "Spin it round your waist."
+},
+{
+"id": "en_d8c4498a2350",
+"lang": "en",
+"text": "Spin, spin in the wind.",
+"say": "Spin, spin in the wind."
+},
+{
 "id": "en_37203350b414",
 "lang": "en",
 "text": "Splash",
@@ -20862,6 +21966,12 @@
 "say": "Star Trophy"
 },
 {
+"id": "en_61abeac861dd",
+"lang": "en",
+"text": "Star Wristband",
+"say": "Star Wristband"
+},
+{
 "id": "en_552edbe26ba0",
 "lang": "en",
 "text": "Steam train",
@@ -20872,6 +21982,24 @@
 "lang": "en",
 "text": "Stop playing",
 "say": "Stop playing"
+},
+{
+"id": "en_ba0264be80e0",
+"lang": "en",
+"text": "Storybook",
+"say": "Storybook"
+},
+{
+"id": "en_204dd577dfa0",
+"lang": "en",
+"text": "Strum the strings and sing!",
+"say": "Strum the strings and sing!"
+},
+{
+"id": "en_2aba5ba8f267",
+"lang": "en",
+"text": "Submarine",
+"say": "Submarine"
 },
 {
 "id": "en_3a3cae1d6051",
@@ -20914,6 +22042,18 @@
 "lang": "en",
 "text": "Superhero Cape",
 "say": "Superhero Cape"
+},
+{
+"id": "en_ba38ac3a952a",
+"lang": "en",
+"text": "Swing",
+"say": "Swing"
+},
+{
+"id": "en_29ef71d29dba",
+"lang": "en",
+"text": "Swing forward, swing back.",
+"say": "Swing forward, swing back."
 },
 {
 "id": "en_3471c5267180",
@@ -21382,6 +22522,18 @@
 "lang": "en",
 "text": "Teapot",
 "say": "Teapot"
+},
+{
+"id": "en_c4f2280be47d",
+"lang": "en",
+"text": "Teddy Bear",
+"say": "Teddy Bear"
+},
+{
+"id": "en_64895838c668",
+"lang": "en",
+"text": "Telescope",
+"say": "Telescope"
 },
 {
 "id": "en_00b66d482310",
@@ -22128,6 +23280,12 @@
 "say": "They visit a strawberry farm. Ra-iif picks red strawberries."
 },
 {
+"id": "en_1ca433d7fb0d",
+"lang": "en",
+"text": "This cap keeps the sun off Raef.",
+"say": "This cap keeps the sun off Ra-iif."
+},
+{
 "id": "en_566a9f110e98",
 "lang": "en",
 "text": "This is a bag.",
@@ -22236,6 +23394,12 @@
 "say": "This is an egg."
 },
 {
+"id": "en_ecedf67adb32",
+"lang": "en",
+"text": "This watch tells Raef the time.",
+"say": "This watch tells Ra-iif the time."
+},
+{
 "id": "en_ba43af513128",
 "lang": "en",
 "text": "Tiger",
@@ -22252,6 +23416,18 @@
 "lang": "en",
 "text": "Timor-Leste",
 "say": "Timor-Leste"
+},
+{
+"id": "en_2e4a0288791f",
+"lang": "en",
+"text": "Ting, ting, ting! Rainbow sounds.",
+"say": "Ting, ting, ting! Rainbow sounds."
+},
+{
+"id": "en_0b1a899493a8",
+"lang": "en",
+"text": "Tiny ants look big!",
+"say": "Tiny ants look big!"
 },
 {
 "id": "en_cca40c089ce5",
@@ -22308,6 +23484,36 @@
 "say": "Tonight Ra-iif goes to the night market."
 },
 {
+"id": "en_095d4f8fde05",
+"lang": "en",
+"text": "Toy Camera",
+"say": "Toy Camera"
+},
+{
+"id": "en_e774c507aaf4",
+"lang": "en",
+"text": "Toy Drum",
+"say": "Toy Drum"
+},
+{
+"id": "en_6552c661f52d",
+"lang": "en",
+"text": "Toy Helicopter",
+"say": "Toy Helicopter"
+},
+{
+"id": "en_b8212941d915",
+"lang": "en",
+"text": "Toy Plane",
+"say": "Toy Plane"
+},
+{
+"id": "en_84bffa387da2",
+"lang": "en",
+"text": "Toy Train",
+"say": "Toy Train"
+},
+{
 "id": "en_9091526d6df5",
 "lang": "en",
 "text": "Tractor",
@@ -22326,10 +23532,22 @@
 "say": "Train Station"
 },
 {
+"id": "en_11725de7ad61",
+"lang": "en",
+"text": "Trampoline",
+"say": "Trampoline"
+},
+{
 "id": "en_c7b60ac351da",
 "lang": "en",
 "text": "Tree",
 "say": "Tree"
+},
+{
+"id": "en_6f0abf0ddcaf",
+"lang": "en",
+"text": "Treehouse",
+"say": "Treehouse"
 },
 {
 "id": "en_7ee5d25552a4",
@@ -22354,6 +23572,12 @@
 "lang": "en",
 "text": "Turtle",
 "say": "Turtle"
+},
+{
+"id": "en_8a2d4fa95732",
+"lang": "en",
+"text": "Two more stars for a gift!",
+"say": "Two more stars for a gift!"
 },
 {
 "id": "en_f79f9aa2fad8",
@@ -22458,6 +23682,12 @@
 "say": "Vroom"
 },
 {
+"id": "en_40132d79b411",
+"lang": "en",
+"text": "Vroom! The fastest car.",
+"say": "Vroom! The fastest car."
+},
+{
 "id": "en_9e50b403db11",
 "lang": "en",
 "text": "Vroom! The wind blows. What fun!",
@@ -22468,6 +23698,12 @@
 "lang": "en",
 "text": "W",
 "say": "W"
+},
+{
+"id": "en_c3ad529c7aa3",
+"lang": "en",
+"text": "Walkie-talkies",
+"say": "Walkie-talkies"
 },
 {
 "id": "en_eb828fd54c0b",
@@ -23514,6 +24750,12 @@
 "say": "Whose flag is this"
 },
 {
+"id": "en_7a50f869b9d8",
+"lang": "en",
+"text": "Woo woo! Police keep us safe.",
+"say": "Woo woo! Police keep us safe."
+},
+{
 "id": "en_d2fc86313dfe",
 "lang": "en",
 "text": "Word Endings",
@@ -23524,6 +24766,426 @@
 "lang": "en",
 "text": "Word Search",
 "say": "Word Search"
+},
+{
+"id": "en_e662cb971737",
+"lang": "en",
+"text": "Wow! Ambulance!",
+"say": "Wow! Ambulance!"
+},
+{
+"id": "en_6c49032144ad",
+"lang": "en",
+"text": "Wow! Bicycle!",
+"say": "Wow! Bicycle!"
+},
+{
+"id": "en_45f5cb6abc89",
+"lang": "en",
+"text": "Wow! Binoculars!",
+"say": "Wow! Binoculars!"
+},
+{
+"id": "en_dc22254b234e",
+"lang": "en",
+"text": "Wow! Bouncy Castle!",
+"say": "Wow! Bouncy Castle!"
+},
+{
+"id": "en_61fd246a025b",
+"lang": "en",
+"text": "Wow! Bubble Wand!",
+"say": "Wow! Bubble Wand!"
+},
+{
+"id": "en_6eef9f990dda",
+"lang": "en",
+"text": "Wow! Camping Tent!",
+"say": "Wow! Camping Tent!"
+},
+{
+"id": "en_0ae45ea978f7",
+"lang": "en",
+"text": "Wow! Carousel!",
+"say": "Wow! Carousel!"
+},
+{
+"id": "en_cc2a28cdac57",
+"lang": "en",
+"text": "Wow! Champion Crown!",
+"say": "Wow! Champion Crown!"
+},
+{
+"id": "en_c560f572a8be",
+"lang": "en",
+"text": "Wow! Cool Sunglasses!",
+"say": "Wow! Cool Sunglasses!"
+},
+{
+"id": "en_881464324c89",
+"lang": "en",
+"text": "Wow! Crayon Box!",
+"say": "Wow! Crayon Box!"
+},
+{
+"id": "en_2bb2c7acf1f4",
+"lang": "en",
+"text": "Wow! Digger!",
+"say": "Wow! Digger!"
+},
+{
+"id": "en_1787cd3ae4be",
+"lang": "en",
+"text": "Wow! Dino Egg!",
+"say": "Wow! Dino Egg!"
+},
+{
+"id": "en_a07f6023437f",
+"lang": "en",
+"text": "Wow! Dino Robot!",
+"say": "Wow! Dino Robot!"
+},
+{
+"id": "en_540fcddd5caa",
+"lang": "en",
+"text": "Wow! Drone!",
+"say": "Wow! Drone!"
+},
+{
+"id": "en_872e6b701881",
+"lang": "en",
+"text": "Wow! Explorer Cap!",
+"say": "Wow! Explorer Cap!"
+},
+{
+"id": "en_9ca21a1832a8",
+"lang": "en",
+"text": "Wow! Fire Truck!",
+"say": "Wow! Fire Truck!"
+},
+{
+"id": "en_f489a28d2c4d",
+"lang": "en",
+"text": "Wow! Flying Saucer!",
+"say": "Wow! Flying Saucer!"
+},
+{
+"id": "en_4813c9a9c56b",
+"lang": "en",
+"text": "Wow! Football!",
+"say": "Wow! Football!"
+},
+{
+"id": "en_06ba57979199",
+"lang": "en",
+"text": "Wow! Globe!",
+"say": "Wow! Globe!"
+},
+{
+"id": "en_6d70e55322c3",
+"lang": "en",
+"text": "Wow! Go-kart!",
+"say": "Wow! Go-kart!"
+},
+{
+"id": "en_e2b35366309a",
+"lang": "en",
+"text": "Wow! Gold Medal!",
+"say": "Wow! Gold Medal!"
+},
+{
+"id": "en_d4c2c8781d58",
+"lang": "en",
+"text": "Wow! Hot Air Balloon!",
+"say": "Wow! Hot Air Balloon!"
+},
+{
+"id": "en_71d55df3aa29",
+"lang": "en",
+"text": "Wow! Hula Hoop!",
+"say": "Wow! Hula Hoop!"
+},
+{
+"id": "en_3c87eb54d0c1",
+"lang": "en",
+"text": "Wow! Kick Scooter!",
+"say": "Wow! Kick Scooter!"
+},
+{
+"id": "en_ac8120f62639",
+"lang": "en",
+"text": "Wow! Kite!",
+"say": "Wow! Kite!"
+},
+{
+"id": "en_09bf411d1777",
+"lang": "en",
+"text": "Wow! Kitty Plush!",
+"say": "Wow! Kitty Plush!"
+},
+{
+"id": "en_2823ec587262",
+"lang": "en",
+"text": "Wow! Light-up Sneakers!",
+"say": "Wow! Light-up Sneakers!"
+},
+{
+"id": "en_f8fe39610470",
+"lang": "en",
+"text": "Wow! Little Guitar!",
+"say": "Wow! Little Guitar!"
+},
+{
+"id": "en_9f3fb91e44af",
+"lang": "en",
+"text": "Wow! Lunch Box!",
+"say": "Wow! Lunch Box!"
+},
+{
+"id": "en_8c0cdc595320",
+"lang": "en",
+"text": "Wow! Magnifying Glass!",
+"say": "Wow! Magnifying Glass!"
+},
+{
+"id": "en_51aff832f854",
+"lang": "en",
+"text": "Wow! Mini Basketball!",
+"say": "Wow! Mini Basketball!"
+},
+{
+"id": "en_c44b2f703ce7",
+"lang": "en",
+"text": "Wow! Night Flashlight!",
+"say": "Wow! Night Flashlight!"
+},
+{
+"id": "en_f518cf9cce6f",
+"lang": "en",
+"text": "Wow! Painting Easel!",
+"say": "Wow! Painting Easel!"
+},
+{
+"id": "en_a5e7da7d661b",
+"lang": "en",
+"text": "Wow! Pinwheel!",
+"say": "Wow! Pinwheel!"
+},
+{
+"id": "en_111d5e249594",
+"lang": "en",
+"text": "Wow! Police Car!",
+"say": "Wow! Police Car!"
+},
+{
+"id": "en_e188563bd32c",
+"lang": "en",
+"text": "Wow! Race Car!",
+"say": "Wow! Race Car!"
+},
+{
+"id": "en_6573250d8ee5",
+"lang": "en",
+"text": "Wow! Ride-on Car!",
+"say": "Wow! Ride-on Car!"
+},
+{
+"id": "en_2d60523ea10b",
+"lang": "en",
+"text": "Wow! Robot Buddy!",
+"say": "Wow! Robot Buddy!"
+},
+{
+"id": "en_a8bfe6d79665",
+"lang": "en",
+"text": "Wow! Robot Watch!",
+"say": "Wow! Robot Watch!"
+},
+{
+"id": "en_4b7def3787d6",
+"lang": "en",
+"text": "Wow! Rocket School Bag!",
+"say": "Wow! Rocket School Bag!"
+},
+{
+"id": "en_e3670d77046d",
+"lang": "en",
+"text": "Wow! Rocket Ship!",
+"say": "Wow! Rocket Ship!"
+},
+{
+"id": "en_805687b8a66c",
+"lang": "en",
+"text": "Wow! Roller Skates!",
+"say": "Wow! Roller Skates!"
+},
+{
+"id": "en_875ee69db0dd",
+"lang": "en",
+"text": "Wow! Rubber Duck!",
+"say": "Wow! Rubber Duck!"
+},
+{
+"id": "en_344909dd6a91",
+"lang": "en",
+"text": "Wow! Sailboat!",
+"say": "Wow! Sailboat!"
+},
+{
+"id": "en_b7e54051ee7a",
+"lang": "en",
+"text": "Wow! Sand Bucket!",
+"say": "Wow! Sand Bucket!"
+},
+{
+"id": "en_9678cc85fa64",
+"lang": "en",
+"text": "Wow! Sandpit!",
+"say": "Wow! Sandpit!"
+},
+{
+"id": "en_ba58b910d8b8",
+"lang": "en",
+"text": "Wow! Skateboard!",
+"say": "Wow! Skateboard!"
+},
+{
+"id": "en_ea857cd15be2",
+"lang": "en",
+"text": "Wow! Slide!",
+"say": "Wow! Slide!"
+},
+{
+"id": "en_97b457960977",
+"lang": "en",
+"text": "Wow! Star Trophy!",
+"say": "Wow! Star Trophy!"
+},
+{
+"id": "en_9d2c66a24b47",
+"lang": "en",
+"text": "Wow! Star Wristband!",
+"say": "Wow! Star Wristband!"
+},
+{
+"id": "en_33437d4cc9f3",
+"lang": "en",
+"text": "Wow! Storybook!",
+"say": "Wow! Storybook!"
+},
+{
+"id": "en_7d5e0d985b07",
+"lang": "en",
+"text": "Wow! Submarine!",
+"say": "Wow! Submarine!"
+},
+{
+"id": "en_be84781f756f",
+"lang": "en",
+"text": "Wow! Superhero Cape!",
+"say": "Wow! Superhero Cape!"
+},
+{
+"id": "en_a6ca04b3e6de",
+"lang": "en",
+"text": "Wow! Swing!",
+"say": "Wow! Swing!"
+},
+{
+"id": "en_82bbdff94c8a",
+"lang": "en",
+"text": "Wow! T-Rex Toy!",
+"say": "Wow! T-Rex Toy!"
+},
+{
+"id": "en_477517dc14d2",
+"lang": "en",
+"text": "Wow! Teddy Bear!",
+"say": "Wow! Teddy Bear!"
+},
+{
+"id": "en_8e8e6d2ae7bc",
+"lang": "en",
+"text": "Wow! Telescope!",
+"say": "Wow! Telescope!"
+},
+{
+"id": "en_8f666d0fd8ee",
+"lang": "en",
+"text": "Wow! Toy Camera!",
+"say": "Wow! Toy Camera!"
+},
+{
+"id": "en_a929aff527b6",
+"lang": "en",
+"text": "Wow! Toy Drum!",
+"say": "Wow! Toy Drum!"
+},
+{
+"id": "en_923ef6b67f7c",
+"lang": "en",
+"text": "Wow! Toy Helicopter!",
+"say": "Wow! Toy Helicopter!"
+},
+{
+"id": "en_f10a005389f0",
+"lang": "en",
+"text": "Wow! Toy Plane!",
+"say": "Wow! Toy Plane!"
+},
+{
+"id": "en_10495cbd2eaa",
+"lang": "en",
+"text": "Wow! Toy Train!",
+"say": "Wow! Toy Train!"
+},
+{
+"id": "en_58cd0a15b656",
+"lang": "en",
+"text": "Wow! Trampoline!",
+"say": "Wow! Trampoline!"
+},
+{
+"id": "en_74cf90e76ad6",
+"lang": "en",
+"text": "Wow! Treehouse!",
+"say": "Wow! Treehouse!"
+},
+{
+"id": "en_78a0d67625e4",
+"lang": "en",
+"text": "Wow! Umbrella!",
+"say": "Wow! Umbrella!"
+},
+{
+"id": "en_3ed6e5234ce7",
+"lang": "en",
+"text": "Wow! Walkie-talkies!",
+"say": "Wow! Walkie-talkies!"
+},
+{
+"id": "en_c83c8ab2fc10",
+"lang": "en",
+"text": "Wow! Water Bottle!",
+"say": "Wow! Water Bottle!"
+},
+{
+"id": "en_e9eb70265d74",
+"lang": "en",
+"text": "Wow! Xylophone!",
+"say": "Wow! Xylophone!"
+},
+{
+"id": "en_2c934e1d9dd5",
+"lang": "en",
+"text": "Wow! Yo-yo!",
+"say": "Wow! Yo-yo!"
+},
+{
+"id": "en_d612665c27d9",
+"lang": "en",
+"text": "Xylophone",
+"say": "Xylophone"
 },
 {
 "id": "en_4d3399f2209e",
@@ -23538,16 +25200,34 @@
 "say": "Yes"
 },
 {
+"id": "en_3e19dba28001",
+"lang": "en",
+"text": "Yo-yo",
+"say": "Yo-yo"
+},
+{
 "id": "en_45304eecadf5",
 "lang": "en",
 "text": "Yummy",
 "say": "Yummy"
 },
 {
+"id": "en_df51d0f20d28",
+"lang": "en",
+"text": "Yummy food for school.",
+"say": "Yummy food for school."
+},
+{
 "id": "en_12a76183d816",
 "lang": "en",
 "text": "Z",
 "say": "Z"
+},
+{
+"id": "en_ec1727f13816",
+"lang": "en",
+"text": "Zoom around the track!",
+"say": "Zoom around the track!"
 },
 {
 "id": "en_c1a26ae596e8",
@@ -27432,15 +29112,15 @@
 "say": "❌ Non-living"
 },
 {
-"id": "en_3c55d1d7bc77",
+"id": "en_df0e61c203f8",
 "lang": "en",
-"text": "🎁 Pick 1 gift!",
-"say": "🎁 Pick one gift!"
+"text": "⭐⭐   🎁  Play and read to collect stars!",
+"say": "⭐⭐ 🎁 Play and read to collect stars!"
 },
 {
-"id": "en_09ac64361ca0",
+"id": "en_5989ec0937f3",
 "lang": "en",
-"text": "🏆 Raef's Collection",
-"say": "🏆 Ra-iif's Collection"
+"text": "🎁  Gifts for this place are coming!",
+"say": "🎁 Gifts for this place are coming!"
 }
 ]

@@ -50,11 +50,7 @@ class _TraceShelfScreenState extends State<TraceShelfScreen> {
         child: SafeArea(
           child: Column(
             children: [
-              ShelfTopBar(
-                title: tr('jomTulis', lang),
-                middle: wide ? PuzzleGiftBar(done: st.tracesDone, icon: '✏️') : null,
-              ),
-              if (!wide) ...[PuzzleGiftBar(done: st.tracesDone, icon: '✏️'), SizedBox(height: 6 * sc)],
+              ShelfTopBar(title: tr('jomTulis', lang)),
               Expanded(
                 child: LayoutBuilder(
                   builder: (context, c) {

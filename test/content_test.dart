@@ -107,15 +107,29 @@ void main() {
 
   test('gifts: 3 offered, skipped ones come back, legendary later', () async {
     final adv = await ContentRepo.load();
-    expect(adv.gifts.length, 19);
+    expect(adv.gifts.length, greaterThanOrEqualTo(19));
     final ids = adv.gifts.map((g) => g.id).toSet();
-    expect(ids.length, 19);
+    expect(ids.length, adv.gifts.length, reason: 'gift ids are unique');
     for (final g in adv.gifts) {
       expect(g.place != null || g.wear != null, isTrue, reason: g.id);
       if (g.image != null) expect(File('assets/${g.image}').existsSync(), isTrue, reason: g.id);
+      expect(resolveText(g.info, 'ms'), isNotEmpty, reason: '${g.id} info line');
+      expect(resolveText(g.info, 'en'), isNotEmpty, reason: '${g.id} info line');
       for (final l in [...(g.wear?['layers'] as List? ?? const []), ...(g.wear?['altLayers'] as List? ?? const [])]) {
         expect(File('assets/${l['img']}').existsSync(), isTrue, reason: g.id);
       }
+    }
+    // 4 places, each with its own background and a fair share of gifts
+    final places = adv.places.map((p) => p.id).toSet();
+    expect(adv.places.length, 4);
+    for (final p in adv.places) {
+      expect(File('assets/${p.bg}').existsSync(), isTrue, reason: p.id);
+      expect(ids.contains(p.icon), isTrue, reason: '${p.id} icon');
+      final n = adv.gifts.where((g) => g.placeId == p.id).length;
+      expect(n, inInclusiveRange(8, 18), reason: '${p.id} has $n gifts');
+    }
+    for (final g in adv.gifts.where((g) => g.place != null)) {
+      expect(places.contains(g.placeId), isTrue, reason: '${g.id} stands in a known place');
     }
   });
 
