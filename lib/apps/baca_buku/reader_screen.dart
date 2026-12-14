@@ -383,6 +383,32 @@ class _PageDots extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final sc = uiScale(context).clamp(1.0, 1.3);
+    // Books now have one short sentence a page (up to ~40 pages): past 15 pages
+    // the dots would get too small, so show a progress bar instead.
+    if (total > 15) {
+      return Center(
+        child: Container(
+          constraints: BoxConstraints(maxWidth: 420 * sc),
+          height: 28 * sc,
+          padding: EdgeInsets.all(8 * sc),
+          decoration: BoxDecoration(color: Colors.white.withValues(alpha: 0.85), borderRadius: BorderRadius.circular(20)),
+          child: ClipRRect(
+            borderRadius: BorderRadius.circular(8),
+            child: Stack(
+              children: [
+                Container(color: Colors.black12),
+                AnimatedFractionallySizedBox(
+                  duration: const Duration(milliseconds: 250),
+                  widthFactor: (index + 1) / total,
+                  heightFactor: 1,
+                  child: Container(color: Palette.orange),
+                ),
+              ],
+            ),
+          ),
+        ),
+      );
+    }
     return FittedBox(
       fit: BoxFit.scaleDown,
       child: Container(

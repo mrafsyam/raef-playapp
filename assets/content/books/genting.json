@@ -10,101 +10,231 @@
     {
       "image": "images/books/genting/p01.webp",
       "text": {
-        "ms": "Raef dan Papa pergi ke Genting Highlands. Genting ada di atas gunung.",
-        "en": "Raef and Papa go to Genting Highlands. Genting is on top of a mountain."
+        "ms": "Raef dan Papa naik kereta.",
+        "en": "Raef and Papa drive."
       },
       "syllables": {
-        "en": "Ra·ef and Pa·pa go to Gen·ting High·lands. Gen·ting is on top of a moun·tain."
+        "en": "Ra·ef and Pa·pa drive."
+      }
+    },
+    {
+      "image": "images/books/genting/p01.webp",
+      "text": {
+        "ms": "Mereka ke Genting Highlands.",
+        "en": "They go to Genting Highlands."
+      },
+      "syllables": {
+        "en": "They go to Gen·ting High·lands."
+      }
+    },
+    {
+      "image": "images/books/genting/p01.webp",
+      "text": {
+        "ms": "Genting di atas gunung.",
+        "en": "Genting is on a mountain."
+      },
+      "syllables": {
+        "en": "Gen·ting is on a moun·tain."
       }
     },
     {
       "image": "images/books/genting/p02.webp",
       "text": {
-        "ms": "Jalan ke atas bengkang-bengkok. Raef nampak hutan yang hijau.",
-        "en": "The road up winds round and round. Raef sees the green forest."
+        "ms": "Jalannya bengkang-bengkok.",
+        "en": "The road winds around."
       },
       "syllables": {
-        "en": "The road up winds round and round. Ra·ef sees the green for·est."
+        "en": "The road winds a·round."
+      }
+    },
+    {
+      "image": "images/books/genting/p02.webp",
+      "text": {
+        "ms": "Raef nampak hutan hijau.",
+        "en": "Raef sees the green forest."
+      },
+      "syllables": {
+        "en": "Ra·ef sees the green for·est."
       }
     },
     {
       "image": "images/books/genting/p03.webp",
       "text": {
-        "ms": "Mereka naik kereta kabel Awana Skyway. Kereta kabel bergerak tinggi di atas pokok.",
-        "en": "They ride the Awana Skyway cable car. It glides high above the trees."
+        "ms": "Mereka naik kereta kabel.",
+        "en": "They ride the cable car."
       },
       "syllables": {
-        "en": "They ride the A·wa·na Sky·way ca·ble car. It glides high a·bove the trees."
+        "en": "They ride the ca·ble car."
+      }
+    },
+    {
+      "image": "images/books/genting/p03.webp",
+      "text": {
+        "ms": "Namanya Awana Skyway.",
+        "en": "It is the Awana Skyway."
+      },
+      "syllables": {
+        "en": "It is the A·wa·na Sky·way."
+      }
+    },
+    {
+      "image": "images/books/genting/p03.webp",
+      "text": {
+        "ms": "Ia bergerak di atas pokok.",
+        "en": "It glides above the trees."
+      },
+      "syllables": {
+        "en": "It glides a·bove the trees."
       }
     },
     {
       "image": "images/books/genting/p04.webp",
       "text": {
-        "ms": "Di luar, ada kabus putih. Raef rasa macam terbang dalam awan!",
-        "en": "Outside, there is white fog. Raef feels like he is flying in the clouds!"
+        "ms": "Di luar ada kabus putih.",
+        "en": "There is white fog outside."
       },
       "syllables": {
-        "en": "Out·side, there is white fog. Ra·ef feels like he is fly·ing in the clouds!"
+        "en": "There is white fog out·side."
+      }
+    },
+    {
+      "image": "images/books/genting/p04.webp",
+      "text": {
+        "ms": "Raef rasa macam terbang!",
+        "en": "Raef feels like flying!"
+      },
+      "syllables": {
+        "en": "Ra·ef feels like fly·ing!"
       }
     },
     {
       "image": "images/books/genting/p05.webp",
       "text": {
-        "ms": "Di atas gunung, udara sejuk. Raef pakai baju sejuk.",
-        "en": "On the mountain, the air is cold. Raef puts on his jacket."
+        "ms": "Udara di atas sejuk.",
+        "en": "It is cold up here."
       },
       "syllables": {
-        "en": "On the moun·tain, the air is cold. Ra·ef puts on his jack·et."
+        "en": "It is cold up here."
+      }
+    },
+    {
+      "image": "images/books/genting/p05.webp",
+      "text": {
+        "ms": "Raef pakai baju sejuk.",
+        "en": "Raef wears a jacket."
+      },
+      "syllables": {
+        "en": "Ra·ef wears a jack·et."
       }
     },
     {
       "image": "images/books/genting/p06.webp",
       "text": {
-        "ms": "Mereka pergi ke ladang strawberi. Raef petik strawberi yang merah.",
-        "en": "They visit a strawberry farm. Raef picks red strawberries."
+        "ms": "Mereka ke ladang strawberi.",
+        "en": "They visit a strawberry farm."
       },
       "syllables": {
-        "en": "They vis·it a straw·ber·ry farm. Ra·ef picks red straw·ber·ries."
+        "en": "They vis·it a straw·ber·ry farm."
+      }
+    },
+    {
+      "image": "images/books/genting/p06.webp",
+      "text": {
+        "ms": "Raef petik strawberi merah.",
+        "en": "Raef picks red strawberries."
+      },
+      "syllables": {
+        "en": "Ra·ef picks red straw·ber·ries."
       }
     },
     {
       "image": "images/books/genting/p07.webp",
       "text": {
-        "ms": "Mereka pergi ke taman tema. Raef naik kereta api kecil. Chuk, chuk!",
-        "en": "They go to the theme park. Raef rides a little train. Choo, choo!"
+        "ms": "Mereka pergi ke taman tema.",
+        "en": "Next is the theme park."
       },
       "syllables": {
-        "en": "They go to the theme park. Ra·ef rides a lit·tle train. Choo, choo!"
+        "en": "Next is the theme park."
+      }
+    },
+    {
+      "image": "images/books/genting/p07.webp",
+      "text": {
+        "ms": "Raef naik kereta api kecil.",
+        "en": "Raef rides a little train."
+      },
+      "syllables": {
+        "en": "Ra·ef rides a lit·tle train."
+      }
+    },
+    {
+      "image": "images/books/genting/p07.webp",
+      "text": {
+        "ms": "Chuk, chuk, chuk!",
+        "en": "Choo, choo, choo!"
+      },
+      "syllables": {
+        "en": "Choo, choo, choo!"
       }
     },
     {
       "image": "images/books/genting/p08.webp",
       "text": {
-        "ms": "Hujan renyai-renyai turun. Papa buka payung besar.",
-        "en": "A light rain starts to fall. Papa opens a big umbrella."
+        "ms": "Hujan renyai-renyai turun.",
+        "en": "A light rain falls."
       },
       "syllables": {
-        "en": "A light rain starts to fall. Pa·pa o·pens a big um·brel·la."
+        "en": "A light rain falls."
+      }
+    },
+    {
+      "image": "images/books/genting/p08.webp",
+      "text": {
+        "ms": "Papa buka payung besar.",
+        "en": "Papa opens an umbrella."
+      },
+      "syllables": {
+        "en": "Pa·pa o·pens an um·brel·la."
       }
     },
     {
       "image": "images/books/genting/p09.webp",
       "text": {
-        "ms": "Mereka minum coklat panas. Tangan Raef jadi hangat.",
-        "en": "They drink hot chocolate. Raef's hands get warm."
+        "ms": "Mereka minum coklat panas.",
+        "en": "They drink hot chocolate."
       },
       "syllables": {
-        "en": "They drink hot cho·co·late. Ra·ef's hands get warm."
+        "en": "They drink hot choc·o·late."
+      }
+    },
+    {
+      "image": "images/books/genting/p09.webp",
+      "text": {
+        "ms": "Tangan Raef jadi hangat.",
+        "en": "Raef's hands get warm."
+      },
+      "syllables": {
+        "en": "Ra·ef's hands get warm."
       }
     },
     {
       "image": "images/books/genting/p10.webp",
       "text": {
-        "ms": "Kereta kabel bawa mereka turun. \"Selamat tinggal, Genting!\"",
-        "en": "The cable car takes them back down. \"Goodbye, Genting!\""
+        "ms": "Kereta kabel bawa mereka turun.",
+        "en": "The cable car goes down."
       },
       "syllables": {
-        "en": "The ca·ble car takes them back down. \"Good·bye, Gen·ting!\""
+        "en": "The ca·ble car goes down."
+      }
+    },
+    {
+      "image": "images/books/genting/p10.webp",
+      "text": {
+        "ms": "\"Selamat tinggal, Genting!\"",
+        "en": "\"Goodbye, Genting!\""
+      },
+      "syllables": {
+        "en": "\"Good·bye, Gen·ting!\""
       }
     }
   ],

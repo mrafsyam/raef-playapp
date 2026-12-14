@@ -10,141 +10,401 @@
     {
       "image": "images/books/kemhutan/p01.webp",
       "text": {
-        "ms": "Hari ini Raef pergi ke Camp Hutan Challenge Junior! Mula-mula, Raef daftar nama dan makan sarapan.",
-        "en": "Today Raef goes to Camp Hutan Challenge Junior! First, Raef signs in and eats breakfast."
+        "ms": "Raef pergi ke Camp Hutan!",
+        "en": "Raef goes to Camp Hutan!"
       },
       "syllables": {
-        "en": "To·day Ra·ef goes to Camp Hu·tan Chal·lenge Ju·nior! First, Ra·ef signs in and eats break·fast."
+        "en": "Ra·ef goes to Camp Hu·tan!"
+      }
+    },
+    {
+      "image": "images/books/kemhutan/p01.webp",
+      "text": {
+        "ms": "Mula-mula, Raef daftar nama.",
+        "en": "First, Raef signs in."
+      },
+      "syllables": {
+        "en": "First, Ra·ef signs in."
+      }
+    },
+    {
+      "image": "images/books/kemhutan/p01.webp",
+      "text": {
+        "ms": "Kemudian Raef makan sarapan.",
+        "en": "Then he eats breakfast."
+      },
+      "syllables": {
+        "en": "Then he eats break·fast."
       }
     },
     {
       "image": "images/books/kemhutan/p02.webp",
       "text": {
-        "ms": "Semua kawan berkumpul. Mereka berdiri tegak dan nyanyi lagu Negaraku.",
-        "en": "All the friends gather together. They stand tall and sing Negaraku."
+        "ms": "Semua kawan berkumpul.",
+        "en": "All the friends gather."
       },
       "syllables": {
-        "en": "All the friends gath·er to·geth·er. They stand tall and sing Ne·ga·ra·ku."
+        "en": "All the friends gath·er."
+      }
+    },
+    {
+      "image": "images/books/kemhutan/p02.webp",
+      "text": {
+        "ms": "Mereka berdiri tegak.",
+        "en": "They stand tall."
+      },
+      "syllables": {
+        "en": "They stand tall."
+      }
+    },
+    {
+      "image": "images/books/kemhutan/p02.webp",
+      "text": {
+        "ms": "Mereka nyanyi lagu Negaraku.",
+        "en": "They sing Negaraku."
+      },
+      "syllables": {
+        "en": "They sing Ne·ga·ra·ku."
       }
     },
     {
       "image": "images/books/kemhutan/p03.webp",
       "text": {
-        "ms": "Jom masuk hutan! Mereka berjalan dalam hutan selama lima belas minit.",
-        "en": "Let's go into the jungle! They walk in the jungle for fifteen minutes."
+        "ms": "Jom masuk hutan!",
+        "en": "Let's go into the jungle!"
       },
       "syllables": {
-        "en": "Let's go in·to the jun·gle! They walk in the jun·gle for fif·teen min·utes."
+        "en": "Let's go in·to the jun·gle!"
+      }
+    },
+    {
+      "image": "images/books/kemhutan/p03.webp",
+      "text": {
+        "ms": "Mereka jalan lima belas minit.",
+        "en": "They walk for fifteen minutes."
+      },
+      "syllables": {
+        "en": "They walk for fif·teen min·utes."
       }
     },
     {
       "image": "images/books/kemhutan/p04.webp",
       "text": {
-        "ms": "Jurulatih potong akar pokok yang tergantung. Air menitis keluar! Raef minum air itu.",
-        "en": "The trainer cuts a hanging tree root. Water drips out! Raef has a drink."
+        "ms": "Jurulatih potong akar pokok.",
+        "en": "The trainer cuts a root."
       },
       "syllables": {
-        "en": "The trai·ner cuts a hang·ing tree root. Wa·ter drips out! Ra·ef has a drink."
+        "en": "The trai·ner cuts a root."
+      }
+    },
+    {
+      "image": "images/books/kemhutan/p04.webp",
+      "text": {
+        "ms": "Air menitis keluar!",
+        "en": "Water drips out!"
+      },
+      "syllables": {
+        "en": "Wa·ter drips out!"
+      }
+    },
+    {
+      "image": "images/books/kemhutan/p04.webp",
+      "text": {
+        "ms": "Raef minum air itu.",
+        "en": "Raef has a drink."
+      },
+      "syllables": {
+        "en": "Ra·ef has a drink."
       }
     },
     {
       "image": "images/books/kemhutan/p05.webp",
       "text": {
-        "ms": "Mereka buat khemah dengan kayu dan daun palma. Khemah itu bentuk segi tiga!",
-        "en": "They make a tent with sticks and palm leaves. The tent is shaped like a triangle!"
+        "ms": "Mereka buat khemah daun palma.",
+        "en": "They build a leaf tent."
       },
       "syllables": {
-        "en": "They make a tent with sticks and palm leaves. The tent is shaped like a tri·an·gle!"
+        "en": "They build a leaf tent."
+      }
+    },
+    {
+      "image": "images/books/kemhutan/p05.webp",
+      "text": {
+        "ms": "Khemah itu segi tiga!",
+        "en": "The tent is a triangle!"
+      },
+      "syllables": {
+        "en": "The tent is a tri·an·gle!"
       }
     },
     {
       "image": "images/books/kemhutan/p06.webp",
       "text": {
-        "ms": "Kawan Raef pura-pura cedera. Mereka balut kakinya dengan daun buluh.",
-        "en": "Raef's friend pretends to be hurt. They wrap his leg with bamboo leaves."
+        "ms": "Kawan Raef pura-pura cedera.",
+        "en": "Raef's friend acts hurt."
       },
       "syllables": {
-        "en": "Ra·ef's friend pre·tends to be hurt. They wrap his leg with bam·boo leaves."
+        "en": "Ra·ef's friend acts hurt."
+      }
+    },
+    {
+      "image": "images/books/kemhutan/p06.webp",
+      "text": {
+        "ms": "Mereka balut kakinya.",
+        "en": "They wrap his leg."
+      },
+      "syllables": {
+        "en": "They wrap his leg."
+      }
+    },
+    {
+      "image": "images/books/kemhutan/p06.webp",
+      "text": {
+        "ms": "Mereka guna daun buluh.",
+        "en": "They use bamboo leaves."
+      },
+      "syllables": {
+        "en": "They use bam·boo leaves."
       }
     },
     {
       "image": "images/books/kemhutan/p07.webp",
       "text": {
-        "ms": "Sekarang giliran Raef! Kawan-kawan buat pengusung dengan dua batang kayu dan kain pelikat. Mereka angkat Raef!",
-        "en": "Now it is Raef's turn! His friends make a stretcher with two sticks and a sarong. They carry Raef!"
+        "ms": "Sekarang giliran Raef!",
+        "en": "Now it is Raef's turn!"
       },
       "syllables": {
-        "en": "Now it is Ra·ef's turn! His friends make a stretch·er with two sticks and a sa·rong. They car·ry Ra·ef!"
+        "en": "Now it is Ra·ef's turn!"
+      }
+    },
+    {
+      "image": "images/books/kemhutan/p07.webp",
+      "text": {
+        "ms": "Kawan-kawan buat pengusung.",
+        "en": "His friends make a stretcher."
+      },
+      "syllables": {
+        "en": "His friends make a stretch·er."
+      }
+    },
+    {
+      "image": "images/books/kemhutan/p07.webp",
+      "text": {
+        "ms": "Mereka guna kayu dan kain.",
+        "en": "They use sticks and cloth."
+      },
+      "syllables": {
+        "en": "They use sticks and cloth."
+      }
+    },
+    {
+      "image": "images/books/kemhutan/p07.webp",
+      "text": {
+        "ms": "Mereka angkat Raef!",
+        "en": "They carry Raef!"
+      },
+      "syllables": {
+        "en": "They car·ry Ra·ef!"
       }
     },
     {
       "image": "images/books/kemhutan/p08.webp",
       "text": {
-        "ms": "Mereka seberang anak sungai. Semua pegang tali kuat-kuat.",
-        "en": "They cross a stream. Everyone holds the rope tight."
+        "ms": "Mereka seberang anak sungai.",
+        "en": "They cross a stream."
       },
       "syllables": {
-        "en": "They cross a stream. Ev·ery·one holds the rope tight."
+        "en": "They cross a stream."
+      }
+    },
+    {
+      "image": "images/books/kemhutan/p08.webp",
+      "text": {
+        "ms": "Semua pegang tali kuat-kuat.",
+        "en": "Everyone holds the rope tight."
+      },
+      "syllables": {
+        "en": "Ev·ery·one holds the rope tight."
       }
     },
     {
       "image": "images/books/kemhutan/p09.webp",
       "text": {
-        "ms": "Mereka jalan dalam anak sungai kecil sampai ke hujung, balik ke tempat mula.",
-        "en": "They walk along a little stream all the way back to the start."
+        "ms": "Mereka jalan dalam anak sungai.",
+        "en": "They walk in the stream."
       },
       "syllables": {
-        "en": "They walk a·long a lit·tle stream all the way back to the start."
+        "en": "They walk in the stream."
+      }
+    },
+    {
+      "image": "images/books/kemhutan/p09.webp",
+      "text": {
+        "ms": "Mereka balik ke kem.",
+        "en": "They go back to camp."
+      },
+      "syllables": {
+        "en": "They go back to camp."
       }
     },
     {
       "image": "images/books/kemhutan/p10.webp",
       "text": {
-        "ms": "Masa rehat! Raef minum teh dan makan kuih.",
-        "en": "Break time! Raef drinks tea and eats some snacks."
+        "ms": "Masa rehat!",
+        "en": "Break time!"
       },
       "syllables": {
-        "en": "Break time! Ra·ef drinks tea and eats some snacks."
+        "en": "Break time!"
+      }
+    },
+    {
+      "image": "images/books/kemhutan/p10.webp",
+      "text": {
+        "ms": "Raef minum teh.",
+        "en": "Raef drinks tea."
+      },
+      "syllables": {
+        "en": "Ra·ef drinks tea."
+      }
+    },
+    {
+      "image": "images/books/kemhutan/p10.webp",
+      "text": {
+        "ms": "Raef makan kuih.",
+        "en": "Raef eats some snacks."
+      },
+      "syllables": {
+        "en": "Ra·ef eats some snacks."
       }
     },
     {
       "image": "images/books/kemhutan/p11.webp",
       "text": {
-        "ms": "Semua masuk kolam berlumpur dan tangkap ikan bersama-sama. Mereka dapat dua belas ekor ikan!",
-        "en": "Everyone gets into a muddy pond to catch fish together. They catch twelve fish!"
+        "ms": "Ini kolam berlumpur.",
+        "en": "This pond is muddy."
       },
       "syllables": {
-        "en": "Ev·ery·one gets in·to a mud·dy pond to catch fish to·geth·er. They catch twelve fish!"
+        "en": "This pond is mud·dy."
+      }
+    },
+    {
+      "image": "images/books/kemhutan/p11.webp",
+      "text": {
+        "ms": "Semua masuk ke dalam kolam.",
+        "en": "Everyone gets in."
+      },
+      "syllables": {
+        "en": "Ev·ery·one gets in."
+      }
+    },
+    {
+      "image": "images/books/kemhutan/p11.webp",
+      "text": {
+        "ms": "Mereka tangkap ikan bersama-sama.",
+        "en": "They catch fish together."
+      },
+      "syllables": {
+        "en": "They catch fish to·geth·er."
+      }
+    },
+    {
+      "image": "images/books/kemhutan/p11.webp",
+      "text": {
+        "ms": "Dapat dua belas ekor ikan!",
+        "en": "They catch twelve fish!"
+      },
+      "syllables": {
+        "en": "They catch twelve fish!"
       }
     },
     {
       "image": "images/books/kemhutan/p12.webp",
       "text": {
-        "ms": "Jurulatih tunjuk cara buat api dengan alat pencetus api. Percikan api keluar!",
-        "en": "The trainer shows how to make fire with a fire starter. Sparks fly out!"
+        "ms": "Jurulatih tunjuk cara buat api.",
+        "en": "The trainer makes a fire."
       },
       "syllables": {
-        "en": "The trai·ner shows how to make fire with a fire start·er. Sparks fly out!"
+        "en": "The trai·ner makes a fire."
+      }
+    },
+    {
+      "image": "images/books/kemhutan/p12.webp",
+      "text": {
+        "ms": "Dia guna alat pencetus api.",
+        "en": "He uses a fire starter."
+      },
+      "syllables": {
+        "en": "He uses a fire start·er."
+      }
+    },
+    {
+      "image": "images/books/kemhutan/p12.webp",
+      "text": {
+        "ms": "Percikan api keluar!",
+        "en": "Sparks fly out!"
+      },
+      "syllables": {
+        "en": "Sparks fly out!"
       }
     },
     {
       "image": "images/books/kemhutan/p13.webp",
       "text": {
-        "ms": "Mereka bakar ikan atas api. Raef tunjuk ikannya kepada semua, kemudian makan. Sedapnya!",
-        "en": "They cook the fish on the fire. Raef shows his fish to everyone, then eats it. Yummy!"
+        "ms": "Mereka bakar ikan atas api.",
+        "en": "They cook the fish."
       },
       "syllables": {
-        "en": "They cook the fish on the fire. Ra·ef shows his fish to ev·ery·one, then eats it. Yum·my!"
+        "en": "They cook the fish."
+      }
+    },
+    {
+      "image": "images/books/kemhutan/p13.webp",
+      "text": {
+        "ms": "Raef tunjuk ikannya.",
+        "en": "Raef shows his fish."
+      },
+      "syllables": {
+        "en": "Ra·ef shows his fish."
+      }
+    },
+    {
+      "image": "images/books/kemhutan/p13.webp",
+      "text": {
+        "ms": "Raef makan ikan itu.",
+        "en": "Raef eats it."
+      },
+      "syllables": {
+        "en": "Ra·ef eats it."
+      }
+    },
+    {
+      "image": "images/books/kemhutan/p13.webp",
+      "text": {
+        "ms": "Ikannya sedap!",
+        "en": "The fish is yummy!"
+      },
+      "syllables": {
+        "en": "The fish is yum·my!"
       }
     },
     {
       "image": "images/books/kemhutan/p14.webp",
       "text": {
-        "ms": "Akhir sekali, semua makan tengah hari bersama-sama. Raef penat tapi sangat gembira!",
-        "en": "Last of all, everyone has lunch together. Raef is tired but very happy!"
+        "ms": "Akhirnya, semua makan tengah hari.",
+        "en": "Last, everyone has lunch."
       },
       "syllables": {
-        "en": "Last of all, ev·ery·one has lunch to·geth·er. Ra·ef is tired but ve·ry hap·py!"
+        "en": "Last, ev·ery·one has lunch."
+      }
+    },
+    {
+      "image": "images/books/kemhutan/p14.webp",
+      "text": {
+        "ms": "Raef penat tapi gembira!",
+        "en": "Raef is tired but happy!"
+      },
+      "syllables": {
+        "en": "Ra·ef is tired but hap·py!"
       }
     }
   ],

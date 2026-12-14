@@ -10,101 +10,241 @@
     {
       "image": "images/books/berkhemah/p01.webp",
       "text": {
-        "ms": "Raef dan Papa pergi berkhemah dekat air terjun. Di sekeliling ada hutan hijau.",
-        "en": "Raef and Papa go camping near a waterfall. All around is green jungle."
+        "ms": "Raef dan Papa pergi berkhemah.",
+        "en": "Raef and Papa go camping."
       },
       "syllables": {
-        "en": "Ra·ef and Pa·pa go camp·ing near a wa·ter·fall. All a·round is green jun·gle."
+        "en": "Ra·ef and Pa·pa go camp·ing."
+      }
+    },
+    {
+      "image": "images/books/berkhemah/p01.webp",
+      "text": {
+        "ms": "Ada air terjun di sini.",
+        "en": "There is a waterfall here."
+      },
+      "syllables": {
+        "en": "There is a wa·ter·fall here."
+      }
+    },
+    {
+      "image": "images/books/berkhemah/p01.webp",
+      "text": {
+        "ms": "Hutannya hijau.",
+        "en": "The jungle is green."
+      },
+      "syllables": {
+        "en": "The jun·gle is green."
       }
     },
     {
       "image": "images/books/berkhemah/p02.webp",
       "text": {
-        "ms": "Mereka pasang khemah bersama-sama. Raef tolong pegang tiang.",
-        "en": "They put up the tent together. Raef helps hold the pole."
+        "ms": "Mereka pasang khemah.",
+        "en": "They put up the tent."
       },
       "syllables": {
-        "en": "They put up the tent to·ge·ther. Ra·ef helps hold the pole."
+        "en": "They put up the tent."
+      }
+    },
+    {
+      "image": "images/books/berkhemah/p02.webp",
+      "text": {
+        "ms": "Raef pegang tiang.",
+        "en": "Raef holds the pole."
+      },
+      "syllables": {
+        "en": "Ra·ef holds the pole."
       }
     },
     {
       "image": "images/books/berkhemah/p03.webp",
       "text": {
-        "ms": "Tiba-tiba hujan turun dengan lebat. Cepat, masuk khemah!",
-        "en": "Suddenly, heavy rain falls. Quick, into the tent!"
+        "ms": "Tiba-tiba hujan lebat!",
+        "en": "Suddenly, heavy rain falls!"
       },
       "syllables": {
-        "en": "Sud·den·ly, hea·vy rain falls. Quick, in·to the tent!"
+        "en": "Sud·den·ly, heav·y rain falls!"
+      }
+    },
+    {
+      "image": "images/books/berkhemah/p03.webp",
+      "text": {
+        "ms": "Cepat, masuk khemah!",
+        "en": "Quick, into the tent!"
+      },
+      "syllables": {
+        "en": "Quick, in·to the tent!"
       }
     },
     {
       "image": "images/books/berkhemah/p04.webp",
       "text": {
-        "ms": "Tik tik tik, bunyi hujan atas khemah. Raef dan Papa selamat dan kering.",
-        "en": "Tap tap tap goes the rain on the tent. Raef and Papa stay safe and dry."
+        "ms": "Tik, tik, bunyi hujan.",
+        "en": "Tap, tap, goes the rain."
       },
       "syllables": {
-        "en": "Tap tap tap goes the rain on the tent. Ra·ef and Pa·pa stay safe and dry."
+        "en": "Tap, tap, goes the rain."
+      }
+    },
+    {
+      "image": "images/books/berkhemah/p04.webp",
+      "text": {
+        "ms": "Raef dan Papa kering.",
+        "en": "Raef and Papa stay dry."
+      },
+      "syllables": {
+        "en": "Ra·ef and Pa·pa stay dry."
       }
     },
     {
       "image": "images/books/berkhemah/p05.webp",
       "text": {
-        "ms": "Hujan sudah berhenti. Papa susun meja dan pasang lampu.",
-        "en": "The rain stops. Papa sets up the table and hangs a light."
+        "ms": "Hujan sudah berhenti.",
+        "en": "The rain stops."
       },
       "syllables": {
-        "en": "The rain stops. Pa·pa sets up the ta·ble and hangs a light."
+        "en": "The rain stops."
+      }
+    },
+    {
+      "image": "images/books/berkhemah/p05.webp",
+      "text": {
+        "ms": "Papa susun meja.",
+        "en": "Papa sets up the table."
+      },
+      "syllables": {
+        "en": "Pa·pa sets up the ta·ble."
+      }
+    },
+    {
+      "image": "images/books/berkhemah/p05.webp",
+      "text": {
+        "ms": "Papa pasang lampu.",
+        "en": "Papa hangs a light."
+      },
+      "syllables": {
+        "en": "Pa·pa hangs a light."
       }
     },
     {
       "image": "images/books/berkhemah/p06.webp",
       "text": {
-        "ms": "Papa nyalakan unggun api. Raef duduk jauh sedikit supaya selamat.",
-        "en": "Papa lights a campfire. Raef sits a little far away to stay safe."
+        "ms": "Papa nyalakan unggun api.",
+        "en": "Papa lights a campfire."
       },
       "syllables": {
-        "en": "Pa·pa lights a camp·fire. Ra·ef sits a lit·tle far a·way to stay safe."
+        "en": "Pa·pa lights a camp·fire."
+      }
+    },
+    {
+      "image": "images/books/berkhemah/p06.webp",
+      "text": {
+        "ms": "Raef duduk jauh sedikit.",
+        "en": "Raef sits far away."
+      },
+      "syllables": {
+        "en": "Ra·ef sits far a·way."
       }
     },
     {
       "image": "images/books/berkhemah/p07.webp",
       "text": {
-        "ms": "Mereka masak sosej dan jagung. Baunya sedap sekali!",
-        "en": "They cook sausages and corn. It smells so good!"
+        "ms": "Mereka masak sosej dan jagung.",
+        "en": "They cook sausages and corn."
       },
       "syllables": {
-        "en": "They cook sau·sa·ges and corn. It smells so good!"
+        "en": "They cook sau·sa·ges and corn."
+      }
+    },
+    {
+      "image": "images/books/berkhemah/p07.webp",
+      "text": {
+        "ms": "Baunya sedap sekali!",
+        "en": "It smells so good!"
+      },
+      "syllables": {
+        "en": "It smells so good!"
       }
     },
     {
       "image": "images/books/berkhemah/p08.webp",
       "text": {
-        "ms": "Papa pasang projektor dan skrin putih. Mereka tonton wayang di dalam hutan!",
-        "en": "Papa sets up a projector and a white screen. They watch a movie in the jungle!"
+        "ms": "Papa pasang projektor.",
+        "en": "Papa sets up a projector."
       },
       "syllables": {
-        "en": "Pa·pa sets up a pro·jec·tor and a white screen. They watch a mo·vie in the jun·gle!"
+        "en": "Pa·pa sets up a pro·jec·tor."
+      }
+    },
+    {
+      "image": "images/books/berkhemah/p08.webp",
+      "text": {
+        "ms": "Lihat, ada skrin putih!",
+        "en": "Look, a white screen!"
+      },
+      "syllables": {
+        "en": "Look, a white screen!"
+      }
+    },
+    {
+      "image": "images/books/berkhemah/p08.webp",
+      "text": {
+        "ms": "Mereka tonton wayang!",
+        "en": "They watch a movie!"
+      },
+      "syllables": {
+        "en": "They watch a mov·ie!"
       }
     },
     {
       "image": "images/books/berkhemah/p09.webp",
       "text": {
-        "ms": "Raef baring dan pandang ke langit. Banyaknya bintang berkelip-kelip!",
-        "en": "Raef lies down and looks at the sky. So many twinkling stars!"
+        "ms": "Raef pandang ke langit.",
+        "en": "Raef looks at the sky."
       },
       "syllables": {
-        "en": "Ra·ef lies down and looks at the sky. So ma·ny twin·kling stars!"
+        "en": "Ra·ef looks at the sky."
+      }
+    },
+    {
+      "image": "images/books/berkhemah/p09.webp",
+      "text": {
+        "ms": "Banyaknya bintang!",
+        "en": "So many stars!"
+      },
+      "syllables": {
+        "en": "So ma·ny stars!"
       }
     },
     {
       "image": "images/books/berkhemah/p10.webp",
       "text": {
-        "ms": "Esok pagi, mereka main air di air terjun. Airnya sejuk dan jernih!",
-        "en": "The next morning, they play at the waterfall. The water is cool and clear!"
+        "ms": "Pagi esok, mereka main air.",
+        "en": "Next morning, they play."
       },
       "syllables": {
-        "en": "The next mor·ning, they play at the wa·ter·fall. The wa·ter is cool and clear!"
+        "en": "Next mor·ning, they play."
+      }
+    },
+    {
+      "image": "images/books/berkhemah/p10.webp",
+      "text": {
+        "ms": "Ini air terjun.",
+        "en": "This is the waterfall."
+      },
+      "syllables": {
+        "en": "This is the wa·ter·fall."
+      }
+    },
+    {
+      "image": "images/books/berkhemah/p10.webp",
+      "text": {
+        "ms": "Airnya sejuk dan jernih!",
+        "en": "Cool, clear water!"
+      },
+      "syllables": {
+        "en": "Cool, clear wa·ter!"
       }
     }
   ],

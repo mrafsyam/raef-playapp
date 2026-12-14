@@ -10,21 +10,31 @@
     {
       "image": "images/books/taman/p01.webp",
       "text": {
-        "ms": "Hari ini hari cuti. Cuaca cerah.",
-        "en": "Today is a holiday. The sun is out."
+        "ms": "Hari ini hari cuti.",
+        "en": "Today is a holiday."
       },
       "syllables": {
-        "en": "To·day is a ho·li·day. The sun is out."
+        "en": "To·day is a ho·li·day."
+      }
+    },
+    {
+      "image": "images/books/taman/p01.webp",
+      "text": {
+        "ms": "Cuaca cerah.",
+        "en": "The sun is out."
+      },
+      "syllables": {
+        "en": "The sun is out."
       }
     },
     {
       "image": "images/books/taman/p02.webp",
       "text": {
-        "ms": "\"Jom pergi ke taman!\" kata Raef.",
-        "en": "\"Let's go to the park!\" says Raef."
+        "ms": "\"Jom ke taman!\" kata Raef.",
+        "en": "\"To the park!\" says Raef."
       },
       "syllables": {
-        "en": "\"Let's go to the park!\" says Ra·ef."
+        "en": "\"To the park!\" says Ra·ef."
       }
     },
     {
@@ -40,71 +50,141 @@
     {
       "image": "images/books/taman/p04.webp",
       "text": {
-        "ms": "Raef main gelongsor. Wiii!",
-        "en": "Raef goes down the slide. Wheee!"
+        "ms": "Raef main gelongsor.",
+        "en": "Raef goes down the slide."
       },
       "syllables": {
-        "en": "Ra·ef goes down the slide. Wheee!"
+        "en": "Ra·ef goes down the slide."
+      }
+    },
+    {
+      "image": "images/books/taman/p04.webp",
+      "text": {
+        "ms": "Wiii!",
+        "en": "Wheee!"
+      },
+      "syllables": {
+        "en": "Wheee!"
       }
     },
     {
       "image": "images/books/taman/p05.webp",
       "text": {
-        "ms": "Raef main buaian. Tinggi, tinggi!",
-        "en": "Raef plays on the swing. Up, up high!"
+        "ms": "Raef main buaian.",
+        "en": "Raef plays on the swing."
       },
       "syllables": {
-        "en": "Ra·ef plays on the swing. Up, up high!"
+        "en": "Ra·ef plays on the swing."
+      }
+    },
+    {
+      "image": "images/books/taman/p05.webp",
+      "text": {
+        "ms": "Tinggi, tinggi!",
+        "en": "Up, up high!"
+      },
+      "syllables": {
+        "en": "Up, up high!"
       }
     },
     {
       "image": "images/books/taman/p06.webp",
       "text": {
-        "ms": "Raef panjat jaring. Raef berani!",
-        "en": "Raef climbs the net. Raef is brave!"
+        "ms": "Raef panjat jaring.",
+        "en": "Raef climbs the net."
       },
       "syllables": {
-        "en": "Ra·ef climbs the net. Ra·ef is brave!"
+        "en": "Ra·ef climbs the net."
+      }
+    },
+    {
+      "image": "images/books/taman/p06.webp",
+      "text": {
+        "ms": "Raef berani!",
+        "en": "Raef is brave!"
+      },
+      "syllables": {
+        "en": "Ra·ef is brave!"
       }
     },
     {
       "image": "images/books/taman/p07.webp",
       "text": {
-        "ms": "Raef nampak rama-rama. Cantiknya!",
-        "en": "Raef sees a butterfly. How pretty!"
+        "ms": "Raef nampak rama-rama.",
+        "en": "Raef sees a butterfly."
       },
       "syllables": {
-        "en": "Ra·ef sees a but·ter·fly. How pret·ty!"
+        "en": "Ra·ef sees a but·ter·fly."
+      }
+    },
+    {
+      "image": "images/books/taman/p07.webp",
+      "text": {
+        "ms": "Cantiknya!",
+        "en": "How pretty!"
+      },
+      "syllables": {
+        "en": "How pret·ty!"
       }
     },
     {
       "image": "images/books/taman/p08.webp",
       "text": {
-        "ms": "Raef penat. Dia minum air.",
-        "en": "Raef is tired. He drinks some water."
+        "ms": "Raef penat.",
+        "en": "Raef is tired."
       },
       "syllables": {
-        "en": "Ra·ef is tired. He drinks some wa·ter."
+        "en": "Ra·ef is tired."
+      }
+    },
+    {
+      "image": "images/books/taman/p08.webp",
+      "text": {
+        "ms": "Dia minum air.",
+        "en": "He drinks some water."
+      },
+      "syllables": {
+        "en": "He drinks some wa·ter."
       }
     },
     {
       "image": "images/books/taman/p09.webp",
       "text": {
-        "ms": "Raef sepak bola. Gol!",
-        "en": "Raef kicks the ball. Goal!"
+        "ms": "Raef sepak bola.",
+        "en": "Raef kicks the ball."
       },
       "syllables": {
-        "en": "Ra·ef kicks the ball. Goal!"
+        "en": "Ra·ef kicks the ball."
+      }
+    },
+    {
+      "image": "images/books/taman/p09.webp",
+      "text": {
+        "ms": "Gol!",
+        "en": "Goal!"
+      },
+      "syllables": {
+        "en": "Goal!"
       }
     },
     {
       "image": "images/books/taman/p10.webp",
       "text": {
-        "ms": "Hari sudah petang. Raef pulang ke rumah.",
-        "en": "It is evening. Raef goes home."
+        "ms": "Hari sudah petang.",
+        "en": "It is evening."
       },
       "syllables": {
-        "en": "It is eve·ning. Ra·ef goes home."
+        "en": "It is eve·ning."
+      }
+    },
+    {
+      "image": "images/books/taman/p10.webp",
+      "text": {
+        "ms": "Raef pulang ke rumah.",
+        "en": "Raef goes home."
+      },
+      "syllables": {
+        "en": "Ra·ef goes home."
       }
     }
   ],

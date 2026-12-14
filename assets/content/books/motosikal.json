@@ -10,17 +10,17 @@
     {
       "image": "images/books/motosikal/p01.webp",
       "text": {
-        "ms": "Papa ada motosikal skuter yang besar.",
-        "en": "Papa has a big maxi scooter."
+        "ms": "Papa ada skuter besar.",
+        "en": "Papa has a big scooter."
       },
       "syllables": {
-        "en": "Pa·pa has a big max·i scoo·ter."
+        "en": "Pa·pa has a big scoot·er."
       }
     },
     {
       "image": "images/books/motosikal/p02.webp",
       "text": {
-        "ms": "\"Jom naik motosikal, Raef!\" kata Papa.",
+        "ms": "\"Jom naik, Raef!\" kata Papa.",
         "en": "\"Let's ride, Raef!\" says Papa."
       },
       "syllables": {
@@ -30,81 +30,151 @@
     {
       "image": "images/books/motosikal/p03.webp",
       "text": {
-        "ms": "Raef pakai topi keledar. Klik! Selamat!",
-        "en": "Raef puts on his helmet. Click! Safe!"
+        "ms": "Raef pakai topi keledar.",
+        "en": "Raef puts on his helmet."
       },
       "syllables": {
-        "en": "Ra·ef puts on his hel·met. Click! Safe!"
+        "en": "Ra·ef puts on his hel·met."
+      }
+    },
+    {
+      "image": "images/books/motosikal/p03.webp",
+      "text": {
+        "ms": "Klik, selamat!",
+        "en": "Click, safe!"
+      },
+      "syllables": {
+        "en": "Click, safe!"
       }
     },
     {
       "image": "images/books/motosikal/p04.webp",
       "text": {
-        "ms": "Raef duduk di belakang dan peluk Papa erat-erat.",
-        "en": "Raef sits behind and hugs Papa tight."
+        "ms": "Raef duduk di belakang.",
+        "en": "Raef sits at the back."
       },
       "syllables": {
-        "en": "Ra·ef sits be·hind and hugs Pa·pa tight."
+        "en": "Ra·ef sits at the back."
+      }
+    },
+    {
+      "image": "images/books/motosikal/p04.webp",
+      "text": {
+        "ms": "Dia peluk Papa erat-erat.",
+        "en": "He hugs Papa tight."
+      },
+      "syllables": {
+        "en": "He hugs Pa·pa tight."
       }
     },
     {
       "image": "images/books/motosikal/p05.webp",
       "text": {
-        "ms": "Vroom! Angin bertiup. Seronoknya!",
-        "en": "Vroom! The wind blows. What fun!"
+        "ms": "Vroom, angin bertiup!",
+        "en": "Vroom, the wind blows!"
       },
       "syllables": {
-        "en": "Vroom! The wind blows. What fun!"
+        "en": "Vroom, the wind blows!"
+      }
+    },
+    {
+      "image": "images/books/motosikal/p05.webp",
+      "text": {
+        "ms": "Seronoknya!",
+        "en": "What fun!"
+      },
+      "syllables": {
+        "en": "What fun!"
       }
     },
     {
       "image": "images/books/motosikal/p06.webp",
       "text": {
-        "ms": "Lampu isyarat merah. Papa berhenti.",
-        "en": "The traffic light is red. Papa stops."
+        "ms": "Lampu isyarat merah.",
+        "en": "The light is red."
       },
       "syllables": {
-        "en": "The traf·fic light is red. Pa·pa stops."
+        "en": "The light is red."
+      }
+    },
+    {
+      "image": "images/books/motosikal/p06.webp",
+      "text": {
+        "ms": "Papa berhenti.",
+        "en": "Papa stops."
+      },
+      "syllables": {
+        "en": "Pa·pa stops."
       }
     },
     {
       "image": "images/books/motosikal/p07.webp",
       "text": {
-        "ms": "Lampu hijau. Jalan!",
-        "en": "The light is green. Go!"
+        "ms": "Lampu hijau, jalan!",
+        "en": "The light is green, go!"
       },
       "syllables": {
-        "en": "The light is green. Go!"
+        "en": "The light is green, go!"
       }
     },
     {
       "image": "images/books/motosikal/p08.webp",
       "text": {
-        "ms": "Raef nampak kereta polis. Ninu ninu!",
-        "en": "Raef sees a police car. Nee-naw!"
+        "ms": "Raef nampak kereta polis.",
+        "en": "Raef sees a police car."
       },
       "syllables": {
-        "en": "Ra·ef sees a po·lice car. Nee-naw!"
+        "en": "Ra·ef sees a po·lice car."
+      }
+    },
+    {
+      "image": "images/books/motosikal/p08.webp",
+      "text": {
+        "ms": "Ninu, ninu!",
+        "en": "Nee-naw, nee-naw!"
+      },
+      "syllables": {
+        "en": "Nee-naw, nee-naw!"
       }
     },
     {
       "image": "images/books/motosikal/p09.webp",
       "text": {
-        "ms": "Ambulans lalu dengan laju. Papa beri laluan.",
-        "en": "An ambulance rushes by. Papa makes way."
+        "ms": "Ambulans lalu dengan laju.",
+        "en": "An ambulance rushes by."
       },
       "syllables": {
-        "en": "An am·bu·lance rush·es by. Pa·pa makes way."
+        "en": "An am·bu·lance rush·es by."
+      }
+    },
+    {
+      "image": "images/books/motosikal/p09.webp",
+      "text": {
+        "ms": "Papa beri laluan.",
+        "en": "Papa makes way."
+      },
+      "syllables": {
+        "en": "Pa·pa makes way."
       }
     },
     {
       "image": "images/books/motosikal/p10.webp",
       "text": {
-        "ms": "Mereka sampai di rumah. \"Terima kasih, Papa!\"",
-        "en": "They arrive home. \"Thank you, Papa!\""
+        "ms": "Mereka sampai di rumah.",
+        "en": "They get home."
       },
       "syllables": {
-        "en": "They ar·rive home. \"Thank you, Pa·pa!\""
+        "en": "They get home."
+      }
+    },
+    {
+      "image": "images/books/motosikal/p10.webp",
+      "text": {
+        "ms": "\"Terima kasih, Papa!\"",
+        "en": "\"Thank you, Papa!\""
+      },
+      "syllables": {
+        "en": "\"Thank you, Pa·pa!\""
       }
     }
   ],
