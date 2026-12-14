@@ -15,6 +15,20 @@
       },
       "syllables": {
         "en": "The school ho·li·days are here!"
+      },
+      "chunks": {
+        "ms": [
+          "Cuti",
+          "sekolah",
+          "sudah",
+          "tiba!"
+        ],
+        "en": [
+          "The school",
+          "holidays",
+          "are",
+          "here!"
+        ]
       }
     },
     {
@@ -25,6 +39,19 @@
       },
       "syllables": {
         "en": "Ra·ef and Pa·pa drive."
+      },
+      "chunks": {
+        "ms": [
+          "Raef",
+          "dan Papa",
+          "naik",
+          "kereta."
+        ],
+        "en": [
+          "Raef",
+          "and Papa",
+          "drive."
+        ]
       }
     },
     {
@@ -35,6 +62,19 @@
       },
       "syllables": {
         "en": "They go to Grand·ma's house."
+      },
+      "chunks": {
+        "ms": [
+          "Mereka",
+          "ke rumah",
+          "Nenek."
+        ],
+        "en": [
+          "They",
+          "go",
+          "to Grandma's",
+          "house."
+        ]
       }
     },
     {
@@ -45,6 +85,18 @@
       },
       "syllables": {
         "en": "It is in Me·la·ka."
+      },
+      "chunks": {
+        "ms": [
+          "Rumah",
+          "Nenek",
+          "di Melaka."
+        ],
+        "en": [
+          "It",
+          "is",
+          "in Melaka."
+        ]
       }
     },
     {
@@ -55,6 +107,18 @@
       },
       "syllables": {
         "en": "It is a long ride."
+      },
+      "chunks": {
+        "ms": [
+          "Perjalanan itu",
+          "jauh."
+        ],
+        "en": [
+          "It",
+          "is",
+          "a long",
+          "ride."
+        ]
       }
     },
     {
@@ -65,6 +129,19 @@
       },
       "syllables": {
         "en": "Ra·ef sings in the car."
+      },
+      "chunks": {
+        "ms": [
+          "Raef",
+          "nyanyi",
+          "dalam",
+          "kereta."
+        ],
+        "en": [
+          "Raef",
+          "sings",
+          "in the car."
+        ]
       }
     },
     {
@@ -75,6 +152,19 @@
       },
       "syllables": {
         "en": "Grand·ma waits out·side."
+      },
+      "chunks": {
+        "ms": [
+          "Nenek",
+          "tunggu",
+          "di depan",
+          "rumah."
+        ],
+        "en": [
+          "Grandma",
+          "waits",
+          "outside."
+        ]
       }
     },
     {
@@ -85,6 +175,20 @@
       },
       "syllables": {
         "en": "She hugs and kiss·es Ra·ef."
+      },
+      "chunks": {
+        "ms": [
+          "Nenek",
+          "peluk",
+          "dan cium",
+          "Raef."
+        ],
+        "en": [
+          "She",
+          "hugs",
+          "and kisses",
+          "Raef."
+        ]
       }
     },
     {
@@ -95,6 +199,16 @@
       },
       "syllables": {
         "en": "\"Me·ow, me·ow!\""
+      },
+      "chunks": {
+        "ms": [
+          "\"Meow,",
+          "meow!\""
+        ],
+        "en": [
+          "\"Meow,",
+          "meow!\""
+        ]
       }
     },
     {
@@ -105,6 +219,18 @@
       },
       "syllables": {
         "en": "Grand·ma's cat comes."
+      },
+      "chunks": {
+        "ms": [
+          "Kucing",
+          "Nenek",
+          "datang."
+        ],
+        "en": [
+          "Grandma's",
+          "cat",
+          "comes."
+        ]
       }
     },
     {
@@ -115,6 +241,17 @@
       },
       "syllables": {
         "en": "Its name is O·yen."
+      },
+      "chunks": {
+        "ms": [
+          "Namanya",
+          "Oyen."
+        ],
+        "en": [
+          "Its name",
+          "is",
+          "Oyen."
+        ]
       }
     },
     {
@@ -125,6 +262,20 @@
       },
       "syllables": {
         "en": "Ra·ef strokes O·yen gent·ly."
+      },
+      "chunks": {
+        "ms": [
+          "Raef",
+          "usap",
+          "bulu",
+          "Oyen."
+        ],
+        "en": [
+          "Raef",
+          "strokes",
+          "Oyen",
+          "gently."
+        ]
       }
     },
     {
@@ -135,6 +286,19 @@
       },
       "syllables": {
         "en": "O·yen likes it and purrs."
+      },
+      "chunks": {
+        "ms": [
+          "Oyen",
+          "suka",
+          "dan berdengkur."
+        ],
+        "en": [
+          "Oyen",
+          "likes",
+          "it",
+          "and purrs."
+        ]
       }
     },
     {
@@ -145,6 +309,20 @@
       },
       "syllables": {
         "en": "Grand·pa shows his big mo·tor·bike."
+      },
+      "chunks": {
+        "ms": [
+          "Atuk",
+          "tunjuk",
+          "motosikal",
+          "besarnya."
+        ],
+        "en": [
+          "Grandpa",
+          "shows",
+          "his big",
+          "motorbike."
+        ]
       }
     },
     {
@@ -155,6 +333,19 @@
       },
       "syllables": {
         "en": "It is so shi·ny!"
+      },
+      "chunks": {
+        "ms": [
+          "Motosikal",
+          "Atuk",
+          "berkilat!"
+        ],
+        "en": [
+          "It",
+          "is",
+          "so",
+          "shiny!"
+        ]
       }
     },
     {
@@ -165,6 +356,19 @@
       },
       "syllables": {
         "en": "Ra·ef sits on the bike."
+      },
+      "chunks": {
+        "ms": [
+          "Raef",
+          "duduk",
+          "atas",
+          "motosikal."
+        ],
+        "en": [
+          "Raef",
+          "sits",
+          "on the bike."
+        ]
       }
     },
     {
@@ -175,6 +379,16 @@
       },
       "syllables": {
         "en": "Grand·pa smiles."
+      },
+      "chunks": {
+        "ms": [
+          "Atuk",
+          "senyum."
+        ],
+        "en": [
+          "Grandpa",
+          "smiles."
+        ]
       }
     },
     {
@@ -185,6 +399,21 @@
       },
       "syllables": {
         "en": "\"One day, we ride to·geth·er!\""
+      },
+      "chunks": {
+        "ms": [
+          "\"Nanti",
+          "kita",
+          "naik",
+          "sama-sama!\""
+        ],
+        "en": [
+          "\"One",
+          "day,",
+          "we",
+          "ride",
+          "together!\""
+        ]
       }
     },
     {
@@ -195,6 +424,20 @@
       },
       "syllables": {
         "en": "Grand·ma cooks a·sam pe·das."
+      },
+      "chunks": {
+        "ms": [
+          "Nenek",
+          "masak",
+          "asam",
+          "pedas."
+        ],
+        "en": [
+          "Grandma",
+          "cooks",
+          "asam",
+          "pedas."
+        ]
       }
     },
     {
@@ -205,6 +448,21 @@
       },
       "syllables": {
         "en": "There are prawn frit·ters too."
+      },
+      "chunks": {
+        "ms": [
+          "Ada",
+          "cucur",
+          "udang",
+          "juga."
+        ],
+        "en": [
+          "There",
+          "are",
+          "prawn",
+          "fritters",
+          "too."
+        ]
       }
     },
     {
@@ -215,6 +473,18 @@
       },
       "syllables": {
         "en": "Ev·ery·one eats to·geth·er."
+      },
+      "chunks": {
+        "ms": [
+          "Semua",
+          "makan",
+          "bersama-sama."
+        ],
+        "en": [
+          "Everyone",
+          "eats",
+          "together."
+        ]
       }
     },
     {
@@ -225,6 +495,20 @@
       },
       "syllables": {
         "en": "Then they ride a tri·shaw."
+      },
+      "chunks": {
+        "ms": [
+          "Petang itu,",
+          "mereka",
+          "naik",
+          "beca."
+        ],
+        "en": [
+          "Then",
+          "they",
+          "ride",
+          "a trishaw."
+        ]
       }
     },
     {
@@ -235,6 +519,20 @@
       },
       "syllables": {
         "en": "It has col·our·ful lights!"
+      },
+      "chunks": {
+        "ms": [
+          "Beca itu",
+          "ada",
+          "lampu",
+          "warna-warni!"
+        ],
+        "en": [
+          "It",
+          "has",
+          "colourful",
+          "lights!"
+        ]
       }
     },
     {
@@ -245,6 +543,20 @@
       },
       "syllables": {
         "en": "Ra·ef sleeps next to O·yen."
+      },
+      "chunks": {
+        "ms": [
+          "Raef",
+          "tidur",
+          "sebelah",
+          "Oyen."
+        ],
+        "en": [
+          "Raef",
+          "sleeps",
+          "next",
+          "to Oyen."
+        ]
       }
     },
     {
@@ -255,6 +567,20 @@
       },
       "syllables": {
         "en": "\"Good night, Grand·ma and Grand·pa!\""
+      },
+      "chunks": {
+        "ms": [
+          "\"Selamat",
+          "malam,",
+          "Nenek",
+          "dan Atuk!\""
+        ],
+        "en": [
+          "\"Good",
+          "night,",
+          "Grandma",
+          "and Grandpa!\""
+        ]
       }
     }
   ],

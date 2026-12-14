@@ -15,6 +15,19 @@
       },
       "syllables": {
         "en": "It is night mar·ket time!"
+      },
+      "chunks": {
+        "ms": [
+          "Malam ini",
+          "ada",
+          "pasar malam!"
+        ],
+        "en": [
+          "It",
+          "is",
+          "night market",
+          "time!"
+        ]
       }
     },
     {
@@ -25,6 +38,19 @@
       },
       "syllables": {
         "en": "There are ma·ny lights."
+      },
+      "chunks": {
+        "ms": [
+          "Ada",
+          "banyak",
+          "lampu."
+        ],
+        "en": [
+          "There",
+          "are",
+          "many",
+          "lights."
+        ]
       }
     },
     {
@@ -35,6 +61,21 @@
       },
       "syllables": {
         "en": "There are ma·ny stalls too."
+      },
+      "chunks": {
+        "ms": [
+          "Ada",
+          "banyak",
+          "gerai",
+          "juga."
+        ],
+        "en": [
+          "There",
+          "are",
+          "many",
+          "stalls",
+          "too."
+        ]
       }
     },
     {
@@ -45,6 +86,20 @@
       },
       "syllables": {
         "en": "Ra·ef holds Pa·pa's hand."
+      },
+      "chunks": {
+        "ms": [
+          "Raef",
+          "pegang",
+          "tangan",
+          "Papa."
+        ],
+        "en": [
+          "Raef",
+          "holds",
+          "Papa's",
+          "hand."
+        ]
       }
     },
     {
@@ -55,6 +110,20 @@
       },
       "syllables": {
         "en": "The sa·tay smells so good!"
+      },
+      "chunks": {
+        "ms": [
+          "Bau",
+          "sate",
+          "sedap",
+          "sekali!"
+        ],
+        "en": [
+          "The satay",
+          "smells",
+          "so",
+          "good!"
+        ]
       }
     },
     {
@@ -65,6 +134,20 @@
       },
       "syllables": {
         "en": "Ra·ef eats a pea·nut pan·cake."
+      },
+      "chunks": {
+        "ms": [
+          "Raef",
+          "makan",
+          "apam",
+          "balik."
+        ],
+        "en": [
+          "Raef",
+          "eats",
+          "a peanut",
+          "pancake."
+        ]
       }
     },
     {
@@ -75,6 +158,20 @@
       },
       "syllables": {
         "en": "Ra·ef drinks sug·ar·cane juice."
+      },
+      "chunks": {
+        "ms": [
+          "Raef",
+          "minum",
+          "air",
+          "tebu."
+        ],
+        "en": [
+          "Raef",
+          "drinks",
+          "sugarcane",
+          "juice."
+        ]
       }
     },
     {
@@ -85,6 +182,15 @@
       },
       "syllables": {
         "en": "So sweet!"
+      },
+      "chunks": {
+        "ms": [
+          "Manisnya!"
+        ],
+        "en": [
+          "So",
+          "sweet!"
+        ]
       }
     },
     {
@@ -95,6 +201,20 @@
       },
       "syllables": {
         "en": "Ra·ef sees big bal·loons."
+      },
+      "chunks": {
+        "ms": [
+          "Raef",
+          "nampak",
+          "belon",
+          "besar."
+        ],
+        "en": [
+          "Raef",
+          "sees",
+          "big",
+          "balloons."
+        ]
       }
     },
     {
@@ -105,6 +225,20 @@
       },
       "syllables": {
         "en": "Pa·pa buys a blue bal·loon."
+      },
+      "chunks": {
+        "ms": [
+          "Papa",
+          "beli",
+          "belon",
+          "biru."
+        ],
+        "en": [
+          "Papa",
+          "buys",
+          "a blue",
+          "balloon."
+        ]
       }
     },
     {
@@ -115,6 +249,17 @@
       },
       "syllables": {
         "en": "Ra·ef is sleep·y."
+      },
+      "chunks": {
+        "ms": [
+          "Raef",
+          "mengantuk."
+        ],
+        "en": [
+          "Raef",
+          "is",
+          "sleepy."
+        ]
       }
     },
     {
@@ -125,6 +270,18 @@
       },
       "syllables": {
         "en": "Pa·pa car·ries him."
+      },
+      "chunks": {
+        "ms": [
+          "Papa",
+          "dukung",
+          "Raef."
+        ],
+        "en": [
+          "Papa",
+          "carries",
+          "him."
+        ]
       }
     },
     {
@@ -135,6 +292,18 @@
       },
       "syllables": {
         "en": "Good night, night mar·ket!"
+      },
+      "chunks": {
+        "ms": [
+          "Selamat",
+          "malam,",
+          "pasar malam!"
+        ],
+        "en": [
+          "Good",
+          "night,",
+          "night market!"
+        ]
       }
     }
   ],

@@ -15,6 +15,18 @@
       },
       "syllables": {
         "en": "It is mor·ning."
+      },
+      "chunks": {
+        "ms": [
+          "Hari",
+          "sudah",
+          "pagi."
+        ],
+        "en": [
+          "It",
+          "is",
+          "morning."
+        ]
       }
     },
     {
@@ -25,6 +37,19 @@
       },
       "syllables": {
         "en": "Ra·ef gets out of bed."
+      },
+      "chunks": {
+        "ms": [
+          "Raef",
+          "bangun",
+          "dari katil."
+        ],
+        "en": [
+          "Raef",
+          "gets",
+          "out",
+          "of bed."
+        ]
       }
     },
     {
@@ -35,6 +60,18 @@
       },
       "syllables": {
         "en": "Ra·ef brush·es his teeth."
+      },
+      "chunks": {
+        "ms": [
+          "Raef",
+          "gosok",
+          "gigi."
+        ],
+        "en": [
+          "Raef",
+          "brushes",
+          "his teeth."
+        ]
       }
     },
     {
@@ -45,6 +82,18 @@
       },
       "syllables": {
         "en": "His teeth are clean!"
+      },
+      "chunks": {
+        "ms": [
+          "Gigi",
+          "Raef",
+          "bersih!"
+        ],
+        "en": [
+          "His teeth",
+          "are",
+          "clean!"
+        ]
       }
     },
     {
@@ -55,6 +104,18 @@
       },
       "syllables": {
         "en": "Ra·ef eats bread."
+      },
+      "chunks": {
+        "ms": [
+          "Raef",
+          "makan",
+          "roti."
+        ],
+        "en": [
+          "Raef",
+          "eats",
+          "bread."
+        ]
       }
     },
     {
@@ -65,6 +126,18 @@
       },
       "syllables": {
         "en": "Ra·ef drinks milk."
+      },
+      "chunks": {
+        "ms": [
+          "Raef",
+          "minum",
+          "susu."
+        ],
+        "en": [
+          "Raef",
+          "drinks",
+          "milk."
+        ]
       }
     },
     {
@@ -75,6 +148,20 @@
       },
       "syllables": {
         "en": "Ra·ef wears his di·no bag."
+      },
+      "chunks": {
+        "ms": [
+          "Raef",
+          "pakai",
+          "beg",
+          "dinosaurnya."
+        ],
+        "en": [
+          "Raef",
+          "wears",
+          "his dino",
+          "bag."
+        ]
       }
     },
     {
@@ -85,6 +172,18 @@
       },
       "syllables": {
         "en": "He is rea·dy!"
+      },
+      "chunks": {
+        "ms": [
+          "Dia",
+          "sudah",
+          "siap!"
+        ],
+        "en": [
+          "He",
+          "is",
+          "ready!"
+        ]
       }
     },
     {
@@ -95,6 +194,19 @@
       },
       "syllables": {
         "en": "Ra·ef rides to school."
+      },
+      "chunks": {
+        "ms": [
+          "Raef",
+          "naik",
+          "kereta",
+          "ke sekolah."
+        ],
+        "en": [
+          "Raef",
+          "rides",
+          "to school."
+        ]
       }
     },
     {
@@ -105,6 +217,19 @@
       },
       "syllables": {
         "en": "That is Ra·ef's school."
+      },
+      "chunks": {
+        "ms": [
+          "Itu",
+          "sekolah",
+          "Raef."
+        ],
+        "en": [
+          "That",
+          "is",
+          "Raef's",
+          "school."
+        ]
       }
     },
     {
@@ -115,6 +240,17 @@
       },
       "syllables": {
         "en": "It is so big!"
+      },
+      "chunks": {
+        "ms": [
+          "Besarnya!"
+        ],
+        "en": [
+          "It",
+          "is",
+          "so",
+          "big!"
+        ]
       }
     },
     {
@@ -125,6 +261,19 @@
       },
       "syllables": {
         "en": "Ra·ef goes in·to class."
+      },
+      "chunks": {
+        "ms": [
+          "Raef",
+          "masuk",
+          "ke kelas."
+        ],
+        "en": [
+          "Raef",
+          "goes",
+          "into",
+          "class."
+        ]
       }
     },
     {
@@ -135,6 +284,18 @@
       },
       "syllables": {
         "en": "\"Good mor·ning, tea·cher!\""
+      },
+      "chunks": {
+        "ms": [
+          "\"Selamat",
+          "pagi,",
+          "cikgu!\""
+        ],
+        "en": [
+          "\"Good",
+          "morning,",
+          "teacher!\""
+        ]
       }
     },
     {
@@ -145,6 +306,18 @@
       },
       "syllables": {
         "en": "Ra·ef reads a book."
+      },
+      "chunks": {
+        "ms": [
+          "Raef",
+          "baca",
+          "buku."
+        ],
+        "en": [
+          "Raef",
+          "reads",
+          "a book."
+        ]
       }
     },
     {
@@ -155,6 +328,18 @@
       },
       "syllables": {
         "en": "He col·ours too."
+      },
+      "chunks": {
+        "ms": [
+          "Raef",
+          "mewarna",
+          "juga."
+        ],
+        "en": [
+          "He",
+          "colours",
+          "too."
+        ]
       }
     },
     {
@@ -165,6 +350,16 @@
       },
       "syllables": {
         "en": "Break time!"
+      },
+      "chunks": {
+        "ms": [
+          "Waktu",
+          "rehat!"
+        ],
+        "en": [
+          "Break",
+          "time!"
+        ]
       }
     },
     {
@@ -175,6 +370,18 @@
       },
       "syllables": {
         "en": "Ra·ef plays ball."
+      },
+      "chunks": {
+        "ms": [
+          "Raef",
+          "main",
+          "bola."
+        ],
+        "en": [
+          "Raef",
+          "plays",
+          "ball."
+        ]
       }
     },
     {
@@ -185,6 +392,16 @@
       },
       "syllables": {
         "en": "The bell rings."
+      },
+      "chunks": {
+        "ms": [
+          "Loceng",
+          "berbunyi."
+        ],
+        "en": [
+          "The bell",
+          "rings."
+        ]
       }
     },
     {
@@ -195,6 +412,19 @@
       },
       "syllables": {
         "en": "Ra·ef goes home hap·py."
+      },
+      "chunks": {
+        "ms": [
+          "Raef",
+          "pulang",
+          "dengan gembira."
+        ],
+        "en": [
+          "Raef",
+          "goes",
+          "home",
+          "happy."
+        ]
       }
     }
   ],
