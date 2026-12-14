@@ -237,7 +237,7 @@ class _RaefFigureState extends State<RaefFigure> with TickerProviderStateMixin {
   @override
   Widget build(BuildContext context) {
     final h = widget.height;
-    final w = h * 424 / 1100;
+    final w = h * 433 / 1100;
     return SizedBox(
       width: w * 1.1,
       height: h * 1.05,
