@@ -1,0 +1,384 @@
+{
+ "_about": "Splash screens shown between screens. Picture = assets/images/splash/splash_<id>.webp (16:9, no text). Option A layers: splash_<id>_bg.webp (scene without Raef) + splash_<id>_raef.webp (Raef, transparent) placed at \"raef\" {x,y,w,h} as fractions of the picture (tools/split_splash.py prints it). Missing picture = placeholder. \"packs\" picks the splash for each Quick Game pack; test packs use \"ujian\", others not listed use \"quickgame\".",
+ "splashes": {
+  "start": {
+   "title": {
+    "ms": "Learn&Play!",
+    "en": "Learn&Play!",
+    "zh": "Learn&Play!"
+   },
+   "emoji": "🌞",
+   "color": "#FFC928",
+   "pose": 0,
+   "raef": {
+    "x": 0.1801,
+    "y": 0.2209,
+    "w": 0.257,
+    "h": 0.7281
+   }
+  },
+  "quickgame": {
+   "title": {
+    "ms": "Jom Main!",
+    "en": "Let's Play!",
+    "zh": "一起玩!"
+   },
+   "emoji": "🎒",
+   "color": "#43B649",
+   "pose": 1,
+   "raef": {
+    "x": 0.1842,
+    "y": 0.2993,
+    "w": 0.1989,
+    "h": 0.6307
+   }
+  },
+  "bacabuku": {
+   "title": {
+    "ms": "Jom Baca!",
+    "en": "Let's Read!",
+    "zh": "一起读书!"
+   },
+   "emoji": "📚",
+   "color": "#3D8BFD",
+   "pose": 2,
+   "raef": {
+    "x": 0.0798,
+    "y": 0.2961,
+    "w": 0.4,
+    "h": 0.7039
+   }
+  },
+  "brainteaser": {
+   "title": {
+    "ms": "Brain Teaser!",
+    "en": "Brain Teaser!",
+    "zh": "动脑游戏!"
+   },
+   "emoji": "🧩",
+   "color": "#FF9A3C",
+   "pose": 3,
+   "raef": {
+    "x": 0.1816,
+    "y": 0.2882,
+    "w": 0.1676,
+    "h": 0.6608
+   }
+  },
+  "jomtulis": {
+   "title": {
+    "ms": "Jom Tulis!",
+    "en": "Let's Write!",
+    "zh": "写一写!"
+   },
+   "emoji": "✏️",
+   "color": "#9C6ADE",
+   "pose": 4,
+   "raef": {
+    "x": 0.1787,
+    "y": 0.2908,
+    "w": 0.2474,
+    "h": 0.6477
+   }
+  },
+  "maze": {
+   "title": {
+    "ms": "Cari Jalan!",
+    "en": "Maze!",
+    "zh": "走迷宫!"
+   },
+   "emoji": "🏁",
+   "color": "#43B649",
+   "pose": 5,
+   "raef": {
+    "x": 0.1195,
+    "y": 0.3098,
+    "w": 0.2298,
+    "h": 0.6301
+   }
+  },
+  "wordsearch": {
+   "title": {
+    "ms": "Cari Kata!",
+    "en": "Word Search!",
+    "zh": "找单词!"
+   },
+   "emoji": "🔍",
+   "color": "#3D8BFD",
+   "pose": 0,
+   "raef": {
+    "x": 0.1691,
+    "y": 0.2582,
+    "w": 0.2279,
+    "h": 0.6745
+   }
+  },
+  "jigsaw": {
+   "title": {
+    "ms": "Jom Susun!",
+    "en": "Jigsaw!",
+    "zh": "拼图!"
+   },
+   "emoji": "🧩",
+   "color": "#FF9A3C",
+   "pose": 1,
+   "raef": {
+    "x": 0.1309,
+    "y": 0.2706,
+    "w": 0.246,
+    "h": 0.6431
+   }
+  },
+  "shadow": {
+   "title": {
+    "ms": "Padanan Bayang!",
+    "en": "Shadow Match!",
+    "zh": "影子配对!"
+   },
+   "emoji": "🌳",
+   "color": "#7E6BC4",
+   "pose": 2,
+   "raef": {
+    "x": 0.1893,
+    "y": 0.2856,
+    "w": 0.1702,
+    "h": 0.6569
+   }
+  },
+  "eja": {
+   "title": {
+    "ms": "Jom Eja!",
+    "en": "Let's Spell!",
+    "zh": "拼一拼!"
+   },
+   "emoji": "🔤",
+   "color": "#FF9A3C",
+   "pose": 3,
+   "raef": {
+    "x": 0.164,
+    "y": 0.2889,
+    "w": 0.2478,
+    "h": 0.6582
+   }
+  },
+  "baca": {
+   "title": {
+    "ms": "Baca & Pilih!",
+    "en": "Read & Pick!",
+    "zh": "读一读!"
+   },
+   "emoji": "📖",
+   "color": "#3D8BFD",
+   "pose": 4,
+   "raef": {
+    "x": 0.1555,
+    "y": 0.3163,
+    "w": 0.221,
+    "h": 0.6333
+   }
+  },
+  "kira": {
+   "title": {
+    "ms": "Jom Kira!",
+    "en": "Let's Count!",
+    "zh": "数一数!"
+   },
+   "emoji": "🔢",
+   "color": "#43B649",
+   "pose": 5,
+   "raef": {
+    "x": 0.1912,
+    "y": 0.1948,
+    "w": 0.2103,
+    "h": 0.7412
+   }
+  },
+  "duit": {
+   "title": {
+    "ms": "Jom Beli-belah!",
+    "en": "Let's Shop!",
+    "zh": "去购物!"
+   },
+   "emoji": "🛒",
+   "color": "#FFC928",
+   "pose": 0
+  },
+  "jawi": {
+   "title": {
+    "ms": "Jom Jawi!",
+    "en": "Let's Learn Jawi!",
+    "zh": "学爪夷文!"
+   },
+   "emoji": "📜",
+   "color": "#2E7D32",
+   "pose": 1,
+   "raef": {
+    "x": 0.1434,
+    "y": 0.3242,
+    "w": 0.2518,
+    "h": 0.632
+   }
+  },
+  "cina": {
+   "title": {
+    "ms": "Jom Belajar Cina!",
+    "en": "Let's Learn Chinese!",
+    "zh": "学华语!"
+   },
+   "emoji": "🏮",
+   "color": "#EF5350",
+   "pose": 2,
+   "raef": {
+    "x": 0.1699,
+    "y": 0.2523,
+    "w": 0.1938,
+    "h": 0.6941
+   }
+  },
+  "jelajah": {
+   "title": {
+    "ms": "Jom Jelajah!",
+    "en": "Let's Explore!",
+    "zh": "去探险!"
+   },
+   "emoji": "🗺️",
+   "color": "#26A69A",
+   "pose": 3,
+   "raef": {
+    "x": 0.1305,
+    "y": 0.2889,
+    "w": 0.2588,
+    "h": 0.6595
+   }
+  },
+  "angkasa": {
+   "title": {
+    "ms": "Ke Angkasa!",
+    "en": "To Space!",
+    "zh": "飞向太空!"
+   },
+   "emoji": "🚀",
+   "color": "#5C6BC0",
+   "pose": 4
+  },
+  "teroka": {
+   "title": {
+    "ms": "Jom Teroka!",
+    "en": "Let's Discover!",
+    "zh": "去发现!"
+   },
+   "emoji": "🦋",
+   "color": "#7CB342",
+   "pose": 5
+  },
+  "ujian": {
+   "title": {
+    "ms": "Masa Ujian!",
+    "en": "Test Time!",
+    "zh": "测验时间!"
+   },
+   "emoji": "📝",
+   "color": "#E53935",
+   "pose": 0,
+   "raef": {
+    "x": 0.1099,
+    "y": 0.2699,
+    "w": 0.3426,
+    "h": 0.702
+   }
+  },
+  "place": {
+   "title": {
+    "ms": "Tempat Seterusnya!",
+    "en": "Next Stop!",
+    "zh": "下一站!"
+   },
+   "emoji": "🚗",
+   "color": "#43B649",
+   "pose": 1,
+   "raef": {
+    "x": 0.0989,
+    "y": 0.3327,
+    "w": 0.2316,
+    "h": 0.6065
+   }
+  }
+ },
+ "packs": {
+  "benda_hidup": "teroka",
+  "besar_kecil": "kira",
+  "bm_ayat": "baca",
+  "bm_ayat_betul": "baca",
+  "bm_cantum": "eja",
+  "bm_cari_huruf": "baca",
+  "bm_eja": "eja",
+  "bm_eja_2": "eja",
+  "bm_eja_3": "eja",
+  "bm_eja_4": "eja",
+  "bm_huruf_awal": "baca",
+  "bm_kata_kerja": "eja",
+  "bm_lawan": "baca",
+  "bm_suku_awal": "eja",
+  "bm_suku_hilang": "eja",
+  "bm_suku_kata": "eja",
+  "bm_suku_tertutup": "eja",
+  "deria": "teroka",
+  "duit": "duit",
+  "duit_2": "duit",
+  "en_cvc_match": "baca",
+  "en_everyday": "eja",
+  "en_everyday_2": "eja",
+  "en_find_letter": "baca",
+  "en_first_letter": "baca",
+  "en_opposites": "baca",
+  "en_phrase": "baca",
+  "en_sentence": "baca",
+  "en_sentence_parts": "baca",
+  "en_spell": "eja",
+  "en_spell_2": "eja",
+  "en_spell_3": "eja",
+  "en_story": "baca",
+  "en_story_2": "baca",
+  "en_verbs": "eja",
+  "en_vowel": "eja",
+  "en_words": "baca",
+  "jam": "kira",
+  "jawi_ba": "jawi",
+  "jawi_baca": "jawi",
+  "jawi_eja": "jawi",
+  "jawi_gambar": "jawi",
+  "jawi_padan": "jawi",
+  "jawi_suku": "jawi",
+  "jawi_tertutup": "jawi",
+  "kira": "kira",
+  "kira_12": "kira",
+  "my_flag_match": "jelajah",
+  "my_map": "jelajah",
+  "my_state_flags": "jelajah",
+  "nombor_perkataan": "baca",
+  "planets_match": "angkasa",
+  "planets_order": "angkasa",
+  "planets_quiz": "angkasa",
+  "pola": "kira",
+  "sea_flags": "jelajah",
+  "sea_map": "jelajah",
+  "sea_quiz": "jelajah",
+  "sebelum_selepas": "kira",
+  "susun_nombor": "kira",
+  "tambah_20": "kira",
+  "tambah_tolak": "kira",
+  "tolak_10": "kira",
+  "warna_bentuk": "teroka",
+  "world_flags": "jelajah",
+  "world_map": "jelajah",
+  "zh_animals": "cina",
+  "zh_body": "cina",
+  "zh_colours": "cina",
+  "zh_family": "cina",
+  "zh_food": "cina",
+  "zh_hanzi": "cina",
+  "zh_listen": "cina",
+  "zh_numbers": "cina",
+  "zh_words": "cina"
+ }
+}

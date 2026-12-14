@@ -9,6 +9,7 @@ import 'package:raef_playapp/core/audio.dart';
 import 'package:raef_playapp/widgets/raef.dart';
 import 'package:raef_playapp/games/registry.dart';
 import 'package:raef_playapp/home_screen.dart';
+import 'package:raef_playapp/core/splashes.dart';
 
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
@@ -183,6 +184,35 @@ void main() {
   test('home tile pictures exist', () {
     for (final a in subApps) {
       expect(File(a.image).existsSync(), isTrue, reason: a.image);
+    }
+  });
+
+  test('every splash is complete and every pack has one', () async {
+    final adv = await ContentRepo.load();
+    await Splashes.I.load();
+    expect(Splashes.I.loaded, isTrue);
+    for (final sp in Splashes.I.all) {
+      for (final l in ['ms', 'en', 'zh']) {
+        expect(sp.title[l], isNotNull, reason: '${sp.id} title $l');
+      }
+    }
+    for (final id in [
+      'start',
+      'place',
+      'ujian',
+      'maze',
+      'wordsearch',
+      'jigsaw',
+      'shadow',
+      ...subApps.map((a) => a.splash),
+    ]) {
+      expect(Splashes.I.byId(id), isNotNull, reason: 'splash $id');
+    }
+    final j = jsonDecode(File('assets/content/splashes.json').readAsStringSync()) as Map<String, dynamic>;
+    final packs = (j['packs'] as Map).cast<String, String>();
+    for (final p in adv.packs.values) {
+      if (p.template != 'test') expect(packs.containsKey(p.id), isTrue, reason: 'no splash for pack ${p.id}');
+      expect(Splashes.I.forPack(p), isNotNull, reason: p.id);
     }
   });
 }

@@ -10,6 +10,7 @@ import 'apps/quick_game/intro_screen.dart';
 import 'core/app_state.dart';
 import 'core/audio.dart';
 import 'core/models.dart';
+import 'core/splashes.dart';
 import 'core/strings.dart';
 import 'core/theme.dart';
 import 'screens/game_screen.dart';
@@ -17,11 +18,20 @@ import 'screens/settings_screen.dart';
 import 'widgets/common.dart';
 import 'widgets/gift_button.dart';
 import 'widgets/raef.dart';
+import 'widgets/splash.dart';
 
 /// One app inside Learn&Play. Add a new one here; it gets the next tile.
 class SubApp {
-  const SubApp({required this.name, required this.say, required this.image, required this.color, required this.open});
+  const SubApp({
+    required this.name,
+    required this.say,
+    required this.image,
+    required this.color,
+    required this.open,
+    required this.splash,
+  });
   final String name; // strings.dart key
+  final String splash; // id in assets/content/splashes.json
   final String say; // strings.dart key, spoken when the tile is tapped
   final String image;
   final Color color;
@@ -34,6 +44,7 @@ final subApps = <SubApp>[
     say: 'quickGameSay',
     image: 'assets/images/home/quick_game.webp',
     color: Palette.green,
+    splash: 'quickgame',
     open: (st) => st.introSeen ? const AdventureScreen() : const IntroScreen(),
   ),
   SubApp(
@@ -41,6 +52,7 @@ final subApps = <SubApp>[
     say: 'bacaBukuSay',
     image: 'assets/images/home/baca_buku.webp',
     color: Palette.blue,
+    splash: 'bacabuku',
     open: (_) => const ShelfScreen(),
   ),
   SubApp(
@@ -48,6 +60,7 @@ final subApps = <SubApp>[
     say: 'brainTeaserSay',
     image: 'assets/images/home/brain_teaser.webp',
     color: Palette.orange,
+    splash: 'brainteaser',
     open: (_) => const BrainTeaserScreen(),
   ),
   SubApp(
@@ -55,6 +68,7 @@ final subApps = <SubApp>[
     say: 'jomTulisSay',
     image: 'assets/images/home/jom_tulis.webp',
     color: Palette.purple,
+    splash: 'jomtulis',
     open: (_) => const TraceShelfScreen(),
   ),
 ];
@@ -84,8 +98,10 @@ class _HomeScreenState extends State<HomeScreen> {
 
   void _open(SubApp a) {
     final st = AppScope.read(context);
-    Sound.I.say([Speech(tr(a.say, st.lang), st.lang)]);
-    Navigator.of(context).push(MaterialPageRoute(builder: (_) => a.open(st)));
+    final splash = Splashes.I.byId(a.splash);
+    // The splash says its own title; without one the tile speaks.
+    if (splash == null) Sound.I.say([Speech(tr(a.say, st.lang), st.lang)]);
+    openWithSplash(context, splash, (_) => a.open(st));
   }
 
   void _continue() {
@@ -99,7 +115,7 @@ class _HomeScreenState extends State<HomeScreen> {
     Sound.I.say([
       Speech(tr('continueSay', st.lang, args: {'game': name}), st.lang),
     ]);
-    Navigator.of(context).push(MaterialPageRoute(builder: (_) => GameScreen(pack: next.pack)));
+    openPackWithSplash(context, next.pack, (_) => GameScreen(pack: next.pack));
   }
 
   @override

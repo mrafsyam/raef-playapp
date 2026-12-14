@@ -10,6 +10,7 @@ import 'package:raef_playapp/core/theme.dart';
 import 'package:raef_playapp/widgets/common.dart';
 import 'package:raef_playapp/widgets/raef.dart';
 import 'package:raef_playapp/screens/game_screen.dart';
+import 'package:raef_playapp/widgets/splash.dart';
 
 /// A place on the adventure map: Raef tells the story, child picks a game.
 class StopScreen extends StatefulWidget {
@@ -206,7 +207,7 @@ class _GameCard extends StatelessWidget {
     final st = AppScope.of(context);
     final sc = uiScale(context);
     return Bouncy(
-      onTap: () => Navigator.of(context).push(MaterialPageRoute(builder: (_) => GameScreen(pack: pack))),
+      onTap: () => openPackWithSplash(context, pack, (_) => GameScreen(pack: pack)),
       child: Container(
         decoration: BoxDecoration(
           color: Palette.tiles[index % Palette.tiles.length],

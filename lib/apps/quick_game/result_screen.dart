@@ -12,6 +12,8 @@ import 'package:raef_playapp/widgets/raef.dart';
 import 'package:raef_playapp/screens/game_screen.dart';
 import 'package:raef_playapp/screens/gift_screens.dart';
 import 'package:raef_playapp/widgets/gift_button.dart';
+import 'package:raef_playapp/core/splashes.dart';
+import 'package:raef_playapp/widgets/splash.dart';
 
 class ResultScreen extends StatefulWidget {
   const ResultScreen({super.key, required this.pack, required this.stars, required this.score, required this.total});
@@ -216,7 +218,15 @@ class _ResultScreenState extends State<ResultScreen> {
                                     color: Palette.green,
                                     iconColor: Colors.white,
                                     size: 76 * sc,
-                                    onTap: () => Navigator.of(context).pop(),
+                                    // A new place opened: "Next Stop!" splash, then back to the place.
+                                    onTap: () => unlocked.isEmpty
+                                        ? Navigator.of(context).pop()
+                                        : showSplash(
+                                            context,
+                                            Splashes.I.byId('place'),
+                                            subtitle: resolveText(unlocked.first.title, lang),
+                                            replace: true,
+                                          ),
                                   ),
                                 ],
                               ),

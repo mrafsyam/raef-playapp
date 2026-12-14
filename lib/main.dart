@@ -7,6 +7,8 @@ import 'core/audio.dart';
 import 'core/content_repo.dart';
 import 'core/theme.dart';
 import 'home_screen.dart';
+import 'core/splashes.dart';
+import 'widgets/splash.dart';
 
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
@@ -18,6 +20,7 @@ Future<void> main() async {
   final adventure = await ContentRepo.load();
   final library = await ContentRepo.loadLibrary();
   final puzzles = await ContentRepo.loadPuzzles();
+  await Splashes.I.load();
   final state = AppState(prefs, adventure, library, puzzles);
   await Sound.I.init(state);
   runApp(LearnPlayApp(state: state));
@@ -64,7 +67,10 @@ class _LearnPlayAppState extends State<LearnPlayApp> with WidgetsBindingObserver
           colorScheme: ColorScheme.fromSeed(seedColor: Palette.orange),
           useMaterial3: true,
         ),
-        home: const HomeScreen(),
+        // "Learn&Play!" splash on start, then home.
+        home: Splashes.I.byId('start') == null
+            ? const HomeScreen()
+            : SplashScreen(splash: Splashes.I.byId('start')!, next: (_) => const HomeScreen()),
       ),
     );
   }
