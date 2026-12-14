@@ -26,6 +26,14 @@ a[a < 24] = 0
 n, lab, st, _ = cv2.connectedComponentsWithStats(cv2.dilate((a > 0).astype(np.uint8), np.ones((9, 9), np.uint8)))
 if n > 2:
     a[lab != 1 + int(np.argmax(st[1:, cv2.CC_STAT_AREA]))] = 0
+# Fill holes inside Raef (white paper, eyes) so nothing shows through.
+solid = (a > 0).astype(np.uint8)
+flood = np.pad(1 - solid, 1, constant_values=1)
+ff = flood.copy()
+cv2.floodFill(ff, None, (0, 0), 2)
+holes = (ff[1:-1, 1:-1] == 1)
+a[holes] = 255
+cut = im.crop(box).convert('RGBA')  # original colours (rembg blanks the holes)
 cut.putalpha(Image.fromarray(a))
 bb = cut.getbbox()
 raef = cut.crop(bb)
