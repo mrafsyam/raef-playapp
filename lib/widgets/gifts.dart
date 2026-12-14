@@ -164,7 +164,7 @@ class RaefDressed extends StatelessWidget {
   final double height;
   final List<Gift> worn;
 
-  static const aspect = 424 / 1100;
+  static const aspect = 433 / 1100;
 
   /// The worn gift under [p] (in Raef's own box, sized by [height]); the
   /// smallest one wins, so the sunglasses beat the cape behind them.
@@ -318,14 +318,14 @@ class _StrapPainter extends CustomPainter {
     final end = Offset(to.dx * s.width, (to.dy - 0.03) * s.height);
     c.drawPath(
       Path()
-        ..moveTo(s.width * 0.47, s.height * 0.345)
-        ..quadraticBezierTo(s.width * 0.5, s.height * 0.44, end.dx - s.width * 0.1, end.dy),
+        ..moveTo(s.width * 0.45, s.height * 0.325)
+        ..quadraticBezierTo(s.width * 0.45, s.height * 0.44, end.dx - s.width * 0.1, end.dy),
       p,
     );
     c.drawPath(
       Path()
-        ..moveTo(s.width * 0.76, s.height * 0.345)
-        ..quadraticBezierTo(s.width * 0.74, s.height * 0.44, end.dx + s.width * 0.1, end.dy),
+        ..moveTo(s.width * 0.61, s.height * 0.325)
+        ..quadraticBezierTo(s.width * 0.62, s.height * 0.44, end.dx + s.width * 0.1, end.dy),
       p,
     );
   }
