@@ -356,7 +356,7 @@ class _WordsCard extends StatelessWidget {
       child: LayoutBuilder(
         builder: (context, c) {
           // Big, easy-to-read words: size follows the card, shrinks only if it would not fit.
-          final size = (c.maxWidth / 10).clamp(24.0, 52.0);
+          final size = (c.maxWidth / 8).clamp(26.0, 60.0);
           return Center(
             child: FittedBox(
               fit: BoxFit.scaleDown,
