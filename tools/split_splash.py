@@ -16,6 +16,9 @@ from rembg import remove, new_session
 
 src, sid = sys.argv[1], sys.argv[2]
 x0, y0, x1, y1 = map(float, sys.argv[3:7])
+# Optional: circle cx cy r (fractions of the width) that also belongs to Raef,
+# e.g. a see-through space helmet the cut-out tool leaves behind.
+circle = tuple(map(float, sys.argv[7:10])) if len(sys.argv) >= 10 else None
 im = Image.open(src).convert('RGB')
 W, H = im.size
 box = (int(W * x0), int(H * y0), int(W * x1), int(H * y1))
@@ -26,6 +29,11 @@ a[a < 24] = 0
 n, lab, st, _ = cv2.connectedComponentsWithStats(cv2.dilate((a > 0).astype(np.uint8), np.ones((9, 9), np.uint8)))
 if n > 2:
     a[lab != 1 + int(np.argmax(st[1:, cv2.CC_STAT_AREA]))] = 0
+if circle:
+    cx, cy, r = circle
+    ys, xs = np.mgrid[0:a.shape[0], 0:a.shape[1]]
+    inside = (xs + box[0] - cx * W) ** 2 + (ys + box[1] - cy * H) ** 2 <= (r * W) ** 2
+    a[inside] = 255
 # Fill holes inside Raef (white paper, eyes) so nothing shows through.
 solid = (a > 0).astype(np.uint8)
 flood = np.pad(1 - solid, 1, constant_values=1)
