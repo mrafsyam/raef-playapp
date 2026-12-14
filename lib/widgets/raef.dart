@@ -347,7 +347,7 @@ class _RaefCelebrateState extends State<RaefCelebrate> with SingleTickerProvider
 /// Raef's celebrate poses (Raf's pictures). The first is also the win-screen pose.
 const celebratePoses = [
   ('assets/images/raef_celebrate.png', 695 / 1000),
-  ('assets/images/raef_celebrate_2.png', 675 / 1000),
+  ('assets/images/raef_celebrate_2.png', 701 / 1000),
   ('assets/images/raef_celebrate_3.png', 522 / 1000),
   ('assets/images/raef_celebrate_4.png', 614 / 1000),
   ('assets/images/raef_celebrate_5.png', 574 / 1000),
