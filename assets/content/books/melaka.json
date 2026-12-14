@@ -10,101 +10,251 @@
     {
       "image": "images/books/melaka/p01.webp",
       "text": {
-        "ms": "Cuti sekolah sudah tiba! Raef dan Papa naik kereta ke rumah Nenek di Melaka.",
-        "en": "The school holidays are here! Raef and Papa drive to Grandma's house in Melaka."
+        "ms": "Cuti sekolah sudah tiba!",
+        "en": "The school holidays are here!"
       },
       "syllables": {
-        "en": "The school ho·li·days are here! Ra·ef and Pa·pa drive to Grand·ma's house in Me·la·ka."
+        "en": "The school ho·li·days are here!"
+      }
+    },
+    {
+      "image": "images/books/melaka/p01.webp",
+      "text": {
+        "ms": "Raef dan Papa naik kereta.",
+        "en": "Raef and Papa drive."
+      },
+      "syllables": {
+        "en": "Ra·ef and Pa·pa drive."
+      }
+    },
+    {
+      "image": "images/books/melaka/p01.webp",
+      "text": {
+        "ms": "Mereka ke rumah Nenek.",
+        "en": "They go to Grandma's house."
+      },
+      "syllables": {
+        "en": "They go to Grand·ma's house."
+      }
+    },
+    {
+      "image": "images/books/melaka/p01.webp",
+      "text": {
+        "ms": "Rumah Nenek di Melaka.",
+        "en": "It is in Melaka."
+      },
+      "syllables": {
+        "en": "It is in Me·la·ka."
       }
     },
     {
       "image": "images/books/melaka/p02.webp",
       "text": {
-        "ms": "Perjalanan jauh. Raef nyanyi lagu dalam kereta.",
-        "en": "It is a long ride. Raef sings songs in the car."
+        "ms": "Perjalanan itu jauh.",
+        "en": "It is a long ride."
       },
       "syllables": {
-        "en": "It is a long ride. Ra·ef sings songs in the car."
+        "en": "It is a long ride."
+      }
+    },
+    {
+      "image": "images/books/melaka/p02.webp",
+      "text": {
+        "ms": "Raef nyanyi dalam kereta.",
+        "en": "Raef sings in the car."
+      },
+      "syllables": {
+        "en": "Ra·ef sings in the car."
       }
     },
     {
       "image": "images/books/melaka/p03.webp",
       "text": {
-        "ms": "Nenek tunggu di depan rumah. Nenek peluk dan cium Raef.",
-        "en": "Grandma waits in front of the house. She hugs and kisses Raef."
+        "ms": "Nenek tunggu di depan rumah.",
+        "en": "Grandma waits outside."
       },
       "syllables": {
-        "en": "Grand·ma waits in front of the house. She hugs and kiss·es Ra·ef."
+        "en": "Grand·ma waits out·side."
+      }
+    },
+    {
+      "image": "images/books/melaka/p03.webp",
+      "text": {
+        "ms": "Nenek peluk dan cium Raef.",
+        "en": "She hugs and kisses Raef."
+      },
+      "syllables": {
+        "en": "She hugs and kiss·es Ra·ef."
       }
     },
     {
       "image": "images/books/melaka/p04.webp",
       "text": {
-        "ms": "\"Meow!\" Kucing Nenek datang. Namanya Oyen.",
-        "en": "\"Meow!\" Grandma's cat comes over. Its name is Oyen."
+        "ms": "\"Meow, meow!\"",
+        "en": "\"Meow, meow!\""
       },
       "syllables": {
-        "en": "\"Me·ow!\" Grand·ma's cat comes o·ver. Its name is O·yen."
+        "en": "\"Me·ow, me·ow!\""
+      }
+    },
+    {
+      "image": "images/books/melaka/p04.webp",
+      "text": {
+        "ms": "Kucing Nenek datang.",
+        "en": "Grandma's cat comes."
+      },
+      "syllables": {
+        "en": "Grand·ma's cat comes."
+      }
+    },
+    {
+      "image": "images/books/melaka/p04.webp",
+      "text": {
+        "ms": "Namanya Oyen.",
+        "en": "Its name is Oyen."
+      },
+      "syllables": {
+        "en": "Its name is O·yen."
       }
     },
     {
       "image": "images/books/melaka/p05.webp",
       "text": {
-        "ms": "Raef usap bulu Oyen perlahan-lahan. Oyen suka dan berdengkur.",
-        "en": "Raef strokes Oyen gently. Oyen likes it and purrs."
+        "ms": "Raef usap bulu Oyen.",
+        "en": "Raef strokes Oyen gently."
       },
       "syllables": {
-        "en": "Ra·ef strokes O·yen gent·ly. O·yen likes it and purrs."
+        "en": "Ra·ef strokes O·yen gent·ly."
+      }
+    },
+    {
+      "image": "images/books/melaka/p05.webp",
+      "text": {
+        "ms": "Oyen suka dan berdengkur.",
+        "en": "Oyen likes it and purrs."
+      },
+      "syllables": {
+        "en": "O·yen likes it and purrs."
       }
     },
     {
       "image": "images/books/melaka/p06.webp",
       "text": {
-        "ms": "Atuk tunjuk motosikal besarnya. Motosikal Atuk berkilat!",
-        "en": "Grandpa shows his big motorbike. Grandpa's bike is so shiny!"
+        "ms": "Atuk tunjuk motosikal besarnya.",
+        "en": "Grandpa shows his big motorbike."
       },
       "syllables": {
-        "en": "Grand·pa shows his big mo·tor·bike. Grand·pa's bike is so shi·ny!"
+        "en": "Grand·pa shows his big mo·tor·bike."
+      }
+    },
+    {
+      "image": "images/books/melaka/p06.webp",
+      "text": {
+        "ms": "Motosikal Atuk berkilat!",
+        "en": "It is so shiny!"
+      },
+      "syllables": {
+        "en": "It is so shi·ny!"
       }
     },
     {
       "image": "images/books/melaka/p07.webp",
       "text": {
-        "ms": "Raef duduk atas motosikal Atuk. Atuk kata, \"Bila besar nanti, kita naik sama-sama.\"",
-        "en": "Raef sits on Grandpa's bike. Grandpa says, \"When you are bigger, we will ride together.\""
+        "ms": "Raef duduk atas motosikal.",
+        "en": "Raef sits on the bike."
       },
       "syllables": {
-        "en": "Ra·ef sits on Grand·pa's bike. Grand·pa says, \"When you are big·ger, we will ride to·ge·ther.\""
+        "en": "Ra·ef sits on the bike."
+      }
+    },
+    {
+      "image": "images/books/melaka/p07.webp",
+      "text": {
+        "ms": "Atuk senyum.",
+        "en": "Grandpa smiles."
+      },
+      "syllables": {
+        "en": "Grand·pa smiles."
+      }
+    },
+    {
+      "image": "images/books/melaka/p07.webp",
+      "text": {
+        "ms": "\"Nanti kita naik sama-sama!\"",
+        "en": "\"One day, we ride together!\""
+      },
+      "syllables": {
+        "en": "\"One day, we ride to·geth·er!\""
       }
     },
     {
       "image": "images/books/melaka/p08.webp",
       "text": {
-        "ms": "Nenek masak asam pedas dan cucur udang. Semua makan bersama-sama.",
-        "en": "Grandma cooks asam pedas and prawn fritters. Everyone eats together."
+        "ms": "Nenek masak asam pedas.",
+        "en": "Grandma cooks asam pedas."
       },
       "syllables": {
-        "en": "Grand·ma cooks a·sam pe·das and prawn frit·ters. Ev·ery·one eats to·ge·ther."
+        "en": "Grand·ma cooks a·sam pe·das."
+      }
+    },
+    {
+      "image": "images/books/melaka/p08.webp",
+      "text": {
+        "ms": "Ada cucur udang juga.",
+        "en": "There are prawn fritters too."
+      },
+      "syllables": {
+        "en": "There are prawn frit·ters too."
+      }
+    },
+    {
+      "image": "images/books/melaka/p08.webp",
+      "text": {
+        "ms": "Semua makan bersama-sama.",
+        "en": "Everyone eats together."
+      },
+      "syllables": {
+        "en": "Ev·ery·one eats to·geth·er."
       }
     },
     {
       "image": "images/books/melaka/p09.webp",
       "text": {
-        "ms": "Petang itu, mereka naik beca berhias. Beca itu ada lampu berwarna-warni!",
-        "en": "That evening, they ride a decorated trishaw. The trishaw has colourful lights!"
+        "ms": "Petang itu, mereka naik beca.",
+        "en": "Then they ride a trishaw."
       },
       "syllables": {
-        "en": "That eve·ning, they ride a dec·o·rat·ed tri·shaw. The tri·shaw has col·our·ful lights!"
+        "en": "Then they ride a tri·shaw."
+      }
+    },
+    {
+      "image": "images/books/melaka/p09.webp",
+      "text": {
+        "ms": "Beca itu ada lampu warna-warni!",
+        "en": "It has colourful lights!"
+      },
+      "syllables": {
+        "en": "It has col·our·ful lights!"
       }
     },
     {
       "image": "images/books/melaka/p10.webp",
       "text": {
-        "ms": "Malam itu, Raef tidur di sebelah Oyen. \"Selamat malam, Nenek dan Atuk!\"",
-        "en": "That night, Raef sleeps next to Oyen. \"Good night, Grandma and Grandpa!\""
+        "ms": "Raef tidur sebelah Oyen.",
+        "en": "Raef sleeps next to Oyen."
       },
       "syllables": {
-        "en": "That night, Ra·ef sleeps next to O·yen. \"Good night, Grand·ma and Grand·pa!\""
+        "en": "Ra·ef sleeps next to O·yen."
+      }
+    },
+    {
+      "image": "images/books/melaka/p10.webp",
+      "text": {
+        "ms": "\"Selamat malam, Nenek dan Atuk!\"",
+        "en": "\"Good night, Grandma and Grandpa!\""
+      },
+      "syllables": {
+        "en": "\"Good night, Grand·ma and Grand·pa!\""
       }
     }
   ],

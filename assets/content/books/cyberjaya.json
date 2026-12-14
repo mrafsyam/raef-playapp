@@ -10,101 +10,171 @@
     {
       "image": "images/books/cyberjaya/p01.webp",
       "text": {
-        "ms": "Raef dan Papa naik kereta ke Cyberjaya.",
-        "en": "Raef and Papa drive to Cyberjaya."
+        "ms": "Raef dan Papa naik kereta.",
+        "en": "Raef and Papa drive."
       },
       "syllables": {
-        "en": "Ra·ef and Pa·pa drive to Cy·ber·ja·ya."
+        "en": "Ra·ef and Pa·pa drive."
+      }
+    },
+    {
+      "image": "images/books/cyberjaya/p01.webp",
+      "text": {
+        "ms": "Mereka pergi ke Cyberjaya.",
+        "en": "They go to Cyberjaya."
+      },
+      "syllables": {
+        "en": "They go to Cy·ber·ja·ya."
       }
     },
     {
       "image": "images/books/cyberjaya/p02.webp",
       "text": {
-        "ms": "Sepupu Raef tinggal di apartmen Lakefront Cyberjaya.",
-        "en": "Raef's cousins live at Lakefront Cyberjaya apartments."
+        "ms": "Ini apartmen Lakefront.",
+        "en": "This is Lakefront Apartments."
       },
       "syllables": {
-        "en": "Ra·ef's cou·sins live at Lake·front Cy·ber·ja·ya a·part·ments."
+        "en": "This is Lake·front A·part·ments."
+      }
+    },
+    {
+      "image": "images/books/cyberjaya/p02.webp",
+      "text": {
+        "ms": "Sepupu Raef tinggal di sini.",
+        "en": "Raef's cousins live here."
+      },
+      "syllables": {
+        "en": "Ra·ef's cou·sins live here."
       }
     },
     {
       "image": "images/books/cyberjaya/p03.webp",
       "text": {
-        "ms": "Mereka naik lif ke tingkat atas. Ting!",
-        "en": "They take the lift up high. Ding!"
+        "ms": "Mereka naik lif.",
+        "en": "They take the lift."
       },
       "syllables": {
-        "en": "They take the lift up high. Ding!"
+        "en": "They take the lift."
+      }
+    },
+    {
+      "image": "images/books/cyberjaya/p03.webp",
+      "text": {
+        "ms": "Ting!",
+        "en": "Ding!"
+      },
+      "syllables": {
+        "en": "Ding!"
       }
     },
     {
       "image": "images/books/cyberjaya/p04.webp",
       "text": {
-        "ms": "\"Raef dah sampai!\" Sepupu Raef gembira.",
-        "en": "\"Raef is here!\" His cousins are happy."
+        "ms": "Raef dah sampai!",
+        "en": "Raef is here!"
       },
       "syllables": {
-        "en": "\"Ra·ef is here!\" His cou·sins are hap·py."
+        "en": "Ra·ef is here!"
+      }
+    },
+    {
+      "image": "images/books/cyberjaya/p04.webp",
+      "text": {
+        "ms": "Sepupu Raef gembira.",
+        "en": "His cousins are happy."
+      },
+      "syllables": {
+        "en": "His cou·sins are hap·py."
       }
     },
     {
       "image": "images/books/cyberjaya/p05.webp",
       "text": {
-        "ms": "Dari tingkap, Raef nampak tasik yang besar.",
-        "en": "From the window, Raef sees a big lake."
+        "ms": "Raef pandang ke luar tingkap.",
+        "en": "Raef looks out the window."
       },
       "syllables": {
-        "en": "From the win·dow, Ra·ef sees a big lake."
+        "en": "Ra·ef looks out the win·dow."
+      }
+    },
+    {
+      "image": "images/books/cyberjaya/p05.webp",
+      "text": {
+        "ms": "Dia nampak tasik besar.",
+        "en": "He sees a big lake."
+      },
+      "syllables": {
+        "en": "He sees a big lake."
       }
     },
     {
       "image": "images/books/cyberjaya/p06.webp",
       "text": {
         "ms": "Mereka turun ke taman permainan.",
-        "en": "They go down to the playground."
+        "en": "They go to the playground."
       },
       "syllables": {
-        "en": "They go down to the play·ground."
+        "en": "They go to the play·ground."
       }
     },
     {
       "image": "images/books/cyberjaya/p07.webp",
       "text": {
-        "ms": "Raef dan sepupu main kejar-kejar.",
-        "en": "Raef and his cousins play tag."
+        "ms": "Mereka main kejar-kejar.",
+        "en": "They play tag."
       },
       "syllables": {
-        "en": "Ra·ef and his cou·sins play tag."
+        "en": "They play tag."
       }
     },
     {
       "image": "images/books/cyberjaya/p08.webp",
       "text": {
-        "ms": "Kemudian mereka berenang di kolam apartmen.",
-        "en": "Then they swim in the apartment pool."
+        "ms": "Kemudian mereka berenang.",
+        "en": "Then they go swimming."
       },
       "syllables": {
-        "en": "Then they swim in the a·part·ment pool."
+        "en": "Then they go swim·ming."
       }
     },
     {
       "image": "images/books/cyberjaya/p09.webp",
       "text": {
-        "ms": "Mak cik hidang mi goreng. Semua makan bersama.",
-        "en": "Auntie serves fried noodles. Everyone eats together."
+        "ms": "Mak cik hidang mi goreng.",
+        "en": "Auntie serves fried noodles."
       },
       "syllables": {
-        "en": "Aun·tie serves fried noo·dles. Ev·ery·one eats to·ge·ther."
+        "en": "Aun·tie serves fried noo·dles."
+      }
+    },
+    {
+      "image": "images/books/cyberjaya/p09.webp",
+      "text": {
+        "ms": "Semua makan bersama.",
+        "en": "Everyone eats together."
+      },
+      "syllables": {
+        "en": "Ev·ery·one eats to·geth·er."
       }
     },
     {
       "image": "images/books/cyberjaya/p10.webp",
       "text": {
-        "ms": "\"Bye-bye! Jumpa lagi!\" Raef melambai.",
-        "en": "\"Bye-bye! See you again!\" Raef waves."
+        "ms": "Raef melambai.",
+        "en": "Raef waves."
       },
       "syllables": {
-        "en": "\"Bye-bye! See you a·gain!\" Ra·ef waves."
+        "en": "Ra·ef waves."
+      }
+    },
+    {
+      "image": "images/books/cyberjaya/p10.webp",
+      "text": {
+        "ms": "\"Bye-bye, jumpa lagi!\"",
+        "en": "\"Bye-bye, see you again!\""
+      },
+      "syllables": {
+        "en": "\"Bye-bye, see you a·gain!\""
       }
     }
   ],

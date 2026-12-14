@@ -10,21 +10,31 @@
     {
       "image": "images/books/pasarmalam/p01.webp",
       "text": {
-        "ms": "Malam ini Raef pergi ke pasar malam.",
-        "en": "Tonight Raef goes to the night market."
+        "ms": "Malam ini ada pasar malam!",
+        "en": "It is night market time!"
       },
       "syllables": {
-        "en": "To·night Ra·ef goes to the night mar·ket."
+        "en": "It is night mar·ket time!"
       }
     },
     {
       "image": "images/books/pasarmalam/p02.webp",
       "text": {
-        "ms": "Ada banyak lampu dan gerai.",
-        "en": "There are many lights and stalls."
+        "ms": "Ada banyak lampu.",
+        "en": "There are many lights."
       },
       "syllables": {
-        "en": "There are ma·ny lights and stalls."
+        "en": "There are ma·ny lights."
+      }
+    },
+    {
+      "image": "images/books/pasarmalam/p02.webp",
+      "text": {
+        "ms": "Ada banyak gerai juga.",
+        "en": "There are many stalls too."
+      },
+      "syllables": {
+        "en": "There are ma·ny stalls too."
       }
     },
     {
@@ -60,11 +70,21 @@
     {
       "image": "images/books/pasarmalam/p06.webp",
       "text": {
-        "ms": "Raef minum air tebu. Manisnya!",
-        "en": "Raef drinks sugarcane juice. So sweet!"
+        "ms": "Raef minum air tebu.",
+        "en": "Raef drinks sugarcane juice."
       },
       "syllables": {
-        "en": "Ra·ef drinks su·gar·cane juice. So sweet!"
+        "en": "Ra·ef drinks sug·ar·cane juice."
+      }
+    },
+    {
+      "image": "images/books/pasarmalam/p06.webp",
+      "text": {
+        "ms": "Manisnya!",
+        "en": "So sweet!"
+      },
+      "syllables": {
+        "en": "So sweet!"
       }
     },
     {
@@ -80,21 +100,31 @@
     {
       "image": "images/books/pasarmalam/p08.webp",
       "text": {
-        "ms": "Papa belikan Raef satu belon biru.",
-        "en": "Papa buys Raef a blue balloon."
+        "ms": "Papa beli belon biru.",
+        "en": "Papa buys a blue balloon."
       },
       "syllables": {
-        "en": "Pa·pa buys Ra·ef a blue bal·loon."
+        "en": "Pa·pa buys a blue bal·loon."
       }
     },
     {
       "image": "images/books/pasarmalam/p09.webp",
       "text": {
-        "ms": "Raef mengantuk. Papa dukung Raef.",
-        "en": "Raef is sleepy. Papa carries him."
+        "ms": "Raef mengantuk.",
+        "en": "Raef is sleepy."
       },
       "syllables": {
-        "en": "Ra·ef is slee·py. Pa·pa car·ries him."
+        "en": "Ra·ef is sleep·y."
+      }
+    },
+    {
+      "image": "images/books/pasarmalam/p09.webp",
+      "text": {
+        "ms": "Papa dukung Raef.",
+        "en": "Papa carries him."
+      },
+      "syllables": {
+        "en": "Pa·pa car·ries him."
       }
     },
     {

@@ -10,101 +10,171 @@
     {
       "image": "images/books/kolam/p01.webp",
       "text": {
-        "ms": "Hari ini Raef pergi ke kolam renang.",
-        "en": "Today Raef goes to the swimming pool."
+        "ms": "Raef pergi ke kolam renang.",
+        "en": "Raef goes to the pool."
       },
       "syllables": {
-        "en": "To·day Ra·ef goes to the swim·ming pool."
+        "en": "Ra·ef goes to the pool."
       }
     },
     {
       "image": "images/books/kolam/p02.webp",
       "text": {
-        "ms": "Raef pakai baju renang dan cermin mata renang.",
-        "en": "Raef puts on his swimsuit and goggles."
+        "ms": "Raef pakai baju renang.",
+        "en": "Raef puts on his swimsuit."
       },
       "syllables": {
-        "en": "Ra·ef puts on his swim·suit and gog·gles."
+        "en": "Ra·ef puts on his swim·suit."
+      }
+    },
+    {
+      "image": "images/books/kolam/p02.webp",
+      "text": {
+        "ms": "Dia pakai cermin mata renang.",
+        "en": "He puts on goggles."
+      },
+      "syllables": {
+        "en": "He puts on gog·gles."
       }
     },
     {
       "image": "images/books/kolam/p03.webp",
       "text": {
-        "ms": "Papa pakaikan pelampung di tangan Raef.",
-        "en": "Papa puts armbands on Raef's arms."
+        "ms": "Papa pakaikan pelampung untuk Raef.",
+        "en": "Papa puts on his armbands."
       },
       "syllables": {
-        "en": "Pa·pa puts arm·bands on Ra·ef's arms."
+        "en": "Pa·pa puts on his arm·bands."
       }
     },
     {
       "image": "images/books/kolam/p04.webp",
       "text": {
-        "ms": "Raef masuk air perlahan-lahan. Sejuknya!",
-        "en": "Raef gets in the water slowly. So cold!"
+        "ms": "Raef masuk air perlahan-lahan.",
+        "en": "Raef gets in slowly."
       },
       "syllables": {
-        "en": "Ra·ef gets in the wa·ter slow·ly. So cold!"
+        "en": "Ra·ef gets in slow·ly."
+      }
+    },
+    {
+      "image": "images/books/kolam/p04.webp",
+      "text": {
+        "ms": "Airnya sejuk!",
+        "en": "The water is cold!"
+      },
+      "syllables": {
+        "en": "The wa·ter is cold!"
       }
     },
     {
       "image": "images/books/kolam/p05.webp",
       "text": {
-        "ms": "Raef tendang kaki. Splash, splash!",
-        "en": "Raef kicks his legs. Splash, splash!"
+        "ms": "Raef tendang kaki.",
+        "en": "Raef kicks his legs."
       },
       "syllables": {
-        "en": "Ra·ef kicks his legs. Splash, splash!"
+        "en": "Ra·ef kicks his legs."
+      }
+    },
+    {
+      "image": "images/books/kolam/p05.webp",
+      "text": {
+        "ms": "Splash, splash, splash!",
+        "en": "Splash, splash, splash!"
+      },
+      "syllables": {
+        "en": "Splash, splash, splash!"
       }
     },
     {
       "image": "images/books/kolam/p06.webp",
       "text": {
-        "ms": "Papa pegang Raef. Raef terapung!",
-        "en": "Papa holds Raef. Raef floats!"
+        "ms": "Papa pegang Raef.",
+        "en": "Papa holds Raef."
       },
       "syllables": {
-        "en": "Pa·pa holds Ra·ef. Ra·ef floats!"
+        "en": "Pa·pa holds Ra·ef."
+      }
+    },
+    {
+      "image": "images/books/kolam/p06.webp",
+      "text": {
+        "ms": "Raef terapung!",
+        "en": "Raef floats!"
+      },
+      "syllables": {
+        "en": "Ra·ef floats!"
       }
     },
     {
       "image": "images/books/kolam/p07.webp",
       "text": {
-        "ms": "Raef tiup buih dalam air. Blub, blub!",
-        "en": "Raef blows bubbles in the water. Blub, blub!"
+        "ms": "Raef tiup buih dalam air.",
+        "en": "Raef blows bubbles."
       },
       "syllables": {
-        "en": "Ra·ef blows bub·bles in the wa·ter. Blub, blub!"
+        "en": "Ra·ef blows bub·bles."
+      }
+    },
+    {
+      "image": "images/books/kolam/p07.webp",
+      "text": {
+        "ms": "Blub, blub, blub!",
+        "en": "Blub, blub, blub!"
+      },
+      "syllables": {
+        "en": "Blub, blub, blub!"
       }
     },
     {
       "image": "images/books/kolam/p08.webp",
       "text": {
-        "ms": "Raef main gelongsor air. Wiii!",
-        "en": "Raef goes down the water slide. Wheee!"
+        "ms": "Raef main gelongsor air.",
+        "en": "Raef goes down the slide."
       },
       "syllables": {
-        "en": "Ra·ef goes down the wa·ter slide. Wheee!"
+        "en": "Ra·ef goes down the slide."
+      }
+    },
+    {
+      "image": "images/books/kolam/p08.webp",
+      "text": {
+        "ms": "Wiii!",
+        "en": "Wheee!"
+      },
+      "syllables": {
+        "en": "Wheee!"
       }
     },
     {
       "image": "images/books/kolam/p09.webp",
       "text": {
         "ms": "Raef lap badan dengan tuala.",
-        "en": "Raef dries off with a towel."
+        "en": "Raef dries with a towel."
       },
       "syllables": {
-        "en": "Ra·ef dries off with a tow·el."
+        "en": "Ra·ef dries with a tow·el."
       }
     },
     {
       "image": "images/books/kolam/p10.webp",
       "text": {
-        "ms": "Raef lapar. Jom makan!",
-        "en": "Raef is hungry. Let's eat!"
+        "ms": "Raef lapar.",
+        "en": "Raef is hungry."
       },
       "syllables": {
-        "en": "Ra·ef is hun·gry. Let's eat!"
+        "en": "Ra·ef is hun·gry."
+      }
+    },
+    {
+      "image": "images/books/kolam/p10.webp",
+      "text": {
+        "ms": "Jom makan!",
+        "en": "Let's eat!"
+      },
+      "syllables": {
+        "en": "Let's eat!"
       }
     }
   ],

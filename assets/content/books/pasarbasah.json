@@ -10,101 +10,211 @@
     {
       "image": "images/books/pasarbasah/p01.webp",
       "text": {
-        "ms": "Pagi-pagi lagi, Papa bawa Raef ke pasar basah.",
-        "en": "Early in the morning, Papa takes Raef to the wet market."
+        "ms": "Hari masih pagi.",
+        "en": "It is early morning."
       },
       "syllables": {
-        "en": "Ear·ly in the mor·ning, Pa·pa takes Ra·ef to the wet mar·ket."
+        "en": "It is ear·ly mor·ning."
+      }
+    },
+    {
+      "image": "images/books/pasarbasah/p01.webp",
+      "text": {
+        "ms": "Mereka pergi ke pasar basah.",
+        "en": "They visit the wet market."
+      },
+      "syllables": {
+        "en": "They vis·it the wet mar·ket."
       }
     },
     {
       "image": "images/books/pasarbasah/p02.webp",
       "text": {
-        "ms": "Lantai pasar basah dan licin. Raef jalan perlahan-lahan.",
-        "en": "The market floor is wet and slippery. Raef walks slowly."
+        "ms": "Lantainya basah dan licin.",
+        "en": "The floor is slippery."
       },
       "syllables": {
-        "en": "The mar·ket floor is wet and slip·pe·ry. Ra·ef walks slow·ly."
+        "en": "The floor is slip·pe·ry."
+      }
+    },
+    {
+      "image": "images/books/pasarbasah/p02.webp",
+      "text": {
+        "ms": "Raef jalan perlahan-lahan.",
+        "en": "Raef walks slowly."
+      },
+      "syllables": {
+        "en": "Ra·ef walks slow·ly."
       }
     },
     {
       "image": "images/books/pasarbasah/p03.webp",
       "text": {
-        "ms": "Pak cik jual ikan. Ada ikan besar dan ikan kecil.",
-        "en": "An uncle sells fish. There are big ones and small ones."
+        "ms": "Pak cik jual ikan.",
+        "en": "An uncle sells fish."
       },
       "syllables": {
-        "en": "An un·cle sells fish. There are big ones and small ones."
+        "en": "An un·cle sells fish."
+      }
+    },
+    {
+      "image": "images/books/pasarbasah/p03.webp",
+      "text": {
+        "ms": "Ada ikan besar dan kecil.",
+        "en": "Some are big, some small."
+      },
+      "syllables": {
+        "en": "Some are big, some small."
       }
     },
     {
       "image": "images/books/pasarbasah/p04.webp",
       "text": {
-        "ms": "Ini udang. Udang ada misai panjang!",
-        "en": "These are prawns. Prawns have long whiskers!"
+        "ms": "Ini udang.",
+        "en": "These are prawns."
       },
       "syllables": {
-        "en": "These are prawns. Prawns have long whis·kers!"
+        "en": "These are prawns."
+      }
+    },
+    {
+      "image": "images/books/pasarbasah/p04.webp",
+      "text": {
+        "ms": "Udang ada misai panjang!",
+        "en": "Prawns have long whiskers!"
+      },
+      "syllables": {
+        "en": "Prawns have long whis·kers!"
       }
     },
     {
       "image": "images/books/pasarbasah/p05.webp",
       "text": {
-        "ms": "Ketam dalam bakul bergerak-gerak. Raef terkejut!",
-        "en": "The crabs in the basket move about. Raef jumps!"
+        "ms": "Ketam dalam bakul bergerak!",
+        "en": "Crabs move in the basket!"
       },
       "syllables": {
-        "en": "The crabs in the bas·ket move a·bout. Ra·ef jumps!"
+        "en": "Crabs move in the bas·ket!"
+      }
+    },
+    {
+      "image": "images/books/pasarbasah/p05.webp",
+      "text": {
+        "ms": "Raef terkejut!",
+        "en": "Raef jumps!"
+      },
+      "syllables": {
+        "en": "Ra·ef jumps!"
       }
     },
     {
       "image": "images/books/pasarbasah/p06.webp",
       "text": {
-        "ms": "Itu sotong. Sotong ada banyak kaki.",
-        "en": "That is a squid. A squid has many legs."
+        "ms": "Itu sotong.",
+        "en": "That is a squid."
       },
       "syllables": {
-        "en": "That is a squid. A squid has ma·ny legs."
+        "en": "That is a squid."
+      }
+    },
+    {
+      "image": "images/books/pasarbasah/p06.webp",
+      "text": {
+        "ms": "Sotong ada banyak kaki.",
+        "en": "A squid has many legs."
+      },
+      "syllables": {
+        "en": "A squid has ma·ny legs."
       }
     },
     {
       "image": "images/books/pasarbasah/p07.webp",
       "text": {
-        "ms": "Papa pilih ikan kembung untuk makan tengah hari.",
-        "en": "Papa picks mackerel for lunch."
+        "ms": "Papa pilih ikan kembung.",
+        "en": "Papa picks some mackerel."
       },
       "syllables": {
-        "en": "Pa·pa picks mack·er·el for lunch."
+        "en": "Pa·pa picks some mack·er·el."
+      }
+    },
+    {
+      "image": "images/books/pasarbasah/p07.webp",
+      "text": {
+        "ms": "Ia untuk makan tengah hari.",
+        "en": "It is for lunch."
+      },
+      "syllables": {
+        "en": "It is for lunch."
       }
     },
     {
       "image": "images/books/pasarbasah/p08.webp",
       "text": {
-        "ms": "Pak cik timbang ikan. \"Satu kilo!\"",
-        "en": "The uncle weighs the fish. \"One kilo!\""
+        "ms": "Pak cik timbang ikan.",
+        "en": "The uncle weighs the fish."
       },
       "syllables": {
-        "en": "The un·cle weighs the fish. \"One ki·lo!\""
+        "en": "The un·cle weighs the fish."
+      }
+    },
+    {
+      "image": "images/books/pasarbasah/p08.webp",
+      "text": {
+        "ms": "\"Satu kilo!\"",
+        "en": "\"One kilo!\""
+      },
+      "syllables": {
+        "en": "\"One ki·lo!\""
       }
     },
     {
       "image": "images/books/pasarbasah/p09.webp",
       "text": {
-        "ms": "Papa beli sayur kangkung dan cili juga.",
-        "en": "Papa buys water spinach and chillies too."
+        "ms": "Papa beli sayur kangkung.",
+        "en": "Papa buys water spinach."
       },
       "syllables": {
-        "en": "Pa·pa buys wa·ter spin·ach and chil·lies too."
+        "en": "Pa·pa buys wa·ter spin·ach."
+      }
+    },
+    {
+      "image": "images/books/pasarbasah/p09.webp",
+      "text": {
+        "ms": "Papa beli cili juga.",
+        "en": "He buys chillies too."
+      },
+      "syllables": {
+        "en": "He buys chil·lies too."
       }
     },
     {
       "image": "images/books/pasarbasah/p10.webp",
       "text": {
-        "ms": "Di rumah, Papa masak ikan goreng. Sedapnya!",
-        "en": "At home, Papa cooks fried fish. Delicious!"
+        "ms": "Mereka balik ke rumah.",
+        "en": "They go home."
       },
       "syllables": {
-        "en": "At home, Pa·pa cooks fried fish. De·li·cious!"
+        "en": "They go home."
+      }
+    },
+    {
+      "image": "images/books/pasarbasah/p10.webp",
+      "text": {
+        "ms": "Papa goreng ikan itu.",
+        "en": "Papa fries the fish."
+      },
+      "syllables": {
+        "en": "Pa·pa fries the fish."
+      }
+    },
+    {
+      "image": "images/books/pasarbasah/p10.webp",
+      "text": {
+        "ms": "Sedapnya!",
+        "en": "Delicious!"
+      },
+      "syllables": {
+        "en": "De·li·cious!"
       }
     }
   ],

@@ -10,21 +10,31 @@
     {
       "image": "images/books/pantai/p01.webp",
       "text": {
-        "ms": "Raef dan Papa pergi ke pantai.",
-        "en": "Raef and Papa go to the beach."
+        "ms": "Raef pergi ke pantai.",
+        "en": "Raef goes to the beach."
       },
       "syllables": {
-        "en": "Ra·ef and Pa·pa go to the beach."
+        "en": "Ra·ef goes to the beach."
+      }
+    },
+    {
+      "image": "images/books/pantai/p01.webp",
+      "text": {
+        "ms": "Papa pun ikut.",
+        "en": "Papa comes too."
+      },
+      "syllables": {
+        "en": "Pa·pa comes too."
       }
     },
     {
       "image": "images/books/pantai/p02.webp",
       "text": {
-        "ms": "Pasir pantai halus dan putih.",
-        "en": "The sand is soft and white."
+        "ms": "Pasir pantai sangat halus.",
+        "en": "The sand is so soft."
       },
       "syllables": {
-        "en": "The sand is soft and white."
+        "en": "The sand is so soft."
       }
     },
     {
@@ -40,21 +50,41 @@
     {
       "image": "images/books/pantai/p04.webp",
       "text": {
-        "ms": "Ombak datang. Istana pasir runtuh!",
-        "en": "A wave comes. The sandcastle falls down!"
+        "ms": "Ombak datang.",
+        "en": "A wave comes."
       },
       "syllables": {
-        "en": "A wave comes. The sand·cas·tle falls down!"
+        "en": "A wave comes."
+      }
+    },
+    {
+      "image": "images/books/pantai/p04.webp",
+      "text": {
+        "ms": "Istana pasir runtuh!",
+        "en": "The sandcastle falls down!"
+      },
+      "syllables": {
+        "en": "The sand·cas·tle falls down!"
       }
     },
     {
       "image": "images/books/pantai/p05.webp",
       "text": {
-        "ms": "Raef nampak ketam kecil. Ketam jalan mengiring!",
-        "en": "Raef sees a little crab. It walks sideways!"
+        "ms": "Raef nampak ketam kecil.",
+        "en": "Raef sees a little crab."
       },
       "syllables": {
-        "en": "Ra·ef sees a lit·tle crab. It walks side·ways!"
+        "en": "Ra·ef sees a lit·tle crab."
+      }
+    },
+    {
+      "image": "images/books/pantai/p05.webp",
+      "text": {
+        "ms": "Ketam jalan mengiring!",
+        "en": "It walks sideways!"
+      },
+      "syllables": {
+        "en": "It walks side·ways!"
       }
     },
     {
@@ -70,41 +100,71 @@
     {
       "image": "images/books/pantai/p07.webp",
       "text": {
-        "ms": "Raef main air di tepi pantai.",
-        "en": "Raef plays in the water by the shore."
+        "ms": "Raef main air laut.",
+        "en": "Raef plays in the water."
       },
       "syllables": {
-        "en": "Ra·ef plays in the wa·ter by the shore."
+        "en": "Ra·ef plays in the wa·ter."
       }
     },
     {
       "image": "images/books/pantai/p08.webp",
       "text": {
-        "ms": "Raef terbangkan layang-layang. Tinggi!",
-        "en": "Raef flies a kite. So high!"
+        "ms": "Raef terbangkan layang-layang.",
+        "en": "Raef flies a kite."
       },
       "syllables": {
-        "en": "Ra·ef flies a kite. So high!"
+        "en": "Ra·ef flies a kite."
+      }
+    },
+    {
+      "image": "images/books/pantai/p08.webp",
+      "text": {
+        "ms": "Layang-layang terbang tinggi!",
+        "en": "The kite flies high!"
+      },
+      "syllables": {
+        "en": "The kite flies high!"
       }
     },
     {
       "image": "images/books/pantai/p09.webp",
       "text": {
-        "ms": "Papa beli air kelapa. Sedapnya!",
-        "en": "Papa buys coconut water. Yummy!"
+        "ms": "Papa beli air kelapa.",
+        "en": "Papa buys coconut water."
       },
       "syllables": {
-        "en": "Pa·pa buys co·co·nut wa·ter. Yum·my!"
+        "en": "Pa·pa buys co·co·nut wa·ter."
+      }
+    },
+    {
+      "image": "images/books/pantai/p09.webp",
+      "text": {
+        "ms": "Sedapnya!",
+        "en": "Yummy!"
+      },
+      "syllables": {
+        "en": "Yum·my!"
       }
     },
     {
       "image": "images/books/pantai/p10.webp",
       "text": {
-        "ms": "Matahari terbenam. Cantiknya!",
-        "en": "The sun goes down. How pretty!"
+        "ms": "Matahari terbenam.",
+        "en": "The sun goes down."
       },
       "syllables": {
-        "en": "The sun goes down. How pret·ty!"
+        "en": "The sun goes down."
+      }
+    },
+    {
+      "image": "images/books/pantai/p10.webp",
+      "text": {
+        "ms": "Cantiknya!",
+        "en": "How pretty!"
+      },
+      "syllables": {
+        "en": "How pret·ty!"
       }
     }
   ],

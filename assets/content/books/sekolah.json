@@ -10,101 +10,191 @@
     {
       "image": "images/books/sekolah/p01.webp",
       "text": {
-        "ms": "Hari sudah pagi. Raef bangun dari katil.",
-        "en": "It is morning. Raef gets out of bed."
+        "ms": "Hari sudah pagi.",
+        "en": "It is morning."
       },
       "syllables": {
-        "en": "It is mor·ning. Ra·ef gets out of bed."
+        "en": "It is mor·ning."
+      }
+    },
+    {
+      "image": "images/books/sekolah/p01.webp",
+      "text": {
+        "ms": "Raef bangun dari katil.",
+        "en": "Raef gets out of bed."
+      },
+      "syllables": {
+        "en": "Ra·ef gets out of bed."
       }
     },
     {
       "image": "images/books/sekolah/p02.webp",
       "text": {
-        "ms": "Raef gosok gigi. Gigi Raef bersih!",
-        "en": "Raef brushes his teeth. His teeth are clean!"
+        "ms": "Raef gosok gigi.",
+        "en": "Raef brushes his teeth."
       },
       "syllables": {
-        "en": "Ra·ef brush·es his teeth. His teeth are clean!"
+        "en": "Ra·ef brush·es his teeth."
+      }
+    },
+    {
+      "image": "images/books/sekolah/p02.webp",
+      "text": {
+        "ms": "Gigi Raef bersih!",
+        "en": "His teeth are clean!"
+      },
+      "syllables": {
+        "en": "His teeth are clean!"
       }
     },
     {
       "image": "images/books/sekolah/p03.webp",
       "text": {
-        "ms": "Raef makan roti dan minum susu.",
-        "en": "Raef eats bread and drinks milk."
+        "ms": "Raef makan roti.",
+        "en": "Raef eats bread."
       },
       "syllables": {
-        "en": "Ra·ef eats bread and drinks milk."
+        "en": "Ra·ef eats bread."
+      }
+    },
+    {
+      "image": "images/books/sekolah/p03.webp",
+      "text": {
+        "ms": "Raef minum susu.",
+        "en": "Raef drinks milk."
+      },
+      "syllables": {
+        "en": "Ra·ef drinks milk."
       }
     },
     {
       "image": "images/books/sekolah/p04.webp",
       "text": {
-        "ms": "Raef pakai beg dinosaurnya. Dia sudah siap!",
-        "en": "Raef puts on his dinosaur bag. He is ready!"
+        "ms": "Raef pakai beg dinosaurnya.",
+        "en": "Raef wears his dino bag."
       },
       "syllables": {
-        "en": "Ra·ef puts on his di·no·saur bag. He is rea·dy!"
+        "en": "Ra·ef wears his di·no bag."
+      }
+    },
+    {
+      "image": "images/books/sekolah/p04.webp",
+      "text": {
+        "ms": "Dia sudah siap!",
+        "en": "He is ready!"
+      },
+      "syllables": {
+        "en": "He is rea·dy!"
       }
     },
     {
       "image": "images/books/sekolah/p05.webp",
       "text": {
-        "ms": "Raef pergi ke sekolah naik kereta.",
-        "en": "Raef goes to school by car."
+        "ms": "Raef naik kereta ke sekolah.",
+        "en": "Raef rides to school."
       },
       "syllables": {
-        "en": "Ra·ef goes to school by car."
+        "en": "Ra·ef rides to school."
       }
     },
     {
       "image": "images/books/sekolah/p06.webp",
       "text": {
-        "ms": "Itu sekolah Raef. Besarnya!",
-        "en": "That is Raef's school. It is so big!"
+        "ms": "Itu sekolah Raef.",
+        "en": "That is Raef's school."
       },
       "syllables": {
-        "en": "That is Ra·ef's school. It is so big!"
+        "en": "That is Ra·ef's school."
+      }
+    },
+    {
+      "image": "images/books/sekolah/p06.webp",
+      "text": {
+        "ms": "Besarnya!",
+        "en": "It is so big!"
+      },
+      "syllables": {
+        "en": "It is so big!"
       }
     },
     {
       "image": "images/books/sekolah/p07.webp",
       "text": {
-        "ms": "Raef masuk ke kelas. \"Selamat pagi, cikgu!\"",
-        "en": "Raef goes into class. \"Good morning, teacher!\""
+        "ms": "Raef masuk ke kelas.",
+        "en": "Raef goes into class."
       },
       "syllables": {
-        "en": "Ra·ef goes in·to class. \"Good mor·ning, tea·cher!\""
+        "en": "Ra·ef goes in·to class."
+      }
+    },
+    {
+      "image": "images/books/sekolah/p07.webp",
+      "text": {
+        "ms": "\"Selamat pagi, cikgu!\"",
+        "en": "\"Good morning, teacher!\""
+      },
+      "syllables": {
+        "en": "\"Good mor·ning, tea·cher!\""
       }
     },
     {
       "image": "images/books/sekolah/p08.webp",
       "text": {
-        "ms": "Raef baca buku dan mewarna.",
-        "en": "Raef reads a book and colours."
+        "ms": "Raef baca buku.",
+        "en": "Raef reads a book."
       },
       "syllables": {
-        "en": "Ra·ef reads a book and col·ours."
+        "en": "Ra·ef reads a book."
+      }
+    },
+    {
+      "image": "images/books/sekolah/p08.webp",
+      "text": {
+        "ms": "Raef mewarna juga.",
+        "en": "He colours too."
+      },
+      "syllables": {
+        "en": "He col·ours too."
       }
     },
     {
       "image": "images/books/sekolah/p09.webp",
       "text": {
-        "ms": "Waktu rehat! Raef main bola.",
-        "en": "Break time! Raef plays ball."
+        "ms": "Waktu rehat!",
+        "en": "Break time!"
       },
       "syllables": {
-        "en": "Break time! Ra·ef plays ball."
+        "en": "Break time!"
+      }
+    },
+    {
+      "image": "images/books/sekolah/p09.webp",
+      "text": {
+        "ms": "Raef main bola.",
+        "en": "Raef plays ball."
+      },
+      "syllables": {
+        "en": "Ra·ef plays ball."
       }
     },
     {
       "image": "images/books/sekolah/p10.webp",
       "text": {
-        "ms": "Loceng berbunyi. Raef pulang dengan gembira.",
-        "en": "The bell rings. Raef goes home happy."
+        "ms": "Loceng berbunyi.",
+        "en": "The bell rings."
       },
       "syllables": {
-        "en": "The bell rings. Ra·ef goes home hap·py."
+        "en": "The bell rings."
+      }
+    },
+    {
+      "image": "images/books/sekolah/p10.webp",
+      "text": {
+        "ms": "Raef pulang dengan gembira.",
+        "en": "Raef goes home happy."
+      },
+      "syllables": {
+        "en": "Ra·ef goes home hap·py."
       }
     }
   ],

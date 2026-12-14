@@ -164,8 +164,9 @@ void main() {
         for (final l in langs) {
           final t = resolveText(p.text, l);
           expect((p.text as Map).containsKey(l), isTrue, reason: '${b.id} page ${i + 1} has no $l text');
-          // Short and simple for a 5-year-old: 1-2 sentences.
-          expect(RegExp(r'[.!?]').allMatches(t).length, lessThanOrEqualTo(3), reason: '${b.id} p${i + 1}: $t');
+          // Raf's rule: one short sentence a page, at most 5 words, so the child reads it.
+          expect(t.split(RegExp(r'\s+')).length, lessThanOrEqualTo(5), reason: '${b.id} p${i + 1}: $t');
+          expect(RegExp(r'[.!?]"?\s+["A-Z]').hasMatch(t), isFalse, reason: '${b.id} p${i + 1} has 2 sentences: $t');
         }
       }
       for (final q in b.questions) {

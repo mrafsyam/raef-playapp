@@ -10,11 +10,21 @@
     {
       "image": "images/books/pasaraya/p01.webp",
       "text": {
-        "ms": "Raef dan Papa pergi ke pasar raya.",
-        "en": "Raef and Papa go to the supermarket."
+        "ms": "Raef pergi ke pasar raya.",
+        "en": "Raef visits the supermarket."
       },
       "syllables": {
-        "en": "Ra·ef and Pa·pa go to the su·per·mar·ket."
+        "en": "Ra·ef vis·its the su·per·mar·ket."
+      }
+    },
+    {
+      "image": "images/books/pasaraya/p01.webp",
+      "text": {
+        "ms": "Papa pun ikut.",
+        "en": "Papa comes too."
+      },
+      "syllables": {
+        "en": "Pa·pa comes too."
       }
     },
     {
@@ -40,21 +50,41 @@
     {
       "image": "images/books/pasaraya/p04.webp",
       "text": {
-        "ms": "Papa beli sayur dan ikan.",
-        "en": "Papa buys vegetables and fish."
+        "ms": "Papa beli sayur.",
+        "en": "Papa buys vegetables."
       },
       "syllables": {
-        "en": "Pa·pa buys veg·e·ta·bles and fish."
+        "en": "Pa·pa buys veg·e·ta·bles."
+      }
+    },
+    {
+      "image": "images/books/pasaraya/p04.webp",
+      "text": {
+        "ms": "Papa beli ikan juga.",
+        "en": "He buys fish too."
+      },
+      "syllables": {
+        "en": "He buys fish too."
       }
     },
     {
       "image": "images/books/pasaraya/p05.webp",
       "text": {
-        "ms": "Raef ambil susu dan roti.",
-        "en": "Raef takes milk and bread."
+        "ms": "Raef ambil susu.",
+        "en": "Raef takes milk."
       },
       "syllables": {
-        "en": "Ra·ef takes milk and bread."
+        "en": "Ra·ef takes milk."
+      }
+    },
+    {
+      "image": "images/books/pasaraya/p05.webp",
+      "text": {
+        "ms": "Raef ambil roti juga.",
+        "en": "He takes bread too."
+      },
+      "syllables": {
+        "en": "He takes bread too."
       }
     },
     {
@@ -81,10 +111,10 @@
       "image": "images/books/pasaraya/p08.webp",
       "text": {
         "ms": "Mereka beratur di kaunter.",
-        "en": "They line up at the counter."
+        "en": "They wait in line."
       },
       "syllables": {
-        "en": "They line up at the coun·ter."
+        "en": "They wait in line."
       }
     },
     {
@@ -100,11 +130,21 @@
     {
       "image": "images/books/pasaraya/p10.webp",
       "text": {
-        "ms": "Raef bawa beg pulang. Terima kasih, Raef!",
-        "en": "Raef carries the bag home. Thank you, Raef!"
+        "ms": "Raef bawa beg pulang.",
+        "en": "Raef carries the bag home."
       },
       "syllables": {
-        "en": "Ra·ef car·ries the bag home. Thank you, Ra·ef!"
+        "en": "Ra·ef car·ries the bag home."
+      }
+    },
+    {
+      "image": "images/books/pasaraya/p10.webp",
+      "text": {
+        "ms": "Terima kasih, Raef!",
+        "en": "Thank you, Raef!"
+      },
+      "syllables": {
+        "en": "Thank you, Ra·ef!"
       }
     }
   ],
