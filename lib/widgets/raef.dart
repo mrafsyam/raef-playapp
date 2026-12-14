@@ -284,7 +284,7 @@ class _RaefFigureState extends State<RaefFigure> with TickerProviderStateMixin {
 }
 
 const _celebrateAsset = 'assets/images/raef_celebrate.png';
-const _celebrateAspect = 639 / 1000;
+const _celebrateAspect = 695 / 1000;
 
 /// Raef jumping for joy (celebrate pose), bouncing on a loop.
 class RaefCelebrate extends StatefulWidget {
@@ -346,7 +346,7 @@ class _RaefCelebrateState extends State<RaefCelebrate> with SingleTickerProvider
 
 /// Raef's celebrate poses (Raf's pictures). The first is also the win-screen pose.
 const celebratePoses = [
-  ('assets/images/raef_celebrate.png', 639 / 1000),
+  ('assets/images/raef_celebrate.png', 695 / 1000),
   ('assets/images/raef_celebrate_2.png', 675 / 1000),
   ('assets/images/raef_celebrate_3.png', 522 / 1000),
   ('assets/images/raef_celebrate_4.png', 614 / 1000),
