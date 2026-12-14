@@ -30,6 +30,18 @@ enum Sfx {
 /// The different "right answer" jingles; one is picked at random each time.
 const correctSounds = [Sfx.correct, Sfx.correct2, Sfx.correct3, Sfx.correct4, Sfx.correct5, Sfx.correct6];
 
+/// Background music tracks (made by tools/music.py). The app opens with the
+/// first one, the original music box, then picks the others at random.
+const musicTracks = ['music.ogg', 'music2.ogg', 'music3.ogg', 'music4.ogg', 'music5.ogg', 'music6.ogg'];
+
+/// The track to play after [last]: the first track at start, then a random
+/// other one, never the same one twice in a row.
+String nextTrack(String? last, [Random? rnd]) {
+  if (last == null) return musicTracks.first;
+  final options = musicTracks.where((t) => t != last).toList();
+  return options[(rnd ?? Random()).nextInt(options.length)];
+}
+
 /// Sound effects, background music and the spoken voice (text-to-speech).
 class Sound {
   Sound._();
@@ -44,6 +56,7 @@ class Sound {
   final Map<String, String?> _voiceLang = {};
   int _speakToken = 0;
   bool _musicStarted = false;
+  String? _track;
   bool _paused = false;
 
   static const _ttsCandidates = {
@@ -85,8 +98,13 @@ class Sound {
       _sfx[s] = p;
     }
     try {
-      await _music.setReleaseMode(ReleaseMode.loop);
+      await _music.setReleaseMode(ReleaseMode.stop);
       await _music.setVolume(0.22);
+      // When a track ends, the next one starts, so the music never gets boring.
+      _music.onPlayerComplete.listen((_) {
+        _musicStarted = false;
+        startMusic();
+      });
     } catch (_) {}
     try {
       await _tts.awaitSpeakCompletion(true);
@@ -109,7 +127,8 @@ class Sound {
     try {
       if (!_musicStarted) {
         _musicStarted = true;
-        await _music.play(AssetSource('sounds/music.wav'), volume: 0.22);
+        _track = nextTrack(_track);
+        await _music.play(AssetSource('sounds/$_track'), volume: 0.22);
       } else {
         await _music.resume();
       }
