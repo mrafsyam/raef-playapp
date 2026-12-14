@@ -158,6 +158,7 @@ class _GameScreenState extends State<GameScreen> {
       _finish();
       return;
     }
+    Sound.I.play(Sfx.whoosh);
     setState(() {
       index++;
       roundDone = false;
@@ -263,15 +264,33 @@ class _GameScreenState extends State<GameScreen> {
                       ),
                       SizedBox(height: 10 * sc),
                       Expanded(
-                        child: AnimatedSwitcher(
-                          duration: const Duration(milliseconds: 350),
-                          transitionBuilder: (child, a) => FadeTransition(
-                            opacity: a,
-                            child: ScaleTransition(scale: Tween(begin: 0.92, end: 1.0).animate(a), child: child),
+                        // Next question: slides in from the right with a small bounce
+                        // while the old one slides off to the left (~0.5 s).
+                        child: ClipRect(
+                          child: AnimatedSwitcher(
+                            duration: const Duration(milliseconds: 520),
+                            reverseDuration: const Duration(milliseconds: 380),
+                            transitionBuilder: (child, a) {
+                              final incoming = child.key == ValueKey('round$index');
+                              final curved = CurvedAnimation(
+                                parent: a,
+                                curve: incoming ? Curves.easeOutBack : Curves.easeIn,
+                              );
+                              return SlideTransition(
+                                position: Tween(
+                                  begin: incoming ? const Offset(1.05, 0) : const Offset(-1.05, 0),
+                                  end: Offset.zero,
+                                ).animate(curved),
+                                child: FadeTransition(
+                                  opacity: Tween(begin: incoming ? 0.4 : 0.0, end: 1.0).animate(a),
+                                  child: child,
+                                ),
+                              );
+                            },
+                            child: builder == null
+                                ? Center(child: Text('Unknown game: ${r.pack.template}', style: txt(20)))
+                                : builder(ctx, ValueKey('round$index')),
                           ),
-                          child: builder == null
-                              ? Center(child: Text('Unknown game: ${r.pack.template}', style: txt(20)))
-                              : builder(ctx, ValueKey('round$index')),
                         ),
                       ),
                     ],

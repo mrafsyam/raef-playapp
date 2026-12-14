@@ -1632,6 +1632,12 @@
 "say": "Babu"
 },
 {
+"id": "ms_37a24ed9380e",
+"lang": "ms",
+"text": "Baca & Pilih!",
+"say": "Baca & Pilih!"
+},
+{
 "id": "ms_3e5fbc28abf0",
 "lang": "ms",
 "text": "Baca Buku",
@@ -2124,6 +2130,12 @@
 "say": "Brain Teaser"
 },
 {
+"id": "ms_292468a5f6ca",
+"lang": "ms",
+"text": "Brain Teaser!",
+"say": "Brain Teaser!"
+},
+{
 "id": "ms_3d68f76f9f01",
 "lang": "ms",
 "text": "Brain Teaser! Jom fikir!",
@@ -2328,10 +2340,22 @@
 "say": "Cari Jalan"
 },
 {
+"id": "ms_2f3565631a46",
+"lang": "ms",
+"text": "Cari Jalan!",
+"say": "Cari Jalan!"
+},
+{
 "id": "ms_89d831e1475e",
 "lang": "ms",
 "text": "Cari Kata",
 "say": "Cari Kata"
+},
+{
+"id": "ms_606aae64f0d3",
+"lang": "ms",
+"text": "Cari Kata!",
+"say": "Cari Kata!"
 },
 {
 "id": "ms_5252c147f4c4",
@@ -3804,10 +3828,76 @@
 "say": "Jom"
 },
 {
+"id": "ms_8b168d850d08",
+"lang": "ms",
+"text": "Jom Baca!",
+"say": "Jom Baca!"
+},
+{
+"id": "ms_1ed351c4fe3d",
+"lang": "ms",
+"text": "Jom Belajar Cina!",
+"say": "Jom Belajar Cina!"
+},
+{
+"id": "ms_4169f2ffe524",
+"lang": "ms",
+"text": "Jom Beli-belah!",
+"say": "Jom Beli-belah!"
+},
+{
+"id": "ms_56acdb0f74bb",
+"lang": "ms",
+"text": "Jom Eja!",
+"say": "Jom Eja!"
+},
+{
+"id": "ms_985053285361",
+"lang": "ms",
+"text": "Jom Jawi!",
+"say": "Jom Jawi!"
+},
+{
+"id": "ms_c032fc835ba7",
+"lang": "ms",
+"text": "Jom Jelajah!",
+"say": "Jom Jelajah!"
+},
+{
+"id": "ms_bc7200ecdc60",
+"lang": "ms",
+"text": "Jom Kira!",
+"say": "Jom Kira!"
+},
+{
+"id": "ms_ed2bff1ed9f4",
+"lang": "ms",
+"text": "Jom Main!",
+"say": "Jom Main!"
+},
+{
+"id": "ms_3d334bbf337c",
+"lang": "ms",
+"text": "Jom Susun!",
+"say": "Jom Susun!"
+},
+{
+"id": "ms_c71c496af9ab",
+"lang": "ms",
+"text": "Jom Teroka!",
+"say": "Jom Teroka!"
+},
+{
 "id": "ms_5cbf56878e91",
 "lang": "ms",
 "text": "Jom Tulis",
 "say": "Jom Tulis"
+},
+{
+"id": "ms_e777f87f017f",
+"lang": "ms",
+"text": "Jom Tulis!",
+"say": "Jom Tulis!"
 },
 {
 "id": "ms_ce053ab8392a",
@@ -4596,6 +4686,12 @@
 "say": "Kayuh, kayuh, jom bersiar-siar!"
 },
 {
+"id": "ms_6b6233467738",
+"lang": "ms",
+"text": "Ke Angkasa!",
+"say": "Ke Angkasa!"
+},
+{
 "id": "ms_ebde777f80a9",
 "lang": "ms",
 "text": "Ke, ju",
@@ -5304,6 +5400,12 @@
 "say": "Learn&Play"
 },
 {
+"id": "ms_e90d8fffbb6f",
+"lang": "ms",
+"text": "Learn&Play!",
+"say": "Learn&Play!"
+},
+{
 "id": "ms_52acd0675246",
 "lang": "ms",
 "text": "Lebah",
@@ -5952,6 +6054,12 @@
 "say": "Masa"
 },
 {
+"id": "ms_ffee4cb666f9",
+"lang": "ms",
+"text": "Masa Ujian!",
+"say": "Masa Ujian!"
+},
+{
 "id": "ms_6fb7a2893b79",
 "lang": "ms",
 "text": "Masa rehat! Raef minum teh dan makan kuih.",
@@ -6598,6 +6706,12 @@
 "lang": "ms",
 "text": "Padanan Bayang",
 "say": "Padanan Bayang"
+},
+{
+"id": "ms_f2dfe9389f82",
+"lang": "ms",
+"text": "Padanan Bayang!",
+"say": "Padanan Bayang!"
 },
 {
 "id": "ms_d58276c214b6",
@@ -9502,6 +9616,12 @@
 "lang": "ms",
 "text": "Tembikai",
 "say": "Tembikai"
+},
+{
+"id": "ms_3f3a2f631d31",
+"lang": "ms",
+"text": "Tempat Seterusnya!",
+"say": "Tempat Seterusnya!"
 },
 {
 "id": "ms_6207ecbd838c",
@@ -17478,6 +17598,12 @@
 "say": "Brain Teaser"
 },
 {
+"id": "en_ce476192813a",
+"lang": "en",
+"text": "Brain Teaser!",
+"say": "Brain Teaser!"
+},
+{
 "id": "en_84123a78f367",
 "lang": "en",
 "text": "Brain Teaser! Let's think!",
@@ -19566,6 +19692,12 @@
 "say": "Jigsaw"
 },
 {
+"id": "en_518cf39e692f",
+"lang": "en",
+"text": "Jigsaw!",
+"say": "Jigsaw!"
+},
+{
 "id": "en_ab4b55f033e2",
 "lang": "en",
 "text": "Johor",
@@ -19746,16 +19878,82 @@
 "say": "Learn&Play"
 },
 {
+"id": "en_0f2a12f4f13c",
+"lang": "en",
+"text": "Learn&Play!",
+"say": "Learn&Play!"
+},
+{
 "id": "en_449202402a61",
 "lang": "en",
 "text": "Let's",
 "say": "Let's"
 },
 {
+"id": "en_25e79ea04702",
+"lang": "en",
+"text": "Let's Count!",
+"say": "Let's Count!"
+},
+{
+"id": "en_bfa05156c840",
+"lang": "en",
+"text": "Let's Discover!",
+"say": "Let's Discover!"
+},
+{
+"id": "en_2ee5effcb599",
+"lang": "en",
+"text": "Let's Explore!",
+"say": "Let's Explore!"
+},
+{
+"id": "en_cbcdfcfe1126",
+"lang": "en",
+"text": "Let's Learn Chinese!",
+"say": "Let's Learn Chinese!"
+},
+{
+"id": "en_7db4d01e37d4",
+"lang": "en",
+"text": "Let's Learn Jawi!",
+"say": "Let's Learn Jawi!"
+},
+{
+"id": "en_9bb774240236",
+"lang": "en",
+"text": "Let's Play!",
+"say": "Let's Play!"
+},
+{
+"id": "en_07749b8fa386",
+"lang": "en",
+"text": "Let's Read!",
+"say": "Let's Read!"
+},
+{
+"id": "en_3eb882334130",
+"lang": "en",
+"text": "Let's Shop!",
+"say": "Let's Shop!"
+},
+{
+"id": "en_18ad97db8007",
+"lang": "en",
+"text": "Let's Spell!",
+"say": "Let's Spell!"
+},
+{
 "id": "en_a7a4e434855d",
 "lang": "en",
 "text": "Let's Write",
 "say": "Let's Write"
+},
+{
+"id": "en_ba9e11d09dbf",
+"lang": "en",
+"text": "Let's Write!",
+"say": "Let's Write!"
 },
 {
 "id": "en_0db26dd4d93d",
@@ -20574,6 +20772,12 @@
 "say": "Maze"
 },
 {
+"id": "en_d3a4d7225d93",
+"lang": "en",
+"text": "Maze!",
+"say": "Maze!"
+},
+{
 "id": "en_cab0fe28d413",
 "lang": "en",
 "text": "Medium",
@@ -20812,6 +21016,12 @@
 "lang": "en",
 "text": "Next",
 "say": "Next"
+},
+{
+"id": "en_98dc3e48c9d0",
+"lang": "en",
+"text": "Next Stop!",
+"say": "Next Stop!"
 },
 {
 "id": "en_3c8d0844d6f2",
@@ -22062,6 +22272,12 @@
 "say": "Rawr! Ra-iif's dinosaur friend."
 },
 {
+"id": "en_1f4a15e2b9d0",
+"lang": "en",
+"text": "Read & Pick!",
+"say": "Read & Pick!"
+},
+{
 "id": "en_e373ba380fde",
 "lang": "en",
 "text": "Read a Book",
@@ -22354,6 +22570,12 @@
 "lang": "en",
 "text": "Shadow Match",
 "say": "Shadow Match"
+},
+{
+"id": "en_e350096114fa",
+"lang": "en",
+"text": "Shadow Match!",
+"say": "Shadow Match!"
 },
 {
 "id": "en_e30e10c9960f",
@@ -23164,6 +23386,12 @@
 "lang": "en",
 "text": "Terengganu",
 "say": "Terengganu"
+},
+{
+"id": "en_e9a796ef8616",
+"lang": "en",
+"text": "Test Time!",
+"say": "Test Time!"
 },
 {
 "id": "en_1354f1d9c5e3",
@@ -24088,6 +24316,12 @@
 "lang": "en",
 "text": "Tiny ants look big!",
 "say": "Tiny ants look big!"
+},
+{
+"id": "en_6b524c33c2a9",
+"lang": "en",
+"text": "To Space!",
+"say": "To Space!"
 },
 {
 "id": "en_cca40c089ce5",
@@ -25456,6 +25690,12 @@
 "lang": "en",
 "text": "Word Search",
 "say": "Word Search"
+},
+{
+"id": "en_74b2d98181cd",
+"lang": "en",
+"text": "Word Search!",
+"say": "Word Search!"
 },
 {
 "id": "en_e662cb971737",

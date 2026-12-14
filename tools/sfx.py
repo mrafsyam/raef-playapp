@@ -48,3 +48,12 @@ rng=np.random.default_rng(3); n=int(SR*.12); t=np.arange(n)/SR
 noise=np.convolve(rng.standard_normal(n),np.ones(12)/12,'same')*np.exp(-t/.012)
 knock=np.sin(2*np.pi*520*t)*np.exp(-t/.035)+0.6*np.sin(2*np.pi*1180*t)*np.exp(-t/.02)
 save('clack.wav',mix([(0,noise*.9+knock)],0.16))
+# Soft whoosh for a new question sliding in and splash screens: noise whose
+# brightness sweeps up then down, with a gentle swell (no harsh hiss).
+rng=np.random.default_rng(7); n=int(SR*.42); t=np.arange(n)/SR
+wn=rng.standard_normal(n); wsh=np.zeros(n); y=0.0
+cut=300+2200*np.sin(np.pi*t/.42)**2
+for i in range(n):
+    a=1-np.exp(-2*np.pi*cut[i]/SR); y+=a*(wn[i]-y); wsh[i]=y
+swell=np.sin(np.pi*np.minimum(1,t/.42))**1.5
+save("whoosh.wav",wsh*swell)

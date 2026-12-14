@@ -6,9 +6,11 @@ import 'package:raef_playapp/core/app_state.dart';
 import 'package:raef_playapp/core/audio.dart';
 import 'package:raef_playapp/core/models.dart';
 import 'package:raef_playapp/core/puzzles.dart';
+import 'package:raef_playapp/core/splashes.dart';
 import 'package:raef_playapp/core/strings.dart';
 import 'package:raef_playapp/core/theme.dart';
 import 'package:raef_playapp/widgets/common.dart';
+import 'package:raef_playapp/widgets/splash.dart';
 
 import 'jigsaw_shelf_screen.dart';
 import 'maze_screen.dart';
@@ -93,15 +95,17 @@ class _BrainTeaserScreenState extends State<BrainTeaserScreen> {
                       final wide = c.maxWidth > c.maxHeight;
                       final gap = 14 * sc;
                       final tiles = [
-                        for (final (name, progress, color, pic, open) in cards)
+                        for (final (i, (name, progress, color, pic, open)) in cards.indexed)
                           _TypeCard(
                             name: name,
                             progress: progress,
                             color: color,
                             picture: pic,
                             onTap: () {
-                              Sound.I.say([Speech(name, lang)]);
-                              Navigator.of(context).push(MaterialPageRoute(builder: (_) => open()));
+                              const ids = ['maze', 'wordsearch', 'jigsaw', 'shadow'];
+                              final splash = i < ids.length ? Splashes.I.byId(ids[i]) : null;
+                              if (splash == null) Sound.I.say([Speech(name, lang)]);
+                              openWithSplash(context, splash, (_) => open());
                             },
                           ),
                       ];

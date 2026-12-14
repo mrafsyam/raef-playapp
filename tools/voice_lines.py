@@ -94,6 +94,9 @@ for g in json.load(open('assets/content/gifts.json')).get('gifts', []):
         n = text_of(g.get('name'), l)
         if n:
             lines[l].add(clean(('Wah! ' if l == 'ms' else 'Wow! ') + n + '!'))
+# Splash titles ("Jom Eja!"), said by Raef when a splash opens.
+for sp in json.load(open('assets/content/splashes.json'))['splashes'].values():
+    add(sp.get('title'))
 
 # ---- UI strings (lib/core/strings.dart) and literals in screens ----
 src = open('lib/core/strings.dart').read()
