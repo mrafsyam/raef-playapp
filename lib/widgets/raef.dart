@@ -350,8 +350,8 @@ const celebratePoses = [
   ('assets/images/raef_celebrate_2.png', 701 / 1000),
   ('assets/images/raef_celebrate_3.png', 570 / 1000),
   ('assets/images/raef_celebrate_4.png', 676 / 1000),
-  ('assets/images/raef_celebrate_5.png', 574 / 1000),
-  ('assets/images/raef_celebrate_6.png', 631 / 1000),
+  ('assets/images/raef_celebrate_5.png', 621 / 1000),
+  ('assets/images/raef_celebrate_6.png', 653 / 1000),
 ];
 
 /// Where the pop-up comes from: bottom right, bottom left, side right,
