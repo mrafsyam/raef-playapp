@@ -90,12 +90,6 @@
 "say": "satu"
 },
 {
-"id": "ms_20281be67eed",
-"lang": "ms",
-"text": "1 buku",
-"say": "satu buku"
-},
-{
 "id": "ms_b969b2fc0e2e",
 "lang": "ms",
 "text": "1 ringgit",
@@ -142,12 +136,6 @@
 "lang": "ms",
 "text": "10",
 "say": "sepuluh"
-},
-{
-"id": "ms_749da90de120",
-"lang": "ms",
-"text": "10 buku",
-"say": "sepuluh buku"
 },
 {
 "id": "ms_1a5c3ba6df85",
@@ -228,12 +216,6 @@
 "say": "sebelas"
 },
 {
-"id": "ms_0214e6ae29ff",
-"lang": "ms",
-"text": "11 buku",
-"say": "sebelas buku"
-},
-{
 "id": "ms_0a0e3978a0b5",
 "lang": "ms",
 "text": "11 ringgit",
@@ -262,12 +244,6 @@
 "lang": "ms",
 "text": "12",
 "say": "dua belas"
-},
-{
-"id": "ms_9325bf184ab0",
-"lang": "ms",
-"text": "12 buku",
-"say": "dua belas buku"
 },
 {
 "id": "ms_3a06be1fb94a",
@@ -444,12 +420,6 @@
 "say": "dua"
 },
 {
-"id": "ms_b0aa926a05f0",
-"lang": "ms",
-"text": "2 buku",
-"say": "dua buku"
-},
-{
 "id": "ms_63d0655efb2b",
 "lang": "ms",
 "text": "2 ringgit",
@@ -582,12 +552,6 @@
 "say": "tiga"
 },
 {
-"id": "ms_7c79c1c04278",
-"lang": "ms",
-"text": "3 buku",
-"say": "tiga buku"
-},
-{
 "id": "ms_7a42c0b90041",
 "lang": "ms",
 "text": "3 ringgit",
@@ -664,12 +628,6 @@
 "lang": "ms",
 "text": "4",
 "say": "empat"
-},
-{
-"id": "ms_6b2311b0fae7",
-"lang": "ms",
-"text": "4 buku",
-"say": "empat buku"
 },
 {
 "id": "ms_71ae6fb732f6",
@@ -754,12 +712,6 @@
 "lang": "ms",
 "text": "5",
 "say": "lima"
-},
-{
-"id": "ms_22096529a0f1",
-"lang": "ms",
-"text": "5 buku",
-"say": "lima buku"
 },
 {
 "id": "ms_3ffbcc5d6fd5",
@@ -850,12 +802,6 @@
 "lang": "ms",
 "text": "6",
 "say": "enam"
-},
-{
-"id": "ms_4788a0b8460b",
-"lang": "ms",
-"text": "6 buku",
-"say": "enam buku"
 },
 {
 "id": "ms_0f58316dff63",
@@ -984,12 +930,6 @@
 "say": "tujuh"
 },
 {
-"id": "ms_a2ef504f0421",
-"lang": "ms",
-"text": "7 buku",
-"say": "tujuh buku"
-},
-{
 "id": "ms_b45bb80bf95b",
 "lang": "ms",
 "text": "7 ringgit",
@@ -1060,12 +1000,6 @@
 "lang": "ms",
 "text": "8",
 "say": "lapan"
-},
-{
-"id": "ms_c752cfab9f46",
-"lang": "ms",
-"text": "8 buku",
-"say": "lapan buku"
 },
 {
 "id": "ms_01ae12edea52",
@@ -1156,12 +1090,6 @@
 "lang": "ms",
 "text": "9",
 "say": "sembilan"
-},
-{
-"id": "ms_52cb8ff99105",
-"lang": "ms",
-"text": "9 buku",
-"say": "sembilan buku"
 },
 {
 "id": "ms_f6b7d3e1387a",
@@ -1780,6 +1708,12 @@
 "lang": "ms",
 "text": "Bahasa",
 "say": "Bahasa"
+},
+{
+"id": "ms_04a7e59d3734",
+"lang": "ms",
+"text": "Bahasa Melayu dan Inggeris guna suara rakaman. Bahasa Cina guna suara telefon. Untuk suara Cina terbaik, pasang Google Speech Services dan pek bahasa Cina.",
+"say": "Bahasa Melayu dan Inggeris guna suara rakaman. Bahasa Cina guna suara telefon. Untuk suara Cina terbaik, pasang Google Speech Services dan pek bahasa Cina."
 },
 {
 "id": "ms_8f0ec0b7d656",
@@ -9618,6 +9552,78 @@
 "say": "Suara (baca soalan)"
 },
 {
+"id": "ms_0d0ace9d2faa",
+"lang": "ms",
+"text": "Sudah baca 1 buku",
+"say": "Sudah baca satu buku"
+},
+{
+"id": "ms_6a17152c7e88",
+"lang": "ms",
+"text": "Sudah baca 10 buku",
+"say": "Sudah baca sepuluh buku"
+},
+{
+"id": "ms_efd5d72ef705",
+"lang": "ms",
+"text": "Sudah baca 11 buku",
+"say": "Sudah baca sebelas buku"
+},
+{
+"id": "ms_7bf0138dd636",
+"lang": "ms",
+"text": "Sudah baca 12 buku",
+"say": "Sudah baca dua belas buku"
+},
+{
+"id": "ms_8d0bc2a2e1f2",
+"lang": "ms",
+"text": "Sudah baca 2 buku",
+"say": "Sudah baca dua buku"
+},
+{
+"id": "ms_2ef0f5874af9",
+"lang": "ms",
+"text": "Sudah baca 3 buku",
+"say": "Sudah baca tiga buku"
+},
+{
+"id": "ms_ebb9c53c78cf",
+"lang": "ms",
+"text": "Sudah baca 4 buku",
+"say": "Sudah baca empat buku"
+},
+{
+"id": "ms_4f8f6040c265",
+"lang": "ms",
+"text": "Sudah baca 5 buku",
+"say": "Sudah baca lima buku"
+},
+{
+"id": "ms_69ebdbb79267",
+"lang": "ms",
+"text": "Sudah baca 6 buku",
+"say": "Sudah baca enam buku"
+},
+{
+"id": "ms_b25cde4e2dfb",
+"lang": "ms",
+"text": "Sudah baca 7 buku",
+"say": "Sudah baca tujuh buku"
+},
+{
+"id": "ms_407bdb66278b",
+"lang": "ms",
+"text": "Sudah baca 8 buku",
+"say": "Sudah baca lapan buku"
+},
+{
+"id": "ms_4d2ead61dbbb",
+"lang": "ms",
+"text": "Sudah baca 9 buku",
+"say": "Sudah baca sembilan buku"
+},
+{
 "id": "ms_36c662801d1a",
 "lang": "ms",
 "text": "Sudu",
@@ -16608,12 +16614,6 @@
 "say": "one"
 },
 {
-"id": "en_e8e122fd4953",
-"lang": "en",
-"text": "1 books",
-"say": "one books"
-},
-{
 "id": "en_d76bdb994143",
 "lang": "en",
 "text": "1 o'clock",
@@ -16666,12 +16666,6 @@
 "lang": "en",
 "text": "10",
 "say": "ten"
-},
-{
-"id": "en_8939a94949b4",
-"lang": "en",
-"text": "10 books",
-"say": "ten books"
 },
 {
 "id": "en_506f0c5a6fe1",
@@ -16758,12 +16752,6 @@
 "say": "eleven"
 },
 {
-"id": "en_57901b1a719e",
-"lang": "en",
-"text": "11 books",
-"say": "eleven books"
-},
-{
 "id": "en_d77bd6033681",
 "lang": "en",
 "text": "11 o'clock",
@@ -16798,12 +16786,6 @@
 "lang": "en",
 "text": "12",
 "say": "twelve"
-},
-{
-"id": "en_232f0d8e978c",
-"lang": "en",
-"text": "12 books",
-"say": "twelve books"
 },
 {
 "id": "en_03657d3ef42e",
@@ -16986,12 +16968,6 @@
 "say": "two"
 },
 {
-"id": "en_f624b74667a6",
-"lang": "en",
-"text": "2 books",
-"say": "two books"
-},
-{
 "id": "en_b8b9cfff424d",
 "lang": "en",
 "text": "2 o'clock",
@@ -17130,12 +17106,6 @@
 "say": "three"
 },
 {
-"id": "en_e47a7ea458ce",
-"lang": "en",
-"text": "3 books",
-"say": "three books"
-},
-{
 "id": "en_30461211316a",
 "lang": "en",
 "text": "3 minus 1",
@@ -17232,12 +17202,6 @@
 "say": "four"
 },
 {
-"id": "en_b2876b568533",
-"lang": "en",
-"text": "4 books",
-"say": "four books"
-},
-{
 "id": "en_3a31c9e29463",
 "lang": "en",
 "text": "4 minus 2",
@@ -17326,12 +17290,6 @@
 "lang": "en",
 "text": "5",
 "say": "five"
-},
-{
-"id": "en_5b5c284e7f35",
-"lang": "en",
-"text": "5 books",
-"say": "five books"
 },
 {
 "id": "en_dbf2ca5931f7",
@@ -17434,12 +17392,6 @@
 "lang": "en",
 "text": "6",
 "say": "six"
-},
-{
-"id": "en_b09787b9ed85",
-"lang": "en",
-"text": "6 books",
-"say": "six books"
 },
 {
 "id": "en_eb7d8b3990ee",
@@ -17586,12 +17538,6 @@
 "say": "seven"
 },
 {
-"id": "en_6a829f8520a8",
-"lang": "en",
-"text": "7 books",
-"say": "seven books"
-},
-{
 "id": "en_14747f55d87f",
 "lang": "en",
 "text": "7 minus 5",
@@ -17668,12 +17614,6 @@
 "lang": "en",
 "text": "8",
 "say": "eight"
-},
-{
-"id": "en_5130544b1f72",
-"lang": "en",
-"text": "8 books",
-"say": "eight books"
 },
 {
 "id": "en_83426ea18e94",
@@ -17770,12 +17710,6 @@
 "lang": "en",
 "text": "9",
 "say": "nine"
-},
-{
-"id": "en_91c49bb0d3c5",
-"lang": "en",
-"text": "9 books",
-"say": "nine books"
 },
 {
 "id": "en_c614acd476cc",
@@ -19758,6 +19692,84 @@
 "say": "Hard"
 },
 {
+"id": "en_52546ba424ba",
+"lang": "en",
+"text": "Have read 1 book",
+"say": "Have read one book"
+},
+{
+"id": "en_3d1d3c55a20f",
+"lang": "en",
+"text": "Have read 1 books",
+"say": "Have read one books"
+},
+{
+"id": "en_ce1fee9b5948",
+"lang": "en",
+"text": "Have read 10 books",
+"say": "Have read ten books"
+},
+{
+"id": "en_72ff485c3968",
+"lang": "en",
+"text": "Have read 11 books",
+"say": "Have read eleven books"
+},
+{
+"id": "en_bcbe3ec3f4ec",
+"lang": "en",
+"text": "Have read 12 books",
+"say": "Have read twelve books"
+},
+{
+"id": "en_529d6a408d72",
+"lang": "en",
+"text": "Have read 2 books",
+"say": "Have read two books"
+},
+{
+"id": "en_1920100430f2",
+"lang": "en",
+"text": "Have read 3 books",
+"say": "Have read three books"
+},
+{
+"id": "en_001d27b5d038",
+"lang": "en",
+"text": "Have read 4 books",
+"say": "Have read four books"
+},
+{
+"id": "en_8b0ad96dc641",
+"lang": "en",
+"text": "Have read 5 books",
+"say": "Have read five books"
+},
+{
+"id": "en_8fa5a5229aa4",
+"lang": "en",
+"text": "Have read 6 books",
+"say": "Have read six books"
+},
+{
+"id": "en_4015302286ea",
+"lang": "en",
+"text": "Have read 7 books",
+"say": "Have read seven books"
+},
+{
+"id": "en_7ce3775b724f",
+"lang": "en",
+"text": "Have read 8 books",
+"say": "Have read eight books"
+},
+{
+"id": "en_dadeded1c630",
+"lang": "en",
+"text": "Have read 9 books",
+"say": "Have read nine books"
+},
+{
 "id": "en_625597c07168",
 "lang": "en",
 "text": "He",
@@ -21574,6 +21586,12 @@
 "lang": "en",
 "text": "Malacca",
 "say": "Malacca"
+},
+{
+"id": "en_30156c8436a0",
+"lang": "en",
+"text": "Malay and English use a recorded voice. Chinese uses the phone's voice. For the best Chinese voice, install Google Speech Services and its Chinese language pack.",
+"say": "Malay and English use a recorded voice. Chinese uses the phone's voice. For the best Chinese voice, install Google Speech Services and its Chinese language pack."
 },
 {
 "id": "en_b65051af70f8",

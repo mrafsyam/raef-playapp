@@ -181,8 +181,8 @@ class SettingsScreen extends StatelessWidget {
                   title: Text(tr('speechRate', l), style: style),
                   subtitle: Slider(
                     value: st.speechRate,
-                    min: 0.25,
-                    max: 0.65,
+                    min: AppState.minSpeechRate,
+                    max: AppState.maxSpeechRate,
                     divisions: 8,
                     onChanged: st.setSpeechRate,
                   ),
@@ -215,7 +215,7 @@ class SettingsScreen extends StatelessWidget {
               Padding(
                 padding: EdgeInsets.symmetric(horizontal: 8 * sc),
                 child: Text(
-                  "Learn&Play v$kAppVersion\nVoice uses the phone's text-to-speech. For the best Bahasa Melayu and 中文 voices, install Google Speech Services and its language packs.",
+                  'Learn&Play v$kAppVersion\n${tr('voiceNote', l)}',
                   style: txt(13 * sc, weight: 400, color: Colors.black54, height: 1.4),
                 ),
               ),

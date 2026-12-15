@@ -13,7 +13,6 @@ import 'core/models.dart';
 import 'core/splashes.dart';
 import 'core/strings.dart';
 import 'core/theme.dart';
-import 'screens/game_screen.dart';
 import 'screens/settings_screen.dart';
 import 'widgets/common.dart';
 import 'widgets/gift_button.dart';
@@ -104,26 +103,11 @@ class _HomeScreenState extends State<HomeScreen> {
     openWithSplash(context, splash, (_) => a.open(st));
   }
 
-  void _continue() {
-    final st = AppScope.read(context);
-    final next = st.nextGame;
-    if (next == null) {
-      _open(subApps.first);
-      return;
-    }
-    final name = resolveText(next.pack.title, st.lang);
-    Sound.I.say([
-      Speech(tr('continueSay', st.lang, args: {'game': name}), st.lang),
-    ]);
-    openPackWithSplash(context, next.pack, (_) => GameScreen(pack: next.pack));
-  }
-
   @override
   Widget build(BuildContext context) {
     final st = AppScope.of(context);
     final sc = uiScale(context);
     final btn = 48 * sc.clamp(1.0, 1.3);
-    final next = st.introSeen ? st.nextGame : null;
     return Scaffold(
       body: SkyBackground(
         child: SafeArea(
@@ -168,9 +152,7 @@ class _HomeScreenState extends State<HomeScreen> {
                   child: LayoutBuilder(
                     builder: (context, c) {
                       final gap = 14 * sc;
-                      // The green "Sambung" card takes a column on the right.
-                      final contW = next == null ? 0.0 : min(c.maxWidth * 0.3, c.maxHeight * 0.95);
-                      final w = c.maxWidth - (next == null ? 0 : contW + gap);
+                      final w = c.maxWidth;
                       final h = c.maxHeight;
                       // Biggest tile size that fits every app on screen.
                       final n = subApps.length;
@@ -197,14 +179,6 @@ class _HomeScreenState extends State<HomeScreen> {
                               ),
                             ),
                           ),
-                          if (next != null) ...[
-                            SizedBox(width: gap),
-                            SizedBox(
-                              width: contW,
-                              height: min(h, tile * 1.12),
-                              child: _ContinueCard(pack: next.pack, onTap: _continue),
-                            ),
-                          ],
                         ],
                       );
                     },
@@ -221,11 +195,21 @@ class _HomeScreenState extends State<HomeScreen> {
                           alignment: Alignment.centerLeft,
                           child: Row(
                             children: [
-                              _Stat(icon: '⭐', text: '${st.totalStars}'),
-                              SizedBox(width: 8 * sc),
+                              // Stars per home tile, then books read and gifts.
+                              for (final (a, n) in [
+                                (subApps[0], st.totalStars),
+                                (subApps[1], st.bookStarTotal),
+                                (subApps[2], st.brainTeaserStars),
+                                (subApps[3], st.writeStars),
+                              ]) ...[
+                                _Stat(icon: '⭐', text: '$n', label: tr(a.name, st.lang), color: a.color),
+                                SizedBox(width: 8 * sc),
+                              ],
                               _Stat(
                                 icon: '📚',
-                                text: tr('booksRead', st.lang, args: {'n': '${st.booksDone}'}),
+                                text: st.booksDone == 1
+                                    ? tr('booksRead1', st.lang)
+                                    : tr('booksRead', st.lang, args: {'n': '${st.booksDone}'}),
                               ),
                               SizedBox(width: 8 * sc),
                               _Stat(icon: '🎁', text: '${st.gifts.length}'),
@@ -243,89 +227,6 @@ class _HomeScreenState extends State<HomeScreen> {
           ),
         ),
       ),
-    );
-  }
-}
-
-/// Big green card: jumps straight to the next game to play.
-class _ContinueCard extends StatefulWidget {
-  const _ContinueCard({required this.pack, required this.onTap});
-  final Pack pack;
-  final VoidCallback onTap;
-  @override
-  State<_ContinueCard> createState() => _ContinueCardState();
-}
-
-class _ContinueCardState extends State<_ContinueCard> with SingleTickerProviderStateMixin {
-  late final AnimationController _pulse = AnimationController(vsync: this, duration: const Duration(milliseconds: 1400))
-    ..repeat(reverse: true);
-
-  @override
-  void dispose() {
-    _pulse.dispose();
-    super.dispose();
-  }
-
-  @override
-  Widget build(BuildContext context) {
-    final lang = AppScope.of(context).lang;
-    return LayoutBuilder(
-      builder: (context, c) {
-        final s = min(c.maxWidth, c.maxHeight);
-        return AnimatedBuilder(
-          animation: _pulse,
-          builder: (_, child) =>
-              Transform.scale(scale: 1 + 0.03 * Curves.easeInOut.transform(_pulse.value), child: child),
-          child: Bouncy(
-            onTap: widget.onTap,
-            child: Container(
-              decoration: BoxDecoration(
-                color: const Color(0xFFDFF7D8),
-                borderRadius: BorderRadius.circular(s * 0.14),
-                border: Border.all(color: Palette.green, width: 5),
-                boxShadow: const [
-                  BoxShadow(color: Color(0x66FFD400), blurRadius: 16, spreadRadius: 2),
-                  BoxShadow(color: Color(0x33000000), blurRadius: 8, offset: Offset(0, 4)),
-                ],
-              ),
-              padding: EdgeInsets.all(s * 0.06),
-              child: Column(
-                children: [
-                  Expanded(
-                    flex: 5,
-                    child: FittedBox(child: Text(widget.pack.icon, style: const TextStyle(fontSize: 80))),
-                  ),
-                  Expanded(
-                    flex: 2,
-                    child: FittedBox(
-                      fit: BoxFit.scaleDown,
-                      child: Text(
-                        resolveText(widget.pack.title, lang),
-                        textAlign: TextAlign.center,
-                        style: txt(s * 0.11, color: Palette.ink),
-                      ),
-                    ),
-                  ),
-                  Container(
-                    padding: EdgeInsets.symmetric(horizontal: s * 0.08, vertical: s * 0.03),
-                    decoration: BoxDecoration(color: Palette.green, borderRadius: BorderRadius.circular(40)),
-                    child: FittedBox(
-                      fit: BoxFit.scaleDown,
-                      child: Row(
-                        mainAxisSize: MainAxisSize.min,
-                        children: [
-                          Icon(Icons.play_arrow_rounded, color: Colors.white, size: s * 0.14),
-                          Text(tr('continue', lang), style: txt(s * 0.11, weight: 700, color: Colors.white)),
-                        ],
-                      ),
-                    ),
-                  ),
-                ],
-              ),
-            ),
-          ),
-        );
-      },
     );
   }
 }
@@ -405,16 +306,29 @@ class _AppTile extends StatelessWidget {
 }
 
 class _Stat extends StatelessWidget {
-  const _Stat({required this.icon, required this.text});
+  const _Stat({required this.icon, required this.text, this.label, this.color});
   final String icon;
   final String text;
+  final String? label; // home tile name, in the tile's colour
+  final Color? color;
   @override
   Widget build(BuildContext context) {
     final sc = uiScale(context).clamp(1.0, 1.3);
     return Container(
       padding: EdgeInsets.symmetric(horizontal: 12 * sc, vertical: 6 * sc),
       decoration: BoxDecoration(color: Colors.white.withValues(alpha: 0.9), borderRadius: BorderRadius.circular(30)),
-      child: Text('$icon $text', style: txt(18 * sc)),
+      child: Text.rich(
+        TextSpan(
+          children: [
+            if (label != null)
+              TextSpan(
+                text: '$label  ',
+                style: txt(15 * sc, weight: 700, color: color ?? Colors.black87),
+              ),
+            TextSpan(text: '$icon $text', style: txt(18 * sc)),
+          ],
+        ),
+      ),
     );
   }
 }

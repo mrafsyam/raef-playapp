@@ -124,6 +124,18 @@ void main() {
     expect(s.nextGame?.pack.id, first.games[1]);
   });
 
+  test('voice speed slider: middle keeps recordings at 1x, ends are 0.8x and 1.2x', () async {
+    TestWidgetsFlutterBinding.ensureInitialized();
+    final s = await _state();
+    expect(s.speechRate, AppState.defaultSpeechRate);
+    expect(s.clipRate, closeTo(1.0, 1e-9));
+    s.setSpeechRate(AppState.minSpeechRate);
+    expect(s.clipRate, closeTo(0.8, 1e-9));
+    s.setSpeechRate(AppState.maxSpeechRate);
+    expect(s.clipRate, closeTo(1.2, 1e-9));
+    expect((AppState.minSpeechRate + AppState.maxSpeechRate) / 2, closeTo(AppState.defaultSpeechRate, 1e-9));
+  });
+
   test('books unlock level by level and earn 2 gift stars each', () async {
     TestWidgetsFlutterBinding.ensureInitialized();
     final s = await _state(unlockAll: false);

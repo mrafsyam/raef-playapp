@@ -125,7 +125,8 @@ const Map<String, Map<String, String>> _s = {
     'en': 'Books in this language are coming soon!',
     'zh': '中文书快来了!',
   },
-  'booksRead': {'ms': '{n} buku', 'en': '{n} books', 'zh': '{n}本书'},
+  'booksRead': {'ms': 'Sudah baca {n} buku', 'en': 'Have read {n} books', 'zh': '已读{n}本书'},
+  'booksRead1': {'ms': 'Sudah baca 1 buku', 'en': 'Have read 1 book', 'zh': '已读1本书'},
   'bookDone': {'ms': 'Hebat! Kamu habis baca buku ini!', 'en': 'Great! You finished this book!', 'zh': '太棒了!你读完了这本书!'},
   'giftReady': {'ms': 'Pilih hadiah!', 'en': 'Pick a gift!', 'zh': '选一个礼物!'},
   'gift1': {'ms': 'Lagi satu bintang, dapat hadiah!', 'en': 'One more star for a gift!', 'zh': '再一颗星就有礼物!'},
@@ -140,6 +141,13 @@ const Map<String, Map<String, String>> _s = {
   'allGifts': {'ms': 'Semua hadiah', 'en': 'All gifts', 'zh': '所有礼物'},
   'readAgain': {'ms': 'Baca lagi', 'en': 'Read again', 'zh': '再读一次'},
   'question': {'ms': 'Soalan', 'en': 'Question', 'zh': '问题'},
+  'voiceNote': {
+    'ms':
+        'Bahasa Melayu dan Inggeris guna suara rakaman. Bahasa Cina guna suara telefon. Untuk suara Cina terbaik, pasang Google Speech Services dan pek bahasa Cina.',
+    'en':
+        "Malay and English use a recorded voice. Chinese uses the phone's voice. For the best Chinese voice, install Google Speech Services and its Chinese language pack.",
+    'zh': '马来语和英语使用录音。中文使用手机语音。想要最好的中文语音，请安装 Google Speech Services 和中文语言包。',
+  },
 };
 
 const praise = {
