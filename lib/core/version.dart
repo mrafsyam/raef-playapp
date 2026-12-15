@@ -1,2 +1,2 @@
 /// App version shown to parents. Keep in step with pubspec.yaml (a test checks).
-const kAppVersion = '1.8.1';
+const kAppVersion = '1.8.2';

@@ -4,6 +4,7 @@ import 'package:raef_playapp/core/app_state.dart';
 import 'package:raef_playapp/core/audio.dart';
 import 'package:raef_playapp/core/books.dart';
 import 'package:raef_playapp/core/models.dart';
+import 'package:raef_playapp/core/phone_volume.dart';
 import 'package:raef_playapp/core/syllables.dart';
 import 'package:raef_playapp/core/theme.dart';
 import 'package:raef_playapp/screens/game_screen.dart';
@@ -45,7 +46,23 @@ class _ReaderScreenState extends State<ReaderScreen> {
   @override
   void initState() {
     super.initState();
+    // Raf: no background music while a book is read, so the words are clear.
+    Sound.I.holdMusic();
+    PhoneVolume.I.refresh().then((_) {
+      if (mounted) setState(() {});
+    });
     WidgetsBinding.instance.addPostFrameCallback((_) => _read());
+  }
+
+  Future<void> _volume(int dir) async {
+    final v = PhoneVolume.I;
+    await v.step(dir);
+    // Without the phone's own volume the app can only make the voice softer.
+    if (!v.native) Sound.I.voiceVolume = v.fraction;
+    if (!mounted) return;
+    setState(() {});
+    // A little tap so the child hears how loud it is now.
+    Sound.I.play(Sfx.tap);
   }
 
   void _setLang(String l) {
@@ -125,6 +142,7 @@ class _ReaderScreenState extends State<ReaderScreen> {
   void dispose() {
     _readToken++;
     Sound.I.stopSpeaking();
+    Sound.I.releaseMusic();
     super.dispose();
   }
 
@@ -169,6 +187,13 @@ class _ReaderScreenState extends State<ReaderScreen> {
                     SizedBox(width: 12 * sc),
                     Expanded(
                       child: _PageDots(total: book.pages.length, index: page),
+                    ),
+                    SizedBox(width: 12 * sc),
+                    _VolumePill(
+                      fraction: PhoneVolume.I.fraction,
+                      height: 46 * sc.clamp(1.0, 1.3),
+                      onDown: () => _volume(-1),
+                      onUp: () => _volume(1),
                     ),
                     SizedBox(width: 12 * sc),
                     if (_langs.length > 1)
@@ -227,6 +252,69 @@ class _ReaderScreenState extends State<ReaderScreen> {
             ),
           ),
         ),
+      ),
+    );
+  }
+}
+
+/// Volume in the reader's top bar: a big - and + with five bars between, so
+/// a child can make the reading voice louder without the phone's buttons.
+class _VolumePill extends StatelessWidget {
+  const _VolumePill({required this.fraction, required this.height, required this.onDown, required this.onUp});
+  final double fraction;
+  final double height;
+  final VoidCallback onDown;
+  final VoidCallback onUp;
+
+  static const _brown = Color(0xFF5A4030);
+
+  Widget _button(IconData icon, String label, VoidCallback onTap) => Semantics(
+    button: true,
+    label: label,
+    child: Bouncy(
+      onTap: onTap,
+      child: Container(
+        width: height - 8,
+        height: height - 8,
+        decoration: const BoxDecoration(color: Palette.yellow, shape: BoxShape.circle),
+        child: Icon(icon, color: _brown, size: height * 0.5),
+      ),
+    ),
+  );
+
+  @override
+  Widget build(BuildContext context) {
+    final lit = (fraction * 5).round().clamp(0, 5);
+    return Container(
+      height: height,
+      padding: const EdgeInsets.all(2),
+      decoration: BoxDecoration(
+        color: Colors.white,
+        borderRadius: BorderRadius.circular(height / 2),
+        border: Border.all(color: _brown, width: 2.5),
+        boxShadow: const [BoxShadow(color: Color(0x33000000), blurRadius: 6, offset: Offset(0, 3))],
+      ),
+      child: Row(
+        mainAxisSize: MainAxisSize.min,
+        children: [
+          _button(Icons.remove_rounded, 'Volume down', onDown),
+          SizedBox(width: height * 0.15),
+          Icon(lit == 0 ? Icons.volume_off_rounded : Icons.volume_up_rounded, color: _brown, size: height * 0.5),
+          SizedBox(width: height * 0.1),
+          for (var i = 0; i < 5; i++)
+            AnimatedContainer(
+              duration: const Duration(milliseconds: 150),
+              margin: EdgeInsets.symmetric(horizontal: height * 0.04),
+              width: height * 0.13,
+              height: height * (0.22 + 0.1 * i),
+              decoration: BoxDecoration(
+                color: i < lit ? const Color(0xFF4CAF50) : const Color(0xFFE6DCD0),
+                borderRadius: BorderRadius.circular(height * 0.05),
+              ),
+            ),
+          SizedBox(width: height * 0.15),
+          _button(Icons.add_rounded, 'Volume up', onUp),
+        ],
       ),
     );
   }

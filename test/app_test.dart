@@ -3,6 +3,8 @@ import 'dart:convert';
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:raef_playapp/core/app_state.dart';
+import 'package:raef_playapp/core/audio.dart';
+import 'package:raef_playapp/core/phone_volume.dart';
 import 'package:raef_playapp/core/content_repo.dart';
 import 'package:raef_playapp/home_screen.dart';
 import 'package:raef_playapp/apps/baca_buku/shelf_screen.dart';
@@ -113,6 +115,25 @@ void main() {
     expect(find.byType(QuitDialog), findsOneWidget);
     await t.pumpWidget(const SizedBox());
     await t.pump(const Duration(seconds: 5));
+  });
+
+  test('book reader holds the music off; volume buttons step and stop at the ends', () async {
+    expect(Sound.I.musicHeld, isFalse);
+    Sound.I.holdMusic();
+    Sound.I.holdMusic();
+    Sound.I.releaseMusic();
+    expect(Sound.I.musicHeld, isTrue);
+    Sound.I.releaseMusic();
+    expect(Sound.I.musicHeld, isFalse);
+    final v = PhoneVolume.I;
+    await v.step(1);
+    expect(v.level, 10);
+    for (var i = 0; i < 12; i++) {
+      await v.step(-1);
+    }
+    expect(v.level, 0);
+    await v.step(1);
+    expect(v.fraction, closeTo(0.1, 1e-9));
   });
 
   test('next game: first unplayed game in an open place', () async {
