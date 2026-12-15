@@ -243,6 +243,10 @@ def en_num(n):
 
 def speakable(t, l):
     t = re.sub(r'\bRaef\b', 'Ra-iif', t)  # Raf picked this spelling: "ra-eef", not "ra-f"
+    # The app's name is said "Learn and play!", and every "&" is read out
+    # (idayu skipped it: "Learn Play").
+    t = re.sub(r'Learn\s*&\s*Play', 'Learn and play', t)  # English name in both languages
+    t = re.sub(r'\s*&\s*', ' dan ' if l == 'ms' else ' and ', t)
     num = ms_num if l == 'ms' else en_num
     t = re.sub(r'RM\s?(\d+)', lambda m: num(int(m.group(1))) + ' ringgit', t)
     t = re.sub(r'\d+', lambda m: num(int(m.group(0))), t)
