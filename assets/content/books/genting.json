@@ -15,6 +15,19 @@
       },
       "syllables": {
         "en": "Ra·ef and Pa·pa drive."
+      },
+      "chunks": {
+        "ms": [
+          "Raef",
+          "dan Papa",
+          "naik",
+          "kereta."
+        ],
+        "en": [
+          "Raef",
+          "and Papa",
+          "drive."
+        ]
       }
     },
     {
@@ -25,6 +38,17 @@
       },
       "syllables": {
         "en": "They go to Gen·ting High·lands."
+      },
+      "chunks": {
+        "ms": [
+          "Mereka",
+          "ke Genting Highlands."
+        ],
+        "en": [
+          "They",
+          "go",
+          "to Genting Highlands."
+        ]
       }
     },
     {
@@ -35,6 +59,18 @@
       },
       "syllables": {
         "en": "Gen·ting is on a moun·tain."
+      },
+      "chunks": {
+        "ms": [
+          "Genting",
+          "di atas",
+          "gunung."
+        ],
+        "en": [
+          "Genting",
+          "is",
+          "on a mountain."
+        ]
       }
     },
     {
@@ -45,6 +81,17 @@
       },
       "syllables": {
         "en": "The road winds a·round."
+      },
+      "chunks": {
+        "ms": [
+          "Jalannya",
+          "bengkang-bengkok."
+        ],
+        "en": [
+          "The road",
+          "winds",
+          "around."
+        ]
       }
     },
     {
@@ -55,6 +102,20 @@
       },
       "syllables": {
         "en": "Ra·ef sees the green for·est."
+      },
+      "chunks": {
+        "ms": [
+          "Raef",
+          "nampak",
+          "hutan",
+          "hijau."
+        ],
+        "en": [
+          "Raef",
+          "sees",
+          "the green",
+          "forest."
+        ]
       }
     },
     {
@@ -65,6 +126,18 @@
       },
       "syllables": {
         "en": "They ride the ca·ble car."
+      },
+      "chunks": {
+        "ms": [
+          "Mereka",
+          "naik",
+          "kereta kabel."
+        ],
+        "en": [
+          "They",
+          "ride",
+          "the cable car."
+        ]
       }
     },
     {
@@ -75,6 +148,17 @@
       },
       "syllables": {
         "en": "It is the A·wa·na Sky·way."
+      },
+      "chunks": {
+        "ms": [
+          "Namanya",
+          "Awana Skyway."
+        ],
+        "en": [
+          "It",
+          "is",
+          "the Awana Skyway."
+        ]
       }
     },
     {
@@ -85,6 +169,20 @@
       },
       "syllables": {
         "en": "It glides a·bove the trees."
+      },
+      "chunks": {
+        "ms": [
+          "Ia",
+          "bergerak",
+          "di atas",
+          "pokok."
+        ],
+        "en": [
+          "It",
+          "glides",
+          "above",
+          "the trees."
+        ]
       }
     },
     {
@@ -95,6 +193,21 @@
       },
       "syllables": {
         "en": "There is white fog out·side."
+      },
+      "chunks": {
+        "ms": [
+          "Di luar",
+          "ada",
+          "kabus",
+          "putih."
+        ],
+        "en": [
+          "There",
+          "is",
+          "white",
+          "fog",
+          "outside."
+        ]
       }
     },
     {
@@ -105,6 +218,20 @@
       },
       "syllables": {
         "en": "Ra·ef feels like fly·ing!"
+      },
+      "chunks": {
+        "ms": [
+          "Raef",
+          "rasa",
+          "macam",
+          "terbang!"
+        ],
+        "en": [
+          "Raef",
+          "feels",
+          "like",
+          "flying!"
+        ]
       }
     },
     {
@@ -115,6 +242,20 @@
       },
       "syllables": {
         "en": "It is cold up here."
+      },
+      "chunks": {
+        "ms": [
+          "Udara",
+          "di atas",
+          "sejuk."
+        ],
+        "en": [
+          "It",
+          "is",
+          "cold",
+          "up",
+          "here."
+        ]
       }
     },
     {
@@ -125,6 +266,19 @@
       },
       "syllables": {
         "en": "Ra·ef wears a jack·et."
+      },
+      "chunks": {
+        "ms": [
+          "Raef",
+          "pakai",
+          "baju",
+          "sejuk."
+        ],
+        "en": [
+          "Raef",
+          "wears",
+          "a jacket."
+        ]
       }
     },
     {
@@ -135,6 +289,19 @@
       },
       "syllables": {
         "en": "They vis·it a straw·ber·ry farm."
+      },
+      "chunks": {
+        "ms": [
+          "Mereka",
+          "ke ladang",
+          "strawberi."
+        ],
+        "en": [
+          "They",
+          "visit",
+          "a strawberry",
+          "farm."
+        ]
       }
     },
     {
@@ -145,6 +312,20 @@
       },
       "syllables": {
         "en": "Ra·ef picks red straw·ber·ries."
+      },
+      "chunks": {
+        "ms": [
+          "Raef",
+          "petik",
+          "strawberi",
+          "merah."
+        ],
+        "en": [
+          "Raef",
+          "picks",
+          "red",
+          "strawberries."
+        ]
       }
     },
     {
@@ -155,6 +336,20 @@
       },
       "syllables": {
         "en": "Next is the theme park."
+      },
+      "chunks": {
+        "ms": [
+          "Mereka",
+          "pergi",
+          "ke taman",
+          "tema."
+        ],
+        "en": [
+          "Next",
+          "is",
+          "the theme",
+          "park."
+        ]
       }
     },
     {
@@ -165,6 +360,20 @@
       },
       "syllables": {
         "en": "Ra·ef rides a lit·tle train."
+      },
+      "chunks": {
+        "ms": [
+          "Raef",
+          "naik",
+          "kereta api",
+          "kecil."
+        ],
+        "en": [
+          "Raef",
+          "rides",
+          "a little",
+          "train."
+        ]
       }
     },
     {
@@ -175,6 +384,18 @@
       },
       "syllables": {
         "en": "Choo, choo, choo!"
+      },
+      "chunks": {
+        "ms": [
+          "Chuk,",
+          "chuk,",
+          "chuk!"
+        ],
+        "en": [
+          "Choo,",
+          "choo,",
+          "choo!"
+        ]
       }
     },
     {
@@ -185,6 +406,18 @@
       },
       "syllables": {
         "en": "A light rain falls."
+      },
+      "chunks": {
+        "ms": [
+          "Hujan",
+          "renyai-renyai",
+          "turun."
+        ],
+        "en": [
+          "A light",
+          "rain",
+          "falls."
+        ]
       }
     },
     {
@@ -195,6 +428,19 @@
       },
       "syllables": {
         "en": "Pa·pa o·pens an um·brel·la."
+      },
+      "chunks": {
+        "ms": [
+          "Papa",
+          "buka",
+          "payung",
+          "besar."
+        ],
+        "en": [
+          "Papa",
+          "opens",
+          "an umbrella."
+        ]
       }
     },
     {
@@ -205,6 +451,20 @@
       },
       "syllables": {
         "en": "They drink hot choc·o·late."
+      },
+      "chunks": {
+        "ms": [
+          "Mereka",
+          "minum",
+          "coklat",
+          "panas."
+        ],
+        "en": [
+          "They",
+          "drink",
+          "hot",
+          "chocolate."
+        ]
       }
     },
     {
@@ -215,6 +475,20 @@
       },
       "syllables": {
         "en": "Ra·ef's hands get warm."
+      },
+      "chunks": {
+        "ms": [
+          "Tangan",
+          "Raef",
+          "jadi",
+          "hangat."
+        ],
+        "en": [
+          "Raef's",
+          "hands",
+          "get",
+          "warm."
+        ]
       }
     },
     {
@@ -225,6 +499,19 @@
       },
       "syllables": {
         "en": "The ca·ble car goes down."
+      },
+      "chunks": {
+        "ms": [
+          "Kereta kabel",
+          "bawa",
+          "mereka",
+          "turun."
+        ],
+        "en": [
+          "The cable car",
+          "goes",
+          "down."
+        ]
       }
     },
     {
@@ -235,6 +522,17 @@
       },
       "syllables": {
         "en": "\"Good·bye, Gen·ting!\""
+      },
+      "chunks": {
+        "ms": [
+          "\"Selamat",
+          "tinggal,",
+          "Genting!\""
+        ],
+        "en": [
+          "\"Goodbye,",
+          "Genting!\""
+        ]
       }
     }
   ],

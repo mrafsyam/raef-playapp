@@ -136,7 +136,11 @@ for f in sorted(glob.glob('assets/content/books/*.json')):
     b = json.load(open(f))
     add(b.get('title'))
     for pg in b.get('pages') or []:
-        add(pg.get('text'))
+        # Pages cut into phrases are read phrase by phrase (below), so the whole
+        # sentence needs no clip of its own (keeps the APK under 100 MiB).
+        for l in LANGS:
+            if not (pg.get('chunks') or {}).get(l):
+                add(text_of(pg.get('text'), l), l)
     for q in b.get('questions') or []:
         add(q.get('instruction'))
         for o in q.get('optionSay') or []:
@@ -250,12 +254,43 @@ def clip_id(l, t):
     return l + '_' + hashlib.sha1(f'{l}|{t}'.encode()).hexdigest()[:12]
 
 
+# ---- Baca Buku phrase chunks: read slower (58%) with a pause between (tools/book_chunks.py) ----
+chunk_lines = {l: set() for l in LANGS}
+for f in sorted(glob.glob('assets/content/books/*.json')):
+    if f.endswith('index.json'):
+        continue
+    for pg in json.load(open(f)).get('pages') or []:
+        for l in LANGS:
+            cs = (pg.get('chunks') or {}).get(l) or []
+            for i, c in enumerate(cs):
+                chunk_lines[l].add((c, i == len(cs) - 1))
+
+
+def chunk_say(c, last, l):
+    t = re.sub(r'["“”]', '', c).strip()
+    # A phrase in the middle of a sentence ends with a comma so idayu keeps the
+    # voice up instead of ending it like a full sentence.
+    if not last and not re.search(r'[,.!?;:]$', t):
+        t += ','
+    return speakable(t, l)
+
+
 out = []
 for l in LANGS:
     for t in sorted(lines[l]):
         if not re.search(r'[A-Za-z0-9]', t):  # Jawi/Chinese-only text: leave to the phone voice
             continue
         out.append({'id': clip_id(l, t), 'lang': l, 'text': t, 'say': speakable(t, l)})
+seen = set()
+for l in LANGS:
+    for c, last in sorted(chunk_lines[l]):
+        say = chunk_say(c, last, l)
+        key = (l, c, say)
+        if key in seen:
+            continue
+        seen.add(key)
+        h = hashlib.sha1(f'chunk|{l}|{c}|{say}'.encode()).hexdigest()[:12]
+        out.append({'id': f'{l}c_{h}', 'lang': l, 'text': c, 'say': say, 'kind': 'chunk'})
 os.makedirs('tools/voice', exist_ok=True)
 json.dump(out, open('tools/voice/lines.json', 'w'), ensure_ascii=False, indent=0)
-print({l: sum(1 for o in out if o['lang'] == l) for l in LANGS}, 'chars', sum(len(o['say']) for o in out))
+print({l: sum(1 for o in out if o['lang'] == l) for l in LANGS}, 'chunks', sum(1 for o in out if o.get('kind') == 'chunk'), 'chars', sum(len(o['say']) for o in out))

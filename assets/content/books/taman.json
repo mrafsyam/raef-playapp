@@ -15,6 +15,18 @@
       },
       "syllables": {
         "en": "To·day is a ho·li·day."
+      },
+      "chunks": {
+        "ms": [
+          "Hari ini",
+          "hari",
+          "cuti."
+        ],
+        "en": [
+          "Today",
+          "is",
+          "a holiday."
+        ]
       }
     },
     {
@@ -25,6 +37,17 @@
       },
       "syllables": {
         "en": "The sun is out."
+      },
+      "chunks": {
+        "ms": [
+          "Cuaca",
+          "cerah."
+        ],
+        "en": [
+          "The sun",
+          "is",
+          "out."
+        ]
       }
     },
     {
@@ -35,6 +58,19 @@
       },
       "syllables": {
         "en": "\"To the park!\" says Ra·ef."
+      },
+      "chunks": {
+        "ms": [
+          "\"Jom",
+          "ke taman!\"",
+          "kata",
+          "Raef."
+        ],
+        "en": [
+          "\"To the park!\"",
+          "says",
+          "Raef."
+        ]
       }
     },
     {
@@ -45,6 +81,19 @@
       },
       "syllables": {
         "en": "Ra·ef walks to the park."
+      },
+      "chunks": {
+        "ms": [
+          "Raef",
+          "jalan",
+          "kaki",
+          "ke taman."
+        ],
+        "en": [
+          "Raef",
+          "walks",
+          "to the park."
+        ]
       }
     },
     {
@@ -55,6 +104,19 @@
       },
       "syllables": {
         "en": "Ra·ef goes down the slide."
+      },
+      "chunks": {
+        "ms": [
+          "Raef",
+          "main",
+          "gelongsor."
+        ],
+        "en": [
+          "Raef",
+          "goes",
+          "down",
+          "the slide."
+        ]
       }
     },
     {
@@ -65,6 +127,14 @@
       },
       "syllables": {
         "en": "Wheee!"
+      },
+      "chunks": {
+        "ms": [
+          "Wiii!"
+        ],
+        "en": [
+          "Wheee!"
+        ]
       }
     },
     {
@@ -75,6 +145,18 @@
       },
       "syllables": {
         "en": "Ra·ef plays on the swing."
+      },
+      "chunks": {
+        "ms": [
+          "Raef",
+          "main",
+          "buaian."
+        ],
+        "en": [
+          "Raef",
+          "plays",
+          "on the swing."
+        ]
       }
     },
     {
@@ -85,6 +167,17 @@
       },
       "syllables": {
         "en": "Up, up high!"
+      },
+      "chunks": {
+        "ms": [
+          "Tinggi,",
+          "tinggi!"
+        ],
+        "en": [
+          "Up,",
+          "up",
+          "high!"
+        ]
       }
     },
     {
@@ -95,6 +188,18 @@
       },
       "syllables": {
         "en": "Ra·ef climbs the net."
+      },
+      "chunks": {
+        "ms": [
+          "Raef",
+          "panjat",
+          "jaring."
+        ],
+        "en": [
+          "Raef",
+          "climbs",
+          "the net."
+        ]
       }
     },
     {
@@ -105,6 +210,17 @@
       },
       "syllables": {
         "en": "Ra·ef is brave!"
+      },
+      "chunks": {
+        "ms": [
+          "Raef",
+          "berani!"
+        ],
+        "en": [
+          "Raef",
+          "is",
+          "brave!"
+        ]
       }
     },
     {
@@ -115,6 +231,18 @@
       },
       "syllables": {
         "en": "Ra·ef sees a but·ter·fly."
+      },
+      "chunks": {
+        "ms": [
+          "Raef",
+          "nampak",
+          "rama-rama."
+        ],
+        "en": [
+          "Raef",
+          "sees",
+          "a butterfly."
+        ]
       }
     },
     {
@@ -125,6 +253,15 @@
       },
       "syllables": {
         "en": "How pret·ty!"
+      },
+      "chunks": {
+        "ms": [
+          "Cantiknya!"
+        ],
+        "en": [
+          "How",
+          "pretty!"
+        ]
       }
     },
     {
@@ -135,6 +272,17 @@
       },
       "syllables": {
         "en": "Ra·ef is tired."
+      },
+      "chunks": {
+        "ms": [
+          "Raef",
+          "penat."
+        ],
+        "en": [
+          "Raef",
+          "is",
+          "tired."
+        ]
       }
     },
     {
@@ -145,6 +293,19 @@
       },
       "syllables": {
         "en": "He drinks some wa·ter."
+      },
+      "chunks": {
+        "ms": [
+          "Dia",
+          "minum",
+          "air."
+        ],
+        "en": [
+          "He",
+          "drinks",
+          "some",
+          "water."
+        ]
       }
     },
     {
@@ -155,6 +316,18 @@
       },
       "syllables": {
         "en": "Ra·ef kicks the ball."
+      },
+      "chunks": {
+        "ms": [
+          "Raef",
+          "sepak",
+          "bola."
+        ],
+        "en": [
+          "Raef",
+          "kicks",
+          "the ball."
+        ]
       }
     },
     {
@@ -165,6 +338,14 @@
       },
       "syllables": {
         "en": "Goal!"
+      },
+      "chunks": {
+        "ms": [
+          "Gol!"
+        ],
+        "en": [
+          "Goal!"
+        ]
       }
     },
     {
@@ -175,6 +356,18 @@
       },
       "syllables": {
         "en": "It is eve·ning."
+      },
+      "chunks": {
+        "ms": [
+          "Hari",
+          "sudah",
+          "petang."
+        ],
+        "en": [
+          "It",
+          "is",
+          "evening."
+        ]
       }
     },
     {
@@ -185,6 +378,18 @@
       },
       "syllables": {
         "en": "Ra·ef goes home."
+      },
+      "chunks": {
+        "ms": [
+          "Raef",
+          "pulang",
+          "ke rumah."
+        ],
+        "en": [
+          "Raef",
+          "goes",
+          "home."
+        ]
       }
     }
   ],

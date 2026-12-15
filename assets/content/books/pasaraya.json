@@ -15,6 +15,18 @@
       },
       "syllables": {
         "en": "Ra·ef vis·its the su·per·mar·ket."
+      },
+      "chunks": {
+        "ms": [
+          "Raef",
+          "pergi",
+          "ke pasar raya."
+        ],
+        "en": [
+          "Raef",
+          "visits",
+          "the supermarket."
+        ]
       }
     },
     {
@@ -25,6 +37,17 @@
       },
       "syllables": {
         "en": "Pa·pa comes too."
+      },
+      "chunks": {
+        "ms": [
+          "Papa pun",
+          "ikut."
+        ],
+        "en": [
+          "Papa",
+          "comes",
+          "too."
+        ]
       }
     },
     {
@@ -35,6 +58,18 @@
       },
       "syllables": {
         "en": "Ra·ef push·es the trol·ley."
+      },
+      "chunks": {
+        "ms": [
+          "Raef",
+          "tolak",
+          "troli."
+        ],
+        "en": [
+          "Raef",
+          "pushes",
+          "the trolley."
+        ]
       }
     },
     {
@@ -45,6 +80,20 @@
       },
       "syllables": {
         "en": "Ra·ef takes red ap·ples."
+      },
+      "chunks": {
+        "ms": [
+          "Raef",
+          "ambil",
+          "epal",
+          "merah."
+        ],
+        "en": [
+          "Raef",
+          "takes",
+          "red",
+          "apples."
+        ]
       }
     },
     {
@@ -55,6 +104,18 @@
       },
       "syllables": {
         "en": "Pa·pa buys veg·e·ta·bles."
+      },
+      "chunks": {
+        "ms": [
+          "Papa",
+          "beli",
+          "sayur."
+        ],
+        "en": [
+          "Papa",
+          "buys",
+          "vegetables."
+        ]
       }
     },
     {
@@ -65,6 +126,20 @@
       },
       "syllables": {
         "en": "He buys fish too."
+      },
+      "chunks": {
+        "ms": [
+          "Papa",
+          "beli",
+          "ikan",
+          "juga."
+        ],
+        "en": [
+          "He",
+          "buys",
+          "fish",
+          "too."
+        ]
       }
     },
     {
@@ -75,6 +150,18 @@
       },
       "syllables": {
         "en": "Ra·ef takes milk."
+      },
+      "chunks": {
+        "ms": [
+          "Raef",
+          "ambil",
+          "susu."
+        ],
+        "en": [
+          "Raef",
+          "takes",
+          "milk."
+        ]
       }
     },
     {
@@ -85,6 +172,20 @@
       },
       "syllables": {
         "en": "He takes bread too."
+      },
+      "chunks": {
+        "ms": [
+          "Raef",
+          "ambil",
+          "roti",
+          "juga."
+        ],
+        "en": [
+          "He",
+          "takes",
+          "bread",
+          "too."
+        ]
       }
     },
     {
@@ -95,6 +196,21 @@
       },
       "syllables": {
         "en": "\"Pa·pa, can we buy bis·cuits?\""
+      },
+      "chunks": {
+        "ms": [
+          "\"Papa,",
+          "boleh",
+          "beli",
+          "biskut?\""
+        ],
+        "en": [
+          "\"Papa,",
+          "can",
+          "we",
+          "buy",
+          "biscuits?\""
+        ]
       }
     },
     {
@@ -105,6 +221,22 @@
       },
       "syllables": {
         "en": "Pa·pa says, \"Yes, just one.\""
+      },
+      "chunks": {
+        "ms": [
+          "Papa",
+          "kata,",
+          "\"Boleh,",
+          "satu",
+          "sahaja.\""
+        ],
+        "en": [
+          "Papa",
+          "says,",
+          "\"Yes,",
+          "just",
+          "one.\""
+        ]
       }
     },
     {
@@ -115,6 +247,18 @@
       },
       "syllables": {
         "en": "They wait in line."
+      },
+      "chunks": {
+        "ms": [
+          "Mereka",
+          "beratur",
+          "di kaunter."
+        ],
+        "en": [
+          "They",
+          "wait",
+          "in line."
+        ]
       }
     },
     {
@@ -125,6 +269,20 @@
       },
       "syllables": {
         "en": "Ra·ef helps Pa·pa pay."
+      },
+      "chunks": {
+        "ms": [
+          "Raef",
+          "bantu",
+          "Papa",
+          "bayar."
+        ],
+        "en": [
+          "Raef",
+          "helps",
+          "Papa",
+          "pay."
+        ]
       }
     },
     {
@@ -135,6 +293,20 @@
       },
       "syllables": {
         "en": "Ra·ef car·ries the bag home."
+      },
+      "chunks": {
+        "ms": [
+          "Raef",
+          "bawa",
+          "beg",
+          "pulang."
+        ],
+        "en": [
+          "Raef",
+          "carries",
+          "the bag",
+          "home."
+        ]
       }
     },
     {
@@ -145,6 +317,18 @@
       },
       "syllables": {
         "en": "Thank you, Ra·ef!"
+      },
+      "chunks": {
+        "ms": [
+          "Terima",
+          "kasih,",
+          "Raef!"
+        ],
+        "en": [
+          "Thank",
+          "you,",
+          "Raef!"
+        ]
       }
     }
   ],
