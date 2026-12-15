@@ -17,7 +17,7 @@ class AppState extends ChangeNotifier {
     voice = _prefs.getBool('voice') ?? true;
     unlockAll = _prefs.getBool('unlockAll') ?? false;
     introSeen = _prefs.getBool('introSeen') ?? false;
-    speechRate = _prefs.getDouble('speechRate') ?? 0.42;
+    speechRate = (_prefs.getDouble('speechRate') ?? 0.42).clamp(minSpeechRate, maxSpeechRate);
     gifts = _prefs.getStringList('gifts') ?? [];
     raefAt = _prefs.getInt('raefAt') ?? 0;
     final s = _prefs.getString('stars');
@@ -134,6 +134,12 @@ class AppState extends ChangeNotifier {
   }
 
   int get booksDone => bookStars.length;
+
+  /// Stars shown per home tile (best result per game, puzzle, word or book).
+  int get bookStarTotal => bookStars.values.fold(0, (a, b) => a + b);
+  int get brainTeaserStars =>
+      puzzleStars.entries.where((e) => !e.key.startsWith('trace:')).fold(0, (a, e) => a + e.value);
+  int get writeStars => puzzleStars.entries.where((e) => e.key.startsWith('trace:')).fold(0, (a, e) => a + e.value);
   bool bookDone(String id) => bookStars.containsKey(id);
 
   /// A level is open when every book of the levels below it (in this language) is done.
@@ -312,6 +318,14 @@ class AppState extends ChangeNotifier {
     _prefs.setBool('unlockAll', v);
     notifyListeners();
   }
+
+  /// Voice speed slider range. Today's speed (0.42) sits in the middle.
+  static const minSpeechRate = 0.25, maxSpeechRate = 0.59, defaultSpeechRate = 0.42;
+
+  /// How fast recorded clips play for the slider: 0.8x at the left end, 1x in
+  /// the middle (the recorded 75% speed), 1.2x at the right end.
+  double get clipRate =>
+      (1 + (speechRate - defaultSpeechRate) / (maxSpeechRate - defaultSpeechRate) * 0.2).clamp(0.8, 1.2);
 
   void setSpeechRate(double v) {
     speechRate = v;

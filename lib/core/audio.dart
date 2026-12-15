@@ -237,7 +237,8 @@ class Sound {
           await pl.stop();
           if (token != _speakToken) return;
           await pl.play(AssetSource('voice/$clip'));
-          await pl.onPlayerComplete.first.timeout(const Duration(seconds: 30));
+          await _setClipRate(pl);
+          await pl.onPlayerComplete.first.timeout(const Duration(seconds: 40));
           continue;
         } catch (e) {
           debugPrint('clip failed, using phone voice: $e');
@@ -277,7 +278,8 @@ class Sound {
       try {
         await p.stop();
         await p.play(AssetSource(audioAsset.replaceFirst('assets/', '')));
-        await p.onPlayerComplete.first.timeout(const Duration(seconds: 60));
+        await _setClipRate(p);
+        await p.onPlayerComplete.first.timeout(const Duration(seconds: 80));
       } catch (e) {
         debugPrint('narration failed: $e');
       }
@@ -324,6 +326,18 @@ class Sound {
 
   AudioPlayer? _narrator;
 
+  /// The parent's voice speed slider also speeds up or slows down recordings
+  /// (0.8x to 1.2x, pitch kept).
+  double get _clipRate => _state?.clipRate ?? 1.0;
+
+  Future<void> _setClipRate(AudioPlayer p) async {
+    try {
+      await p.setPlaybackRate(_clipRate);
+    } catch (e) {
+      debugPrint('playback rate failed: $e');
+    }
+  }
+
   /// Plays a recorded page and lights up each word in turn. The recording has
   /// no word times, so each word gets a share of the clip by its length (plus a
   /// little for the pause after a comma or full stop). Returns false if the
@@ -333,7 +347,10 @@ class Sound {
     await pl.stop();
     if (token != _speakToken) return true;
     await pl.setSource(AssetSource('voice/$clip'));
-    final total = await pl.getDuration();
+    final rate = _clipRate;
+    final media = await pl.getDuration();
+    // How long the clip takes at the chosen speed.
+    final total = media == null ? null : Duration(milliseconds: (media.inMilliseconds / rate).round());
     final words = RegExp(r"[\p{L}\p{N}'’-]+", unicode: true).allMatches(text).toList();
     final weights = [
       for (final w in words)
@@ -343,8 +360,8 @@ class Sound {
     final timers = <Timer>[];
     if (onWord != null && total != null && sum > 0) {
       // Leave out the short lead-in and the pad at the end of each clip.
-      final ms = (total.inMilliseconds - 220).clamp(300, 1 << 30);
-      var at = 60.0;
+      final ms = (total.inMilliseconds - 220 / rate).clamp(300.0, 1e9);
+      var at = 60.0 / rate;
       for (var i = 0; i < words.length; i++) {
         final w = words[i];
         timers.add(
@@ -357,6 +374,7 @@ class Sound {
     }
     try {
       await pl.resume();
+      await _setClipRate(pl);
       await pl.onPlayerComplete.first.timeout(Duration(milliseconds: (total?.inMilliseconds ?? 30000) + 5000));
     } finally {
       for (final t in timers) {
@@ -377,6 +395,9 @@ class Sound {
   ) async {
     final pl = _narrator ??= AudioPlayer(playerId: 'narrator');
     await pl.stop();
+    // The speed slider also stretches or shortens the pause between phrases.
+    final rate = _clipRate;
+    final gap = Duration(milliseconds: (chunkGap.inMilliseconds / rate).round());
     var from = 0;
     for (var i = 0; i < chunks.length; i++) {
       if (token != _speakToken) return true;
@@ -384,7 +405,7 @@ class Sound {
       await pl.setSource(AssetSource('voice/${files[i]}'));
       if (i > 0) {
         // Loading the next clip is part of the pause.
-        final left = chunkGap - DateTime.now().difference(started);
+        final left = gap - DateTime.now().difference(started);
         if (left > Duration.zero) await Future.delayed(left);
       }
       if (token != _speakToken) return true;
@@ -397,7 +418,10 @@ class Sound {
       }
       final dur = await pl.getDuration();
       await pl.resume();
-      await pl.onPlayerComplete.first.timeout(Duration(milliseconds: (dur?.inMilliseconds ?? 10000) + 3000));
+      await _setClipRate(pl);
+      await pl.onPlayerComplete.first.timeout(
+        Duration(milliseconds: ((dur?.inMilliseconds ?? 10000) / rate).round() + 3000),
+      );
     }
     return true;
   }
