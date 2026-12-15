@@ -35,14 +35,7 @@ fan=[(0,72),(.12,76),(.24,79),(.36,84),(.6,79),(.72,84)]
 save('win.wav',mix([(s,tone(N(m),.7,.3)) for s,m in fan]+[(.84,tone(N(88),1.2,.6))]+[(.84,tone(N(76),1.2,.6,(1,),.3))],2.2))
 save('star.wav',mix([(i*.05,tone(N(88+i*2),.3,.1,(1,.05),.3)) for i in range(6)],0.7))
 save('unlock.wav',mix([(0,tone(N(67),.5,.2)),(.15,tone(N(72),.5,.2)),(.3,tone(N(79),.9,.4))],1.4))
-# background music: gentle music-box loop, pentatonic, 16 beats @ 100bpm x2
-beat=0.6; mel=[72,76,79,76,74,77,81,79,72,76,79,84,83,79,76,74, 72,76,79,76,77,81,79,77,76,74,72,74,76,72,67,72]
-bass=[48,48,53,53,48,48,55,55, 48,48,53,53,55,55,48,48]
-parts=[(i*beat,tone(N(m),1.2,.5,(1,.15,.05),.35)) for i,m in enumerate(mel)]
-parts+=[(i*beat*2,tone(N(m),1.6,.8,(1,.3),.25)) for i,m in enumerate(bass)]
-total=len(mel)*beat
-buf=mix(parts,total+2); tail=buf[int(SR*total):]; buf=buf[:int(SR*total)]; buf[:len(tail)]+=tail
-save('music.wav',buf*0.6)
+# Background music lives in tools/music.py (music.ogg .. music6.ogg).
 # Wooden "klak" for a jigsaw piece snapping in: a short knock (filtered noise + a low hollow tone).
 rng=np.random.default_rng(3); n=int(SR*.12); t=np.arange(n)/SR
 noise=np.convolve(rng.standard_normal(n),np.ones(12)/12,'same')*np.exp(-t/.012)

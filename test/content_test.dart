@@ -148,6 +148,20 @@ void main() {
     }
   });
 
+  test('background music: 6 tracks exist and rotate without repeats', () {
+    expect(musicTracks.length, 6);
+    for (final t in musicTracks) {
+      expect(File('assets/sounds/$t').existsSync(), isTrue, reason: t);
+    }
+    expect(nextTrack(null), 'music.ogg');
+    var last = 'music.ogg';
+    for (var i = 0; i < 50; i++) {
+      final n = nextTrack(last);
+      expect(n, isNot(last));
+      last = n;
+    }
+  });
+
   test('every Baca Buku book is valid', () async {
     final lib = await ContentRepo.loadLibrary();
     expect(lib.books, isNotEmpty);
