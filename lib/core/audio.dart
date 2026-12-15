@@ -59,6 +59,26 @@ class Sound {
   String? _track;
   bool _paused = false;
 
+  /// Screens that want quiet (the book reader) hold the music off while open.
+  int _musicHolds = 0;
+
+  /// Raf: no music while a book is read, so the reading voice is clear.
+  void holdMusic() {
+    _musicHolds++;
+    _musicPlayer?.pause();
+  }
+
+  void releaseMusic() {
+    if (_musicHolds > 0) _musicHolds--;
+    if (_musicHolds == 0) startMusic();
+  }
+
+  bool get musicHeld => _musicHolds > 0;
+
+  /// Volume of the reading voice, 0..1. Only below 1 where the phone's own
+  /// volume can't be set (see PhoneVolume).
+  double voiceVolume = 1.0;
+
   static const _ttsCandidates = {
     'ms': ['ms-MY', 'ms', 'id-ID', 'id'],
     'en': ['en-US', 'en-GB', 'en-AU', 'en'],
@@ -133,7 +153,7 @@ class Sound {
 
   void _onSettings() {
     final s = _state!;
-    if (s.music && !_paused) {
+    if (s.music && !_paused && _musicHolds == 0) {
       startMusic();
     } else {
       _musicPlayer?.pause();
@@ -141,7 +161,7 @@ class Sound {
   }
 
   Future<void> startMusic() async {
-    if (_state?.music != true || _paused) return;
+    if (_state?.music != true || _paused || _musicHolds > 0) return;
     try {
       if (!_musicStarted) {
         _musicStarted = true;
@@ -249,6 +269,7 @@ class Sound {
         final l = await _pickVoiceLang(p.lang);
         if (l != null) await _tts.setLanguage(l);
         await _tts.setSpeechRate(_state?.speechRate ?? 0.42);
+        await _tts.setVolume(voiceVolume);
         if (token != _speakToken) return;
         await _tts.speak(sayName(_clean(p.text), p.lang));
       } catch (e) {
@@ -309,6 +330,7 @@ class Sound {
       final l = await _pickVoiceLang(lang);
       if (l != null) await _tts.setLanguage(l);
       await _tts.setSpeechRate(_state?.speechRate ?? 0.42);
+      await _tts.setVolume(voiceVolume);
       if (token != _speakToken) return;
       _tts.setProgressHandler((t, start, end, word) {
         if (token == _speakToken) onWord?.call(start, end);
@@ -331,6 +353,9 @@ class Sound {
   double get _clipRate => _state?.clipRate ?? 1.0;
 
   Future<void> _setClipRate(AudioPlayer p) async {
+    try {
+      await p.setVolume(voiceVolume);
+    } catch (_) {}
     try {
       await p.setPlaybackRate(_clipRate);
     } catch (e) {
