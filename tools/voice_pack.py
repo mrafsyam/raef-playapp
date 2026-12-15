@@ -3,7 +3,7 @@
   python3 tools/voice_pack.py <wav_dir>
 
 For every line in tools/voice/lines.json whose <id>.wav exists in wav_dir:
-slow to 75% (Raf's choice, pitch kept), trim silence at the ends, even out
+add expression (tools/voice_excite.py), slow to 75% (Raf's choice, pitch kept), trim silence at the ends, even out
 loudness, encode Opus 20 kbps mono (keeps the APK under GitHub's 100 MB) -> assets/voice/<id>.ogg.
 Then writes assets/voice/manifest.json ("lang|text" -> file) for every clip
 present, so the app plays it instead of the phone voice.
@@ -12,7 +12,13 @@ import json
 import os
 import subprocess
 import sys
-from concurrent.futures import ThreadPoolExecutor
+import tempfile
+from concurrent.futures import ProcessPoolExecutor
+
+import soundfile as sf
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from voice_excite import FX_VERSION, excite, style_for  # noqa: E402
 
 SPEED = 0.75
 # Book phrase chunks (kind "chunk") are read slower: Raf's own reading for
@@ -22,6 +28,9 @@ src = sys.argv[1]
 dst = 'assets/voice'
 os.makedirs(dst, exist_ok=True)
 lines = json.load(open('tools/voice/lines.json'))
+# Clips are re-encoded when the expression settings (voice_excite.py) change.
+STAMP = 'tools/voice/fx_version.txt'
+old_fx = open(STAMP).read().strip() if os.path.exists(STAMP) else ''
 
 def FILTER(speed, pad):
     return (
@@ -36,17 +45,24 @@ def encode(o):
     out = os.path.join(dst, o['id'] + '.ogg')
     if not os.path.exists(w):
         return None
-    if not os.path.exists(out) or os.path.getmtime(out) < os.path.getmtime(w):
-        subprocess.run(
-            ['ffmpeg', '-hide_banner', '-loglevel', 'error', '-y', '-i', w, '-af',
-             FILTER(CHUNK_SPEED, 0.05) if o.get('kind') == 'chunk' else FILTER(SPEED, 0.12),
-             '-ar', '48000', '-ac', '1', '-c:a', 'libopus', '-application', 'voip', '-b:a', '20k', out],
-            check=True,
-        )
+    if old_fx != FX_VERSION or not os.path.exists(out) or os.path.getmtime(out) < os.path.getmtime(w):
+        chunk = o.get('kind') == 'chunk'
+        x, sr = sf.read(w)
+        with tempfile.NamedTemporaryFile(suffix='.wav', delete=False) as tmp:
+            sf.write(tmp.name, excite(x, sr, **style_for(o['say'], chunk)), sr)
+        try:
+            subprocess.run(
+                ['ffmpeg', '-hide_banner', '-loglevel', 'error', '-y', '-i', tmp.name, '-af',
+                 FILTER(CHUNK_SPEED, 0.05) if chunk else FILTER(SPEED, 0.12),
+                 '-ar', '48000', '-ac', '1', '-c:a', 'libopus', '-application', 'voip', '-b:a', '20k', out],
+                check=True,
+            )
+        finally:
+            os.remove(tmp.name)
     return o
 
 
-with ThreadPoolExecutor(8) as ex:
+with ProcessPoolExecutor(os.cpu_count()) as ex:
     done = [o for o in ex.map(encode, lines) if o]
 
 # Clips of lines the app no longer speaks would only make the APK bigger.
@@ -56,6 +72,8 @@ for f in gone:
     os.remove(os.path.join(dst, f))
 if gone:
     print(f'removed {len(gone)} clips no longer used')
+
+open(STAMP, 'w').write(FX_VERSION + '\n')
 
 manifest, chunks = {}, {}
 for o in lines:

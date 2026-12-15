@@ -1497,7 +1497,7 @@
 "id": "ms_37a24ed9380e",
 "lang": "ms",
 "text": "Baca & Pilih!",
-"say": "Baca & Pilih!"
+"say": "Baca dan Pilih!"
 },
 {
 "id": "ms_3e5fbc28abf0",
@@ -2043,7 +2043,7 @@
 "id": "ms_9af7e49c569d",
 "lang": "ms",
 "text": "Buka semua tempat & buku",
-"say": "Buka semua tempat & buku"
+"say": "Buka semua tempat dan buku"
 },
 {
 "id": "ms_f16a87039887",
@@ -2115,7 +2115,7 @@
 "id": "ms_07a2580592ad",
 "lang": "ms",
 "text": "Bunyi & suara",
-"say": "Bunyi & suara"
+"say": "Bunyi dan suara"
 },
 {
 "id": "ms_1ca42d3b7487",
@@ -3687,7 +3687,7 @@
 "id": "ms_e749402a77d1",
 "lang": "ms",
 "text": "Jom main Baca & Padan!",
-"say": "Jom main Baca & Padan!"
+"say": "Jom main Baca dan Padan!"
 },
 {
 "id": "ms_f2a21085dd8a",
@@ -3753,7 +3753,7 @@
 "id": "ms_c82c63cfce15",
 "lang": "ms",
 "text": "Jom main Besar & Kecil!",
-"say": "Jom main Besar & Kecil!"
+"say": "Jom main Besar dan Kecil!"
 },
 {
 "id": "ms_7aa71d0a7fff",
@@ -3789,13 +3789,13 @@
 "id": "ms_edd0c1eae4e6",
 "lang": "ms",
 "text": "Jom main Dengar & Pilih (Cina)!",
-"say": "Jom main Dengar & Pilih (Cina)!"
+"say": "Jom main Dengar dan Pilih (Cina)!"
 },
 {
 "id": "ms_153982e7002d",
 "lang": "ms",
 "text": "Jom main Dengar & Pilih!",
-"say": "Jom main Dengar & Pilih!"
+"say": "Jom main Dengar dan Pilih!"
 },
 {
 "id": "ms_de9d7b734716",
@@ -3849,7 +3849,7 @@
 "id": "ms_9acdf560da4e",
 "lang": "ms",
 "text": "Jom main Eja Kenderaan & Teknologi!",
-"say": "Jom main Eja Kenderaan & Teknologi!"
+"say": "Jom main Eja Kenderaan dan Teknologi!"
 },
 {
 "id": "ms_e2b0b3616069",
@@ -3921,7 +3921,7 @@
 "id": "ms_fafc3ebba69d",
 "lang": "ms",
 "text": "Jom main Jawi & Gambar!",
-"say": "Jom main Jawi & Gambar!"
+"say": "Jom main Jawi dan Gambar!"
 },
 {
 "id": "ms_84c27f91c640",
@@ -3987,7 +3987,7 @@
 "id": "ms_7273395a2bb1",
 "lang": "ms",
 "text": "Jom main Nombor & Perkataan!",
-"say": "Jom main Nombor & Perkataan!"
+"say": "Jom main Nombor dan Perkataan!"
 },
 {
 "id": "ms_7362708eec97",
@@ -4011,7 +4011,7 @@
 "id": "ms_72667c98f4ab",
 "lang": "ms",
 "text": "Jom main Padan Rumi & Jawi!",
-"say": "Jom main Padan Rumi & Jawi!"
+"say": "Jom main Padan Rumi dan Jawi!"
 },
 {
 "id": "ms_f605c3e3e9e9",
@@ -4053,7 +4053,7 @@
 "id": "ms_897004de19e8",
 "lang": "ms",
 "text": "Jom main Sebelum & Selepas!",
-"say": "Jom main Sebelum & Selepas!"
+"say": "Jom main Sebelum dan Selepas!"
 },
 {
 "id": "ms_b785ac8acbcb",
@@ -4101,7 +4101,7 @@
 "id": "ms_9f0ec6a8165c",
 "lang": "ms",
 "text": "Jom main Tambah & Tolak!",
-"say": "Jom main Tambah & Tolak!"
+"say": "Jom main Tambah dan Tolak!"
 },
 {
 "id": "ms_c0e34b726e42",
@@ -4167,7 +4167,7 @@
 "id": "ms_f0c81563cfca",
 "lang": "ms",
 "text": "Jom main Warna & Bentuk!",
-"say": "Jom main Warna & Bentuk!"
+"say": "Jom main Warna dan Bentuk!"
 },
 {
 "id": "ms_d530ecd724fc",
@@ -5085,13 +5085,13 @@
 "id": "ms_5c5b116bd851",
 "lang": "ms",
 "text": "Learn&Play",
-"say": "Learn&Play"
+"say": "Learn and play"
 },
 {
 "id": "ms_e90d8fffbb6f",
 "lang": "ms",
 "text": "Learn&Play!",
-"say": "Learn&Play!"
+"say": "Learn and play!"
 },
 {
 "id": "ms_52acd0675246",
@@ -18789,13 +18789,13 @@
 "id": "en_0eb249c30402",
 "lang": "en",
 "text": "Learn&Play",
-"say": "Learn&Play"
+"say": "Learn and play"
 },
 {
 "id": "en_0f2a12f4f13c",
 "lang": "en",
 "text": "Learn&Play!",
-"say": "Learn&Play!"
+"say": "Learn and play!"
 },
 {
 "id": "en_449202402a61",
@@ -18891,7 +18891,7 @@
 "id": "en_a1ce6fcb1eb9",
 "lang": "en",
 "text": "Let's play Add & Take Away!",
-"say": "Let's play Add & Take Away!"
+"say": "Let's play Add and Take Away!"
 },
 {
 "id": "en_33cbb33a759d",
@@ -18909,13 +18909,13 @@
 "id": "en_dbb65df4ef01",
 "lang": "en",
 "text": "Let's play Before & After!",
-"say": "Let's play Before & After!"
+"say": "Let's play Before and After!"
 },
 {
 "id": "en_81b5ffad9dfd",
 "lang": "en",
 "text": "Let's play Big & Small!",
-"say": "Let's play Big & Small!"
+"say": "Let's play Big and Small!"
 },
 {
 "id": "en_bd5a5043a13c",
@@ -18945,7 +18945,7 @@
 "id": "en_0500658380e2",
 "lang": "en",
 "text": "Let's play Colours & Shapes!",
-"say": "Let's play Colours & Shapes!"
+"say": "Let's play Colours and Shapes!"
 },
 {
 "id": "en_360e7e3ffc04",
@@ -19053,7 +19053,7 @@
 "id": "en_f96ec33cc396",
 "lang": "en",
 "text": "Let's play Jawi Words & Pictures!",
-"say": "Let's play Jawi Words & Pictures!"
+"say": "Let's play Jawi Words and Pictures!"
 },
 {
 "id": "en_8eb8e028fcbe",
@@ -19077,13 +19077,13 @@
 "id": "en_d79ddafa6f1a",
 "lang": "en",
 "text": "Let's play Listen & Pick!",
-"say": "Let's play Listen & Pick!"
+"say": "Let's play Listen and Pick!"
 },
 {
 "id": "en_6c73d30cf0ea",
 "lang": "en",
 "text": "Let's play Listen & Tap (Chinese)!",
-"say": "Let's play Listen & Tap (Chinese)!"
+"say": "Let's play Listen and Tap (Chinese)!"
 },
 {
 "id": "en_725bcc1ea1cc",
@@ -19185,7 +19185,7 @@
 "id": "en_3f0d78fed68f",
 "lang": "en",
 "text": "Let's play Read & Match!",
-"say": "Let's play Read & Match!"
+"say": "Let's play Read and Match!"
 },
 {
 "id": "en_e72faf836781",
@@ -19227,7 +19227,7 @@
 "id": "en_de299c783434",
 "lang": "en",
 "text": "Let's play Rumi & Jawi!",
-"say": "Let's play Rumi & Jawi!"
+"say": "Let's play Rumi and Jawi!"
 },
 {
 "id": "en_b5a1c3f83ead",
@@ -19323,13 +19323,13 @@
 "id": "en_38e6d896d7ea",
 "lang": "en",
 "text": "Let's play Spell Vehicles & Tech (BM)!",
-"say": "Let's play Spell Vehicles & Tech (BM)!"
+"say": "Let's play Spell Vehicles and Tech (BM)!"
 },
 {
 "id": "en_207cf43f9d83",
 "lang": "en",
 "text": "Let's play Spell Vehicles & Tech!",
-"say": "Let's play Spell Vehicles & Tech!"
+"say": "Let's play Spell Vehicles and Tech!"
 },
 {
 "id": "en_594937d15b60",
@@ -20805,7 +20805,7 @@
 "id": "en_1f4a15e2b9d0",
 "lang": "en",
 "text": "Read & Pick!",
-"say": "Read & Pick!"
+"say": "Read and Pick!"
 },
 {
 "id": "en_e373ba380fde",
@@ -21225,7 +21225,7 @@
 "id": "en_8624919e86f5",
 "lang": "en",
 "text": "Sound & voice",
-"say": "Sound & voice"
+"say": "Sound and voice"
 },
 {
 "id": "en_15df77d125c8",
@@ -22797,7 +22797,7 @@
 "id": "en_d66034be9d70",
 "lang": "en",
 "text": "Unlock all places & books",
-"say": "Unlock all places & books"
+"say": "Unlock all places and books"
 },
 {
 "id": "en_192261ae85eb",
