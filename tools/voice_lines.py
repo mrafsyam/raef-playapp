@@ -136,7 +136,11 @@ for f in sorted(glob.glob('assets/content/books/*.json')):
     b = json.load(open(f))
     add(b.get('title'))
     for pg in b.get('pages') or []:
-        add(pg.get('text'))
+        # Pages cut into phrases are read phrase by phrase (below), so the whole
+        # sentence needs no clip of its own (keeps the APK under 100 MiB).
+        for l in LANGS:
+            if not (pg.get('chunks') or {}).get(l):
+                add(text_of(pg.get('text'), l), l)
     for q in b.get('questions') or []:
         add(q.get('instruction'))
         for o in q.get('optionSay') or []:

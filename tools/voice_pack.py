@@ -49,6 +49,14 @@ def encode(o):
 with ThreadPoolExecutor(8) as ex:
     done = [o for o in ex.map(encode, lines) if o]
 
+# Clips of lines the app no longer speaks would only make the APK bigger.
+keep = {o['id'] + '.ogg' for o in lines}
+gone = [f for f in os.listdir(dst) if f.endswith('.ogg') and f not in keep]
+for f in gone:
+    os.remove(os.path.join(dst, f))
+if gone:
+    print(f'removed {len(gone)} clips no longer used')
+
 manifest, chunks = {}, {}
 for o in lines:
     f = o['id'] + '.ogg'
