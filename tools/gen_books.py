@@ -10,6 +10,8 @@ Run from the repo root:  python3 tools/gen_books.py
 import json
 import os
 
+from book_chunks import chunks
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BOOKS_DIR = os.path.join(ROOT, 'assets', 'content', 'books')
 
@@ -567,10 +569,13 @@ def split_pages(bid, pics):
     pages = []
     for i, texts in enumerate(pics, 1):
         for ms, en_syl in texts:
+            en = en_syl.replace('·', '')
             pages.append({
                 'image': f'images/books/{bid}/p{i:02d}.webp',
-                'text': {'ms': ms, 'en': en_syl.replace('·', '')},
+                'text': {'ms': ms, 'en': en},
                 'syllables': {'en': en_syl},
+                # Phrases idayu reads with a short pause between (tools/book_chunks.py).
+                'chunks': {'ms': chunks(ms, 'ms'), 'en': chunks(en, 'en')},
             })
     return pages
 

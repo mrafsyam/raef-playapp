@@ -15,6 +15,19 @@
       },
       "syllables": {
         "en": "It is ear·ly mor·ning."
+      },
+      "chunks": {
+        "ms": [
+          "Hari",
+          "masih",
+          "pagi."
+        ],
+        "en": [
+          "It",
+          "is",
+          "early",
+          "morning."
+        ]
       }
     },
     {
@@ -25,6 +38,19 @@
       },
       "syllables": {
         "en": "They vis·it the wet mar·ket."
+      },
+      "chunks": {
+        "ms": [
+          "Mereka",
+          "pergi",
+          "ke pasar basah."
+        ],
+        "en": [
+          "They",
+          "visit",
+          "the wet",
+          "market."
+        ]
       }
     },
     {
@@ -35,6 +61,18 @@
       },
       "syllables": {
         "en": "The floor is slip·pe·ry."
+      },
+      "chunks": {
+        "ms": [
+          "Lantainya",
+          "basah",
+          "dan licin."
+        ],
+        "en": [
+          "The floor",
+          "is",
+          "slippery."
+        ]
       }
     },
     {
@@ -45,6 +83,18 @@
       },
       "syllables": {
         "en": "Ra·ef walks slow·ly."
+      },
+      "chunks": {
+        "ms": [
+          "Raef",
+          "jalan",
+          "perlahan-lahan."
+        ],
+        "en": [
+          "Raef",
+          "walks",
+          "slowly."
+        ]
       }
     },
     {
@@ -55,6 +105,19 @@
       },
       "syllables": {
         "en": "An un·cle sells fish."
+      },
+      "chunks": {
+        "ms": [
+          "Pak",
+          "cik",
+          "jual",
+          "ikan."
+        ],
+        "en": [
+          "An uncle",
+          "sells",
+          "fish."
+        ]
       }
     },
     {
@@ -65,6 +128,21 @@
       },
       "syllables": {
         "en": "Some are big, some small."
+      },
+      "chunks": {
+        "ms": [
+          "Ada",
+          "ikan",
+          "besar",
+          "dan kecil."
+        ],
+        "en": [
+          "Some",
+          "are",
+          "big,",
+          "some",
+          "small."
+        ]
       }
     },
     {
@@ -75,6 +153,17 @@
       },
       "syllables": {
         "en": "These are prawns."
+      },
+      "chunks": {
+        "ms": [
+          "Ini",
+          "udang."
+        ],
+        "en": [
+          "These",
+          "are",
+          "prawns."
+        ]
       }
     },
     {
@@ -85,6 +174,20 @@
       },
       "syllables": {
         "en": "Prawns have long whis·kers!"
+      },
+      "chunks": {
+        "ms": [
+          "Udang",
+          "ada",
+          "misai",
+          "panjang!"
+        ],
+        "en": [
+          "Prawns",
+          "have",
+          "long",
+          "whiskers!"
+        ]
       }
     },
     {
@@ -95,6 +198,19 @@
       },
       "syllables": {
         "en": "Crabs move in the bas·ket!"
+      },
+      "chunks": {
+        "ms": [
+          "Ketam",
+          "dalam",
+          "bakul",
+          "bergerak!"
+        ],
+        "en": [
+          "Crabs",
+          "move",
+          "in the basket!"
+        ]
       }
     },
     {
@@ -105,6 +221,16 @@
       },
       "syllables": {
         "en": "Ra·ef jumps!"
+      },
+      "chunks": {
+        "ms": [
+          "Raef",
+          "terkejut!"
+        ],
+        "en": [
+          "Raef",
+          "jumps!"
+        ]
       }
     },
     {
@@ -115,6 +241,17 @@
       },
       "syllables": {
         "en": "That is a squid."
+      },
+      "chunks": {
+        "ms": [
+          "Itu",
+          "sotong."
+        ],
+        "en": [
+          "That",
+          "is",
+          "a squid."
+        ]
       }
     },
     {
@@ -125,6 +262,20 @@
       },
       "syllables": {
         "en": "A squid has ma·ny legs."
+      },
+      "chunks": {
+        "ms": [
+          "Sotong",
+          "ada",
+          "banyak",
+          "kaki."
+        ],
+        "en": [
+          "A squid",
+          "has",
+          "many",
+          "legs."
+        ]
       }
     },
     {
@@ -135,6 +286,20 @@
       },
       "syllables": {
         "en": "Pa·pa picks some mack·er·el."
+      },
+      "chunks": {
+        "ms": [
+          "Papa",
+          "pilih",
+          "ikan",
+          "kembung."
+        ],
+        "en": [
+          "Papa",
+          "picks",
+          "some",
+          "mackerel."
+        ]
       }
     },
     {
@@ -145,6 +310,19 @@
       },
       "syllables": {
         "en": "It is for lunch."
+      },
+      "chunks": {
+        "ms": [
+          "Ia",
+          "untuk makan",
+          "tengah",
+          "hari."
+        ],
+        "en": [
+          "It",
+          "is",
+          "for lunch."
+        ]
       }
     },
     {
@@ -155,6 +333,19 @@
       },
       "syllables": {
         "en": "The un·cle weighs the fish."
+      },
+      "chunks": {
+        "ms": [
+          "Pak",
+          "cik",
+          "timbang",
+          "ikan."
+        ],
+        "en": [
+          "The uncle",
+          "weighs",
+          "the fish."
+        ]
       }
     },
     {
@@ -165,6 +356,16 @@
       },
       "syllables": {
         "en": "\"One ki·lo!\""
+      },
+      "chunks": {
+        "ms": [
+          "\"Satu",
+          "kilo!\""
+        ],
+        "en": [
+          "\"One",
+          "kilo!\""
+        ]
       }
     },
     {
@@ -175,6 +376,20 @@
       },
       "syllables": {
         "en": "Pa·pa buys wa·ter spin·ach."
+      },
+      "chunks": {
+        "ms": [
+          "Papa",
+          "beli",
+          "sayur",
+          "kangkung."
+        ],
+        "en": [
+          "Papa",
+          "buys",
+          "water",
+          "spinach."
+        ]
       }
     },
     {
@@ -185,6 +400,20 @@
       },
       "syllables": {
         "en": "He buys chil·lies too."
+      },
+      "chunks": {
+        "ms": [
+          "Papa",
+          "beli",
+          "cili",
+          "juga."
+        ],
+        "en": [
+          "He",
+          "buys",
+          "chillies",
+          "too."
+        ]
       }
     },
     {
@@ -195,6 +424,18 @@
       },
       "syllables": {
         "en": "They go home."
+      },
+      "chunks": {
+        "ms": [
+          "Mereka",
+          "balik",
+          "ke rumah."
+        ],
+        "en": [
+          "They",
+          "go",
+          "home."
+        ]
       }
     },
     {
@@ -205,6 +446,18 @@
       },
       "syllables": {
         "en": "Pa·pa fries the fish."
+      },
+      "chunks": {
+        "ms": [
+          "Papa",
+          "goreng",
+          "ikan itu."
+        ],
+        "en": [
+          "Papa",
+          "fries",
+          "the fish."
+        ]
       }
     },
     {
@@ -215,6 +468,14 @@
       },
       "syllables": {
         "en": "De·li·cious!"
+      },
+      "chunks": {
+        "ms": [
+          "Sedapnya!"
+        ],
+        "en": [
+          "Delicious!"
+        ]
       }
     }
   ],

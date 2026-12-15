@@ -15,6 +15,19 @@
       },
       "syllables": {
         "en": "Ra·ef and Pa·pa drive."
+      },
+      "chunks": {
+        "ms": [
+          "Raef",
+          "dan Papa",
+          "naik",
+          "kereta."
+        ],
+        "en": [
+          "Raef",
+          "and Papa",
+          "drive."
+        ]
       }
     },
     {
@@ -25,6 +38,18 @@
       },
       "syllables": {
         "en": "They go to Cy·ber·ja·ya."
+      },
+      "chunks": {
+        "ms": [
+          "Mereka",
+          "pergi",
+          "ke Cyberjaya."
+        ],
+        "en": [
+          "They",
+          "go",
+          "to Cyberjaya."
+        ]
       }
     },
     {
@@ -35,6 +60,18 @@
       },
       "syllables": {
         "en": "This is Lake·front A·part·ments."
+      },
+      "chunks": {
+        "ms": [
+          "Ini",
+          "apartmen",
+          "Lakefront."
+        ],
+        "en": [
+          "This",
+          "is",
+          "Lakefront Apartments."
+        ]
       }
     },
     {
@@ -45,6 +82,20 @@
       },
       "syllables": {
         "en": "Ra·ef's cou·sins live here."
+      },
+      "chunks": {
+        "ms": [
+          "Sepupu",
+          "Raef",
+          "tinggal",
+          "di sini."
+        ],
+        "en": [
+          "Raef's",
+          "cousins",
+          "live",
+          "here."
+        ]
       }
     },
     {
@@ -55,6 +106,18 @@
       },
       "syllables": {
         "en": "They take the lift."
+      },
+      "chunks": {
+        "ms": [
+          "Mereka",
+          "naik",
+          "lif."
+        ],
+        "en": [
+          "They",
+          "take",
+          "the lift."
+        ]
       }
     },
     {
@@ -65,6 +128,14 @@
       },
       "syllables": {
         "en": "Ding!"
+      },
+      "chunks": {
+        "ms": [
+          "Ting!"
+        ],
+        "en": [
+          "Ding!"
+        ]
       }
     },
     {
@@ -75,6 +146,18 @@
       },
       "syllables": {
         "en": "Ra·ef is here!"
+      },
+      "chunks": {
+        "ms": [
+          "Raef",
+          "dah",
+          "sampai!"
+        ],
+        "en": [
+          "Raef",
+          "is",
+          "here!"
+        ]
       }
     },
     {
@@ -85,6 +168,18 @@
       },
       "syllables": {
         "en": "His cou·sins are hap·py."
+      },
+      "chunks": {
+        "ms": [
+          "Sepupu",
+          "Raef",
+          "gembira."
+        ],
+        "en": [
+          "His cousins",
+          "are",
+          "happy."
+        ]
       }
     },
     {
@@ -95,6 +190,20 @@
       },
       "syllables": {
         "en": "Ra·ef looks out the win·dow."
+      },
+      "chunks": {
+        "ms": [
+          "Raef",
+          "pandang",
+          "ke luar",
+          "tingkap."
+        ],
+        "en": [
+          "Raef",
+          "looks",
+          "out",
+          "the window."
+        ]
       }
     },
     {
@@ -105,6 +214,20 @@
       },
       "syllables": {
         "en": "He sees a big lake."
+      },
+      "chunks": {
+        "ms": [
+          "Dia",
+          "nampak",
+          "tasik",
+          "besar."
+        ],
+        "en": [
+          "He",
+          "sees",
+          "a big",
+          "lake."
+        ]
       }
     },
     {
@@ -115,6 +238,18 @@
       },
       "syllables": {
         "en": "They go to the play·ground."
+      },
+      "chunks": {
+        "ms": [
+          "Mereka",
+          "turun",
+          "ke taman permainan."
+        ],
+        "en": [
+          "They",
+          "go",
+          "to the playground."
+        ]
       }
     },
     {
@@ -125,6 +260,18 @@
       },
       "syllables": {
         "en": "They play tag."
+      },
+      "chunks": {
+        "ms": [
+          "Mereka",
+          "main",
+          "kejar-kejar."
+        ],
+        "en": [
+          "They",
+          "play",
+          "tag."
+        ]
       }
     },
     {
@@ -135,6 +282,19 @@
       },
       "syllables": {
         "en": "Then they go swim·ming."
+      },
+      "chunks": {
+        "ms": [
+          "Kemudian",
+          "mereka",
+          "berenang."
+        ],
+        "en": [
+          "Then",
+          "they",
+          "go",
+          "swimming."
+        ]
       }
     },
     {
@@ -145,6 +305,21 @@
       },
       "syllables": {
         "en": "Aun·tie serves fried noo·dles."
+      },
+      "chunks": {
+        "ms": [
+          "Mak",
+          "cik",
+          "hidang",
+          "mi",
+          "goreng."
+        ],
+        "en": [
+          "Auntie",
+          "serves",
+          "fried",
+          "noodles."
+        ]
       }
     },
     {
@@ -155,6 +330,18 @@
       },
       "syllables": {
         "en": "Ev·ery·one eats to·geth·er."
+      },
+      "chunks": {
+        "ms": [
+          "Semua",
+          "makan",
+          "bersama."
+        ],
+        "en": [
+          "Everyone",
+          "eats",
+          "together."
+        ]
       }
     },
     {
@@ -165,6 +352,16 @@
       },
       "syllables": {
         "en": "Ra·ef waves."
+      },
+      "chunks": {
+        "ms": [
+          "Raef",
+          "melambai."
+        ],
+        "en": [
+          "Raef",
+          "waves."
+        ]
       }
     },
     {
@@ -175,6 +372,19 @@
       },
       "syllables": {
         "en": "\"Bye-bye, see you a·gain!\""
+      },
+      "chunks": {
+        "ms": [
+          "\"Bye-bye,",
+          "jumpa",
+          "lagi!\""
+        ],
+        "en": [
+          "\"Bye-bye,",
+          "see",
+          "you",
+          "again!\""
+        ]
       }
     }
   ],

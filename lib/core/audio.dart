@@ -78,9 +78,27 @@ class Sound {
 
   String? clipFor(Speech p) => _clips['${p.lang}|${_clean(p.text)}'];
 
+  /// Book phrases (assets/voice/chunks.json, "lang|phrase" -> file): a page is
+  /// read phrase by phrase, slower, with a short pause between (Raf's own
+  /// reading for Raef). Kept apart from [_clips] because the same word can
+  /// also be a whole line read at the normal speed.
+  Map<String, String> _chunkClips = const {};
+
+  /// Pause between two phrases of a page. The clips carry ~0.05 s of silence
+  /// at the end, so the gap heard is about 0.3 s, like Raf's.
+  static const chunkGap = Duration(milliseconds: 250);
+
+  Future<void> _loadChunkClips() async {
+    try {
+      final j = jsonDecode(await rootBundle.loadString('assets/voice/chunks.json')) as Map<String, dynamic>;
+      _chunkClips = j.map((k, v) => MapEntry(k, v as String));
+    } catch (_) {}
+  }
+
   Future<void> init(AppState state) async {
     _state = state;
     await _loadClips();
+    await _loadChunkClips();
     state.addListener(_onSettings);
     try {
       await AudioPlayer.global.setAudioContext(
@@ -247,6 +265,7 @@ class Sound {
     String text,
     String lang, {
     String? audioAsset,
+    List<String>? chunks,
     void Function(int start, int end)? onWord,
   }) async {
     final token = ++_speakToken;
@@ -265,6 +284,17 @@ class Sound {
         debugPrint('narration failed: $e');
       }
       return;
+    }
+    if (chunks != null && chunks.isNotEmpty) {
+      final files = [for (final c in chunks) _chunkClips['$lang|$c']];
+      if (files.every((f) => f != null)) {
+        try {
+          if (await _readChunks(text, chunks, files.cast<String>(), token, onWord)) return;
+        } catch (e) {
+          debugPrint('phrase clips failed, using the whole line: $e');
+        }
+        if (token != _speakToken) return;
+      }
     }
     final clip = clipFor(Speech(text, lang));
     if (clip != null) {
@@ -350,6 +380,48 @@ class Sound {
       for (final t in timers) {
         t.cancel();
       }
+    }
+    return true;
+  }
+
+  /// Plays a page phrase by phrase with [chunkGap] between, lighting up each
+  /// phrase while it is spoken. Returns false if nothing could play.
+  Future<bool> _readChunks(
+    String text,
+    List<String> chunks,
+    List<String> files,
+    int token,
+    void Function(int, int)? onWord,
+  ) async {
+    final pl = _narrator ??= AudioPlayer(playerId: 'narrator');
+    await pl.stop();
+    // The speed slider also stretches or shortens the pause between phrases.
+    final rate = _clipRate;
+    final gap = Duration(milliseconds: (chunkGap.inMilliseconds / rate).round());
+    var from = 0;
+    for (var i = 0; i < chunks.length; i++) {
+      if (token != _speakToken) return true;
+      final started = DateTime.now();
+      await pl.setSource(AssetSource('voice/${files[i]}'));
+      if (i > 0) {
+        // Loading the next clip is part of the pause.
+        final left = gap - DateTime.now().difference(started);
+        if (left > Duration.zero) await Future.delayed(left);
+      }
+      if (token != _speakToken) return true;
+      final at = text.indexOf(chunks[i], from);
+      if (at >= 0) {
+        from = at + chunks[i].length;
+        // Light up the words, not the quotes or the full stop around them.
+        final m = RegExp(r"[\p{L}\p{N}].*[\p{L}\p{N}]|[\p{L}\p{N}]", unicode: true).firstMatch(chunks[i]);
+        onWord?.call(at + (m?.start ?? 0), at + (m?.end ?? chunks[i].length));
+      }
+      final dur = await pl.getDuration();
+      await pl.resume();
+      await _setClipRate(pl);
+      await pl.onPlayerComplete.first.timeout(
+        Duration(milliseconds: ((dur?.inMilliseconds ?? 10000) / rate).round() + 3000),
+      );
     }
     return true;
   }

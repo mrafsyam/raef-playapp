@@ -1,71 +1,5 @@
 [
 {
-"id": "ms_ecd536f7c021",
-"lang": "ms",
-"text": "\"Bye-bye, jumpa lagi!\"",
-"say": "\"Bye-bye, jumpa lagi!\""
-},
-{
-"id": "ms_30e5ec18951b",
-"lang": "ms",
-"text": "\"Jom ke taman!\" kata Raef.",
-"say": "\"Jom ke taman!\" kata Ra-iif."
-},
-{
-"id": "ms_336ec2afaa91",
-"lang": "ms",
-"text": "\"Jom naik, Raef!\" kata Papa.",
-"say": "\"Jom naik, Ra-iif!\" kata Papa."
-},
-{
-"id": "ms_92b95cca65b0",
-"lang": "ms",
-"text": "\"Meow, meow!\"",
-"say": "\"Meow, meow!\""
-},
-{
-"id": "ms_942f9708d1d6",
-"lang": "ms",
-"text": "\"Nanti kita naik sama-sama!\"",
-"say": "\"Nanti kita naik sama-sama!\""
-},
-{
-"id": "ms_5fda625aa580",
-"lang": "ms",
-"text": "\"Papa, boleh beli biskut \"",
-"say": "\"Papa, boleh beli biskut \""
-},
-{
-"id": "ms_f415bdb64715",
-"lang": "ms",
-"text": "\"Satu kilo!\"",
-"say": "\"Satu kilo!\""
-},
-{
-"id": "ms_544dee7494e4",
-"lang": "ms",
-"text": "\"Selamat malam, Nenek dan Atuk!\"",
-"say": "\"Selamat malam, Nenek dan Atuk!\""
-},
-{
-"id": "ms_b5abb1201746",
-"lang": "ms",
-"text": "\"Selamat pagi, cikgu!\"",
-"say": "\"Selamat pagi, cikgu!\""
-},
-{
-"id": "ms_40a2f9c7c74a",
-"lang": "ms",
-"text": "\"Selamat tinggal, Genting!\"",
-"say": "\"Selamat tinggal, Genting!\""
-},
-{
-"id": "ms_60d9d80ae73c",
-"lang": "ms",
-"text": "\"Terima kasih, Papa!\"",
-"say": "\"Terima kasih, Papa!\""
-},
-{
 "id": "ms_feb2570323d3",
 "lang": "ms",
 "text": "0",
@@ -1188,24 +1122,6 @@
 "say": "Ada"
 },
 {
-"id": "ms_f2bf64082246",
-"lang": "ms",
-"text": "Ada air terjun di sini.",
-"say": "Ada air terjun di sini."
-},
-{
-"id": "ms_d7e0bccd06db",
-"lang": "ms",
-"text": "Ada banyak gerai juga.",
-"say": "Ada banyak gerai juga."
-},
-{
-"id": "ms_ff2b33f3f777",
-"lang": "ms",
-"text": "Ada banyak lampu.",
-"say": "Ada banyak lampu."
-},
-{
 "id": "ms_478c08208619",
 "lang": "ms",
 "text": "Ada berapa  Kira dan tekan nombornya.",
@@ -1216,18 +1132,6 @@
 "lang": "ms",
 "text": "Ada berapa planet dalam Sistem Suria",
 "say": "Ada berapa planet dalam Sistem Suria"
-},
-{
-"id": "ms_94a7b08075cf",
-"lang": "ms",
-"text": "Ada cucur udang juga.",
-"say": "Ada cucur udang juga."
-},
-{
-"id": "ms_c8f665492dcd",
-"lang": "ms",
-"text": "Ada ikan besar dan kecil.",
-"say": "Ada ikan besar dan kecil."
 },
 {
 "id": "ms_276283853476",
@@ -1296,28 +1200,10 @@
 "say": "Air kolam rasa macam mana"
 },
 {
-"id": "ms_dde2abe49e2c",
-"lang": "ms",
-"text": "Air menitis keluar!",
-"say": "Air menitis keluar!"
-},
-{
 "id": "ms_14a076147710",
 "lang": "ms",
 "text": "Airnya",
 "say": "Airnya"
-},
-{
-"id": "ms_4491139e99f8",
-"lang": "ms",
-"text": "Airnya sejuk dan jernih!",
-"say": "Airnya sejuk dan jernih!"
-},
-{
-"id": "ms_b8f96cc5bc4b",
-"lang": "ms",
-"text": "Airnya sejuk!",
-"say": "Airnya sejuk!"
 },
 {
 "id": "ms_f9275a725cf4",
@@ -1350,12 +1236,6 @@
 "say": "Akhirnya"
 },
 {
-"id": "ms_f765c85e10bf",
-"lang": "ms",
-"text": "Akhirnya, semua makan tengah hari.",
-"say": "Akhirnya, semua makan tengah hari."
-},
-{
 "id": "ms_d3a515aa9b7f",
 "lang": "ms",
 "text": "Alat Pemadam Api",
@@ -1378,12 +1258,6 @@
 "lang": "ms",
 "text": "Ambulans",
 "say": "Ambulans"
-},
-{
-"id": "ms_99e52541c5ec",
-"lang": "ms",
-"text": "Ambulans lalu dengan laju.",
-"say": "Ambulans lalu dengan laju."
 },
 {
 "id": "ms_f13cf957304c",
@@ -1540,18 +1414,6 @@
 "lang": "ms",
 "text": "Atuk ada apa yang besar",
 "say": "Atuk ada apa yang besar"
-},
-{
-"id": "ms_4073697132a9",
-"lang": "ms",
-"text": "Atuk senyum.",
-"say": "Atuk senyum."
-},
-{
-"id": "ms_2c461a90fd95",
-"lang": "ms",
-"text": "Atuk tunjuk motosikal besarnya.",
-"say": "Atuk tunjuk motosikal besarnya."
 },
 {
 "id": "ms_0f70c60962df",
@@ -1752,12 +1614,6 @@
 "say": "Banyaknya"
 },
 {
-"id": "ms_b0c8a300577f",
-"lang": "ms",
-"text": "Banyaknya bintang!",
-"say": "Banyaknya bintang!"
-},
-{
 "id": "ms_363f3f049866",
 "lang": "ms",
 "text": "Bas",
@@ -1794,34 +1650,16 @@
 "say": "Bau"
 },
 {
-"id": "ms_49afde5b1d6f",
-"lang": "ms",
-"text": "Bau sate sedap sekali!",
-"say": "Bau sate sedap sekali!"
-},
-{
 "id": "ms_5586fce8d4ec",
 "lang": "ms",
 "text": "Baunya",
 "say": "Baunya"
 },
 {
-"id": "ms_7c3822845f50",
-"lang": "ms",
-"text": "Baunya sedap sekali!",
-"say": "Baunya sedap sekali!"
-},
-{
 "id": "ms_e3ddbeb8f4c3",
 "lang": "ms",
 "text": "Beca",
 "say": "Beca"
-},
-{
-"id": "ms_554a412c969a",
-"lang": "ms",
-"text": "Beca itu ada lampu warna-warni!",
-"say": "Beca itu ada lampu warna-warni!"
 },
 {
 "id": "ms_a06efcc05f82",
@@ -2004,12 +1842,6 @@
 "say": "Besarnya"
 },
 {
-"id": "ms_b23a1d8285b7",
-"lang": "ms",
-"text": "Besarnya!",
-"say": "Besarnya!"
-},
-{
 "id": "ms_2140d91b5e24",
 "lang": "ms",
 "text": "Betul!",
@@ -2086,12 +1918,6 @@
 "lang": "ms",
 "text": "Blub",
 "say": "Blub"
-},
-{
-"id": "ms_aa01c8763865",
-"lang": "ms",
-"text": "Blub, blub, blub!",
-"say": "Blub, blub, blub!"
 },
 {
 "id": "ms_bbd46c311f13",
@@ -2358,12 +2184,6 @@
 "say": "Cantiknya"
 },
 {
-"id": "ms_0a0f92897464",
-"lang": "ms",
-"text": "Cantiknya!",
-"say": "Cantiknya!"
-},
-{
 "id": "ms_8ac95351612c",
 "lang": "ms",
 "text": "Cantumkan suku kata. Pilih perkataan yang betul!",
@@ -2436,12 +2256,6 @@
 "say": "Cepat! Ambulans bantu orang sakit."
 },
 {
-"id": "ms_8332906985d7",
-"lang": "ms",
-"text": "Cepat, masuk khemah!",
-"say": "Cepat, masuk khemah!"
-},
-{
 "id": "ms_f851df5c4d88",
 "lang": "ms",
 "text": "Cermin Mata Hitam",
@@ -2466,22 +2280,10 @@
 "say": "Chuk"
 },
 {
-"id": "ms_58a202e1f813",
-"lang": "ms",
-"text": "Chuk, chuk, chuk!",
-"say": "Chuk, chuk, chuk!"
-},
-{
 "id": "ms_6fc0e2a5f458",
 "lang": "ms",
 "text": "Cuaca",
 "say": "Cuaca"
-},
-{
-"id": "ms_302d8aa783dc",
-"lang": "ms",
-"text": "Cuaca cerah.",
-"say": "Cuaca cerah."
 },
 {
 "id": "ms_9f6bb055fb42",
@@ -2500,12 +2302,6 @@
 "lang": "ms",
 "text": "Cuti",
 "say": "Cuti"
-},
-{
-"id": "ms_1c07bffd6341",
-"lang": "ms",
-"text": "Cuti sekolah sudah tiba!",
-"say": "Cuti sekolah sudah tiba!"
 },
 {
 "id": "ms_d4db7e6615ad",
@@ -2542,12 +2338,6 @@
 "lang": "ms",
 "text": "Dapat",
 "say": "Dapat"
-},
-{
-"id": "ms_237c47f29ad8",
-"lang": "ms",
-"text": "Dapat dua belas ekor ikan!",
-"say": "Dapat dua belas ekor ikan!"
 },
 {
 "id": "ms_4bda3164760c",
@@ -2718,12 +2508,6 @@
 "say": "Di jeti Pontian, Ra-iif jumpa pelancong yang cakap English. Jom belajar English!"
 },
 {
-"id": "ms_599cbc3359bd",
-"lang": "ms",
-"text": "Di luar ada kabus putih.",
-"say": "Di luar ada kabus putih."
-},
-{
 "id": "ms_6a58687aba20",
 "lang": "ms",
 "text": "Di pantai Port Dickson, Raef jumpa ustaz yang ajar tulisan Jawi di tepi laut. Jom baca Jawi!",
@@ -2734,42 +2518,6 @@
 "lang": "ms",
 "text": "Dia",
 "say": "Dia"
-},
-{
-"id": "ms_b21983ad13dd",
-"lang": "ms",
-"text": "Dia guna alat pencetus api.",
-"say": "Dia guna alat pencetus api."
-},
-{
-"id": "ms_160572fc7bfe",
-"lang": "ms",
-"text": "Dia minum air.",
-"say": "Dia minum air."
-},
-{
-"id": "ms_54fd33b571bc",
-"lang": "ms",
-"text": "Dia nampak tasik besar.",
-"say": "Dia nampak tasik besar."
-},
-{
-"id": "ms_2985a80e1662",
-"lang": "ms",
-"text": "Dia pakai cermin mata renang.",
-"say": "Dia pakai cermin mata renang."
-},
-{
-"id": "ms_cc2a1d769454",
-"lang": "ms",
-"text": "Dia peluk Papa erat-erat.",
-"say": "Dia peluk Papa erat-erat."
-},
-{
-"id": "ms_1cb0e6084f73",
-"lang": "ms",
-"text": "Dia sudah siap!",
-"say": "Dia sudah siap!"
 },
 {
 "id": "ms_c613801362fc",
@@ -3012,12 +2760,6 @@
 "say": "Genting"
 },
 {
-"id": "ms_f30b17885bf3",
-"lang": "ms",
-"text": "Genting di atas gunung.",
-"say": "Genting di atas gunung."
-},
-{
 "id": "ms_b86035bd22c0",
 "lang": "ms",
 "text": "Gi, gi",
@@ -3028,12 +2770,6 @@
 "lang": "ms",
 "text": "Gigi",
 "say": "Gigi"
-},
-{
-"id": "ms_b6dcb9e830fe",
-"lang": "ms",
-"text": "Gigi Raef bersih!",
-"say": "Gigi Ra-iif bersih!"
 },
 {
 "id": "ms_fa44570cf4b0",
@@ -3420,18 +3156,6 @@
 "say": "Hari hujan."
 },
 {
-"id": "ms_c62c1ae78ea9",
-"lang": "ms",
-"text": "Hari ini hari cuti.",
-"say": "Hari ini hari cuti."
-},
-{
-"id": "ms_5f6bbb8fae63",
-"lang": "ms",
-"text": "Hari masih pagi.",
-"say": "Hari masih pagi."
-},
-{
 "id": "ms_32e30e2c2caf",
 "lang": "ms",
 "text": "Hari panas.",
@@ -3448,12 +3172,6 @@
 "lang": "ms",
 "text": "Hari sudah pagi.",
 "say": "Hari sudah pagi."
-},
-{
-"id": "ms_b8abc202a371",
-"lang": "ms",
-"text": "Hari sudah petang.",
-"say": "Hari sudah petang."
 },
 {
 "id": "ms_a7f3bb92e545",
@@ -3522,18 +3240,6 @@
 "say": "Hujan"
 },
 {
-"id": "ms_3d8cf4b2fdef",
-"lang": "ms",
-"text": "Hujan renyai-renyai turun.",
-"say": "Hujan renyai-renyai turun."
-},
-{
-"id": "ms_3f2b7e0ae180",
-"lang": "ms",
-"text": "Hujan sudah berhenti.",
-"say": "Hujan sudah berhenti."
-},
-{
 "id": "ms_e564620d97d4",
 "lang": "ms",
 "text": "Hujan turun  Raef tak basah!",
@@ -3558,12 +3264,6 @@
 "say": "Hutannya"
 },
 {
-"id": "ms_b4dcd321d21d",
-"lang": "ms",
-"text": "Hutannya hijau.",
-"say": "Hutannya hijau."
-},
-{
 "id": "ms_24641335eaf0",
 "lang": "ms",
 "text": "I",
@@ -3586,18 +3286,6 @@
 "lang": "ms",
 "text": "Ia",
 "say": "Ia"
-},
-{
-"id": "ms_1f56d7299498",
-"lang": "ms",
-"text": "Ia bergerak di atas pokok.",
-"say": "Ia bergerak di atas pokok."
-},
-{
-"id": "ms_ca0104edf0da",
-"lang": "ms",
-"text": "Ia untuk makan tengah hari.",
-"say": "Ia untuk makan tengah hari."
 },
 {
 "id": "ms_0746ce206510",
@@ -3678,12 +3366,6 @@
 "say": "Ikannya"
 },
 {
-"id": "ms_2549d2475c1d",
-"lang": "ms",
-"text": "Ikannya sedap!",
-"say": "Ikannya sedap!"
-},
-{
 "id": "ms_7c54371b1f8f",
 "lang": "ms",
 "text": "Ikut garisan dengan jari!",
@@ -3706,18 +3388,6 @@
 "lang": "ms",
 "text": "Ini",
 "say": "Ini"
-},
-{
-"id": "ms_d95883576714",
-"lang": "ms",
-"text": "Ini air terjun.",
-"say": "Ini air terjun."
-},
-{
-"id": "ms_13e3810e2d79",
-"lang": "ms",
-"text": "Ini apartmen Lakefront.",
-"say": "Ini apartmen Lakefront."
 },
 {
 "id": "ms_6268d87bf82d",
@@ -3762,12 +3432,6 @@
 "say": "Ini kereta."
 },
 {
-"id": "ms_0e46e79b94d2",
-"lang": "ms",
-"text": "Ini kolam berlumpur.",
-"say": "Ini kolam berlumpur."
-},
-{
 "id": "ms_f8e2cd222f94",
 "lang": "ms",
 "text": "Ini kucing.",
@@ -3790,12 +3454,6 @@
 "lang": "ms",
 "text": "Ini pokok.",
 "say": "Ini pokok."
-},
-{
-"id": "ms_1d6d7c7eaf54",
-"lang": "ms",
-"text": "Ini udang.",
-"say": "Ini udang."
 },
 {
 "id": "ms_545f2a34ca43",
@@ -3822,12 +3480,6 @@
 "say": "Istana Lompat"
 },
 {
-"id": "ms_4f6c0aa2a8a7",
-"lang": "ms",
-"text": "Istana pasir runtuh!",
-"say": "Istana pasir runtuh!"
-},
-{
 "id": "ms_8655f96723b9",
 "lang": "ms",
 "text": "Itali",
@@ -3852,18 +3504,6 @@
 "say": "Itu"
 },
 {
-"id": "ms_a62728b0bb04",
-"lang": "ms",
-"text": "Itu sekolah Raef.",
-"say": "Itu sekolah Ra-iif."
-},
-{
-"id": "ms_45baaac88bad",
-"lang": "ms",
-"text": "Itu sotong.",
-"say": "Itu sotong."
-},
-{
 "id": "ms_c7b017c83c58",
 "lang": "ms",
 "text": "J",
@@ -3886,12 +3526,6 @@
 "lang": "ms",
 "text": "Jalannya",
 "say": "Jalannya"
-},
-{
-"id": "ms_15132f87bd66",
-"lang": "ms",
-"text": "Jalannya bengkang-bengkok.",
-"say": "Jalannya bengkang-bengkok."
 },
 {
 "id": "ms_5901e67bec13",
@@ -4542,18 +4176,6 @@
 "say": "Jom main Warna (Cina)!"
 },
 {
-"id": "ms_592d3bbd761d",
-"lang": "ms",
-"text": "Jom makan!",
-"say": "Jom makan!"
-},
-{
-"id": "ms_346aa6c6587b",
-"lang": "ms",
-"text": "Jom masuk hutan!",
-"say": "Jom masuk hutan!"
-},
-{
 "id": "ms_ac7c1c7f575c",
 "lang": "ms",
 "text": "Jom mula!",
@@ -4582,18 +4204,6 @@
 "lang": "ms",
 "text": "Jurulatih",
 "say": "Jurulatih"
-},
-{
-"id": "ms_ee9f540ce3d8",
-"lang": "ms",
-"text": "Jurulatih potong akar pokok.",
-"say": "Jurulatih potong akar pokok."
-},
-{
-"id": "ms_b754045aa8a2",
-"lang": "ms",
-"text": "Jurulatih tunjuk cara buat api.",
-"say": "Jurulatih tunjuk cara buat api."
 },
 {
 "id": "ms_662ae6ce7162",
@@ -4770,12 +4380,6 @@
 "say": "Kawan"
 },
 {
-"id": "ms_98b2f022d6cc",
-"lang": "ms",
-"text": "Kawan Raef pura-pura cedera.",
-"say": "Kawan Ra-iif pura-pura cedera."
-},
-{
 "id": "ms_3c676e2963a7",
 "lang": "ms",
 "text": "Kawan Robot",
@@ -4798,12 +4402,6 @@
 "lang": "ms",
 "text": "Kawan-kawan",
 "say": "Kawan-kawan"
-},
-{
-"id": "ms_f6f1b5de9114",
-"lang": "ms",
-"text": "Kawan-kawan buat pengusung.",
-"say": "Kawan-kawan buat pengusung."
 },
 {
 "id": "ms_12c4a4fcd0ce",
@@ -4878,18 +4476,6 @@
 "say": "Kemudian"
 },
 {
-"id": "ms_65872dcdbf52",
-"lang": "ms",
-"text": "Kemudian Raef makan sarapan.",
-"say": "Kemudian Ra-iif makan sarapan."
-},
-{
-"id": "ms_ebca0504c41c",
-"lang": "ms",
-"text": "Kemudian mereka berenang.",
-"say": "Kemudian mereka berenang."
-},
-{
 "id": "ms_c4ab2706c1bb",
 "lang": "ms",
 "text": "Kenya",
@@ -4950,12 +4536,6 @@
 "say": "Kereta api"
 },
 {
-"id": "ms_1cfe2a1fa464",
-"lang": "ms",
-"text": "Kereta kabel bawa mereka turun.",
-"say": "Kereta kabel bawa mereka turun."
-},
-{
 "id": "ms_833c9f60a54e",
 "lang": "ms",
 "text": "Kerusi",
@@ -4968,18 +4548,6 @@
 "say": "Ketam"
 },
 {
-"id": "ms_662ee0db51eb",
-"lang": "ms",
-"text": "Ketam dalam bakul bergerak!",
-"say": "Ketam dalam bakul bergerak!"
-},
-{
-"id": "ms_1e89e31bb02c",
-"lang": "ms",
-"text": "Ketam jalan mengiring!",
-"say": "Ketam jalan mengiring!"
-},
-{
 "id": "ms_7ed1b4ed5b82",
 "lang": "ms",
 "text": "Khemah",
@@ -4990,12 +4558,6 @@
 "lang": "ms",
 "text": "Khemah daun palma bentuk apa",
 "say": "Khemah daun palma bentuk apa"
-},
-{
-"id": "ms_5113496a95df",
-"lang": "ms",
-"text": "Khemah itu segi tiga!",
-"say": "Khemah itu segi tiga!"
 },
 {
 "id": "ms_fee6925dfe6d",
@@ -5032,12 +4594,6 @@
 "lang": "ms",
 "text": "Klik",
 "say": "Klik"
-},
-{
-"id": "ms_58722704278b",
-"lang": "ms",
-"text": "Klik, selamat!",
-"say": "Klik, selamat!"
 },
 {
 "id": "ms_7210c144bbba",
@@ -5098,12 +4654,6 @@
 "lang": "ms",
 "text": "Kucing",
 "say": "Kucing"
-},
-{
-"id": "ms_ef628b081956",
-"lang": "ms",
-"text": "Kucing Nenek datang.",
-"say": "Kucing Nenek datang."
 },
 {
 "id": "ms_93c0761db36a",
@@ -5496,18 +5046,6 @@
 "say": "Lampu Suluh"
 },
 {
-"id": "ms_d2a0d611d024",
-"lang": "ms",
-"text": "Lampu hijau, jalan!",
-"say": "Lampu hijau, jalan!"
-},
-{
-"id": "ms_cbb3a880597e",
-"lang": "ms",
-"text": "Lampu isyarat merah.",
-"say": "Lampu isyarat merah."
-},
-{
 "id": "ms_994206192e80",
 "lang": "ms",
 "text": "Lampu merah, Papa buat apa",
@@ -5518,12 +5056,6 @@
 "lang": "ms",
 "text": "Lantainya",
 "say": "Lantainya"
-},
-{
-"id": "ms_e4eb018c8e97",
-"lang": "ms",
-"text": "Lantainya basah dan licin.",
-"say": "Lantainya basah dan licin."
 },
 {
 "id": "ms_e385cc9cd50e",
@@ -5542,12 +5074,6 @@
 "lang": "ms",
 "text": "Layang-layang",
 "say": "Layang-layang"
-},
-{
-"id": "ms_978cb36e01c8",
-"lang": "ms",
-"text": "Layang-layang terbang tinggi!",
-"say": "Layang-layang terbang tinggi!"
 },
 {
 "id": "ms_51ae761e2390",
@@ -5676,12 +5202,6 @@
 "say": "Lihat koleksi"
 },
 {
-"id": "ms_8c100e09f4e1",
-"lang": "ms",
-"text": "Lihat, ada skrin putih!",
-"say": "Lihat, ada skrin putih!"
-},
-{
 "id": "ms_09c66b07074f",
 "lang": "ms",
 "text": "Lila",
@@ -5734,12 +5254,6 @@
 "lang": "ms",
 "text": "Loceng",
 "say": "Loceng"
-},
-{
-"id": "ms_0c1c5d2a91e8",
-"lang": "ms",
-"text": "Loceng berbunyi.",
-"say": "Loceng berbunyi."
 },
 {
 "id": "ms_6713f9cd44f9",
@@ -5838,22 +5352,10 @@
 "say": "Mak cik hidang apa"
 },
 {
-"id": "ms_4a13b34d9c11",
-"lang": "ms",
-"text": "Mak cik hidang mi goreng.",
-"say": "Mak cik hidang mi goreng."
-},
-{
 "id": "ms_80b481b18b7e",
 "lang": "ms",
 "text": "Malam",
 "say": "Malam"
-},
-{
-"id": "ms_61062183298d",
-"lang": "ms",
-"text": "Malam ini ada pasar malam!",
-"say": "Malam ini ada pasar malam!"
 },
 {
 "id": "ms_0d4390f4a0de",
@@ -6204,12 +5706,6 @@
 "say": "Manisnya"
 },
 {
-"id": "ms_137436dffcc2",
-"lang": "ms",
-"text": "Manisnya!",
-"say": "Manisnya!"
-},
-{
 "id": "ms_29b88f215526",
 "lang": "ms",
 "text": "Marikh",
@@ -6232,12 +5728,6 @@
 "lang": "ms",
 "text": "Masa Ujian!",
 "say": "Masa Ujian!"
-},
-{
-"id": "ms_8538820efb30",
-"lang": "ms",
-"text": "Masa rehat!",
-"say": "Masa rehat!"
 },
 {
 "id": "ms_3fa7b213380b",
@@ -6276,12 +5766,6 @@
 "say": "Matahari sejuk."
 },
 {
-"id": "ms_91bbaf9cb177",
-"lang": "ms",
-"text": "Matahari terbenam.",
-"say": "Matahari terbenam."
-},
-{
 "id": "ms_18560a18f47f",
 "lang": "ms",
 "text": "Melaka",
@@ -6318,114 +5802,6 @@
 "say": "Mereka"
 },
 {
-"id": "ms_a07ab5bf6c08",
-"lang": "ms",
-"text": "Mereka angkat Raef!",
-"say": "Mereka angkat Ra-iif!"
-},
-{
-"id": "ms_740a25219dda",
-"lang": "ms",
-"text": "Mereka bakar ikan atas api.",
-"say": "Mereka bakar ikan atas api."
-},
-{
-"id": "ms_68407ec570f9",
-"lang": "ms",
-"text": "Mereka balik ke kem.",
-"say": "Mereka balik ke kem."
-},
-{
-"id": "ms_18d3fd654869",
-"lang": "ms",
-"text": "Mereka balik ke rumah.",
-"say": "Mereka balik ke rumah."
-},
-{
-"id": "ms_6643bd72f629",
-"lang": "ms",
-"text": "Mereka balut kakinya.",
-"say": "Mereka balut kakinya."
-},
-{
-"id": "ms_15d2436a87a4",
-"lang": "ms",
-"text": "Mereka beratur di kaunter.",
-"say": "Mereka beratur di kaunter."
-},
-{
-"id": "ms_df26d77f57c7",
-"lang": "ms",
-"text": "Mereka berdiri tegak.",
-"say": "Mereka berdiri tegak."
-},
-{
-"id": "ms_f6b5a1754243",
-"lang": "ms",
-"text": "Mereka buat khemah daun palma.",
-"say": "Mereka buat khemah daun palma."
-},
-{
-"id": "ms_d6535b8ec728",
-"lang": "ms",
-"text": "Mereka guna daun buluh.",
-"say": "Mereka guna daun buluh."
-},
-{
-"id": "ms_d68ae89fc9f9",
-"lang": "ms",
-"text": "Mereka guna kayu dan kain.",
-"say": "Mereka guna kayu dan kain."
-},
-{
-"id": "ms_0fcf1f245ab5",
-"lang": "ms",
-"text": "Mereka jalan dalam anak sungai.",
-"say": "Mereka jalan dalam anak sungai."
-},
-{
-"id": "ms_0b2dabe2bd1a",
-"lang": "ms",
-"text": "Mereka jalan lima belas minit.",
-"say": "Mereka jalan lima belas minit."
-},
-{
-"id": "ms_299d0ae7702b",
-"lang": "ms",
-"text": "Mereka ke Genting Highlands.",
-"say": "Mereka ke Genting Highlands."
-},
-{
-"id": "ms_34923469cc00",
-"lang": "ms",
-"text": "Mereka ke ladang strawberi.",
-"say": "Mereka ke ladang strawberi."
-},
-{
-"id": "ms_f57ad901921a",
-"lang": "ms",
-"text": "Mereka ke rumah Nenek.",
-"say": "Mereka ke rumah Nenek."
-},
-{
-"id": "ms_ac9dcdf1ca40",
-"lang": "ms",
-"text": "Mereka main kejar-kejar.",
-"say": "Mereka main kejar-kejar."
-},
-{
-"id": "ms_9b6a7a64d67e",
-"lang": "ms",
-"text": "Mereka masak sosej dan jagung.",
-"say": "Mereka masak sosej dan jagung."
-},
-{
-"id": "ms_a4602ac57d53",
-"lang": "ms",
-"text": "Mereka minum coklat panas.",
-"say": "Mereka minum coklat panas."
-},
-{
 "id": "ms_c9a5a1e086c3",
 "lang": "ms",
 "text": "Mereka naik apa ke atas gunung",
@@ -6444,88 +5820,16 @@
 "say": "Mereka naik apa waktu petang"
 },
 {
-"id": "ms_d8c1dee9ef28",
-"lang": "ms",
-"text": "Mereka naik kereta kabel.",
-"say": "Mereka naik kereta kabel."
-},
-{
-"id": "ms_da35e72a7d14",
-"lang": "ms",
-"text": "Mereka naik lif.",
-"say": "Mereka naik lif."
-},
-{
-"id": "ms_34e3d7fe9317",
-"lang": "ms",
-"text": "Mereka nyanyi lagu Negaraku.",
-"say": "Mereka nyanyi lagu Negaraku."
-},
-{
-"id": "ms_e9c1616065d3",
-"lang": "ms",
-"text": "Mereka pasang khemah.",
-"say": "Mereka pasang khemah."
-},
-{
-"id": "ms_4b2db7b14c57",
-"lang": "ms",
-"text": "Mereka pergi ke Cyberjaya.",
-"say": "Mereka pergi ke Cyberjaya."
-},
-{
-"id": "ms_7008329340ca",
-"lang": "ms",
-"text": "Mereka pergi ke pasar basah.",
-"say": "Mereka pergi ke pasar basah."
-},
-{
-"id": "ms_9cb42520acfc",
-"lang": "ms",
-"text": "Mereka pergi ke taman tema.",
-"say": "Mereka pergi ke taman tema."
-},
-{
-"id": "ms_f97212aa7c03",
-"lang": "ms",
-"text": "Mereka sampai di rumah.",
-"say": "Mereka sampai di rumah."
-},
-{
-"id": "ms_0a4fa6fa90c1",
-"lang": "ms",
-"text": "Mereka seberang anak sungai.",
-"say": "Mereka seberang anak sungai."
-},
-{
 "id": "ms_8c83676873d4",
 "lang": "ms",
 "text": "Mereka tangkap apa dalam kolam berlumpur",
 "say": "Mereka tangkap apa dalam kolam berlumpur"
 },
 {
-"id": "ms_d7a67fe389ab",
-"lang": "ms",
-"text": "Mereka tangkap ikan bersama-sama.",
-"say": "Mereka tangkap ikan bersama-sama."
-},
-{
 "id": "ms_237d18b6f7fd",
 "lang": "ms",
 "text": "Mereka tonton wayang guna apa",
 "say": "Mereka tonton wayang guna apa"
-},
-{
-"id": "ms_6269340cb789",
-"lang": "ms",
-"text": "Mereka tonton wayang!",
-"say": "Mereka tonton wayang!"
-},
-{
-"id": "ms_dde8c95be481",
-"lang": "ms",
-"text": "Mereka turun ke taman permainan.",
-"say": "Mereka turun ke taman permainan."
 },
 {
 "id": "ms_f522948686d9",
@@ -6588,12 +5892,6 @@
 "say": "Motosikal"
 },
 {
-"id": "ms_6991b0f46081",
-"lang": "ms",
-"text": "Motosikal Atuk berkilat!",
-"say": "Motosikal Atuk berkilat!"
-},
-{
 "id": "ms_f64282b11eed",
 "lang": "ms",
 "text": "Muar",
@@ -6610,12 +5908,6 @@
 "lang": "ms",
 "text": "Mula-mula",
 "say": "Mula-mula"
-},
-{
-"id": "ms_dd3e1b4cac55",
-"lang": "ms",
-"text": "Mula-mula, Raef daftar nama.",
-"say": "Mula-mula, Ra-iif daftar nama."
 },
 {
 "id": "ms_e25e50a935e7",
@@ -6708,18 +6000,6 @@
 "say": "Namanya"
 },
 {
-"id": "ms_6357b51437d3",
-"lang": "ms",
-"text": "Namanya Awana Skyway.",
-"say": "Namanya Awana Skyway."
-},
-{
-"id": "ms_201211921706",
-"lang": "ms",
-"text": "Namanya Oyen.",
-"say": "Namanya Oyen."
-},
-{
 "id": "ms_3050f5113868",
 "lang": "ms",
 "text": "Nampak burung jauh di atas pokok.",
@@ -6786,12 +6066,6 @@
 "say": "Nenek"
 },
 {
-"id": "ms_d5cde7bb563b",
-"lang": "ms",
-"text": "Nenek masak asam pedas.",
-"say": "Nenek masak asam pedas."
-},
-{
 "id": "ms_d0c4dfa5e92a",
 "lang": "ms",
 "text": "Nenek membaca surat khabar.",
@@ -6802,18 +6076,6 @@
 "lang": "ms",
 "text": "Nenek menyiram pokok.",
 "say": "Nenek menyiram pokok."
-},
-{
-"id": "ms_7028644e30ac",
-"lang": "ms",
-"text": "Nenek peluk dan cium Raef.",
-"say": "Nenek peluk dan cium Ra-iif."
-},
-{
-"id": "ms_e962469da5b1",
-"lang": "ms",
-"text": "Nenek tunggu di depan rumah.",
-"say": "Nenek tunggu di depan rumah."
 },
 {
 "id": "ms_f73069ea8f41",
@@ -6844,12 +6106,6 @@
 "lang": "ms",
 "text": "Ninu",
 "say": "Ninu"
-},
-{
-"id": "ms_017fd224c2b4",
-"lang": "ms",
-"text": "Ninu, ninu!",
-"say": "Ninu, ninu!"
 },
 {
 "id": "ms_7e3a568eb3fb",
@@ -6972,12 +6228,6 @@
 "say": "Ombak"
 },
 {
-"id": "ms_ef16b606668f",
-"lang": "ms",
-"text": "Ombak datang.",
-"say": "Ombak datang."
-},
-{
 "id": "ms_c580d79951e9",
 "lang": "ms",
 "text": "Orang Utan",
@@ -6988,12 +6238,6 @@
 "lang": "ms",
 "text": "Oyen",
 "say": "Oyen"
-},
-{
-"id": "ms_501ee0d84e15",
-"lang": "ms",
-"text": "Oyen suka dan berdengkur.",
-"say": "Oyen suka dan berdengkur."
 },
 {
 "id": "ms_1632d10dd983",
@@ -7062,12 +6306,6 @@
 "say": "Pagi"
 },
 {
-"id": "ms_3a317d10bbd7",
-"lang": "ms",
-"text": "Pagi esok, mereka main air.",
-"say": "Pagi esok, mereka main air."
-},
-{
 "id": "ms_5b5a03946421",
 "lang": "ms",
 "text": "Pagoda Shwedagon ada di negara mana",
@@ -7096,18 +6334,6 @@
 "lang": "ms",
 "text": "Pak Abu memberi ayam makan.",
 "say": "Pak Abu memberi ayam makan."
-},
-{
-"id": "ms_9a301353646b",
-"lang": "ms",
-"text": "Pak cik jual ikan.",
-"say": "Pak cik jual ikan."
-},
-{
-"id": "ms_ac0ebb91521a",
-"lang": "ms",
-"text": "Pak cik timbang ikan.",
-"say": "Pak cik timbang ikan."
 },
 {
 "id": "ms_132bfd1d7b7a",
@@ -7146,52 +6372,10 @@
 "say": "Papa"
 },
 {
-"id": "ms_a3f52b44d4c9",
-"lang": "ms",
-"text": "Papa ada skuter besar.",
-"say": "Papa ada skuter besar."
-},
-{
 "id": "ms_08d376577148",
 "lang": "ms",
 "text": "Papa beli air apa",
 "say": "Papa beli air apa"
-},
-{
-"id": "ms_35cceff174e9",
-"lang": "ms",
-"text": "Papa beli air kelapa.",
-"say": "Papa beli air kelapa."
-},
-{
-"id": "ms_8811254a8f6d",
-"lang": "ms",
-"text": "Papa beli belon biru.",
-"say": "Papa beli belon biru."
-},
-{
-"id": "ms_90d9d88f38d8",
-"lang": "ms",
-"text": "Papa beli cili juga.",
-"say": "Papa beli cili juga."
-},
-{
-"id": "ms_e7e53aa6d309",
-"lang": "ms",
-"text": "Papa beli ikan juga.",
-"say": "Papa beli ikan juga."
-},
-{
-"id": "ms_bd6ec18869a8",
-"lang": "ms",
-"text": "Papa beli sayur kangkung.",
-"say": "Papa beli sayur kangkung."
-},
-{
-"id": "ms_632591c84802",
-"lang": "ms",
-"text": "Papa beli sayur.",
-"say": "Papa beli sayur."
 },
 {
 "id": "ms_cb6f21b6807f",
@@ -7200,100 +6384,16 @@
 "say": "Papa benarkan Ra-iif beli apa"
 },
 {
-"id": "ms_93e561559280",
-"lang": "ms",
-"text": "Papa berhenti.",
-"say": "Papa berhenti."
-},
-{
-"id": "ms_8525911bc20b",
-"lang": "ms",
-"text": "Papa beri laluan.",
-"say": "Papa beri laluan."
-},
-{
-"id": "ms_47ffae31fa23",
-"lang": "ms",
-"text": "Papa buka payung besar.",
-"say": "Papa buka payung besar."
-},
-{
-"id": "ms_4be79d479a64",
-"lang": "ms",
-"text": "Papa dukung Raef.",
-"say": "Papa dukung Ra-iif."
-},
-{
-"id": "ms_e9853cdd5b56",
-"lang": "ms",
-"text": "Papa goreng ikan itu.",
-"say": "Papa goreng ikan itu."
-},
-{
-"id": "ms_3468cfedd71f",
-"lang": "ms",
-"text": "Papa kata, \"Boleh, satu sahaja.\"",
-"say": "Papa kata, \"Boleh, satu sahaja.\""
-},
-{
 "id": "ms_e86c57f05fc4",
 "lang": "ms",
 "text": "Papa masak apa di rumah",
 "say": "Papa masak apa di rumah"
 },
 {
-"id": "ms_0724f082f5a9",
-"lang": "ms",
-"text": "Papa nyalakan unggun api.",
-"say": "Papa nyalakan unggun api."
-},
-{
 "id": "ms_f8e1cad315a5",
 "lang": "ms",
 "text": "Papa pakaikan apa di tangan Raef",
 "say": "Papa pakaikan apa di tangan Ra-iif"
-},
-{
-"id": "ms_447f425cad7d",
-"lang": "ms",
-"text": "Papa pakaikan pelampung untuk Raef.",
-"say": "Papa pakaikan pelampung untuk Ra-iif."
-},
-{
-"id": "ms_558ebaea8685",
-"lang": "ms",
-"text": "Papa pasang lampu.",
-"say": "Papa pasang lampu."
-},
-{
-"id": "ms_946227ccfbe1",
-"lang": "ms",
-"text": "Papa pasang projektor.",
-"say": "Papa pasang projektor."
-},
-{
-"id": "ms_b20ab582c9cd",
-"lang": "ms",
-"text": "Papa pegang Raef.",
-"say": "Papa pegang Ra-iif."
-},
-{
-"id": "ms_627eb8f4bf26",
-"lang": "ms",
-"text": "Papa pilih ikan kembung.",
-"say": "Papa pilih ikan kembung."
-},
-{
-"id": "ms_39215fded98b",
-"lang": "ms",
-"text": "Papa pun ikut.",
-"say": "Papa pun ikut."
-},
-{
-"id": "ms_5fa8c881852b",
-"lang": "ms",
-"text": "Papa susun meja.",
-"say": "Papa susun meja."
 },
 {
 "id": "ms_cf16d50b4bd1",
@@ -7318,12 +6418,6 @@
 "lang": "ms",
 "text": "Pasir",
 "say": "Pasir"
-},
-{
-"id": "ms_76aa6a6681bc",
-"lang": "ms",
-"text": "Pasir pantai sangat halus.",
-"say": "Pasir pantai sangat halus."
 },
 {
 "id": "ms_fed9d5805fb4",
@@ -7404,22 +6498,10 @@
 "say": "Percikan"
 },
 {
-"id": "ms_96cc9069858f",
-"lang": "ms",
-"text": "Percikan api keluar!",
-"say": "Percikan api keluar!"
-},
-{
 "id": "ms_d3e78c603744",
 "lang": "ms",
 "text": "Perjalanan",
 "say": "Perjalanan"
-},
-{
-"id": "ms_b970d3a68bc0",
-"lang": "ms",
-"text": "Perjalanan itu jauh.",
-"say": "Perjalanan itu jauh."
 },
 {
 "id": "ms_2c2247d3f2e0",
@@ -7444,12 +6526,6 @@
 "lang": "ms",
 "text": "Petang",
 "say": "Petang"
-},
-{
-"id": "ms_ce76b312d41c",
-"lang": "ms",
-"text": "Petang itu, mereka naik beca.",
-"say": "Petang itu, mereka naik beca."
 },
 {
 "id": "ms_c41e4174b50f",
@@ -8016,58 +7092,10 @@
 "say": "Ra-iif ambil buah apa"
 },
 {
-"id": "ms_6e7ab390f993",
-"lang": "ms",
-"text": "Raef ambil epal merah.",
-"say": "Ra-iif ambil epal merah."
-},
-{
-"id": "ms_c0ff1728822a",
-"lang": "ms",
-"text": "Raef ambil roti juga.",
-"say": "Ra-iif ambil roti juga."
-},
-{
-"id": "ms_6cc1fcbe410c",
-"lang": "ms",
-"text": "Raef ambil susu.",
-"say": "Ra-iif ambil susu."
-},
-{
-"id": "ms_d391ac474f29",
-"lang": "ms",
-"text": "Raef baca buku.",
-"say": "Ra-iif baca buku."
-},
-{
-"id": "ms_383c523f448f",
-"lang": "ms",
-"text": "Raef bangun dari katil.",
-"say": "Ra-iif bangun dari katil."
-},
-{
-"id": "ms_771dede82ea8",
-"lang": "ms",
-"text": "Raef bantu Papa bayar.",
-"say": "Ra-iif bantu Papa bayar."
-},
-{
-"id": "ms_161b28c22129",
-"lang": "ms",
-"text": "Raef bawa beg pulang.",
-"say": "Ra-iif bawa beg pulang."
-},
-{
 "id": "ms_ba3accf309ac",
 "lang": "ms",
 "text": "Raef belanja duit yang dipangkah. Berapa baki",
 "say": "Ra-iif belanja duit yang dipangkah. Berapa baki"
-},
-{
-"id": "ms_ea73cb817b71",
-"lang": "ms",
-"text": "Raef berani!",
-"say": "Ra-iif berani!"
 },
 {
 "id": "ms_0718a226c643",
@@ -8082,40 +7110,10 @@
 "say": "Ra-iif buat apa dengan pasir"
 },
 {
-"id": "ms_e8937df32d6e",
-"lang": "ms",
-"text": "Raef buat istana pasir.",
-"say": "Ra-iif buat istana pasir."
-},
-{
 "id": "ms_d6e23d75d943",
 "lang": "ms",
 "text": "Raef dah ada semua hadiah!",
 "say": "Ra-iif dah ada semua hadiah!"
-},
-{
-"id": "ms_c7284a9d58c4",
-"lang": "ms",
-"text": "Raef dah sampai!",
-"say": "Ra-iif dah sampai!"
-},
-{
-"id": "ms_c03fae9df0b6",
-"lang": "ms",
-"text": "Raef dan Papa kering.",
-"say": "Ra-iif dan Papa kering."
-},
-{
-"id": "ms_7b6cea48e7ae",
-"lang": "ms",
-"text": "Raef dan Papa naik kereta.",
-"say": "Ra-iif dan Papa naik kereta."
-},
-{
-"id": "ms_dd6d2be3106e",
-"lang": "ms",
-"text": "Raef dan Papa pergi berkhemah.",
-"say": "Ra-iif dan Papa pergi berkhemah."
 },
 {
 "id": "ms_6e55cfc83bf7",
@@ -8130,46 +7128,10 @@
 "say": "Ra-iif di Camp Hutan"
 },
 {
-"id": "ms_c680d7dedf35",
-"lang": "ms",
-"text": "Raef duduk atas motosikal.",
-"say": "Ra-iif duduk atas motosikal."
-},
-{
-"id": "ms_459df524929b",
-"lang": "ms",
-"text": "Raef duduk di belakang.",
-"say": "Ra-iif duduk di belakang."
-},
-{
-"id": "ms_ad2a0c8a6994",
-"lang": "ms",
-"text": "Raef duduk jauh sedikit.",
-"say": "Ra-iif duduk jauh sedikit."
-},
-{
-"id": "ms_35bc416d943e",
-"lang": "ms",
-"text": "Raef gosok gigi.",
-"say": "Ra-iif gosok gigi."
-},
-{
 "id": "ms_18bacbd10a63",
 "lang": "ms",
 "text": "Raef jadi wira yang baik hati.",
 "say": "Ra-iif jadi wira yang baik hati."
-},
-{
-"id": "ms_2a04cc4cd7be",
-"lang": "ms",
-"text": "Raef jalan kaki ke taman.",
-"say": "Ra-iif jalan kaki ke taman."
-},
-{
-"id": "ms_993388e793db",
-"lang": "ms",
-"text": "Raef jalan perlahan-lahan.",
-"say": "Ra-iif jalan perlahan-lahan."
 },
 {
 "id": "ms_6b2dc27dc6ad",
@@ -8220,112 +7182,10 @@
 "say": "Ra-iif ke Taman Permainan"
 },
 {
-"id": "ms_fa072394ece9",
-"lang": "ms",
-"text": "Raef kutip kulit kerang.",
-"say": "Ra-iif kutip kulit kerang."
-},
-{
-"id": "ms_8acf77602330",
-"lang": "ms",
-"text": "Raef lap badan dengan tuala.",
-"say": "Ra-iif lap badan dengan tuala."
-},
-{
-"id": "ms_b48c7df4bb7f",
-"lang": "ms",
-"text": "Raef lapar.",
-"say": "Ra-iif lapar."
-},
-{
-"id": "ms_49318913a4c3",
-"lang": "ms",
-"text": "Raef main air laut.",
-"say": "Ra-iif main air laut."
-},
-{
-"id": "ms_87ea75d23523",
-"lang": "ms",
-"text": "Raef main bola.",
-"say": "Ra-iif main bola."
-},
-{
-"id": "ms_43a0ec8e4b1b",
-"lang": "ms",
-"text": "Raef main buaian.",
-"say": "Ra-iif main buaian."
-},
-{
-"id": "ms_dcedd89d41a3",
-"lang": "ms",
-"text": "Raef main gelongsor air.",
-"say": "Ra-iif main gelongsor air."
-},
-{
-"id": "ms_78e24185a870",
-"lang": "ms",
-"text": "Raef main gelongsor.",
-"say": "Ra-iif main gelongsor."
-},
-{
 "id": "ms_81df4ab50127",
 "lang": "ms",
 "text": "Raef makan apa pagi tadi",
 "say": "Ra-iif makan apa pagi tadi"
-},
-{
-"id": "ms_f2d5c1031eaf",
-"lang": "ms",
-"text": "Raef makan apam balik.",
-"say": "Ra-iif makan apam balik."
-},
-{
-"id": "ms_758dd248a7fc",
-"lang": "ms",
-"text": "Raef makan ikan itu.",
-"say": "Ra-iif makan ikan itu."
-},
-{
-"id": "ms_3ec6ea2ccd5d",
-"lang": "ms",
-"text": "Raef makan kuih.",
-"say": "Ra-iif makan kuih."
-},
-{
-"id": "ms_4da43e51be5e",
-"lang": "ms",
-"text": "Raef makan roti.",
-"say": "Ra-iif makan roti."
-},
-{
-"id": "ms_e8b73c8fb679",
-"lang": "ms",
-"text": "Raef masuk air perlahan-lahan.",
-"say": "Ra-iif masuk air perlahan-lahan."
-},
-{
-"id": "ms_dfead15bdd28",
-"lang": "ms",
-"text": "Raef masuk ke kelas.",
-"say": "Ra-iif masuk ke kelas."
-},
-{
-"id": "ms_6e8f5225d807",
-"lang": "ms",
-"text": "Raef melambai.",
-"say": "Ra-iif melambai."
-},
-{
-"id": "ms_c3d301290a92",
-"lang": "ms",
-"text": "Raef mengantuk.",
-"say": "Ra-iif mengantuk."
-},
-{
-"id": "ms_530d7749937b",
-"lang": "ms",
-"text": "Raef mewarna juga.",
-"say": "Ra-iif mewarna juga."
 },
 {
 "id": "ms_87084e5562d8",
@@ -8340,46 +7200,10 @@
 "say": "Ra-iif minum air dari mana"
 },
 {
-"id": "ms_c549d315ee67",
-"lang": "ms",
-"text": "Raef minum air itu.",
-"say": "Ra-iif minum air itu."
-},
-{
-"id": "ms_00141c2369ae",
-"lang": "ms",
-"text": "Raef minum air tebu.",
-"say": "Ra-iif minum air tebu."
-},
-{
 "id": "ms_f3c3458b7408",
 "lang": "ms",
 "text": "Raef minum apa bila penat",
 "say": "Ra-iif minum apa bila penat"
-},
-{
-"id": "ms_b645d4f5c743",
-"lang": "ms",
-"text": "Raef minum susu.",
-"say": "Ra-iif minum susu."
-},
-{
-"id": "ms_5b2df427ae56",
-"lang": "ms",
-"text": "Raef minum teh.",
-"say": "Ra-iif minum teh."
-},
-{
-"id": "ms_237a405963da",
-"lang": "ms",
-"text": "Raef naik kereta api kecil.",
-"say": "Ra-iif naik kereta api kecil."
-},
-{
-"id": "ms_d57c616219d1",
-"lang": "ms",
-"text": "Raef naik kereta ke sekolah.",
-"say": "Ra-iif naik kereta ke sekolah."
 },
 {
 "id": "ms_39e93c076b54",
@@ -8400,142 +7224,16 @@
 "say": "Ra-iif nampak apa di pantai"
 },
 {
-"id": "ms_eb38818747dd",
-"lang": "ms",
-"text": "Raef nampak belon besar.",
-"say": "Ra-iif nampak belon besar."
-},
-{
-"id": "ms_8b27b0dc43b4",
-"lang": "ms",
-"text": "Raef nampak hutan hijau.",
-"say": "Ra-iif nampak hutan hijau."
-},
-{
-"id": "ms_395a5137d8d9",
-"lang": "ms",
-"text": "Raef nampak kereta polis.",
-"say": "Ra-iif nampak kereta polis."
-},
-{
-"id": "ms_5314382f67d6",
-"lang": "ms",
-"text": "Raef nampak ketam kecil.",
-"say": "Ra-iif nampak ketam kecil."
-},
-{
-"id": "ms_119264d42f56",
-"lang": "ms",
-"text": "Raef nampak rama-rama.",
-"say": "Ra-iif nampak rama-rama."
-},
-{
-"id": "ms_ae691f3cd5a4",
-"lang": "ms",
-"text": "Raef nyanyi dalam kereta.",
-"say": "Ra-iif nyanyi dalam kereta."
-},
-{
 "id": "ms_26690c729456",
 "lang": "ms",
 "text": "Raef pakai apa di kepala",
 "say": "Ra-iif pakai apa di kepala"
 },
 {
-"id": "ms_a2fd3517e23b",
-"lang": "ms",
-"text": "Raef pakai baju renang.",
-"say": "Ra-iif pakai baju renang."
-},
-{
-"id": "ms_c69eb6627889",
-"lang": "ms",
-"text": "Raef pakai baju sejuk.",
-"say": "Ra-iif pakai baju sejuk."
-},
-{
-"id": "ms_3b86cea4d19e",
-"lang": "ms",
-"text": "Raef pakai beg dinosaurnya.",
-"say": "Ra-iif pakai beg dinosaurnya."
-},
-{
-"id": "ms_2913ff1b563e",
-"lang": "ms",
-"text": "Raef pakai topi keledar.",
-"say": "Ra-iif pakai topi keledar."
-},
-{
-"id": "ms_4e75548dde15",
-"lang": "ms",
-"text": "Raef pandang ke langit.",
-"say": "Ra-iif pandang ke langit."
-},
-{
-"id": "ms_c89c599192f6",
-"lang": "ms",
-"text": "Raef pandang ke luar tingkap.",
-"say": "Ra-iif pandang ke luar tingkap."
-},
-{
-"id": "ms_d2a8323974c4",
-"lang": "ms",
-"text": "Raef panjat jaring.",
-"say": "Ra-iif panjat jaring."
-},
-{
-"id": "ms_8b9efc05df73",
-"lang": "ms",
-"text": "Raef pegang tangan Papa.",
-"say": "Ra-iif pegang tangan Papa."
-},
-{
-"id": "ms_ff27d291105c",
-"lang": "ms",
-"text": "Raef pegang tiang.",
-"say": "Ra-iif pegang tiang."
-},
-{
-"id": "ms_83ce635d4525",
-"lang": "ms",
-"text": "Raef penat tapi gembira!",
-"say": "Ra-iif penat tapi gembira!"
-},
-{
-"id": "ms_801feaf59f57",
-"lang": "ms",
-"text": "Raef penat.",
-"say": "Ra-iif penat."
-},
-{
-"id": "ms_483d69c1855a",
-"lang": "ms",
-"text": "Raef pergi ke Camp Hutan!",
-"say": "Ra-iif pergi ke Camp Hutan!"
-},
-{
-"id": "ms_57c5d00159c4",
-"lang": "ms",
-"text": "Raef pergi ke kolam renang.",
-"say": "Ra-iif pergi ke kolam renang."
-},
-{
 "id": "ms_f4fc8c74d6e0",
 "lang": "ms",
 "text": "Raef pergi ke mana",
 "say": "Ra-iif pergi ke mana"
-},
-{
-"id": "ms_3556a4432a51",
-"lang": "ms",
-"text": "Raef pergi ke pantai.",
-"say": "Ra-iif pergi ke pantai."
-},
-{
-"id": "ms_fc8465cf9539",
-"lang": "ms",
-"text": "Raef pergi ke pasar raya.",
-"say": "Ra-iif pergi ke pasar raya."
 },
 {
 "id": "ms_1a02b0a4d2b8",
@@ -8550,100 +7248,16 @@
 "say": "Ra-iif petik buah apa"
 },
 {
-"id": "ms_0cbb1433cba1",
-"lang": "ms",
-"text": "Raef petik strawberi merah.",
-"say": "Ra-iif petik strawberi merah."
-},
-{
-"id": "ms_7bfc1a6f44ae",
-"lang": "ms",
-"text": "Raef pulang dengan gembira.",
-"say": "Ra-iif pulang dengan gembira."
-},
-{
-"id": "ms_5872f289cd09",
-"lang": "ms",
-"text": "Raef pulang ke rumah.",
-"say": "Ra-iif pulang ke rumah."
-},
-{
-"id": "ms_86d6bfb17206",
-"lang": "ms",
-"text": "Raef rasa macam terbang!",
-"say": "Ra-iif rasa macam terbang!"
-},
-{
-"id": "ms_4eb1869cca4e",
-"lang": "ms",
-"text": "Raef sepak bola.",
-"say": "Ra-iif sepak bola."
-},
-{
-"id": "ms_3f386b4b7fff",
-"lang": "ms",
-"text": "Raef tendang kaki.",
-"say": "Ra-iif tendang kaki."
-},
-{
-"id": "ms_6aec1b0a5fd4",
-"lang": "ms",
-"text": "Raef terapung!",
-"say": "Ra-iif terapung!"
-},
-{
-"id": "ms_4aea8c998dc2",
-"lang": "ms",
-"text": "Raef terbangkan layang-layang.",
-"say": "Ra-iif terbangkan layang-layang."
-},
-{
-"id": "ms_fe0752c3e56f",
-"lang": "ms",
-"text": "Raef terkejut!",
-"say": "Ra-iif terkejut!"
-},
-{
-"id": "ms_f9ddf79b80ca",
-"lang": "ms",
-"text": "Raef tidur sebelah Oyen.",
-"say": "Ra-iif tidur sebelah Oyen."
-},
-{
 "id": "ms_ee9d27560e01",
 "lang": "ms",
 "text": "Raef tiup apa dalam air",
 "say": "Ra-iif tiup apa dalam air"
 },
 {
-"id": "ms_42d9b62f0274",
-"lang": "ms",
-"text": "Raef tiup buih dalam air.",
-"say": "Ra-iif tiup buih dalam air."
-},
-{
 "id": "ms_5b01239fb2e5",
 "lang": "ms",
 "text": "Raef tolak apa",
 "say": "Ra-iif tolak apa"
-},
-{
-"id": "ms_172db6fb731f",
-"lang": "ms",
-"text": "Raef tolak troli.",
-"say": "Ra-iif tolak troli."
-},
-{
-"id": "ms_1fef53ca5d34",
-"lang": "ms",
-"text": "Raef tunjuk ikannya.",
-"say": "Ra-iif tunjuk ikannya."
-},
-{
-"id": "ms_caef817994a3",
-"lang": "ms",
-"text": "Raef usap bulu Oyen.",
-"say": "Ra-iif usap bulu Oyen."
 },
 {
 "id": "ms_36a901b71777",
@@ -8710,12 +7324,6 @@
 "lang": "ms",
 "text": "Rumah",
 "say": "Rumah"
-},
-{
-"id": "ms_6e22a1ed64d8",
-"lang": "ms",
-"text": "Rumah Nenek di Melaka.",
-"say": "Rumah Nenek di Melaka."
 },
 {
 "id": "ms_0c1e82f6a583",
@@ -8934,12 +7542,6 @@
 "say": "Sedapnya"
 },
 {
-"id": "ms_f67450ea1b7e",
-"lang": "ms",
-"text": "Sedapnya!",
-"say": "Sedapnya!"
-},
-{
 "id": "ms_eb020a727891",
 "lang": "ms",
 "text": "Sederhana",
@@ -8950,12 +7552,6 @@
 "lang": "ms",
 "text": "Sekarang",
 "say": "Sekarang"
-},
-{
-"id": "ms_28d7f59bff5d",
-"lang": "ms",
-"text": "Sekarang giliran Raef!",
-"say": "Sekarang giliran Ra-iif!"
 },
 {
 "id": "ms_b7d31e58f57d",
@@ -8988,12 +7584,6 @@
 "say": "Selamat"
 },
 {
-"id": "ms_9ae8d873b7a7",
-"lang": "ms",
-"text": "Selamat malam, pasar malam!",
-"say": "Selamat malam, pasar malam!"
-},
-{
 "id": "ms_5a53fbdfac33",
 "lang": "ms",
 "text": "Selangor",
@@ -9010,36 +7600,6 @@
 "lang": "ms",
 "text": "Semua hadiah",
 "say": "Semua hadiah"
-},
-{
-"id": "ms_62bcf8e7cd06",
-"lang": "ms",
-"text": "Semua kawan berkumpul.",
-"say": "Semua kawan berkumpul."
-},
-{
-"id": "ms_91104aaa4713",
-"lang": "ms",
-"text": "Semua makan bersama-sama.",
-"say": "Semua makan bersama-sama."
-},
-{
-"id": "ms_d07c01f033dc",
-"lang": "ms",
-"text": "Semua makan bersama.",
-"say": "Semua makan bersama."
-},
-{
-"id": "ms_ad80e477fc74",
-"lang": "ms",
-"text": "Semua masuk ke dalam kolam.",
-"say": "Semua masuk ke dalam kolam."
-},
-{
-"id": "ms_c50b636251ac",
-"lang": "ms",
-"text": "Semua pegang tali kuat-kuat.",
-"say": "Semua pegang tali kuat-kuat."
 },
 {
 "id": "ms_c45cbc36f96e",
@@ -9078,18 +7638,6 @@
 "say": "Sepupu"
 },
 {
-"id": "ms_121d544c5181",
-"lang": "ms",
-"text": "Sepupu Raef gembira.",
-"say": "Sepupu Ra-iif gembira."
-},
-{
-"id": "ms_50d2b54d0c7f",
-"lang": "ms",
-"text": "Sepupu Raef tinggal di sini.",
-"say": "Sepupu Ra-iif tinggal di sini."
-},
-{
 "id": "ms_377cad4b3ef4",
 "lang": "ms",
 "text": "Seremban",
@@ -9100,12 +7648,6 @@
 "lang": "ms",
 "text": "Seronoknya",
 "say": "Seronoknya"
-},
-{
-"id": "ms_c1c2f2032005",
-"lang": "ms",
-"text": "Seronoknya!",
-"say": "Seronoknya!"
 },
 {
 "id": "ms_08ec6b21d4e4",
@@ -9504,22 +8046,10 @@
 "say": "Sotong ada banyak apa"
 },
 {
-"id": "ms_093fec1acbbe",
-"lang": "ms",
-"text": "Sotong ada banyak kaki.",
-"say": "Sotong ada banyak kaki."
-},
-{
 "id": "ms_2afa3801ec7b",
 "lang": "ms",
 "text": "Splash",
 "say": "Splash"
-},
-{
-"id": "ms_12c99511dd2f",
-"lang": "ms",
-"text": "Splash, splash, splash!",
-"say": "Splash, splash, splash!"
 },
 {
 "id": "ms_f7f33267e536",
@@ -9826,12 +8356,6 @@
 "lang": "ms",
 "text": "Tangan",
 "say": "Tangan"
-},
-{
-"id": "ms_964b36c05cc0",
-"lang": "ms",
-"text": "Tangan Raef jadi hangat.",
-"say": "Tangan Ra-iif jadi hangat."
 },
 {
 "id": "ms_2e8f2a7c9324",
@@ -10428,12 +8952,6 @@
 "say": "Terima"
 },
 {
-"id": "ms_b8c070caceac",
-"lang": "ms",
-"text": "Terima kasih, Raef!",
-"say": "Terima kasih, Ra-iif!"
-},
-{
 "id": "ms_8429a11028b8",
 "lang": "ms",
 "text": "Teropong",
@@ -10494,22 +9012,10 @@
 "say": "Tiba-tiba"
 },
 {
-"id": "ms_b286bf81850e",
-"lang": "ms",
-"text": "Tiba-tiba hujan lebat!",
-"say": "Tiba-tiba hujan lebat!"
-},
-{
 "id": "ms_e64afc7ecaa8",
 "lang": "ms",
 "text": "Tik",
 "say": "Tik"
-},
-{
-"id": "ms_83a52dc99a9b",
-"lang": "ms",
-"text": "Tik, tik, bunyi hujan.",
-"say": "Tik, tik, bunyi hujan."
 },
 {
 "id": "ms_672c84e88b62",
@@ -10524,12 +9030,6 @@
 "say": "Ting"
 },
 {
-"id": "ms_c90b0268b4cd",
-"lang": "ms",
-"text": "Ting!",
-"say": "Ting!"
-},
-{
 "id": "ms_668c8e8271ad",
 "lang": "ms",
 "text": "Ting, ting, ting! Bunyi pelangi.",
@@ -10540,12 +9040,6 @@
 "lang": "ms",
 "text": "Tinggi",
 "say": "Tinggi"
-},
-{
-"id": "ms_9d1e6f3dfc79",
-"lang": "ms",
-"text": "Tinggi, tinggi!",
-"say": "Tinggi, tinggi!"
 },
 {
 "id": "ms_8bec5b0ba42e",
@@ -10806,22 +9300,10 @@
 "say": "Udang"
 },
 {
-"id": "ms_e9a55d6e99b9",
-"lang": "ms",
-"text": "Udang ada misai panjang!",
-"say": "Udang ada misai panjang!"
-},
-{
 "id": "ms_8acec80b7f83",
 "lang": "ms",
 "text": "Udara",
 "say": "Udara"
-},
-{
-"id": "ms_44c21c43a3d8",
-"lang": "ms",
-"text": "Udara di atas sejuk.",
-"say": "Udara di atas sejuk."
 },
 {
 "id": "ms_5f22271597f8",
@@ -10882,12 +9364,6 @@
 "lang": "ms",
 "text": "Vroom! Kereta paling laju.",
 "say": "Vroom! Kereta paling laju."
-},
-{
-"id": "ms_2565f21e28a2",
-"lang": "ms",
-"text": "Vroom, angin bertiup!",
-"say": "Vroom, angin bertiup!"
 },
 {
 "id": "ms_45506ebdad6f",
@@ -11316,12 +9792,6 @@
 "say": "Waktu"
 },
 {
-"id": "ms_695715dd0a22",
-"lang": "ms",
-"text": "Waktu rehat!",
-"say": "Waktu rehat!"
-},
-{
 "id": "ms_7dccf9c612bc",
 "lang": "ms",
 "text": "Walkie-talkie",
@@ -11536,12 +10006,6 @@
 "lang": "ms",
 "text": "Wiii",
 "say": "Wiii"
-},
-{
-"id": "ms_b3338a7bb013",
-"lang": "ms",
-"text": "Wiii!",
-"say": "Wiii!"
 },
 {
 "id": "ms_73ba8f08f3d0",
@@ -16524,72 +14988,6 @@
 "say": "🎁 Hadiah untuk tempat ini akan datang!"
 },
 {
-"id": "en_7442daa82ae2",
-"lang": "en",
-"text": "\"Bye-bye, see you again!\"",
-"say": "\"Bye-bye, see you again!\""
-},
-{
-"id": "en_025c2ab4bbf9",
-"lang": "en",
-"text": "\"Good morning, teacher!\"",
-"say": "\"Good morning, teacher!\""
-},
-{
-"id": "en_b9867bb18465",
-"lang": "en",
-"text": "\"Good night, Grandma and Grandpa!\"",
-"say": "\"Good night, Grandma and Grandpa!\""
-},
-{
-"id": "en_7158c61dbb6d",
-"lang": "en",
-"text": "\"Goodbye, Genting!\"",
-"say": "\"Goodbye, Genting!\""
-},
-{
-"id": "en_d60ddd1190fa",
-"lang": "en",
-"text": "\"Let's ride, Raef!\" says Papa.",
-"say": "\"Let's ride, Ra-iif!\" says Papa."
-},
-{
-"id": "en_dbb8bfcee32b",
-"lang": "en",
-"text": "\"Meow, meow!\"",
-"say": "\"Meow, meow!\""
-},
-{
-"id": "en_4f351fc07d59",
-"lang": "en",
-"text": "\"One day, we ride together!\"",
-"say": "\"One day, we ride together!\""
-},
-{
-"id": "en_c12c41d4acd7",
-"lang": "en",
-"text": "\"One kilo!\"",
-"say": "\"One kilo!\""
-},
-{
-"id": "en_4431458a0fb2",
-"lang": "en",
-"text": "\"Papa, can we buy biscuits \"",
-"say": "\"Papa, can we buy biscuits \""
-},
-{
-"id": "en_a1a568906328",
-"lang": "en",
-"text": "\"Thank you, Papa!\"",
-"say": "\"Thank you, Papa!\""
-},
-{
-"id": "en_e98d206975fd",
-"lang": "en",
-"text": "\"To the park!\" says Raef.",
-"say": "\"To the park!\" says Ra-iif."
-},
-{
 "id": "en_38a964948e95",
 "lang": "en",
 "text": "0",
@@ -17808,12 +16206,6 @@
 "say": "A hen is a ."
 },
 {
-"id": "en_3a2879e04510",
-"lang": "en",
-"text": "A light rain falls.",
-"say": "A light rain falls."
-},
-{
 "id": "en_31e42c4f1a14",
 "lang": "en",
 "text": "A little house for camping.",
@@ -17856,22 +16248,10 @@
 "say": "A soft friend to hug."
 },
 {
-"id": "en_db8b8ef0e900",
-"lang": "en",
-"text": "A squid has many legs.",
-"say": "A squid has many legs."
-},
-{
 "id": "en_f99bb39718c3",
 "lang": "en",
 "text": "A squid has many what",
 "say": "A squid has many what"
-},
-{
-"id": "en_0e5c951d8294",
-"lang": "en",
-"text": "A wave comes.",
-"say": "A wave comes."
 },
 {
 "id": "en_3ecb666de8aa",
@@ -17928,12 +16308,6 @@
 "say": "All gifts"
 },
 {
-"id": "en_6e1713ea3ec8",
-"lang": "en",
-"text": "All the friends gather.",
-"say": "All the friends gather."
-},
-{
 "id": "en_c8fd5631ef9e",
 "lang": "en",
 "text": "Ambulance",
@@ -17944,18 +16318,6 @@
 "lang": "en",
 "text": "An",
 "say": "An"
-},
-{
-"id": "en_6da28f863cbd",
-"lang": "en",
-"text": "An ambulance rushes by.",
-"say": "An ambulance rushes by."
-},
-{
-"id": "en_f13e93c280cd",
-"lang": "en",
-"text": "An uncle sells fish.",
-"say": "An uncle sells fish."
 },
 {
 "id": "en_d263e62e284d",
@@ -18010,12 +16372,6 @@
 "lang": "en",
 "text": "Auntie",
 "say": "Auntie"
-},
-{
-"id": "en_dab7a476f193",
-"lang": "en",
-"text": "Auntie serves fried noodles.",
-"say": "Auntie serves fried noodles."
 },
 {
 "id": "en_797e73fd25ef",
@@ -18138,12 +16494,6 @@
 "say": "Blub"
 },
 {
-"id": "en_4f017d9c1572",
-"lang": "en",
-"text": "Blub, blub, blub!",
-"say": "Blub, blub, blub!"
-},
-{
 "id": "en_7ef82b8e6a24",
 "lang": "en",
 "text": "Boat",
@@ -18208,12 +16558,6 @@
 "lang": "en",
 "text": "Break",
 "say": "Break"
-},
-{
-"id": "en_62cce1066ea7",
-"lang": "en",
-"text": "Break time!",
-"say": "Break time!"
 },
 {
 "id": "en_9709c0c1a2d0",
@@ -18366,22 +16710,10 @@
 "say": "Choo choo! Here comes the train."
 },
 {
-"id": "en_eda53de47ef5",
-"lang": "en",
-"text": "Choo, choo, choo!",
-"say": "Choo, choo, choo!"
-},
-{
 "id": "en_61d36968a7ab",
 "lang": "en",
 "text": "Click",
 "say": "Click"
-},
-{
-"id": "en_fc30526c874a",
-"lang": "en",
-"text": "Click, safe!",
-"say": "Click, safe!"
 },
 {
 "id": "en_3f8db21f66f5",
@@ -18678,12 +17010,6 @@
 "say": "Cool Sunglasses"
 },
 {
-"id": "en_412f675c8b5d",
-"lang": "en",
-"text": "Cool, clear water!",
-"say": "Cool, clear water!"
-},
-{
 "id": "en_178e7883e112",
 "lang": "en",
 "text": "Correct!",
@@ -18706,12 +17032,6 @@
 "lang": "en",
 "text": "Crabs",
 "say": "Crabs"
-},
-{
-"id": "en_909ec34e1ed1",
-"lang": "en",
-"text": "Crabs move in the basket!",
-"say": "Crabs move in the basket!"
 },
 {
 "id": "en_6164bbe344c2",
@@ -18774,12 +17094,6 @@
 "say": "Delicious"
 },
 {
-"id": "en_3fea78b8d552",
-"lang": "en",
-"text": "Delicious!",
-"say": "Delicious!"
-},
-{
 "id": "en_e0449581e270",
 "lang": "en",
 "text": "Dig, dig in the soft sand.",
@@ -18796,12 +17110,6 @@
 "lang": "en",
 "text": "Ding",
 "say": "Ding"
-},
-{
-"id": "en_8e01fb1d01e6",
-"lang": "en",
-"text": "Ding!",
-"say": "Ding!"
 },
 {
 "id": "en_10431ad505b0",
@@ -18898,24 +17206,6 @@
 "lang": "en",
 "text": "Everyone",
 "say": "Everyone"
-},
-{
-"id": "en_a2d77319db81",
-"lang": "en",
-"text": "Everyone eats together.",
-"say": "Everyone eats together."
-},
-{
-"id": "en_33c89ed7080e",
-"lang": "en",
-"text": "Everyone gets in.",
-"say": "Everyone gets in."
-},
-{
-"id": "en_63a809ecef49",
-"lang": "en",
-"text": "Everyone holds the rope tight.",
-"say": "Everyone holds the rope tight."
 },
 {
 "id": "en_75f68705f12a",
@@ -19428,12 +17718,6 @@
 "say": "First"
 },
 {
-"id": "en_34355571f16b",
-"lang": "en",
-"text": "First, Raef signs in.",
-"say": "First, Ra-iif signs in."
-},
-{
 "id": "en_7fe1aee911ad",
 "lang": "en",
 "text": "Fish",
@@ -19524,12 +17808,6 @@
 "say": "Genting"
 },
 {
-"id": "en_d2dca6720e7e",
-"lang": "en",
-"text": "Genting is on a mountain.",
-"say": "Genting is on a mountain."
-},
-{
 "id": "en_a10233efdd0b",
 "lang": "en",
 "text": "Germany",
@@ -19596,12 +17874,6 @@
 "say": "Good morning"
 },
 {
-"id": "en_d7a404309da7",
-"lang": "en",
-"text": "Good night, night market!",
-"say": "Good night, night market!"
-},
-{
 "id": "en_d4ec5500c765",
 "lang": "en",
 "text": "Goodbye",
@@ -19614,22 +17886,10 @@
 "say": "Grandma"
 },
 {
-"id": "en_6240687d9c46",
-"lang": "en",
-"text": "Grandma cooks asam pedas.",
-"say": "Grandma cooks asam pedas."
-},
-{
 "id": "en_508395f5de1c",
 "lang": "en",
 "text": "Grandma has a hen. The hen lays eggs. Grandma cooks the eggs.",
 "say": "Grandma has a hen. The hen lays eggs. Grandma cooks the eggs."
-},
-{
-"id": "en_827cecf74101",
-"lang": "en",
-"text": "Grandma waits outside.",
-"say": "Grandma waits outside."
 },
 {
 "id": "en_c356ea6cb4be",
@@ -19638,28 +17898,10 @@
 "say": "Grandma's"
 },
 {
-"id": "en_556fd649d78d",
-"lang": "en",
-"text": "Grandma's cat comes.",
-"say": "Grandma's cat comes."
-},
-{
 "id": "en_8840673fad9c",
 "lang": "en",
 "text": "Grandpa",
 "say": "Grandpa"
-},
-{
-"id": "en_4fc20a755fc6",
-"lang": "en",
-"text": "Grandpa shows his big motorbike.",
-"say": "Grandpa shows his big motorbike."
-},
-{
-"id": "en_ec89c5b250fa",
-"lang": "en",
-"text": "Grandpa smiles.",
-"say": "Grandpa smiles."
 },
 {
 "id": "en_ff29b292cd71",
@@ -19776,36 +18018,6 @@
 "say": "He"
 },
 {
-"id": "en_649f884032a2",
-"lang": "en",
-"text": "He buys chillies too.",
-"say": "He buys chillies too."
-},
-{
-"id": "en_133ea65ea664",
-"lang": "en",
-"text": "He buys fish too.",
-"say": "He buys fish too."
-},
-{
-"id": "en_7f688432c406",
-"lang": "en",
-"text": "He colours too.",
-"say": "He colours too."
-},
-{
-"id": "en_00183e455e96",
-"lang": "en",
-"text": "He drinks some water.",
-"say": "He drinks some water."
-},
-{
-"id": "en_7452c6649083",
-"lang": "en",
-"text": "He hugs Papa tight.",
-"say": "He hugs Papa tight."
-},
-{
 "id": "en_e47ef50f4964",
 "lang": "en",
 "text": "He is cooking.",
@@ -19818,28 +18030,10 @@
 "say": "He is reading."
 },
 {
-"id": "en_5eccee3e259e",
-"lang": "en",
-"text": "He is ready!",
-"say": "He is ready!"
-},
-{
 "id": "en_f8a9cced98ee",
 "lang": "en",
 "text": "He is swimming.",
 "say": "He is swimming."
-},
-{
-"id": "en_4ee42c648443",
-"lang": "en",
-"text": "He puts on goggles.",
-"say": "He puts on goggles."
-},
-{
-"id": "en_e68da82a2c57",
-"lang": "en",
-"text": "He sees a big lake.",
-"say": "He sees a big lake."
 },
 {
 "id": "en_40fe6a45be2e",
@@ -19858,18 +18052,6 @@
 "lang": "en",
 "text": "He takes a bus.",
 "say": "He takes a bus."
-},
-{
-"id": "en_b353c1266d27",
-"lang": "en",
-"text": "He takes bread too.",
-"say": "He takes bread too."
-},
-{
-"id": "en_0a66e9dfe9e8",
-"lang": "en",
-"text": "He uses a fire starter.",
-"say": "He uses a fire starter."
 },
 {
 "id": "en_c299e7b8be87",
@@ -20040,28 +18222,10 @@
 "say": "His books"
 },
 {
-"id": "en_71288ed57252",
-"lang": "en",
-"text": "His cousins are happy.",
-"say": "His cousins are happy."
-},
-{
-"id": "en_dcdbbb5d6d62",
-"lang": "en",
-"text": "His friends make a stretcher.",
-"say": "His friends make a stretcher."
-},
-{
 "id": "en_87d34c4005be",
 "lang": "en",
 "text": "His house",
 "say": "His house"
-},
-{
-"id": "en_b5e8f77eefbc",
-"lang": "en",
-"text": "His teeth are clean!",
-"say": "His teeth are clean!"
 },
 {
 "id": "en_47e249ed54cb",
@@ -20146,12 +18310,6 @@
 "lang": "en",
 "text": "How much money is this",
 "say": "How much money is this"
-},
-{
-"id": "en_02a2312a7b1d",
-"lang": "en",
-"text": "How pretty!",
-"say": "How pretty!"
 },
 {
 "id": "en_37a772fd2bc9",
@@ -20388,18 +18546,6 @@
 "say": "It flies and takes pictures."
 },
 {
-"id": "en_496055acd768",
-"lang": "en",
-"text": "It glides above the trees.",
-"say": "It glides above the trees."
-},
-{
-"id": "en_e971ea4b71cf",
-"lang": "en",
-"text": "It has colourful lights!",
-"say": "It has colourful lights!"
-},
-{
 "id": "en_fe921f6e7fb0",
 "lang": "en",
 "text": "It is a beautiful dress.",
@@ -20412,58 +18558,10 @@
 "say": "It is a big hat."
 },
 {
-"id": "en_125ed13382e7",
-"lang": "en",
-"text": "It is a long ride.",
-"say": "It is a long ride."
-},
-{
 "id": "en_b102198c1251",
 "lang": "en",
 "text": "It is a red shoe.",
 "say": "It is a red shoe."
-},
-{
-"id": "en_4b68f3f2c654",
-"lang": "en",
-"text": "It is cold up here.",
-"say": "It is cold up here."
-},
-{
-"id": "en_85008ac95946",
-"lang": "en",
-"text": "It is early morning.",
-"say": "It is early morning."
-},
-{
-"id": "en_e131117372db",
-"lang": "en",
-"text": "It is evening.",
-"say": "It is evening."
-},
-{
-"id": "en_cb69b700b70d",
-"lang": "en",
-"text": "It is for lunch.",
-"say": "It is for lunch."
-},
-{
-"id": "en_209cc2f4e21a",
-"lang": "en",
-"text": "It is in Melaka.",
-"say": "It is in Melaka."
-},
-{
-"id": "en_10c6813140e5",
-"lang": "en",
-"text": "It is morning.",
-"say": "It is morning."
-},
-{
-"id": "en_c6af0b26a191",
-"lang": "en",
-"text": "It is night market time!",
-"say": "It is night market time!"
 },
 {
 "id": "en_da11a30a561b",
@@ -20478,40 +18576,10 @@
 "say": "It is snowing."
 },
 {
-"id": "en_35e3e147cf67",
-"lang": "en",
-"text": "It is so big!",
-"say": "It is so big!"
-},
-{
-"id": "en_0cc1ca38b18e",
-"lang": "en",
-"text": "It is so shiny!",
-"say": "It is so shiny!"
-},
-{
 "id": "en_b4e55909b653",
 "lang": "en",
 "text": "It is sunny.",
 "say": "It is sunny."
-},
-{
-"id": "en_9e7abeb39625",
-"lang": "en",
-"text": "It is the Awana Skyway.",
-"say": "It is the Awana Skyway."
-},
-{
-"id": "en_ad7b6cf0acc2",
-"lang": "en",
-"text": "It smells so good!",
-"say": "It smells so good!"
-},
-{
-"id": "en_1d5f8255f8be",
-"lang": "en",
-"text": "It walks sideways!",
-"say": "It walks sideways!"
 },
 {
 "id": "en_4e1eeed1b128",
@@ -20524,12 +18592,6 @@
 "lang": "en",
 "text": "Its",
 "say": "Its"
-},
-{
-"id": "en_d7291085ba56",
-"lang": "en",
-"text": "Its name is Oyen.",
-"say": "Its name is Oyen."
 },
 {
 "id": "en_eda72602a063",
@@ -20724,12 +18786,6 @@
 "say": "Last"
 },
 {
-"id": "en_75415d047020",
-"lang": "en",
-"text": "Last, everyone has lunch.",
-"say": "Last, everyone has lunch."
-},
-{
 "id": "en_0eb249c30402",
 "lang": "en",
 "text": "Learn&Play",
@@ -20818,18 +18874,6 @@
 "lang": "en",
 "text": "Let's build a sandcastle!",
 "say": "Let's build a sandcastle!"
-},
-{
-"id": "en_ca6171691d30",
-"lang": "en",
-"text": "Let's eat!",
-"say": "Let's eat!"
-},
-{
-"id": "en_2fcdc325c00b",
-"lang": "en",
-"text": "Let's go into the jungle!",
-"say": "Let's go into the jungle!"
 },
 {
 "id": "en_4c1db88c6929",
@@ -21552,12 +19596,6 @@
 "say": "Look at the pictures. Match the sentence parts!"
 },
 {
-"id": "en_d7c1e97ff10a",
-"lang": "en",
-"text": "Look, a white screen!",
-"say": "Look, a white screen!"
-},
-{
 "id": "en_89a4598de0b2",
 "lang": "en",
 "text": "Lorry",
@@ -21774,12 +19812,6 @@
 "say": "Nee-naw! Here to help."
 },
 {
-"id": "en_585286f3f02e",
-"lang": "en",
-"text": "Nee-naw, nee-naw!",
-"say": "Nee-naw, nee-naw!"
-},
-{
 "id": "en_d8548b001da3",
 "lang": "en",
 "text": "Negaraku",
@@ -21912,18 +19944,6 @@
 "say": "Next Stop!"
 },
 {
-"id": "en_7a3a4de9495e",
-"lang": "en",
-"text": "Next is the theme park.",
-"say": "Next is the theme park."
-},
-{
-"id": "en_16dea18ec717",
-"lang": "en",
-"text": "Next morning, they play.",
-"say": "Next morning, they play."
-},
-{
 "id": "en_3c8d0844d6f2",
 "lang": "en",
 "text": "Nigeria",
@@ -21958,12 +19978,6 @@
 "lang": "en",
 "text": "Now",
 "say": "Now"
-},
-{
-"id": "en_54c34e010bae",
-"lang": "en",
-"text": "Now it is Raef's turn!",
-"say": "Now it is Ra-iif's turn!"
 },
 {
 "id": "en_3a26ea6951a2",
@@ -22050,12 +20064,6 @@
 "say": "Oyen"
 },
 {
-"id": "en_9f66d9c9e5d3",
-"lang": "en",
-"text": "Oyen likes it and purrs.",
-"say": "Oyen likes it and purrs."
-},
-{
 "id": "en_f75d21704265",
 "lang": "en",
 "text": "P",
@@ -22078,120 +20086,6 @@
 "lang": "en",
 "text": "Papa",
 "say": "Papa"
-},
-{
-"id": "en_00955b53a9bc",
-"lang": "en",
-"text": "Papa buys a blue balloon.",
-"say": "Papa buys a blue balloon."
-},
-{
-"id": "en_1ad273e365b7",
-"lang": "en",
-"text": "Papa buys coconut water.",
-"say": "Papa buys coconut water."
-},
-{
-"id": "en_9e59ceabd2bb",
-"lang": "en",
-"text": "Papa buys vegetables.",
-"say": "Papa buys vegetables."
-},
-{
-"id": "en_51fda1459baa",
-"lang": "en",
-"text": "Papa buys water spinach.",
-"say": "Papa buys water spinach."
-},
-{
-"id": "en_3608ccb8d254",
-"lang": "en",
-"text": "Papa carries him.",
-"say": "Papa carries him."
-},
-{
-"id": "en_0adc7c37d0d9",
-"lang": "en",
-"text": "Papa comes too.",
-"say": "Papa comes too."
-},
-{
-"id": "en_612def4c9677",
-"lang": "en",
-"text": "Papa fries the fish.",
-"say": "Papa fries the fish."
-},
-{
-"id": "en_c90f8de9fbfe",
-"lang": "en",
-"text": "Papa hangs a light.",
-"say": "Papa hangs a light."
-},
-{
-"id": "en_f19da3ecf855",
-"lang": "en",
-"text": "Papa has a big scooter.",
-"say": "Papa has a big scooter."
-},
-{
-"id": "en_dbb15af6fc9c",
-"lang": "en",
-"text": "Papa holds Raef.",
-"say": "Papa holds Ra-iif."
-},
-{
-"id": "en_a7118b62ed55",
-"lang": "en",
-"text": "Papa lights a campfire.",
-"say": "Papa lights a campfire."
-},
-{
-"id": "en_251ea185eb2e",
-"lang": "en",
-"text": "Papa makes way.",
-"say": "Papa makes way."
-},
-{
-"id": "en_b3db1fee9acc",
-"lang": "en",
-"text": "Papa opens an umbrella.",
-"say": "Papa opens an umbrella."
-},
-{
-"id": "en_31043ccf2233",
-"lang": "en",
-"text": "Papa picks some mackerel.",
-"say": "Papa picks some mackerel."
-},
-{
-"id": "en_447c4de0c703",
-"lang": "en",
-"text": "Papa puts on his armbands.",
-"say": "Papa puts on his armbands."
-},
-{
-"id": "en_fbce00aa7cf4",
-"lang": "en",
-"text": "Papa says, \"Yes, just one.\"",
-"say": "Papa says, \"Yes, just one.\""
-},
-{
-"id": "en_0d4eaba05a9a",
-"lang": "en",
-"text": "Papa sets up a projector.",
-"say": "Papa sets up a projector."
-},
-{
-"id": "en_91884a5e5fda",
-"lang": "en",
-"text": "Papa sets up the table.",
-"say": "Papa sets up the table."
-},
-{
-"id": "en_8b3abe561797",
-"lang": "en",
-"text": "Papa stops.",
-"say": "Papa stops."
 },
 {
 "id": "en_7d3232406b83",
@@ -22482,12 +20376,6 @@
 "say": "Prawns"
 },
 {
-"id": "en_6c2c34dc7950",
-"lang": "en",
-"text": "Prawns have long whiskers!",
-"say": "Prawns have long whiskers!"
-},
-{
 "id": "en_f97dcd3d7b3b",
 "lang": "en",
 "text": "Press and hold to open",
@@ -22576,12 +20464,6 @@
 "lang": "en",
 "text": "Quick! It helps people who are hurt.",
 "say": "Quick! It helps people who are hurt."
-},
-{
-"id": "en_a240a1b8e38f",
-"lang": "en",
-"text": "Quick, into the tent!",
-"say": "Quick, into the tent!"
 },
 {
 "id": "en_c323ec62b7de",
@@ -22740,24 +20622,6 @@
 "say": "Ra-iif Visits His Cousins"
 },
 {
-"id": "en_463221f74287",
-"lang": "en",
-"text": "Raef and Papa drive.",
-"say": "Ra-iif and Papa drive."
-},
-{
-"id": "en_b7c7f8101e7a",
-"lang": "en",
-"text": "Raef and Papa go camping.",
-"say": "Ra-iif and Papa go camping."
-},
-{
-"id": "en_dd567a15e39c",
-"lang": "en",
-"text": "Raef and Papa stay dry.",
-"say": "Ra-iif and Papa stay dry."
-},
-{
 "id": "en_ba879d84b91b",
 "lang": "en",
 "text": "Raef at Camp Hutan",
@@ -22794,160 +20658,16 @@
 "say": "Ra-iif at the Wet Market"
 },
 {
-"id": "en_785500d34e56",
-"lang": "en",
-"text": "Raef blows bubbles.",
-"say": "Ra-iif blows bubbles."
-},
-{
-"id": "en_e9630b797152",
-"lang": "en",
-"text": "Raef brushes his teeth.",
-"say": "Ra-iif brushes his teeth."
-},
-{
 "id": "en_d0d230860596",
 "lang": "en",
 "text": "Raef can drive it himself!",
 "say": "Ra-iif can drive it himself!"
 },
 {
-"id": "en_e23f5028bb7b",
-"lang": "en",
-"text": "Raef carries the bag home.",
-"say": "Ra-iif carries the bag home."
-},
-{
-"id": "en_2130d73fc989",
-"lang": "en",
-"text": "Raef climbs the net.",
-"say": "Ra-iif climbs the net."
-},
-{
-"id": "en_442f6e057ade",
-"lang": "en",
-"text": "Raef dries with a towel.",
-"say": "Ra-iif dries with a towel."
-},
-{
-"id": "en_5871efbd50ce",
-"lang": "en",
-"text": "Raef drinks milk.",
-"say": "Ra-iif drinks milk."
-},
-{
-"id": "en_d306fd30e187",
-"lang": "en",
-"text": "Raef drinks sugarcane juice.",
-"say": "Ra-iif drinks sugarcane juice."
-},
-{
-"id": "en_cfffdaa54de8",
-"lang": "en",
-"text": "Raef drinks tea.",
-"say": "Ra-iif drinks tea."
-},
-{
-"id": "en_9b2abac6e4f4",
-"lang": "en",
-"text": "Raef eats a peanut pancake.",
-"say": "Ra-iif eats a peanut pancake."
-},
-{
-"id": "en_82f0daa5f580",
-"lang": "en",
-"text": "Raef eats bread.",
-"say": "Ra-iif eats bread."
-},
-{
-"id": "en_3137bfc379a5",
-"lang": "en",
-"text": "Raef eats it.",
-"say": "Ra-iif eats it."
-},
-{
-"id": "en_cfbe07f54da9",
-"lang": "en",
-"text": "Raef eats some snacks.",
-"say": "Ra-iif eats some snacks."
-},
-{
-"id": "en_fa96f8ed2410",
-"lang": "en",
-"text": "Raef feels like flying!",
-"say": "Ra-iif feels like flying!"
-},
-{
-"id": "en_0acaf77607f2",
-"lang": "en",
-"text": "Raef flies a kite.",
-"say": "Ra-iif flies a kite."
-},
-{
-"id": "en_c35cbb56554c",
-"lang": "en",
-"text": "Raef floats!",
-"say": "Ra-iif floats!"
-},
-{
-"id": "en_fed839c2247d",
-"lang": "en",
-"text": "Raef gets in slowly.",
-"say": "Ra-iif gets in slowly."
-},
-{
-"id": "en_19b6002b5520",
-"lang": "en",
-"text": "Raef gets out of bed.",
-"say": "Ra-iif gets out of bed."
-},
-{
-"id": "en_87be033a7f55",
-"lang": "en",
-"text": "Raef goes down the slide.",
-"say": "Ra-iif goes down the slide."
-},
-{
-"id": "en_1f3a1e3f9d8c",
-"lang": "en",
-"text": "Raef goes home happy.",
-"say": "Ra-iif goes home happy."
-},
-{
-"id": "en_2c4ce6ee2394",
-"lang": "en",
-"text": "Raef goes home.",
-"say": "Ra-iif goes home."
-},
-{
-"id": "en_3ae6f1bfe35a",
-"lang": "en",
-"text": "Raef goes into class.",
-"say": "Ra-iif goes into class."
-},
-{
-"id": "en_2948917c839a",
-"lang": "en",
-"text": "Raef goes to Camp Hutan!",
-"say": "Ra-iif goes to Camp Hutan!"
-},
-{
-"id": "en_0fab44e1b61c",
-"lang": "en",
-"text": "Raef goes to the beach.",
-"say": "Ra-iif goes to the beach."
-},
-{
 "id": "en_a9c48dcdfab8",
 "lang": "en",
 "text": "Raef goes to the beach. He sees a crab. The crab is red.",
 "say": "Ra-iif goes to the beach. He sees a crab. The crab is red."
-},
-{
-"id": "en_8671bfc32758",
-"lang": "en",
-"text": "Raef goes to the pool.",
-"say": "Ra-iif goes to the pool."
 },
 {
 "id": "en_3c3cc3439486",
@@ -23016,88 +20736,10 @@
 "say": "Ra-iif has five ringgit. He buys bread. How much is left"
 },
 {
-"id": "en_0f1906372fc6",
-"lang": "en",
-"text": "Raef has a drink.",
-"say": "Ra-iif has a drink."
-},
-{
 "id": "en_06af109fe12c",
 "lang": "en",
 "text": "Raef has every gift!",
 "say": "Ra-iif has every gift!"
-},
-{
-"id": "en_0c73b0e8d4b1",
-"lang": "en",
-"text": "Raef helps Papa pay.",
-"say": "Ra-iif helps Papa pay."
-},
-{
-"id": "en_75f013f58532",
-"lang": "en",
-"text": "Raef holds Papa's hand.",
-"say": "Ra-iif holds Papa's hand."
-},
-{
-"id": "en_6ef253764d68",
-"lang": "en",
-"text": "Raef holds the pole.",
-"say": "Ra-iif holds the pole."
-},
-{
-"id": "en_9cbf1f50d9eb",
-"lang": "en",
-"text": "Raef is brave!",
-"say": "Ra-iif is brave!"
-},
-{
-"id": "en_938f9f062c13",
-"lang": "en",
-"text": "Raef is here!",
-"say": "Ra-iif is here!"
-},
-{
-"id": "en_5b410f1a7e7f",
-"lang": "en",
-"text": "Raef is hungry.",
-"say": "Ra-iif is hungry."
-},
-{
-"id": "en_fef615aec670",
-"lang": "en",
-"text": "Raef is sleepy.",
-"say": "Ra-iif is sleepy."
-},
-{
-"id": "en_e9c53a7969c9",
-"lang": "en",
-"text": "Raef is tired but happy!",
-"say": "Ra-iif is tired but happy!"
-},
-{
-"id": "en_83ff16b237e5",
-"lang": "en",
-"text": "Raef is tired.",
-"say": "Ra-iif is tired."
-},
-{
-"id": "en_8d68d807941c",
-"lang": "en",
-"text": "Raef jumps!",
-"say": "Ra-iif jumps!"
-},
-{
-"id": "en_aa06ec2788e9",
-"lang": "en",
-"text": "Raef kicks his legs.",
-"say": "Ra-iif kicks his legs."
-},
-{
-"id": "en_4fd7158aaa83",
-"lang": "en",
-"text": "Raef kicks the ball.",
-"say": "Ra-iif kicks the ball."
 },
 {
 "id": "en_c7d434b503b2",
@@ -23106,220 +20748,16 @@
 "say": "Ra-iif lives in Johor. Which country is across the bridge"
 },
 {
-"id": "en_48964c154103",
-"lang": "en",
-"text": "Raef looks at the sky.",
-"say": "Ra-iif looks at the sky."
-},
-{
-"id": "en_21f4da5d41a2",
-"lang": "en",
-"text": "Raef looks out the window.",
-"say": "Ra-iif looks out the window."
-},
-{
-"id": "en_824c0c32c91e",
-"lang": "en",
-"text": "Raef makes a sandcastle.",
-"say": "Ra-iif makes a sandcastle."
-},
-{
-"id": "en_320933583a6b",
-"lang": "en",
-"text": "Raef picks red strawberries.",
-"say": "Ra-iif picks red strawberries."
-},
-{
-"id": "en_65d9a9230579",
-"lang": "en",
-"text": "Raef picks up seashells.",
-"say": "Ra-iif picks up seashells."
-},
-{
-"id": "en_55d12bbae303",
-"lang": "en",
-"text": "Raef plays ball.",
-"say": "Ra-iif plays ball."
-},
-{
-"id": "en_fc6836c56467",
-"lang": "en",
-"text": "Raef plays in the water.",
-"say": "Ra-iif plays in the water."
-},
-{
-"id": "en_87748794c39e",
-"lang": "en",
-"text": "Raef plays on the swing.",
-"say": "Ra-iif plays on the swing."
-},
-{
-"id": "en_f1d1a83bf7e3",
-"lang": "en",
-"text": "Raef pushes the trolley.",
-"say": "Ra-iif pushes the trolley."
-},
-{
-"id": "en_140841901794",
-"lang": "en",
-"text": "Raef puts on his helmet.",
-"say": "Ra-iif puts on his helmet."
-},
-{
-"id": "en_b03c78ff5cf1",
-"lang": "en",
-"text": "Raef puts on his swimsuit.",
-"say": "Ra-iif puts on his swimsuit."
-},
-{
-"id": "en_34a1f0882d1b",
-"lang": "en",
-"text": "Raef reads a book.",
-"say": "Ra-iif reads a book."
-},
-{
-"id": "en_927feb58001d",
-"lang": "en",
-"text": "Raef rides a little train.",
-"say": "Ra-iif rides a little train."
-},
-{
-"id": "en_e86f2d90465e",
-"lang": "en",
-"text": "Raef rides to school.",
-"say": "Ra-iif rides to school."
-},
-{
-"id": "en_2606085773e8",
-"lang": "en",
-"text": "Raef sees a butterfly.",
-"say": "Ra-iif sees a butterfly."
-},
-{
-"id": "en_33e38e2e2726",
-"lang": "en",
-"text": "Raef sees a little crab.",
-"say": "Ra-iif sees a little crab."
-},
-{
-"id": "en_21a5a2599243",
-"lang": "en",
-"text": "Raef sees a police car.",
-"say": "Ra-iif sees a police car."
-},
-{
-"id": "en_2ef10a4fbea8",
-"lang": "en",
-"text": "Raef sees big balloons.",
-"say": "Ra-iif sees big balloons."
-},
-{
-"id": "en_6ef04f31d241",
-"lang": "en",
-"text": "Raef sees the green forest.",
-"say": "Ra-iif sees the green forest."
-},
-{
-"id": "en_059097f1045e",
-"lang": "en",
-"text": "Raef shows his fish.",
-"say": "Ra-iif shows his fish."
-},
-{
-"id": "en_a38b5f0ea8a2",
-"lang": "en",
-"text": "Raef sings in the car.",
-"say": "Ra-iif sings in the car."
-},
-{
-"id": "en_d4c75e6042b8",
-"lang": "en",
-"text": "Raef sits at the back.",
-"say": "Ra-iif sits at the back."
-},
-{
-"id": "en_73771ee32fc0",
-"lang": "en",
-"text": "Raef sits far away.",
-"say": "Ra-iif sits far away."
-},
-{
-"id": "en_f94521008252",
-"lang": "en",
-"text": "Raef sits on the bike.",
-"say": "Ra-iif sits on the bike."
-},
-{
-"id": "en_66a9ceaf8fb7",
-"lang": "en",
-"text": "Raef sleeps next to Oyen.",
-"say": "Ra-iif sleeps next to Oyen."
-},
-{
 "id": "en_19581a1f6b03",
 "lang": "en",
 "text": "Raef spent the crossed-out notes. How much is left",
 "say": "Ra-iif spent the crossed-out notes. How much is left"
 },
 {
-"id": "en_8ddaca4ee75e",
-"lang": "en",
-"text": "Raef strokes Oyen gently.",
-"say": "Ra-iif strokes Oyen gently."
-},
-{
-"id": "en_b34f1ddbcf8d",
-"lang": "en",
-"text": "Raef takes milk.",
-"say": "Ra-iif takes milk."
-},
-{
-"id": "en_e43b09bb941a",
-"lang": "en",
-"text": "Raef takes red apples.",
-"say": "Ra-iif takes red apples."
-},
-{
 "id": "en_e3cf11e04767",
 "lang": "en",
 "text": "Raef the kind little hero.",
 "say": "Ra-iif the kind little hero."
-},
-{
-"id": "en_7986af39158c",
-"lang": "en",
-"text": "Raef visits the supermarket.",
-"say": "Ra-iif visits the supermarket."
-},
-{
-"id": "en_da5444837bde",
-"lang": "en",
-"text": "Raef walks slowly.",
-"say": "Ra-iif walks slowly."
-},
-{
-"id": "en_31902efedc18",
-"lang": "en",
-"text": "Raef walks to the park.",
-"say": "Ra-iif walks to the park."
-},
-{
-"id": "en_d3d5a2007e3f",
-"lang": "en",
-"text": "Raef waves.",
-"say": "Ra-iif waves."
-},
-{
-"id": "en_648a583b1d74",
-"lang": "en",
-"text": "Raef wears a jacket.",
-"say": "Ra-iif wears a jacket."
-},
-{
-"id": "en_3e53fe717164",
-"lang": "en",
-"text": "Raef wears his dino bag.",
-"say": "Ra-iif wears his dino bag."
 },
 {
 "id": "en_30c1d97befe9",
@@ -23332,24 +20770,6 @@
 "lang": "en",
 "text": "Raef's Motorbike Ride",
 "say": "Ra-iif's Motorbike Ride"
-},
-{
-"id": "en_6591cc2a606f",
-"lang": "en",
-"text": "Raef's cousins live here.",
-"say": "Ra-iif's cousins live here."
-},
-{
-"id": "en_463aa0551904",
-"lang": "en",
-"text": "Raef's friend acts hurt.",
-"say": "Ra-iif's friend acts hurt."
-},
-{
-"id": "en_9c0739e8f833",
-"lang": "en",
-"text": "Raef's hands get warm.",
-"say": "Ra-iif's hands get warm."
 },
 {
 "id": "en_1b3597cf5fc1",
@@ -23688,12 +21108,6 @@
 "say": "She"
 },
 {
-"id": "en_95efbf454810",
-"lang": "en",
-"text": "She hugs and kisses Raef.",
-"say": "She hugs and kisses Ra-iif."
-},
-{
 "id": "en_5112089de013",
 "lang": "en",
 "text": "She reads a book.",
@@ -23796,18 +21210,6 @@
 "say": "So cool! No more sun in his eyes."
 },
 {
-"id": "en_be51f78cbfab",
-"lang": "en",
-"text": "So many stars!",
-"say": "So many stars!"
-},
-{
-"id": "en_f25e68db93e6",
-"lang": "en",
-"text": "So sweet!",
-"say": "So sweet!"
-},
-{
 "id": "en_2ab079c37654",
 "lang": "en",
 "text": "Sofa",
@@ -23818,12 +21220,6 @@
 "lang": "en",
 "text": "Some",
 "say": "Some"
-},
-{
-"id": "en_bc887fb8797d",
-"lang": "en",
-"text": "Some are big, some small.",
-"say": "Some are big, some small."
 },
 {
 "id": "en_8624919e86f5",
@@ -23868,12 +21264,6 @@
 "say": "Sparks"
 },
 {
-"id": "en_8294376460a1",
-"lang": "en",
-"text": "Sparks fly out!",
-"say": "Sparks fly out!"
-},
-{
 "id": "en_362029cc254e",
 "lang": "en",
 "text": "Spell the Malay word, syllable by syllable!",
@@ -23902,12 +21292,6 @@
 "lang": "en",
 "text": "Splash",
 "say": "Splash"
-},
-{
-"id": "en_62ef6c122d94",
-"lang": "en",
-"text": "Splash, splash, splash!",
-"say": "Splash, splash, splash!"
 },
 {
 "id": "en_064a690dc049",
@@ -23992,12 +21376,6 @@
 "lang": "en",
 "text": "Suddenly",
 "say": "Suddenly"
-},
-{
-"id": "en_7465edcb1e63",
-"lang": "en",
-"text": "Suddenly, heavy rain falls!",
-"say": "Suddenly, heavy rain falls!"
 },
 {
 "id": "en_41ce66baa559",
@@ -24492,12 +21870,6 @@
 "say": "Tap the turn button!"
 },
 {
-"id": "en_cac45a918d1c",
-"lang": "en",
-"text": "Tap, tap, goes the rain.",
-"say": "Tap, tap, goes the rain."
-},
-{
 "id": "en_02e37e51afc4",
 "lang": "en",
 "text": "Taxi",
@@ -24546,28 +21918,10 @@
 "say": "Thank"
 },
 {
-"id": "en_ca59fe8a3e9f",
-"lang": "en",
-"text": "Thank you, Raef!",
-"say": "Thank you, Ra-iif!"
-},
-{
 "id": "en_1692002f8339",
 "lang": "en",
 "text": "That",
 "say": "That"
-},
-{
-"id": "en_2ecc0cad1359",
-"lang": "en",
-"text": "That is Raef's school.",
-"say": "That is Ra-iif's school."
-},
-{
-"id": "en_f4de1fbcf292",
-"lang": "en",
-"text": "That is a squid.",
-"say": "That is a squid."
 },
 {
 "id": "en_e19654c95e83",
@@ -24678,12 +22032,6 @@
 "say": "The beach"
 },
 {
-"id": "en_264a3dc93770",
-"lang": "en",
-"text": "The bell rings.",
-"say": "The bell rings."
-},
-{
 "id": "en_d899c1eaf583",
 "lang": "en",
 "text": "The bird",
@@ -24736,12 +22084,6 @@
 "lang": "en",
 "text": "The butterfly",
 "say": "The butterfly"
-},
-{
-"id": "en_344d06bf3128",
-"lang": "en",
-"text": "The cable car goes down.",
-"say": "The cable car goes down."
 },
 {
 "id": "en_435ba82ada11",
@@ -24882,18 +22224,6 @@
 "say": "The fish is ."
 },
 {
-"id": "en_f13c8cd1e3f5",
-"lang": "en",
-"text": "The fish is yummy!",
-"say": "The fish is yummy!"
-},
-{
-"id": "en_a82541baa2fb",
-"lang": "en",
-"text": "The floor is slippery.",
-"say": "The floor is slippery."
-},
-{
 "id": "en_b3c37a4397e8",
 "lang": "en",
 "text": "The frog",
@@ -24960,34 +22290,10 @@
 "say": "The ice is hot."
 },
 {
-"id": "en_db9c3a792dab",
-"lang": "en",
-"text": "The jungle is green.",
-"say": "The jungle is green."
-},
-{
-"id": "en_c478ef2846c3",
-"lang": "en",
-"text": "The kite flies high!",
-"say": "The kite flies high!"
-},
-{
 "id": "en_887ede823962",
 "lang": "en",
 "text": "The kite is  .",
 "say": "The kite is ."
-},
-{
-"id": "en_97fff21b583e",
-"lang": "en",
-"text": "The light is green, go!",
-"say": "The light is green, go!"
-},
-{
-"id": "en_d583c1411ec5",
-"lang": "en",
-"text": "The light is red.",
-"say": "The light is red."
 },
 {
 "id": "en_69859016b82e",
@@ -25032,22 +22338,10 @@
 "say": "The plane is in the sky."
 },
 {
-"id": "en_47c3b5edce64",
-"lang": "en",
-"text": "The rain stops.",
-"say": "The rain stops."
-},
-{
 "id": "en_15882547fa06",
 "lang": "en",
 "text": "The rainbow",
 "say": "The rainbow"
-},
-{
-"id": "en_6a1318633810",
-"lang": "en",
-"text": "The road winds around.",
-"say": "The road winds around."
 },
 {
 "id": "en_02ff5c6bd04c",
@@ -25062,24 +22356,6 @@
 "say": "The runner"
 },
 {
-"id": "en_a09438391555",
-"lang": "en",
-"text": "The sand is so soft.",
-"say": "The sand is so soft."
-},
-{
-"id": "en_e36d3e7f04ad",
-"lang": "en",
-"text": "The sandcastle falls down!",
-"say": "The sandcastle falls down!"
-},
-{
-"id": "en_a770def396e7",
-"lang": "en",
-"text": "The satay smells so good!",
-"say": "The satay smells so good!"
-},
-{
 "id": "en_1ed05989626c",
 "lang": "en",
 "text": "The school",
@@ -25090,12 +22366,6 @@
 "lang": "en",
 "text": "The school bus",
 "say": "The school bus"
-},
-{
-"id": "en_55df8e113f27",
-"lang": "en",
-"text": "The school holidays are here!",
-"say": "The school holidays are here!"
 },
 {
 "id": "en_e46dd4710279",
@@ -25128,12 +22398,6 @@
 "say": "The slide"
 },
 {
-"id": "en_7ec3ddec80b6",
-"lang": "en",
-"text": "The sun goes down.",
-"say": "The sun goes down."
-},
-{
 "id": "en_3c3945ecf29d",
 "lang": "en",
 "text": "The sun is  .",
@@ -25152,52 +22416,16 @@
 "say": "The sun is hot."
 },
 {
-"id": "en_3cb8e4c0a211",
-"lang": "en",
-"text": "The sun is out.",
-"say": "The sun is out."
-},
-{
 "id": "en_a6720287d116",
 "lang": "en",
 "text": "The swing",
 "say": "The swing"
 },
 {
-"id": "en_77a12466a0ba",
-"lang": "en",
-"text": "The tent is a triangle!",
-"say": "The tent is a triangle!"
-},
-{
 "id": "en_c60e0efc00ca",
 "lang": "en",
 "text": "The train",
 "say": "The train"
-},
-{
-"id": "en_9be3ab9aa75d",
-"lang": "en",
-"text": "The trainer cuts a root.",
-"say": "The trainer cuts a root."
-},
-{
-"id": "en_15f74264b9d9",
-"lang": "en",
-"text": "The trainer makes a fire.",
-"say": "The trainer makes a fire."
-},
-{
-"id": "en_e6943d1031a2",
-"lang": "en",
-"text": "The uncle weighs the fish.",
-"say": "The uncle weighs the fish."
-},
-{
-"id": "en_b8c1dd47cd2d",
-"lang": "en",
-"text": "The water is cold!",
-"say": "The water is cold!"
 },
 {
 "id": "en_f77ee408c462",
@@ -25212,58 +22440,10 @@
 "say": "Then"
 },
 {
-"id": "en_217a9e74ad56",
-"lang": "en",
-"text": "Then he eats breakfast.",
-"say": "Then he eats breakfast."
-},
-{
-"id": "en_b19cbaddb16f",
-"lang": "en",
-"text": "Then they go swimming.",
-"say": "Then they go swimming."
-},
-{
-"id": "en_a302b81b2ab1",
-"lang": "en",
-"text": "Then they ride a trishaw.",
-"say": "Then they ride a trishaw."
-},
-{
 "id": "en_b7cf0ba4ca37",
 "lang": "en",
 "text": "There",
 "say": "There"
-},
-{
-"id": "en_28017b604c7d",
-"lang": "en",
-"text": "There are many lights.",
-"say": "There are many lights."
-},
-{
-"id": "en_a2cb0f692485",
-"lang": "en",
-"text": "There are many stalls too.",
-"say": "There are many stalls too."
-},
-{
-"id": "en_bb898bd58100",
-"lang": "en",
-"text": "There are prawn fritters too.",
-"say": "There are prawn fritters too."
-},
-{
-"id": "en_8f9865c2f9b8",
-"lang": "en",
-"text": "There is a waterfall here.",
-"say": "There is a waterfall here."
-},
-{
-"id": "en_66e009413887",
-"lang": "en",
-"text": "There is white fog outside.",
-"say": "There is white fog outside."
 },
 {
 "id": "en_c56fb1b507a2",
@@ -25272,196 +22452,10 @@
 "say": "These"
 },
 {
-"id": "en_b55083cb48e9",
-"lang": "en",
-"text": "These are prawns.",
-"say": "These are prawns."
-},
-{
 "id": "en_8797cc94f5f6",
 "lang": "en",
 "text": "They",
 "say": "They"
-},
-{
-"id": "en_e2d166c4935e",
-"lang": "en",
-"text": "They build a leaf tent.",
-"say": "They build a leaf tent."
-},
-{
-"id": "en_6497715bbc1e",
-"lang": "en",
-"text": "They carry Raef!",
-"say": "They carry Ra-iif!"
-},
-{
-"id": "en_b94605d903b6",
-"lang": "en",
-"text": "They catch fish together.",
-"say": "They catch fish together."
-},
-{
-"id": "en_85290d91d801",
-"lang": "en",
-"text": "They catch twelve fish!",
-"say": "They catch twelve fish!"
-},
-{
-"id": "en_88640e99f4e2",
-"lang": "en",
-"text": "They cook sausages and corn.",
-"say": "They cook sausages and corn."
-},
-{
-"id": "en_2c998882af60",
-"lang": "en",
-"text": "They cook the fish.",
-"say": "They cook the fish."
-},
-{
-"id": "en_d90e7e07ab1f",
-"lang": "en",
-"text": "They cross a stream.",
-"say": "They cross a stream."
-},
-{
-"id": "en_21e9564b1bfb",
-"lang": "en",
-"text": "They drink hot chocolate.",
-"say": "They drink hot chocolate."
-},
-{
-"id": "en_d44b32c5b3c4",
-"lang": "en",
-"text": "They get home.",
-"say": "They get home."
-},
-{
-"id": "en_6f8401393309",
-"lang": "en",
-"text": "They go back to camp.",
-"say": "They go back to camp."
-},
-{
-"id": "en_45c40f13b91d",
-"lang": "en",
-"text": "They go home.",
-"say": "They go home."
-},
-{
-"id": "en_0d36270393cc",
-"lang": "en",
-"text": "They go to Cyberjaya.",
-"say": "They go to Cyberjaya."
-},
-{
-"id": "en_5bd0b50137a0",
-"lang": "en",
-"text": "They go to Genting Highlands.",
-"say": "They go to Genting Highlands."
-},
-{
-"id": "en_79ff2236615d",
-"lang": "en",
-"text": "They go to Grandma's house.",
-"say": "They go to Grandma's house."
-},
-{
-"id": "en_6707f8c0a0d8",
-"lang": "en",
-"text": "They go to the playground.",
-"say": "They go to the playground."
-},
-{
-"id": "en_a57d88cc290c",
-"lang": "en",
-"text": "They play tag.",
-"say": "They play tag."
-},
-{
-"id": "en_8c76a862ec23",
-"lang": "en",
-"text": "They put up the tent.",
-"say": "They put up the tent."
-},
-{
-"id": "en_e31ec922eb4c",
-"lang": "en",
-"text": "They ride the cable car.",
-"say": "They ride the cable car."
-},
-{
-"id": "en_0c367c85feee",
-"lang": "en",
-"text": "They sing Negaraku.",
-"say": "They sing Negaraku."
-},
-{
-"id": "en_fa84c9f47738",
-"lang": "en",
-"text": "They stand tall.",
-"say": "They stand tall."
-},
-{
-"id": "en_0d5350dcb45d",
-"lang": "en",
-"text": "They take the lift.",
-"say": "They take the lift."
-},
-{
-"id": "en_ef4f9d5dc74c",
-"lang": "en",
-"text": "They use bamboo leaves.",
-"say": "They use bamboo leaves."
-},
-{
-"id": "en_8985fdbb2b4d",
-"lang": "en",
-"text": "They use sticks and cloth.",
-"say": "They use sticks and cloth."
-},
-{
-"id": "en_bfe010f992ee",
-"lang": "en",
-"text": "They visit a strawberry farm.",
-"say": "They visit a strawberry farm."
-},
-{
-"id": "en_10a84e9c2e39",
-"lang": "en",
-"text": "They visit the wet market.",
-"say": "They visit the wet market."
-},
-{
-"id": "en_8546cdaca472",
-"lang": "en",
-"text": "They wait in line.",
-"say": "They wait in line."
-},
-{
-"id": "en_13cbc0c1be44",
-"lang": "en",
-"text": "They walk for fifteen minutes.",
-"say": "They walk for fifteen minutes."
-},
-{
-"id": "en_68cb5171ee4d",
-"lang": "en",
-"text": "They walk in the stream.",
-"say": "They walk in the stream."
-},
-{
-"id": "en_0bc19439230a",
-"lang": "en",
-"text": "They watch a movie!",
-"say": "They watch a movie!"
-},
-{
-"id": "en_7d5211a870eb",
-"lang": "en",
-"text": "They wrap his leg.",
-"say": "They wrap his leg."
 },
 {
 "id": "en_554ad30b54d5",
@@ -25474,12 +22468,6 @@
 "lang": "en",
 "text": "This cap keeps the sun off Raef.",
 "say": "This cap keeps the sun off Ra-iif."
-},
-{
-"id": "en_53dcde39fb37",
-"lang": "en",
-"text": "This is Lakefront Apartments.",
-"say": "This is Lakefront Apartments."
 },
 {
 "id": "en_566a9f110e98",
@@ -25590,18 +22578,6 @@
 "say": "This is an egg."
 },
 {
-"id": "en_b9470f7fd0c1",
-"lang": "en",
-"text": "This is the waterfall.",
-"say": "This is the waterfall."
-},
-{
-"id": "en_ecf6a3a9a285",
-"lang": "en",
-"text": "This pond is muddy.",
-"say": "This pond is muddy."
-},
-{
 "id": "en_ecedf67adb32",
 "lang": "en",
 "text": "This watch tells Raef the time.",
@@ -25660,12 +22636,6 @@
 "lang": "en",
 "text": "Today is Nina's birthday. She has a big cake. She has five balloons.",
 "say": "Today is Nina's birthday. She has a big cake. She has five balloons."
-},
-{
-"id": "en_cc3bd15d3890",
-"lang": "en",
-"text": "Today is a holiday.",
-"say": "Today is a holiday."
 },
 {
 "id": "en_5206f84b820b",
@@ -25836,12 +22806,6 @@
 "say": "Up"
 },
 {
-"id": "en_14e66d10f0d1",
-"lang": "en",
-"text": "Up, up high!",
-"say": "Up, up high!"
-},
-{
 "id": "en_110319bb6468",
 "lang": "en",
 "text": "Uranus",
@@ -25896,12 +22860,6 @@
 "say": "Vroom! The fastest car."
 },
 {
-"id": "en_2ff6425df7f6",
-"lang": "en",
-"text": "Vroom, the wind blows!",
-"say": "Vroom, the wind blows!"
-},
-{
 "id": "en_51994248ffba",
 "lang": "en",
 "text": "W",
@@ -25924,12 +22882,6 @@
 "lang": "en",
 "text": "Water Bottle",
 "say": "Water Bottle"
-},
-{
-"id": "en_b4a9b853e315",
-"lang": "en",
-"text": "Water drips out!",
-"say": "Water drips out!"
 },
 {
 "id": "en_d56e84b3fca2",
@@ -26304,12 +23256,6 @@
 "say": "What fruit did Ra-iif take"
 },
 {
-"id": "en_d89008d328b7",
-"lang": "en",
-"text": "What fun!",
-"say": "What fun!"
-},
-{
 "id": "en_ce3059edd2ce",
 "lang": "en",
 "text": "What has long whiskers",
@@ -26386,12 +23332,6 @@
 "lang": "en",
 "text": "Wheee",
 "say": "Wheee"
-},
-{
-"id": "en_531dc3b27a96",
-"lang": "en",
-"text": "Wheee!",
-"say": "Wheee!"
 },
 {
 "id": "en_1edee1aac381",
@@ -27466,12 +24406,6 @@
 "lang": "en",
 "text": "Yummy food for school.",
 "say": "Yummy food for school."
-},
-{
-"id": "en_d5cb3fda2498",
-"lang": "en",
-"text": "Yummy!",
-"say": "Yummy!"
 },
 {
 "id": "en_12a76183d816",
@@ -31504,5 +28438,6921 @@
 "lang": "en",
 "text": "🎁  Gifts for this place are coming!",
 "say": "🎁 Gifts for this place are coming!"
+},
+{
+"id": "msc_86d9441ec0b5",
+"lang": "ms",
+"text": "\"Boleh,",
+"say": "Boleh,",
+"kind": "chunk"
+},
+{
+"id": "msc_22716b68b4c1",
+"lang": "ms",
+"text": "\"Bye-bye,",
+"say": "Bye-bye,",
+"kind": "chunk"
+},
+{
+"id": "msc_89f1bf94b415",
+"lang": "ms",
+"text": "\"Jom",
+"say": "Jom,",
+"kind": "chunk"
+},
+{
+"id": "msc_4a6e9f4cc742",
+"lang": "ms",
+"text": "\"Meow,",
+"say": "Meow,",
+"kind": "chunk"
+},
+{
+"id": "msc_b05aed6f77b1",
+"lang": "ms",
+"text": "\"Nanti",
+"say": "Nanti,",
+"kind": "chunk"
+},
+{
+"id": "msc_b98b7935d532",
+"lang": "ms",
+"text": "\"Papa,",
+"say": "Papa,",
+"kind": "chunk"
+},
+{
+"id": "msc_693b8c2ef1b0",
+"lang": "ms",
+"text": "\"Satu",
+"say": "Satu,",
+"kind": "chunk"
+},
+{
+"id": "msc_f0f706595181",
+"lang": "ms",
+"text": "\"Selamat",
+"say": "Selamat,",
+"kind": "chunk"
+},
+{
+"id": "msc_3d6300364b1d",
+"lang": "ms",
+"text": "\"Terima",
+"say": "Terima,",
+"kind": "chunk"
+},
+{
+"id": "msc_78cd14aebe65",
+"lang": "ms",
+"text": "Ada",
+"say": "Ada,",
+"kind": "chunk"
+},
+{
+"id": "msc_9d3abf7a2cea",
+"lang": "ms",
+"text": "Air",
+"say": "Air,",
+"kind": "chunk"
+},
+{
+"id": "msc_0866ff91fcf5",
+"lang": "ms",
+"text": "Airnya",
+"say": "Airnya,",
+"kind": "chunk"
+},
+{
+"id": "msc_acd67db8e5e3",
+"lang": "ms",
+"text": "Akhirnya,",
+"say": "Akhirnya,",
+"kind": "chunk"
+},
+{
+"id": "msc_ffccac3fc537",
+"lang": "ms",
+"text": "Ambulans",
+"say": "Ambulans,",
+"kind": "chunk"
+},
+{
+"id": "msc_c9decf53fed8",
+"lang": "ms",
+"text": "Atuk",
+"say": "Atuk,",
+"kind": "chunk"
+},
+{
+"id": "msc_bdfb179e46b9",
+"lang": "ms",
+"text": "Awana Skyway.",
+"say": "Awana Skyway.",
+"kind": "chunk"
+},
+{
+"id": "msc_68cdd3128b5f",
+"lang": "ms",
+"text": "Banyaknya",
+"say": "Banyaknya,",
+"kind": "chunk"
+},
+{
+"id": "msc_1643783e7e80",
+"lang": "ms",
+"text": "Bau",
+"say": "Bau,",
+"kind": "chunk"
+},
+{
+"id": "msc_5a55f067b673",
+"lang": "ms",
+"text": "Baunya",
+"say": "Baunya,",
+"kind": "chunk"
+},
+{
+"id": "msc_2421bd41d741",
+"lang": "ms",
+"text": "Beca itu",
+"say": "Beca itu,",
+"kind": "chunk"
+},
+{
+"id": "msc_29c449591117",
+"lang": "ms",
+"text": "Besarnya!",
+"say": "Besarnya!",
+"kind": "chunk"
+},
+{
+"id": "msc_a4135679cbc9",
+"lang": "ms",
+"text": "Blub,",
+"say": "Blub,",
+"kind": "chunk"
+},
+{
+"id": "msc_9587947191f0",
+"lang": "ms",
+"text": "Cantiknya!",
+"say": "Cantiknya!",
+"kind": "chunk"
+},
+{
+"id": "msc_a39f4137af0c",
+"lang": "ms",
+"text": "Cepat,",
+"say": "Cepat,",
+"kind": "chunk"
+},
+{
+"id": "msc_dec8b37f36d5",
+"lang": "ms",
+"text": "Chuk,",
+"say": "Chuk,",
+"kind": "chunk"
+},
+{
+"id": "msc_0ad03f2153ad",
+"lang": "ms",
+"text": "Cuaca",
+"say": "Cuaca,",
+"kind": "chunk"
+},
+{
+"id": "msc_d43ae1303a60",
+"lang": "ms",
+"text": "Cuti",
+"say": "Cuti,",
+"kind": "chunk"
+},
+{
+"id": "msc_d4f4e5606ffa",
+"lang": "ms",
+"text": "Dapat",
+"say": "Dapat,",
+"kind": "chunk"
+},
+{
+"id": "msc_e34192c3e95a",
+"lang": "ms",
+"text": "Di luar",
+"say": "Di luar,",
+"kind": "chunk"
+},
+{
+"id": "msc_4625eb604267",
+"lang": "ms",
+"text": "Dia",
+"say": "Dia,",
+"kind": "chunk"
+},
+{
+"id": "msc_8f7536997cfc",
+"lang": "ms",
+"text": "Genting",
+"say": "Genting,",
+"kind": "chunk"
+},
+{
+"id": "msc_241acb23c6c1",
+"lang": "ms",
+"text": "Genting!\"",
+"say": "Genting!",
+"kind": "chunk"
+},
+{
+"id": "msc_8eb55cd73d45",
+"lang": "ms",
+"text": "Gigi",
+"say": "Gigi,",
+"kind": "chunk"
+},
+{
+"id": "msc_009acdea8a36",
+"lang": "ms",
+"text": "Gol!",
+"say": "Gol!",
+"kind": "chunk"
+},
+{
+"id": "msc_f5f074edbaad",
+"lang": "ms",
+"text": "Hari",
+"say": "Hari,",
+"kind": "chunk"
+},
+{
+"id": "msc_dce875f397cd",
+"lang": "ms",
+"text": "Hari ini",
+"say": "Hari ini,",
+"kind": "chunk"
+},
+{
+"id": "msc_879981bc18e1",
+"lang": "ms",
+"text": "Hujan",
+"say": "Hujan,",
+"kind": "chunk"
+},
+{
+"id": "msc_4174b8e6b825",
+"lang": "ms",
+"text": "Hutannya",
+"say": "Hutannya,",
+"kind": "chunk"
+},
+{
+"id": "msc_3d324d6ba1d9",
+"lang": "ms",
+"text": "Ia",
+"say": "Ia,",
+"kind": "chunk"
+},
+{
+"id": "msc_4476e038783c",
+"lang": "ms",
+"text": "Ikannya",
+"say": "Ikannya,",
+"kind": "chunk"
+},
+{
+"id": "msc_8fb6606c35d5",
+"lang": "ms",
+"text": "Ini",
+"say": "Ini,",
+"kind": "chunk"
+},
+{
+"id": "msc_055487b81447",
+"lang": "ms",
+"text": "Istana",
+"say": "Istana,",
+"kind": "chunk"
+},
+{
+"id": "msc_e90b8ae21db5",
+"lang": "ms",
+"text": "Itu",
+"say": "Itu,",
+"kind": "chunk"
+},
+{
+"id": "msc_a962110a1a1a",
+"lang": "ms",
+"text": "Jalannya",
+"say": "Jalannya,",
+"kind": "chunk"
+},
+{
+"id": "msc_5400f8f88369",
+"lang": "ms",
+"text": "Jom",
+"say": "Jom,",
+"kind": "chunk"
+},
+{
+"id": "msc_d6b388796171",
+"lang": "ms",
+"text": "Jurulatih",
+"say": "Jurulatih,",
+"kind": "chunk"
+},
+{
+"id": "msc_ce44586efc81",
+"lang": "ms",
+"text": "Kawan",
+"say": "Kawan,",
+"kind": "chunk"
+},
+{
+"id": "msc_96845aed45e1",
+"lang": "ms",
+"text": "Kawan-kawan",
+"say": "Kawan-kawan,",
+"kind": "chunk"
+},
+{
+"id": "msc_9edbaba47a55",
+"lang": "ms",
+"text": "Kemudian",
+"say": "Kemudian,",
+"kind": "chunk"
+},
+{
+"id": "msc_211694b420b7",
+"lang": "ms",
+"text": "Kereta kabel",
+"say": "Kereta kabel,",
+"kind": "chunk"
+},
+{
+"id": "msc_dbe8fef9a7e7",
+"lang": "ms",
+"text": "Ketam",
+"say": "Ketam,",
+"kind": "chunk"
+},
+{
+"id": "msc_7700f77b2440",
+"lang": "ms",
+"text": "Khemah itu",
+"say": "Khemah itu,",
+"kind": "chunk"
+},
+{
+"id": "msc_aaae796ca32c",
+"lang": "ms",
+"text": "Klik,",
+"say": "Klik,",
+"kind": "chunk"
+},
+{
+"id": "msc_c8210c94d67b",
+"lang": "ms",
+"text": "Kucing",
+"say": "Kucing,",
+"kind": "chunk"
+},
+{
+"id": "msc_edb598fb6af1",
+"lang": "ms",
+"text": "Lakefront.",
+"say": "Lakefront.",
+"kind": "chunk"
+},
+{
+"id": "msc_867802e73d71",
+"lang": "ms",
+"text": "Lampu",
+"say": "Lampu,",
+"kind": "chunk"
+},
+{
+"id": "msc_e9ab6af7688b",
+"lang": "ms",
+"text": "Lantainya",
+"say": "Lantainya,",
+"kind": "chunk"
+},
+{
+"id": "msc_e5f7d93fffcc",
+"lang": "ms",
+"text": "Layang-layang",
+"say": "Layang-layang,",
+"kind": "chunk"
+},
+{
+"id": "msc_b7cd06089a35",
+"lang": "ms",
+"text": "Lihat,",
+"say": "Lihat,",
+"kind": "chunk"
+},
+{
+"id": "msc_2c80051c7753",
+"lang": "ms",
+"text": "Loceng",
+"say": "Loceng,",
+"kind": "chunk"
+},
+{
+"id": "msc_7ea8082cc074",
+"lang": "ms",
+"text": "Mak",
+"say": "Mak,",
+"kind": "chunk"
+},
+{
+"id": "msc_be6a38a7364c",
+"lang": "ms",
+"text": "Malam ini",
+"say": "Malam ini,",
+"kind": "chunk"
+},
+{
+"id": "msc_0efb586c28f0",
+"lang": "ms",
+"text": "Manisnya!",
+"say": "Manisnya!",
+"kind": "chunk"
+},
+{
+"id": "msc_5f175b1e097b",
+"lang": "ms",
+"text": "Masa",
+"say": "Masa,",
+"kind": "chunk"
+},
+{
+"id": "msc_dda418590cda",
+"lang": "ms",
+"text": "Matahari",
+"say": "Matahari,",
+"kind": "chunk"
+},
+{
+"id": "msc_d09ac34f4477",
+"lang": "ms",
+"text": "Mereka",
+"say": "Mereka,",
+"kind": "chunk"
+},
+{
+"id": "msc_90cb8f2f5cc6",
+"lang": "ms",
+"text": "Motosikal",
+"say": "Motosikal,",
+"kind": "chunk"
+},
+{
+"id": "msc_423accf948b0",
+"lang": "ms",
+"text": "Mula-mula,",
+"say": "Mula-mula,",
+"kind": "chunk"
+},
+{
+"id": "msc_1c4791c3d5cc",
+"lang": "ms",
+"text": "Namanya",
+"say": "Namanya,",
+"kind": "chunk"
+},
+{
+"id": "msc_27b6564ef6a7",
+"lang": "ms",
+"text": "Negaraku.",
+"say": "Negaraku.",
+"kind": "chunk"
+},
+{
+"id": "msc_fbaefacad21a",
+"lang": "ms",
+"text": "Nenek",
+"say": "Nenek,",
+"kind": "chunk"
+},
+{
+"id": "msc_4a7dfef8919b",
+"lang": "ms",
+"text": "Nenek.",
+"say": "Nenek.",
+"kind": "chunk"
+},
+{
+"id": "msc_610e4be36414",
+"lang": "ms",
+"text": "Ninu,",
+"say": "Ninu,",
+"kind": "chunk"
+},
+{
+"id": "msc_04025a361047",
+"lang": "ms",
+"text": "Ombak",
+"say": "Ombak,",
+"kind": "chunk"
+},
+{
+"id": "msc_f664b7a8caaa",
+"lang": "ms",
+"text": "Oyen",
+"say": "Oyen,",
+"kind": "chunk"
+},
+{
+"id": "msc_a968e979f8e7",
+"lang": "ms",
+"text": "Oyen.",
+"say": "Oyen.",
+"kind": "chunk"
+},
+{
+"id": "msc_875f1d96fdef",
+"lang": "ms",
+"text": "Pagi",
+"say": "Pagi,",
+"kind": "chunk"
+},
+{
+"id": "msc_6ba090e58937",
+"lang": "ms",
+"text": "Pak",
+"say": "Pak,",
+"kind": "chunk"
+},
+{
+"id": "msc_d7d569c112aa",
+"lang": "ms",
+"text": "Papa",
+"say": "Papa,",
+"kind": "chunk"
+},
+{
+"id": "msc_707a2ec82c78",
+"lang": "ms",
+"text": "Papa pun",
+"say": "Papa pun,",
+"kind": "chunk"
+},
+{
+"id": "msc_4db60d8a0f2f",
+"lang": "ms",
+"text": "Papa!\"",
+"say": "Papa!",
+"kind": "chunk"
+},
+{
+"id": "msc_7ebe679c9dcb",
+"lang": "ms",
+"text": "Papa.",
+"say": "Papa.",
+"kind": "chunk"
+},
+{
+"id": "msc_4c8959305459",
+"lang": "ms",
+"text": "Pasir",
+"say": "Pasir,",
+"kind": "chunk"
+},
+{
+"id": "msc_a2438572fcb6",
+"lang": "ms",
+"text": "Percikan",
+"say": "Percikan,",
+"kind": "chunk"
+},
+{
+"id": "msc_cc506140c90b",
+"lang": "ms",
+"text": "Perjalanan itu",
+"say": "Perjalanan itu,",
+"kind": "chunk"
+},
+{
+"id": "msc_ccfef472fd19",
+"lang": "ms",
+"text": "Petang itu,",
+"say": "Petang itu,",
+"kind": "chunk"
+},
+{
+"id": "msc_566f07197314",
+"lang": "ms",
+"text": "Raef",
+"say": "Ra-iif,",
+"kind": "chunk"
+},
+{
+"id": "msc_07af74df4484",
+"lang": "ms",
+"text": "Raef!",
+"say": "Ra-iif!",
+"kind": "chunk"
+},
+{
+"id": "msc_decf1b9c3c0f",
+"lang": "ms",
+"text": "Raef!\"",
+"say": "Ra-iif!",
+"kind": "chunk"
+},
+{
+"id": "msc_06de47ad6515",
+"lang": "ms",
+"text": "Raef.",
+"say": "Ra-iif.",
+"kind": "chunk"
+},
+{
+"id": "msc_91e74e873f25",
+"lang": "ms",
+"text": "Rumah",
+"say": "Rumah,",
+"kind": "chunk"
+},
+{
+"id": "msc_08c50b433dd5",
+"lang": "ms",
+"text": "Sedapnya!",
+"say": "Sedapnya!",
+"kind": "chunk"
+},
+{
+"id": "msc_3d7adac994dc",
+"lang": "ms",
+"text": "Sekarang",
+"say": "Sekarang,",
+"kind": "chunk"
+},
+{
+"id": "msc_1801cf352ff9",
+"lang": "ms",
+"text": "Selamat",
+"say": "Selamat,",
+"kind": "chunk"
+},
+{
+"id": "msc_f6b15f691e36",
+"lang": "ms",
+"text": "Semua",
+"say": "Semua,",
+"kind": "chunk"
+},
+{
+"id": "msc_3487a851adc4",
+"lang": "ms",
+"text": "Sepupu",
+"say": "Sepupu,",
+"kind": "chunk"
+},
+{
+"id": "msc_7abaeda2a41d",
+"lang": "ms",
+"text": "Seronoknya!",
+"say": "Seronoknya!",
+"kind": "chunk"
+},
+{
+"id": "msc_9b1ec11d54ce",
+"lang": "ms",
+"text": "Sotong",
+"say": "Sotong,",
+"kind": "chunk"
+},
+{
+"id": "msc_e52406f16c95",
+"lang": "ms",
+"text": "Splash,",
+"say": "Splash,",
+"kind": "chunk"
+},
+{
+"id": "msc_f86220157263",
+"lang": "ms",
+"text": "Tangan",
+"say": "Tangan,",
+"kind": "chunk"
+},
+{
+"id": "msc_d78b894cec61",
+"lang": "ms",
+"text": "Terima",
+"say": "Terima,",
+"kind": "chunk"
+},
+{
+"id": "msc_76b1acec138e",
+"lang": "ms",
+"text": "Tiba-tiba",
+"say": "Tiba-tiba,",
+"kind": "chunk"
+},
+{
+"id": "msc_39809a049b78",
+"lang": "ms",
+"text": "Tik,",
+"say": "Tik,",
+"kind": "chunk"
+},
+{
+"id": "msc_22bd31c2da92",
+"lang": "ms",
+"text": "Ting!",
+"say": "Ting!",
+"kind": "chunk"
+},
+{
+"id": "msc_da5c2d40c899",
+"lang": "ms",
+"text": "Tinggi,",
+"say": "Tinggi,",
+"kind": "chunk"
+},
+{
+"id": "msc_efd70eb1e56f",
+"lang": "ms",
+"text": "Udang",
+"say": "Udang,",
+"kind": "chunk"
+},
+{
+"id": "msc_7ce6e3671634",
+"lang": "ms",
+"text": "Udara",
+"say": "Udara,",
+"kind": "chunk"
+},
+{
+"id": "msc_21e7d61bad70",
+"lang": "ms",
+"text": "Vroom,",
+"say": "Vroom,",
+"kind": "chunk"
+},
+{
+"id": "msc_b754d98c9dca",
+"lang": "ms",
+"text": "Waktu",
+"say": "Waktu,",
+"kind": "chunk"
+},
+{
+"id": "msc_63c9fe49c01c",
+"lang": "ms",
+"text": "Wiii!",
+"say": "Wiii!",
+"kind": "chunk"
+},
+{
+"id": "msc_fc54d455d1cc",
+"lang": "ms",
+"text": "ada",
+"say": "ada,",
+"kind": "chunk"
+},
+{
+"id": "msc_36ceed72146a",
+"lang": "ms",
+"text": "air",
+"say": "air,",
+"kind": "chunk"
+},
+{
+"id": "msc_6fd48e5343fc",
+"lang": "ms",
+"text": "air itu.",
+"say": "air itu.",
+"kind": "chunk"
+},
+{
+"id": "msc_dbcb4fa95699",
+"lang": "ms",
+"text": "air terjun",
+"say": "air terjun,",
+"kind": "chunk"
+},
+{
+"id": "msc_844e090dde8c",
+"lang": "ms",
+"text": "air terjun.",
+"say": "air terjun.",
+"kind": "chunk"
+},
+{
+"id": "msc_fa0e39a185f9",
+"lang": "ms",
+"text": "air.",
+"say": "air.",
+"kind": "chunk"
+},
+{
+"id": "msc_319a444265fc",
+"lang": "ms",
+"text": "akar",
+"say": "akar,",
+"kind": "chunk"
+},
+{
+"id": "msc_5df9a3e65692",
+"lang": "ms",
+"text": "alat",
+"say": "alat,",
+"kind": "chunk"
+},
+{
+"id": "msc_34682fd94b01",
+"lang": "ms",
+"text": "ambil",
+"say": "ambil,",
+"kind": "chunk"
+},
+{
+"id": "msc_e955051ee13d",
+"lang": "ms",
+"text": "anak",
+"say": "anak,",
+"kind": "chunk"
+},
+{
+"id": "msc_1ad81e681999",
+"lang": "ms",
+"text": "angin",
+"say": "angin,",
+"kind": "chunk"
+},
+{
+"id": "msc_748756c5d810",
+"lang": "ms",
+"text": "angkat",
+"say": "angkat,",
+"kind": "chunk"
+},
+{
+"id": "msc_ab8a446a4037",
+"lang": "ms",
+"text": "apam",
+"say": "apam,",
+"kind": "chunk"
+},
+{
+"id": "msc_70d09c4b38cc",
+"lang": "ms",
+"text": "apartmen",
+"say": "apartmen,",
+"kind": "chunk"
+},
+{
+"id": "msc_55e80c842836",
+"lang": "ms",
+"text": "api",
+"say": "api,",
+"kind": "chunk"
+},
+{
+"id": "msc_111f1c6ff1ca",
+"lang": "ms",
+"text": "api.",
+"say": "api.",
+"kind": "chunk"
+},
+{
+"id": "msc_1fc71ff1cdc6",
+"lang": "ms",
+"text": "asam",
+"say": "asam,",
+"kind": "chunk"
+},
+{
+"id": "msc_f0926e014c48",
+"lang": "ms",
+"text": "atas",
+"say": "atas,",
+"kind": "chunk"
+},
+{
+"id": "msc_3f32bb750e32",
+"lang": "ms",
+"text": "baca",
+"say": "baca,",
+"kind": "chunk"
+},
+{
+"id": "msc_9e0c560a6bac",
+"lang": "ms",
+"text": "badan",
+"say": "badan,",
+"kind": "chunk"
+},
+{
+"id": "msc_cf889bf07455",
+"lang": "ms",
+"text": "baju",
+"say": "baju,",
+"kind": "chunk"
+},
+{
+"id": "msc_c3df3ad94260",
+"lang": "ms",
+"text": "bakar",
+"say": "bakar,",
+"kind": "chunk"
+},
+{
+"id": "msc_4d54ed8af59b",
+"lang": "ms",
+"text": "bakul",
+"say": "bakul,",
+"kind": "chunk"
+},
+{
+"id": "msc_3e3cf786f2b1",
+"lang": "ms",
+"text": "balik",
+"say": "balik,",
+"kind": "chunk"
+},
+{
+"id": "msc_5d1a38ba8a47",
+"lang": "ms",
+"text": "balik.",
+"say": "balik.",
+"kind": "chunk"
+},
+{
+"id": "msc_e569fc9a71d1",
+"lang": "ms",
+"text": "balut",
+"say": "balut,",
+"kind": "chunk"
+},
+{
+"id": "msc_106a971dde8d",
+"lang": "ms",
+"text": "bangun",
+"say": "bangun,",
+"kind": "chunk"
+},
+{
+"id": "msc_af05000bf209",
+"lang": "ms",
+"text": "bantu",
+"say": "bantu,",
+"kind": "chunk"
+},
+{
+"id": "msc_86e12bdd1d57",
+"lang": "ms",
+"text": "banyak",
+"say": "banyak,",
+"kind": "chunk"
+},
+{
+"id": "msc_701199ee9de6",
+"lang": "ms",
+"text": "basah",
+"say": "basah,",
+"kind": "chunk"
+},
+{
+"id": "msc_fc71f2252bf9",
+"lang": "ms",
+"text": "bawa",
+"say": "bawa,",
+"kind": "chunk"
+},
+{
+"id": "msc_011bf4c711c7",
+"lang": "ms",
+"text": "bayar.",
+"say": "bayar.",
+"kind": "chunk"
+},
+{
+"id": "msc_f2f17d5e89f2",
+"lang": "ms",
+"text": "beca.",
+"say": "beca.",
+"kind": "chunk"
+},
+{
+"id": "msc_f9ad56f826c3",
+"lang": "ms",
+"text": "beg",
+"say": "beg,",
+"kind": "chunk"
+},
+{
+"id": "msc_a25909d3051a",
+"lang": "ms",
+"text": "belas",
+"say": "belas,",
+"kind": "chunk"
+},
+{
+"id": "msc_df7e05f0a950",
+"lang": "ms",
+"text": "beli",
+"say": "beli,",
+"kind": "chunk"
+},
+{
+"id": "msc_bc83c689cd28",
+"lang": "ms",
+"text": "belon",
+"say": "belon,",
+"kind": "chunk"
+},
+{
+"id": "msc_23cb9370a463",
+"lang": "ms",
+"text": "bengkang-bengkok.",
+"say": "bengkang-bengkok.",
+"kind": "chunk"
+},
+{
+"id": "msc_04fa154b35d0",
+"lang": "ms",
+"text": "berani!",
+"say": "berani!",
+"kind": "chunk"
+},
+{
+"id": "msc_def0e6e3d9a6",
+"lang": "ms",
+"text": "beratur",
+"say": "beratur,",
+"kind": "chunk"
+},
+{
+"id": "msc_db4c6496b64a",
+"lang": "ms",
+"text": "berbunyi.",
+"say": "berbunyi.",
+"kind": "chunk"
+},
+{
+"id": "msc_43237f7af174",
+"lang": "ms",
+"text": "berdiri",
+"say": "berdiri,",
+"kind": "chunk"
+},
+{
+"id": "msc_70a4b5b90551",
+"lang": "ms",
+"text": "berenang.",
+"say": "berenang.",
+"kind": "chunk"
+},
+{
+"id": "msc_cef60acb36ef",
+"lang": "ms",
+"text": "bergerak",
+"say": "bergerak,",
+"kind": "chunk"
+},
+{
+"id": "msc_459a2b203d2b",
+"lang": "ms",
+"text": "bergerak!",
+"say": "bergerak!",
+"kind": "chunk"
+},
+{
+"id": "msc_d7c2c9a8c6a9",
+"lang": "ms",
+"text": "berhenti.",
+"say": "berhenti.",
+"kind": "chunk"
+},
+{
+"id": "msc_2f943329fc30",
+"lang": "ms",
+"text": "beri",
+"say": "beri,",
+"kind": "chunk"
+},
+{
+"id": "msc_1d410a4d6890",
+"lang": "ms",
+"text": "berkhemah.",
+"say": "berkhemah.",
+"kind": "chunk"
+},
+{
+"id": "msc_6b03bd483377",
+"lang": "ms",
+"text": "berkilat!",
+"say": "berkilat!",
+"kind": "chunk"
+},
+{
+"id": "msc_de3cea789027",
+"lang": "ms",
+"text": "berkumpul.",
+"say": "berkumpul.",
+"kind": "chunk"
+},
+{
+"id": "msc_98eaacbbb994",
+"lang": "ms",
+"text": "berlumpur.",
+"say": "berlumpur.",
+"kind": "chunk"
+},
+{
+"id": "msc_4c4b518e3448",
+"lang": "ms",
+"text": "bersama-sama.",
+"say": "bersama-sama.",
+"kind": "chunk"
+},
+{
+"id": "msc_0c7af8f5e27a",
+"lang": "ms",
+"text": "bersama.",
+"say": "bersama.",
+"kind": "chunk"
+},
+{
+"id": "msc_15e57129d993",
+"lang": "ms",
+"text": "bersih!",
+"say": "bersih!",
+"kind": "chunk"
+},
+{
+"id": "msc_9299d26c54fc",
+"lang": "ms",
+"text": "bertiup!",
+"say": "bertiup!",
+"kind": "chunk"
+},
+{
+"id": "msc_482f68c13c83",
+"lang": "ms",
+"text": "besar",
+"say": "besar,",
+"kind": "chunk"
+},
+{
+"id": "msc_fc457c48746a",
+"lang": "ms",
+"text": "besar.",
+"say": "besar.",
+"kind": "chunk"
+},
+{
+"id": "msc_3f0036252a84",
+"lang": "ms",
+"text": "besarnya.",
+"say": "besarnya.",
+"kind": "chunk"
+},
+{
+"id": "msc_37eeef7696c5",
+"lang": "ms",
+"text": "bintang!",
+"say": "bintang!",
+"kind": "chunk"
+},
+{
+"id": "msc_fe31dcfc4b8a",
+"lang": "ms",
+"text": "biru.",
+"say": "biru.",
+"kind": "chunk"
+},
+{
+"id": "msc_39b690b6c072",
+"lang": "ms",
+"text": "biskut?\"",
+"say": "biskut?",
+"kind": "chunk"
+},
+{
+"id": "msc_08ba1da57840",
+"lang": "ms",
+"text": "blub!",
+"say": "blub!",
+"kind": "chunk"
+},
+{
+"id": "msc_b355e233ccb7",
+"lang": "ms",
+"text": "blub,",
+"say": "blub,",
+"kind": "chunk"
+},
+{
+"id": "msc_ff285191d0f8",
+"lang": "ms",
+"text": "bola.",
+"say": "bola.",
+"kind": "chunk"
+},
+{
+"id": "msc_9c9eb3d37a98",
+"lang": "ms",
+"text": "boleh",
+"say": "boleh,",
+"kind": "chunk"
+},
+{
+"id": "msc_5878f7c175e6",
+"lang": "ms",
+"text": "buaian.",
+"say": "buaian.",
+"kind": "chunk"
+},
+{
+"id": "msc_fd0eea3a8336",
+"lang": "ms",
+"text": "buat",
+"say": "buat,",
+"kind": "chunk"
+},
+{
+"id": "msc_adb61b0259fe",
+"lang": "ms",
+"text": "buih",
+"say": "buih,",
+"kind": "chunk"
+},
+{
+"id": "msc_73a4c436aa47",
+"lang": "ms",
+"text": "buka",
+"say": "buka,",
+"kind": "chunk"
+},
+{
+"id": "msc_b09330adc1c6",
+"lang": "ms",
+"text": "buku.",
+"say": "buku.",
+"kind": "chunk"
+},
+{
+"id": "msc_49d092a66f3d",
+"lang": "ms",
+"text": "bulu",
+"say": "bulu,",
+"kind": "chunk"
+},
+{
+"id": "msc_153fc9dbb159",
+"lang": "ms",
+"text": "buluh.",
+"say": "buluh.",
+"kind": "chunk"
+},
+{
+"id": "msc_c027c767d719",
+"lang": "ms",
+"text": "bunyi",
+"say": "bunyi,",
+"kind": "chunk"
+},
+{
+"id": "msc_040701754c51",
+"lang": "ms",
+"text": "cara",
+"say": "cara,",
+"kind": "chunk"
+},
+{
+"id": "msc_7f4e11981566",
+"lang": "ms",
+"text": "cedera.",
+"say": "cedera.",
+"kind": "chunk"
+},
+{
+"id": "msc_8713a80e7b35",
+"lang": "ms",
+"text": "cerah.",
+"say": "cerah.",
+"kind": "chunk"
+},
+{
+"id": "msc_a6cfae481265",
+"lang": "ms",
+"text": "cermin",
+"say": "cermin,",
+"kind": "chunk"
+},
+{
+"id": "msc_c918f299237c",
+"lang": "ms",
+"text": "chuk!",
+"say": "chuk!",
+"kind": "chunk"
+},
+{
+"id": "msc_bc41e05ff0e6",
+"lang": "ms",
+"text": "chuk,",
+"say": "chuk,",
+"kind": "chunk"
+},
+{
+"id": "msc_5ffdaa09234b",
+"lang": "ms",
+"text": "cik",
+"say": "cik,",
+"kind": "chunk"
+},
+{
+"id": "msc_5abc6cd3ed3d",
+"lang": "ms",
+"text": "cikgu!\"",
+"say": "cikgu!",
+"kind": "chunk"
+},
+{
+"id": "msc_4faa139a1701",
+"lang": "ms",
+"text": "cili",
+"say": "cili,",
+"kind": "chunk"
+},
+{
+"id": "msc_33690cdd16bb",
+"lang": "ms",
+"text": "coklat",
+"say": "coklat,",
+"kind": "chunk"
+},
+{
+"id": "msc_7146460151ef",
+"lang": "ms",
+"text": "cucur",
+"say": "cucur,",
+"kind": "chunk"
+},
+{
+"id": "msc_af4a908ceacd",
+"lang": "ms",
+"text": "cuti.",
+"say": "cuti.",
+"kind": "chunk"
+},
+{
+"id": "msc_f4ca9e6df861",
+"lang": "ms",
+"text": "daftar",
+"say": "daftar,",
+"kind": "chunk"
+},
+{
+"id": "msc_ff47d9354143",
+"lang": "ms",
+"text": "dah",
+"say": "dah,",
+"kind": "chunk"
+},
+{
+"id": "msc_4bc2ff85bbad",
+"lang": "ms",
+"text": "dalam",
+"say": "dalam,",
+"kind": "chunk"
+},
+{
+"id": "msc_edeb927e0ccf",
+"lang": "ms",
+"text": "dan Atuk!\"",
+"say": "dan Atuk!",
+"kind": "chunk"
+},
+{
+"id": "msc_d7116ead8a1e",
+"lang": "ms",
+"text": "dan Papa",
+"say": "dan Papa,",
+"kind": "chunk"
+},
+{
+"id": "msc_11ca9e77bd0a",
+"lang": "ms",
+"text": "dan berdengkur.",
+"say": "dan berdengkur.",
+"kind": "chunk"
+},
+{
+"id": "msc_5c6f13f1612f",
+"lang": "ms",
+"text": "dan cium",
+"say": "dan cium,",
+"kind": "chunk"
+},
+{
+"id": "msc_9942b41a6cbf",
+"lang": "ms",
+"text": "dan jagung.",
+"say": "dan jagung.",
+"kind": "chunk"
+},
+{
+"id": "msc_b9748257e7d6",
+"lang": "ms",
+"text": "dan jernih!",
+"say": "dan jernih!",
+"kind": "chunk"
+},
+{
+"id": "msc_01e3cde0a7ea",
+"lang": "ms",
+"text": "dan kain.",
+"say": "dan kain.",
+"kind": "chunk"
+},
+{
+"id": "msc_1cdf39e47ebf",
+"lang": "ms",
+"text": "dan kecil.",
+"say": "dan kecil.",
+"kind": "chunk"
+},
+{
+"id": "msc_beca62b6fb39",
+"lang": "ms",
+"text": "dan licin.",
+"say": "dan licin.",
+"kind": "chunk"
+},
+{
+"id": "msc_f4fac7a3581c",
+"lang": "ms",
+"text": "dari katil.",
+"say": "dari katil.",
+"kind": "chunk"
+},
+{
+"id": "msc_3b008a23b730",
+"lang": "ms",
+"text": "datang.",
+"say": "datang.",
+"kind": "chunk"
+},
+{
+"id": "msc_519f49a9b4a3",
+"lang": "ms",
+"text": "daun",
+"say": "daun,",
+"kind": "chunk"
+},
+{
+"id": "msc_18f939330763",
+"lang": "ms",
+"text": "dengan gembira.",
+"say": "dengan gembira.",
+"kind": "chunk"
+},
+{
+"id": "msc_f49d4784cc02",
+"lang": "ms",
+"text": "dengan laju.",
+"say": "dengan laju.",
+"kind": "chunk"
+},
+{
+"id": "msc_1f80995fd277",
+"lang": "ms",
+"text": "dengan tuala.",
+"say": "dengan tuala.",
+"kind": "chunk"
+},
+{
+"id": "msc_c5b32351fba2",
+"lang": "ms",
+"text": "di Melaka.",
+"say": "di Melaka.",
+"kind": "chunk"
+},
+{
+"id": "msc_44afe769229a",
+"lang": "ms",
+"text": "di atas",
+"say": "di atas,",
+"kind": "chunk"
+},
+{
+"id": "msc_c327b539a810",
+"lang": "ms",
+"text": "di belakang.",
+"say": "di belakang.",
+"kind": "chunk"
+},
+{
+"id": "msc_f591ab9cee29",
+"lang": "ms",
+"text": "di depan",
+"say": "di depan,",
+"kind": "chunk"
+},
+{
+"id": "msc_06f7395bc42d",
+"lang": "ms",
+"text": "di kaunter.",
+"say": "di kaunter.",
+"kind": "chunk"
+},
+{
+"id": "msc_8b74aaf83bbe",
+"lang": "ms",
+"text": "di rumah.",
+"say": "di rumah.",
+"kind": "chunk"
+},
+{
+"id": "msc_06fb5a7fb820",
+"lang": "ms",
+"text": "di sini.",
+"say": "di sini.",
+"kind": "chunk"
+},
+{
+"id": "msc_6c1481ac31da",
+"lang": "ms",
+"text": "dinosaurnya.",
+"say": "dinosaurnya.",
+"kind": "chunk"
+},
+{
+"id": "msc_e074451b807e",
+"lang": "ms",
+"text": "dua",
+"say": "dua,",
+"kind": "chunk"
+},
+{
+"id": "msc_fe0e6366cc8e",
+"lang": "ms",
+"text": "duduk",
+"say": "duduk,",
+"kind": "chunk"
+},
+{
+"id": "msc_66d9de39ece9",
+"lang": "ms",
+"text": "dukung",
+"say": "dukung,",
+"kind": "chunk"
+},
+{
+"id": "msc_cb6c34cc4f3d",
+"lang": "ms",
+"text": "ekor",
+"say": "ekor,",
+"kind": "chunk"
+},
+{
+"id": "msc_20078f6188d4",
+"lang": "ms",
+"text": "epal",
+"say": "epal,",
+"kind": "chunk"
+},
+{
+"id": "msc_fa5f3cf44b53",
+"lang": "ms",
+"text": "erat-erat.",
+"say": "erat-erat.",
+"kind": "chunk"
+},
+{
+"id": "msc_ed05a261d2e8",
+"lang": "ms",
+"text": "esok,",
+"say": "esok,",
+"kind": "chunk"
+},
+{
+"id": "msc_0bd898d2a594",
+"lang": "ms",
+"text": "gelongsor",
+"say": "gelongsor,",
+"kind": "chunk"
+},
+{
+"id": "msc_0f9e17221b78",
+"lang": "ms",
+"text": "gelongsor.",
+"say": "gelongsor.",
+"kind": "chunk"
+},
+{
+"id": "msc_1540162f8300",
+"lang": "ms",
+"text": "gembira!",
+"say": "gembira!",
+"kind": "chunk"
+},
+{
+"id": "msc_3c6ac7fe815f",
+"lang": "ms",
+"text": "gembira.",
+"say": "gembira.",
+"kind": "chunk"
+},
+{
+"id": "msc_53bdc849a71b",
+"lang": "ms",
+"text": "gerai",
+"say": "gerai,",
+"kind": "chunk"
+},
+{
+"id": "msc_c22b32945a1f",
+"lang": "ms",
+"text": "gigi.",
+"say": "gigi.",
+"kind": "chunk"
+},
+{
+"id": "msc_cd328ca1f154",
+"lang": "ms",
+"text": "giliran",
+"say": "giliran,",
+"kind": "chunk"
+},
+{
+"id": "msc_7bdc886cbfbd",
+"lang": "ms",
+"text": "goreng",
+"say": "goreng,",
+"kind": "chunk"
+},
+{
+"id": "msc_a96ac5143226",
+"lang": "ms",
+"text": "goreng.",
+"say": "goreng.",
+"kind": "chunk"
+},
+{
+"id": "msc_dab457567774",
+"lang": "ms",
+"text": "gosok",
+"say": "gosok,",
+"kind": "chunk"
+},
+{
+"id": "msc_3776db31336d",
+"lang": "ms",
+"text": "guna",
+"say": "guna,",
+"kind": "chunk"
+},
+{
+"id": "msc_484947619abc",
+"lang": "ms",
+"text": "gunung.",
+"say": "gunung.",
+"kind": "chunk"
+},
+{
+"id": "msc_2254b6065880",
+"lang": "ms",
+"text": "halus.",
+"say": "halus.",
+"kind": "chunk"
+},
+{
+"id": "msc_6c1546a5e3e6",
+"lang": "ms",
+"text": "hangat.",
+"say": "hangat.",
+"kind": "chunk"
+},
+{
+"id": "msc_f09927d4d1a1",
+"lang": "ms",
+"text": "hari",
+"say": "hari,",
+"kind": "chunk"
+},
+{
+"id": "msc_2c6527ec62e9",
+"lang": "ms",
+"text": "hari.",
+"say": "hari.",
+"kind": "chunk"
+},
+{
+"id": "msc_bf38755bb28e",
+"lang": "ms",
+"text": "hidang",
+"say": "hidang,",
+"kind": "chunk"
+},
+{
+"id": "msc_a8a0e70c66d3",
+"lang": "ms",
+"text": "hijau,",
+"say": "hijau,",
+"kind": "chunk"
+},
+{
+"id": "msc_29c7d16521a9",
+"lang": "ms",
+"text": "hijau.",
+"say": "hijau.",
+"kind": "chunk"
+},
+{
+"id": "msc_c83c6a53cef8",
+"lang": "ms",
+"text": "hujan",
+"say": "hujan,",
+"kind": "chunk"
+},
+{
+"id": "msc_a87e5790d5d0",
+"lang": "ms",
+"text": "hujan.",
+"say": "hujan.",
+"kind": "chunk"
+},
+{
+"id": "msc_00cc5bf93a1b",
+"lang": "ms",
+"text": "hutan",
+"say": "hutan,",
+"kind": "chunk"
+},
+{
+"id": "msc_74b37558ac4f",
+"lang": "ms",
+"text": "hutan!",
+"say": "hutan!",
+"kind": "chunk"
+},
+{
+"id": "msc_20b621eab72f",
+"lang": "ms",
+"text": "ikan",
+"say": "ikan,",
+"kind": "chunk"
+},
+{
+"id": "msc_3e77e200bca7",
+"lang": "ms",
+"text": "ikan itu.",
+"say": "ikan itu.",
+"kind": "chunk"
+},
+{
+"id": "msc_1e8cc8a508cd",
+"lang": "ms",
+"text": "ikan!",
+"say": "ikan!",
+"kind": "chunk"
+},
+{
+"id": "msc_5b0766046dfd",
+"lang": "ms",
+"text": "ikan.",
+"say": "ikan.",
+"kind": "chunk"
+},
+{
+"id": "msc_bfe07a69b654",
+"lang": "ms",
+"text": "ikannya.",
+"say": "ikannya.",
+"kind": "chunk"
+},
+{
+"id": "msc_b30723ebc957",
+"lang": "ms",
+"text": "ikut.",
+"say": "ikut.",
+"kind": "chunk"
+},
+{
+"id": "msc_222706fb51d7",
+"lang": "ms",
+"text": "istana",
+"say": "istana,",
+"kind": "chunk"
+},
+{
+"id": "msc_416256a05cff",
+"lang": "ms",
+"text": "isyarat",
+"say": "isyarat,",
+"kind": "chunk"
+},
+{
+"id": "msc_371ee1b8aecb",
+"lang": "ms",
+"text": "jadi",
+"say": "jadi,",
+"kind": "chunk"
+},
+{
+"id": "msc_8699da199741",
+"lang": "ms",
+"text": "jalan",
+"say": "jalan,",
+"kind": "chunk"
+},
+{
+"id": "msc_3ebf0904ecce",
+"lang": "ms",
+"text": "jalan!",
+"say": "jalan!",
+"kind": "chunk"
+},
+{
+"id": "msc_97f09950f299",
+"lang": "ms",
+"text": "jaring.",
+"say": "jaring.",
+"kind": "chunk"
+},
+{
+"id": "msc_fa90e0d9c8a9",
+"lang": "ms",
+"text": "jauh",
+"say": "jauh,",
+"kind": "chunk"
+},
+{
+"id": "msc_ada7dc88583e",
+"lang": "ms",
+"text": "jauh.",
+"say": "jauh.",
+"kind": "chunk"
+},
+{
+"id": "msc_05412d0f7345",
+"lang": "ms",
+"text": "jual",
+"say": "jual,",
+"kind": "chunk"
+},
+{
+"id": "msc_708c7722b0b7",
+"lang": "ms",
+"text": "juga.",
+"say": "juga.",
+"kind": "chunk"
+},
+{
+"id": "msc_ff238f55a69a",
+"lang": "ms",
+"text": "jumpa",
+"say": "jumpa,",
+"kind": "chunk"
+},
+{
+"id": "msc_0cba67b12d1e",
+"lang": "ms",
+"text": "kabus",
+"say": "kabus,",
+"kind": "chunk"
+},
+{
+"id": "msc_44c3c342cc9e",
+"lang": "ms",
+"text": "kaki",
+"say": "kaki,",
+"kind": "chunk"
+},
+{
+"id": "msc_8b54f8c9cc64",
+"lang": "ms",
+"text": "kaki.",
+"say": "kaki.",
+"kind": "chunk"
+},
+{
+"id": "msc_e61d7c0ad8e8",
+"lang": "ms",
+"text": "kakinya.",
+"say": "kakinya.",
+"kind": "chunk"
+},
+{
+"id": "msc_64a55608bda0",
+"lang": "ms",
+"text": "kangkung.",
+"say": "kangkung.",
+"kind": "chunk"
+},
+{
+"id": "msc_2e30d782b893",
+"lang": "ms",
+"text": "kasih,",
+"say": "kasih,",
+"kind": "chunk"
+},
+{
+"id": "msc_46087aab0738",
+"lang": "ms",
+"text": "kata",
+"say": "kata,",
+"kind": "chunk"
+},
+{
+"id": "msc_3792d1d9cc80",
+"lang": "ms",
+"text": "kata,",
+"say": "kata,",
+"kind": "chunk"
+},
+{
+"id": "msc_845c34a3f303",
+"lang": "ms",
+"text": "kawan",
+"say": "kawan,",
+"kind": "chunk"
+},
+{
+"id": "msc_0aa937221f1e",
+"lang": "ms",
+"text": "kayu",
+"say": "kayu,",
+"kind": "chunk"
+},
+{
+"id": "msc_e7bb3ba0ba3d",
+"lang": "ms",
+"text": "ke Camp Hutan!",
+"say": "ke Camp Hutan!",
+"kind": "chunk"
+},
+{
+"id": "msc_dc6220c1e06a",
+"lang": "ms",
+"text": "ke Cyberjaya.",
+"say": "ke Cyberjaya.",
+"kind": "chunk"
+},
+{
+"id": "msc_df361959575f",
+"lang": "ms",
+"text": "ke Genting Highlands.",
+"say": "ke Genting Highlands.",
+"kind": "chunk"
+},
+{
+"id": "msc_45ad986486fc",
+"lang": "ms",
+"text": "ke dalam",
+"say": "ke dalam,",
+"kind": "chunk"
+},
+{
+"id": "msc_ab417b2c9319",
+"lang": "ms",
+"text": "ke kelas.",
+"say": "ke kelas.",
+"kind": "chunk"
+},
+{
+"id": "msc_c7f0981c0b00",
+"lang": "ms",
+"text": "ke kem.",
+"say": "ke kem.",
+"kind": "chunk"
+},
+{
+"id": "msc_1e63af0afa62",
+"lang": "ms",
+"text": "ke kolam renang.",
+"say": "ke kolam renang.",
+"kind": "chunk"
+},
+{
+"id": "msc_d4cef6fe8591",
+"lang": "ms",
+"text": "ke ladang",
+"say": "ke ladang,",
+"kind": "chunk"
+},
+{
+"id": "msc_d85b17ebf4cd",
+"lang": "ms",
+"text": "ke langit.",
+"say": "ke langit.",
+"kind": "chunk"
+},
+{
+"id": "msc_39e7517f951b",
+"lang": "ms",
+"text": "ke luar",
+"say": "ke luar,",
+"kind": "chunk"
+},
+{
+"id": "msc_0d9e48925d3e",
+"lang": "ms",
+"text": "ke pantai.",
+"say": "ke pantai.",
+"kind": "chunk"
+},
+{
+"id": "msc_2d50606ca589",
+"lang": "ms",
+"text": "ke pasar basah.",
+"say": "ke pasar basah.",
+"kind": "chunk"
+},
+{
+"id": "msc_7dd64f82d4d1",
+"lang": "ms",
+"text": "ke pasar raya.",
+"say": "ke pasar raya.",
+"kind": "chunk"
+},
+{
+"id": "msc_440081fed155",
+"lang": "ms",
+"text": "ke rumah",
+"say": "ke rumah,",
+"kind": "chunk"
+},
+{
+"id": "msc_c8686bf9c455",
+"lang": "ms",
+"text": "ke rumah.",
+"say": "ke rumah.",
+"kind": "chunk"
+},
+{
+"id": "msc_927c55da1548",
+"lang": "ms",
+"text": "ke sekolah.",
+"say": "ke sekolah.",
+"kind": "chunk"
+},
+{
+"id": "msc_d0095be987ea",
+"lang": "ms",
+"text": "ke taman",
+"say": "ke taman,",
+"kind": "chunk"
+},
+{
+"id": "msc_52ffabf8802b",
+"lang": "ms",
+"text": "ke taman permainan.",
+"say": "ke taman permainan.",
+"kind": "chunk"
+},
+{
+"id": "msc_635cf762c2c7",
+"lang": "ms",
+"text": "ke taman!\"",
+"say": "ke taman!",
+"kind": "chunk"
+},
+{
+"id": "msc_0a9c664c1682",
+"lang": "ms",
+"text": "ke taman.",
+"say": "ke taman.",
+"kind": "chunk"
+},
+{
+"id": "msc_98c2ab7c2520",
+"lang": "ms",
+"text": "kecil.",
+"say": "kecil.",
+"kind": "chunk"
+},
+{
+"id": "msc_cc4ad8b1c7a5",
+"lang": "ms",
+"text": "kejar-kejar.",
+"say": "kejar-kejar.",
+"kind": "chunk"
+},
+{
+"id": "msc_53b4288dbfb2",
+"lang": "ms",
+"text": "kelapa.",
+"say": "kelapa.",
+"kind": "chunk"
+},
+{
+"id": "msc_49e7d51df9ce",
+"lang": "ms",
+"text": "keluar!",
+"say": "keluar!",
+"kind": "chunk"
+},
+{
+"id": "msc_2cbad12692a8",
+"lang": "ms",
+"text": "kembung.",
+"say": "kembung.",
+"kind": "chunk"
+},
+{
+"id": "msc_2b5c1dbc50df",
+"lang": "ms",
+"text": "kerang.",
+"say": "kerang.",
+"kind": "chunk"
+},
+{
+"id": "msc_bb4159e2adce",
+"lang": "ms",
+"text": "kereta",
+"say": "kereta,",
+"kind": "chunk"
+},
+{
+"id": "msc_a055b824f412",
+"lang": "ms",
+"text": "kereta api",
+"say": "kereta api,",
+"kind": "chunk"
+},
+{
+"id": "msc_3b7a6e453c53",
+"lang": "ms",
+"text": "kereta kabel.",
+"say": "kereta kabel.",
+"kind": "chunk"
+},
+{
+"id": "msc_57cfb3ec5379",
+"lang": "ms",
+"text": "kereta.",
+"say": "kereta.",
+"kind": "chunk"
+},
+{
+"id": "msc_bff5ba9826db",
+"lang": "ms",
+"text": "kering.",
+"say": "kering.",
+"kind": "chunk"
+},
+{
+"id": "msc_64527442c96b",
+"lang": "ms",
+"text": "ketam",
+"say": "ketam,",
+"kind": "chunk"
+},
+{
+"id": "msc_549649012248",
+"lang": "ms",
+"text": "khemah",
+"say": "khemah,",
+"kind": "chunk"
+},
+{
+"id": "msc_c2c23341627f",
+"lang": "ms",
+"text": "khemah!",
+"say": "khemah!",
+"kind": "chunk"
+},
+{
+"id": "msc_0e00a006ad6e",
+"lang": "ms",
+"text": "khemah.",
+"say": "khemah.",
+"kind": "chunk"
+},
+{
+"id": "msc_c5b8e0103ac9",
+"lang": "ms",
+"text": "kilo!\"",
+"say": "kilo!",
+"kind": "chunk"
+},
+{
+"id": "msc_a20be04bf55d",
+"lang": "ms",
+"text": "kita",
+"say": "kita,",
+"kind": "chunk"
+},
+{
+"id": "msc_c172b4725ba9",
+"lang": "ms",
+"text": "kolam",
+"say": "kolam,",
+"kind": "chunk"
+},
+{
+"id": "msc_86f3d8eb7fe9",
+"lang": "ms",
+"text": "kolam.",
+"say": "kolam.",
+"kind": "chunk"
+},
+{
+"id": "msc_2b5892c11f42",
+"lang": "ms",
+"text": "kuat-kuat.",
+"say": "kuat-kuat.",
+"kind": "chunk"
+},
+{
+"id": "msc_6613e7dcb639",
+"lang": "ms",
+"text": "kuih.",
+"say": "kuih.",
+"kind": "chunk"
+},
+{
+"id": "msc_fc9fa92a4706",
+"lang": "ms",
+"text": "kulit",
+"say": "kulit,",
+"kind": "chunk"
+},
+{
+"id": "msc_83702d036209",
+"lang": "ms",
+"text": "kutip",
+"say": "kutip,",
+"kind": "chunk"
+},
+{
+"id": "msc_23fbb44eb28d",
+"lang": "ms",
+"text": "lagi!\"",
+"say": "lagi!",
+"kind": "chunk"
+},
+{
+"id": "msc_bc39a64ce02a",
+"lang": "ms",
+"text": "lagu",
+"say": "lagu,",
+"kind": "chunk"
+},
+{
+"id": "msc_7dff4fd69482",
+"lang": "ms",
+"text": "lalu",
+"say": "lalu,",
+"kind": "chunk"
+},
+{
+"id": "msc_b6e8f2bee285",
+"lang": "ms",
+"text": "laluan.",
+"say": "laluan.",
+"kind": "chunk"
+},
+{
+"id": "msc_126281b0f6fc",
+"lang": "ms",
+"text": "lampu",
+"say": "lampu,",
+"kind": "chunk"
+},
+{
+"id": "msc_1e29a2fe709c",
+"lang": "ms",
+"text": "lampu.",
+"say": "lampu.",
+"kind": "chunk"
+},
+{
+"id": "msc_23081d87f2f5",
+"lang": "ms",
+"text": "lap",
+"say": "lap,",
+"kind": "chunk"
+},
+{
+"id": "msc_01918577e7a0",
+"lang": "ms",
+"text": "lapar.",
+"say": "lapar.",
+"kind": "chunk"
+},
+{
+"id": "msc_635b1171a8da",
+"lang": "ms",
+"text": "laut.",
+"say": "laut.",
+"kind": "chunk"
+},
+{
+"id": "msc_7e9d0c6851e1",
+"lang": "ms",
+"text": "layang-layang.",
+"say": "layang-layang.",
+"kind": "chunk"
+},
+{
+"id": "msc_7706d78c0cd0",
+"lang": "ms",
+"text": "lebat!",
+"say": "lebat!",
+"kind": "chunk"
+},
+{
+"id": "msc_a078f97302a1",
+"lang": "ms",
+"text": "lif.",
+"say": "lif.",
+"kind": "chunk"
+},
+{
+"id": "msc_82af80027595",
+"lang": "ms",
+"text": "lima",
+"say": "lima,",
+"kind": "chunk"
+},
+{
+"id": "msc_7e72b2f225f3",
+"lang": "ms",
+"text": "macam",
+"say": "macam,",
+"kind": "chunk"
+},
+{
+"id": "msc_dd0e51d2a1ce",
+"lang": "ms",
+"text": "main",
+"say": "main,",
+"kind": "chunk"
+},
+{
+"id": "msc_d5cc221fa455",
+"lang": "ms",
+"text": "makan",
+"say": "makan,",
+"kind": "chunk"
+},
+{
+"id": "msc_b8b5cabd02cb",
+"lang": "ms",
+"text": "makan!",
+"say": "makan!",
+"kind": "chunk"
+},
+{
+"id": "msc_9fb2dfdfcaf9",
+"lang": "ms",
+"text": "malam,",
+"say": "malam,",
+"kind": "chunk"
+},
+{
+"id": "msc_9274ed2dc447",
+"lang": "ms",
+"text": "masak",
+"say": "masak,",
+"kind": "chunk"
+},
+{
+"id": "msc_d024ef3a5335",
+"lang": "ms",
+"text": "masih",
+"say": "masih,",
+"kind": "chunk"
+},
+{
+"id": "msc_962bde93a2d0",
+"lang": "ms",
+"text": "masuk",
+"say": "masuk,",
+"kind": "chunk"
+},
+{
+"id": "msc_fd0e56c2bfcb",
+"lang": "ms",
+"text": "mata",
+"say": "mata,",
+"kind": "chunk"
+},
+{
+"id": "msc_c5a9a1b064b6",
+"lang": "ms",
+"text": "meja.",
+"say": "meja.",
+"kind": "chunk"
+},
+{
+"id": "msc_c7ed2e6099a2",
+"lang": "ms",
+"text": "melambai.",
+"say": "melambai.",
+"kind": "chunk"
+},
+{
+"id": "msc_c316489ebc5f",
+"lang": "ms",
+"text": "mengantuk.",
+"say": "mengantuk.",
+"kind": "chunk"
+},
+{
+"id": "msc_8320a19ac45c",
+"lang": "ms",
+"text": "mengiring!",
+"say": "mengiring!",
+"kind": "chunk"
+},
+{
+"id": "msc_ec9dcb30868c",
+"lang": "ms",
+"text": "menitis",
+"say": "menitis,",
+"kind": "chunk"
+},
+{
+"id": "msc_e40fbd1c9248",
+"lang": "ms",
+"text": "meow!\"",
+"say": "meow!",
+"kind": "chunk"
+},
+{
+"id": "msc_0f4b39a4bc4a",
+"lang": "ms",
+"text": "merah.",
+"say": "merah.",
+"kind": "chunk"
+},
+{
+"id": "msc_7224a355462f",
+"lang": "ms",
+"text": "mereka",
+"say": "mereka,",
+"kind": "chunk"
+},
+{
+"id": "msc_929aa2486a5e",
+"lang": "ms",
+"text": "mewarna",
+"say": "mewarna,",
+"kind": "chunk"
+},
+{
+"id": "msc_365420548668",
+"lang": "ms",
+"text": "mi",
+"say": "mi,",
+"kind": "chunk"
+},
+{
+"id": "msc_aeddb2d2d37f",
+"lang": "ms",
+"text": "minit.",
+"say": "minit.",
+"kind": "chunk"
+},
+{
+"id": "msc_dacdf4a5c86b",
+"lang": "ms",
+"text": "minum",
+"say": "minum,",
+"kind": "chunk"
+},
+{
+"id": "msc_45c4d7a824bd",
+"lang": "ms",
+"text": "misai",
+"say": "misai,",
+"kind": "chunk"
+},
+{
+"id": "msc_da8640e845e3",
+"lang": "ms",
+"text": "motosikal",
+"say": "motosikal,",
+"kind": "chunk"
+},
+{
+"id": "msc_1dae7e899383",
+"lang": "ms",
+"text": "motosikal.",
+"say": "motosikal.",
+"kind": "chunk"
+},
+{
+"id": "msc_27c6e42ef9c6",
+"lang": "ms",
+"text": "naik",
+"say": "naik,",
+"kind": "chunk"
+},
+{
+"id": "msc_e7de09225f14",
+"lang": "ms",
+"text": "naik,",
+"say": "naik,",
+"kind": "chunk"
+},
+{
+"id": "msc_223252cba8ac",
+"lang": "ms",
+"text": "nama.",
+"say": "nama.",
+"kind": "chunk"
+},
+{
+"id": "msc_c26b1efc0e79",
+"lang": "ms",
+"text": "nampak",
+"say": "nampak,",
+"kind": "chunk"
+},
+{
+"id": "msc_6a1300e70d34",
+"lang": "ms",
+"text": "ninu!",
+"say": "ninu!",
+"kind": "chunk"
+},
+{
+"id": "msc_bbb7e4439d53",
+"lang": "ms",
+"text": "nyalakan",
+"say": "nyalakan,",
+"kind": "chunk"
+},
+{
+"id": "msc_da19fa63fc27",
+"lang": "ms",
+"text": "nyanyi",
+"say": "nyanyi,",
+"kind": "chunk"
+},
+{
+"id": "msc_f563f852df40",
+"lang": "ms",
+"text": "pagi,",
+"say": "pagi,",
+"kind": "chunk"
+},
+{
+"id": "msc_3725aed262ca",
+"lang": "ms",
+"text": "pagi.",
+"say": "pagi.",
+"kind": "chunk"
+},
+{
+"id": "msc_9f655fb9caea",
+"lang": "ms",
+"text": "pakai",
+"say": "pakai,",
+"kind": "chunk"
+},
+{
+"id": "msc_65e1b94c7ed9",
+"lang": "ms",
+"text": "pakaikan",
+"say": "pakaikan,",
+"kind": "chunk"
+},
+{
+"id": "msc_4aa2a4150bb1",
+"lang": "ms",
+"text": "palma.",
+"say": "palma.",
+"kind": "chunk"
+},
+{
+"id": "msc_04046d8896d8",
+"lang": "ms",
+"text": "panas.",
+"say": "panas.",
+"kind": "chunk"
+},
+{
+"id": "msc_8f2effd2e37d",
+"lang": "ms",
+"text": "pandang",
+"say": "pandang,",
+"kind": "chunk"
+},
+{
+"id": "msc_7948a629b556",
+"lang": "ms",
+"text": "panjang!",
+"say": "panjang!",
+"kind": "chunk"
+},
+{
+"id": "msc_18b718038019",
+"lang": "ms",
+"text": "panjat",
+"say": "panjat,",
+"kind": "chunk"
+},
+{
+"id": "msc_dd75f893a1e8",
+"lang": "ms",
+"text": "pantai",
+"say": "pantai,",
+"kind": "chunk"
+},
+{
+"id": "msc_bdb7f1c92bfe",
+"lang": "ms",
+"text": "pasang",
+"say": "pasang,",
+"kind": "chunk"
+},
+{
+"id": "msc_a0adfe7e82af",
+"lang": "ms",
+"text": "pasar malam!",
+"say": "pasar malam!",
+"kind": "chunk"
+},
+{
+"id": "msc_4c66d7fcb334",
+"lang": "ms",
+"text": "pasir",
+"say": "pasir,",
+"kind": "chunk"
+},
+{
+"id": "msc_6152f4117643",
+"lang": "ms",
+"text": "pasir.",
+"say": "pasir.",
+"kind": "chunk"
+},
+{
+"id": "msc_26d672ead5db",
+"lang": "ms",
+"text": "payung",
+"say": "payung,",
+"kind": "chunk"
+},
+{
+"id": "msc_f76aafbc1e7f",
+"lang": "ms",
+"text": "pedas.",
+"say": "pedas.",
+"kind": "chunk"
+},
+{
+"id": "msc_82dd01ae9e97",
+"lang": "ms",
+"text": "pegang",
+"say": "pegang,",
+"kind": "chunk"
+},
+{
+"id": "msc_e5f0fd7f9dd3",
+"lang": "ms",
+"text": "pelampung",
+"say": "pelampung,",
+"kind": "chunk"
+},
+{
+"id": "msc_798aae4a2a92",
+"lang": "ms",
+"text": "peluk",
+"say": "peluk,",
+"kind": "chunk"
+},
+{
+"id": "msc_0a8d67762f67",
+"lang": "ms",
+"text": "penat",
+"say": "penat,",
+"kind": "chunk"
+},
+{
+"id": "msc_46c17cf61c7b",
+"lang": "ms",
+"text": "penat.",
+"say": "penat.",
+"kind": "chunk"
+},
+{
+"id": "msc_04bdd53d923e",
+"lang": "ms",
+"text": "pencetus",
+"say": "pencetus,",
+"kind": "chunk"
+},
+{
+"id": "msc_9b18095460b5",
+"lang": "ms",
+"text": "pengusung.",
+"say": "pengusung.",
+"kind": "chunk"
+},
+{
+"id": "msc_4bc8e29172fd",
+"lang": "ms",
+"text": "pergi",
+"say": "pergi,",
+"kind": "chunk"
+},
+{
+"id": "msc_ef9637fcc7fa",
+"lang": "ms",
+"text": "perlahan-lahan.",
+"say": "perlahan-lahan.",
+"kind": "chunk"
+},
+{
+"id": "msc_4e4bc9ec8a31",
+"lang": "ms",
+"text": "petang.",
+"say": "petang.",
+"kind": "chunk"
+},
+{
+"id": "msc_56692e12254e",
+"lang": "ms",
+"text": "petik",
+"say": "petik,",
+"kind": "chunk"
+},
+{
+"id": "msc_a5b316bb6209",
+"lang": "ms",
+"text": "pilih",
+"say": "pilih,",
+"kind": "chunk"
+},
+{
+"id": "msc_de8f15e38943",
+"lang": "ms",
+"text": "pokok.",
+"say": "pokok.",
+"kind": "chunk"
+},
+{
+"id": "msc_f15dbfdcd00f",
+"lang": "ms",
+"text": "polis.",
+"say": "polis.",
+"kind": "chunk"
+},
+{
+"id": "msc_10195d914e52",
+"lang": "ms",
+"text": "potong",
+"say": "potong,",
+"kind": "chunk"
+},
+{
+"id": "msc_62b61f798dc5",
+"lang": "ms",
+"text": "projektor.",
+"say": "projektor.",
+"kind": "chunk"
+},
+{
+"id": "msc_ca942c7600cd",
+"lang": "ms",
+"text": "pulang",
+"say": "pulang,",
+"kind": "chunk"
+},
+{
+"id": "msc_5c4855ca99d3",
+"lang": "ms",
+"text": "pulang.",
+"say": "pulang.",
+"kind": "chunk"
+},
+{
+"id": "msc_ec5f4a92050e",
+"lang": "ms",
+"text": "pura-pura",
+"say": "pura-pura,",
+"kind": "chunk"
+},
+{
+"id": "msc_3ae3ab1cc701",
+"lang": "ms",
+"text": "putih!",
+"say": "putih!",
+"kind": "chunk"
+},
+{
+"id": "msc_0d2ab0923a87",
+"lang": "ms",
+"text": "putih.",
+"say": "putih.",
+"kind": "chunk"
+},
+{
+"id": "msc_6d861a581ba7",
+"lang": "ms",
+"text": "rama-rama.",
+"say": "rama-rama.",
+"kind": "chunk"
+},
+{
+"id": "msc_8d607059f473",
+"lang": "ms",
+"text": "rasa",
+"say": "rasa,",
+"kind": "chunk"
+},
+{
+"id": "msc_6b1a9d3c0675",
+"lang": "ms",
+"text": "rehat!",
+"say": "rehat!",
+"kind": "chunk"
+},
+{
+"id": "msc_faa1fe2b21a8",
+"lang": "ms",
+"text": "renang.",
+"say": "renang.",
+"kind": "chunk"
+},
+{
+"id": "msc_b91c1e12be50",
+"lang": "ms",
+"text": "renyai-renyai",
+"say": "renyai-renyai,",
+"kind": "chunk"
+},
+{
+"id": "msc_5c1575c34b58",
+"lang": "ms",
+"text": "roti",
+"say": "roti,",
+"kind": "chunk"
+},
+{
+"id": "msc_935cfc130702",
+"lang": "ms",
+"text": "roti.",
+"say": "roti.",
+"kind": "chunk"
+},
+{
+"id": "msc_b26ce3644859",
+"lang": "ms",
+"text": "rumah.",
+"say": "rumah.",
+"kind": "chunk"
+},
+{
+"id": "msc_bf30bd80e9b8",
+"lang": "ms",
+"text": "runtuh!",
+"say": "runtuh!",
+"kind": "chunk"
+},
+{
+"id": "msc_91a0a164edc3",
+"lang": "ms",
+"text": "sahaja.\"",
+"say": "sahaja.",
+"kind": "chunk"
+},
+{
+"id": "msc_6a1320050a81",
+"lang": "ms",
+"text": "sama-sama!\"",
+"say": "sama-sama!",
+"kind": "chunk"
+},
+{
+"id": "msc_97eaf27c09f2",
+"lang": "ms",
+"text": "sampai",
+"say": "sampai,",
+"kind": "chunk"
+},
+{
+"id": "msc_6e6b08573e92",
+"lang": "ms",
+"text": "sampai!",
+"say": "sampai!",
+"kind": "chunk"
+},
+{
+"id": "msc_1b55f57d9597",
+"lang": "ms",
+"text": "sangat",
+"say": "sangat,",
+"kind": "chunk"
+},
+{
+"id": "msc_c5aea4f77057",
+"lang": "ms",
+"text": "sarapan.",
+"say": "sarapan.",
+"kind": "chunk"
+},
+{
+"id": "msc_602c203e7be5",
+"lang": "ms",
+"text": "sate",
+"say": "sate,",
+"kind": "chunk"
+},
+{
+"id": "msc_f8312e3385d6",
+"lang": "ms",
+"text": "satu",
+"say": "satu,",
+"kind": "chunk"
+},
+{
+"id": "msc_5c16f3a09112",
+"lang": "ms",
+"text": "sayur",
+"say": "sayur,",
+"kind": "chunk"
+},
+{
+"id": "msc_1ca162075cca",
+"lang": "ms",
+"text": "sayur.",
+"say": "sayur.",
+"kind": "chunk"
+},
+{
+"id": "msc_b95e6a61d421",
+"lang": "ms",
+"text": "sebelah",
+"say": "sebelah,",
+"kind": "chunk"
+},
+{
+"id": "msc_7f77bef3ba75",
+"lang": "ms",
+"text": "seberang",
+"say": "seberang,",
+"kind": "chunk"
+},
+{
+"id": "msc_51cadcc123a4",
+"lang": "ms",
+"text": "sedap",
+"say": "sedap,",
+"kind": "chunk"
+},
+{
+"id": "msc_b34dc17cd5e3",
+"lang": "ms",
+"text": "sedap!",
+"say": "sedap!",
+"kind": "chunk"
+},
+{
+"id": "msc_8c23f7e3e45b",
+"lang": "ms",
+"text": "sedikit.",
+"say": "sedikit.",
+"kind": "chunk"
+},
+{
+"id": "msc_1e7b8dc1a638",
+"lang": "ms",
+"text": "segi",
+"say": "segi,",
+"kind": "chunk"
+},
+{
+"id": "msc_c96330ee8d36",
+"lang": "ms",
+"text": "sejuk",
+"say": "sejuk,",
+"kind": "chunk"
+},
+{
+"id": "msc_7c701d0886ca",
+"lang": "ms",
+"text": "sejuk!",
+"say": "sejuk!",
+"kind": "chunk"
+},
+{
+"id": "msc_560460dbb95a",
+"lang": "ms",
+"text": "sejuk.",
+"say": "sejuk.",
+"kind": "chunk"
+},
+{
+"id": "msc_286188dc676f",
+"lang": "ms",
+"text": "sekali!",
+"say": "sekali!",
+"kind": "chunk"
+},
+{
+"id": "msc_fab25fa88501",
+"lang": "ms",
+"text": "sekolah",
+"say": "sekolah,",
+"kind": "chunk"
+},
+{
+"id": "msc_145d6afabafa",
+"lang": "ms",
+"text": "selamat!",
+"say": "selamat!",
+"kind": "chunk"
+},
+{
+"id": "msc_c132ba02e82e",
+"lang": "ms",
+"text": "semua",
+"say": "semua,",
+"kind": "chunk"
+},
+{
+"id": "msc_bf3b1d9be4e1",
+"lang": "ms",
+"text": "senyum.",
+"say": "senyum.",
+"kind": "chunk"
+},
+{
+"id": "msc_275185c37562",
+"lang": "ms",
+"text": "sepak",
+"say": "sepak,",
+"kind": "chunk"
+},
+{
+"id": "msc_40f8a96b2818",
+"lang": "ms",
+"text": "siap!",
+"say": "siap!",
+"kind": "chunk"
+},
+{
+"id": "msc_e6a4e3ac6c7b",
+"lang": "ms",
+"text": "skrin",
+"say": "skrin,",
+"kind": "chunk"
+},
+{
+"id": "msc_9d74a2b85f12",
+"lang": "ms",
+"text": "skuter",
+"say": "skuter,",
+"kind": "chunk"
+},
+{
+"id": "msc_35d0e2092c8e",
+"lang": "ms",
+"text": "sosej",
+"say": "sosej,",
+"kind": "chunk"
+},
+{
+"id": "msc_f0a3dd3b6fcc",
+"lang": "ms",
+"text": "sotong.",
+"say": "sotong.",
+"kind": "chunk"
+},
+{
+"id": "msc_0d82337b5701",
+"lang": "ms",
+"text": "splash!",
+"say": "splash!",
+"kind": "chunk"
+},
+{
+"id": "msc_43231ee47c8e",
+"lang": "ms",
+"text": "splash,",
+"say": "splash,",
+"kind": "chunk"
+},
+{
+"id": "msc_47ec801bd77f",
+"lang": "ms",
+"text": "strawberi",
+"say": "strawberi,",
+"kind": "chunk"
+},
+{
+"id": "msc_aa58d363d83a",
+"lang": "ms",
+"text": "strawberi.",
+"say": "strawberi.",
+"kind": "chunk"
+},
+{
+"id": "msc_f6d9aa6c38f5",
+"lang": "ms",
+"text": "sudah",
+"say": "sudah,",
+"kind": "chunk"
+},
+{
+"id": "msc_af776af37ffd",
+"lang": "ms",
+"text": "suka",
+"say": "suka,",
+"kind": "chunk"
+},
+{
+"id": "msc_e907cda0363d",
+"lang": "ms",
+"text": "sungai.",
+"say": "sungai.",
+"kind": "chunk"
+},
+{
+"id": "msc_ce76bcdfa5cf",
+"lang": "ms",
+"text": "susu.",
+"say": "susu.",
+"kind": "chunk"
+},
+{
+"id": "msc_89e3db9bbdfb",
+"lang": "ms",
+"text": "susun",
+"say": "susun,",
+"kind": "chunk"
+},
+{
+"id": "msc_413bbe4d429c",
+"lang": "ms",
+"text": "tali",
+"say": "tali,",
+"kind": "chunk"
+},
+{
+"id": "msc_a252f427e926",
+"lang": "ms",
+"text": "tangan",
+"say": "tangan,",
+"kind": "chunk"
+},
+{
+"id": "msc_bceded24482b",
+"lang": "ms",
+"text": "tangkap",
+"say": "tangkap,",
+"kind": "chunk"
+},
+{
+"id": "msc_2d1a78c746d3",
+"lang": "ms",
+"text": "tapi",
+"say": "tapi,",
+"kind": "chunk"
+},
+{
+"id": "msc_6af0e5803564",
+"lang": "ms",
+"text": "tasik",
+"say": "tasik,",
+"kind": "chunk"
+},
+{
+"id": "msc_4e9e1ccd5707",
+"lang": "ms",
+"text": "tebu.",
+"say": "tebu.",
+"kind": "chunk"
+},
+{
+"id": "msc_76517ce2e077",
+"lang": "ms",
+"text": "tegak.",
+"say": "tegak.",
+"kind": "chunk"
+},
+{
+"id": "msc_f85932bd98aa",
+"lang": "ms",
+"text": "teh.",
+"say": "teh.",
+"kind": "chunk"
+},
+{
+"id": "msc_27da6991db92",
+"lang": "ms",
+"text": "tema.",
+"say": "tema.",
+"kind": "chunk"
+},
+{
+"id": "msc_8cbb626093cd",
+"lang": "ms",
+"text": "tendang",
+"say": "tendang,",
+"kind": "chunk"
+},
+{
+"id": "msc_2c15e1d890cc",
+"lang": "ms",
+"text": "tengah",
+"say": "tengah,",
+"kind": "chunk"
+},
+{
+"id": "msc_2f80739cf626",
+"lang": "ms",
+"text": "terapung!",
+"say": "terapung!",
+"kind": "chunk"
+},
+{
+"id": "msc_fe0922a62f63",
+"lang": "ms",
+"text": "terbang",
+"say": "terbang,",
+"kind": "chunk"
+},
+{
+"id": "msc_4e05c778e650",
+"lang": "ms",
+"text": "terbang!",
+"say": "terbang!",
+"kind": "chunk"
+},
+{
+"id": "msc_3ab6b86c1a41",
+"lang": "ms",
+"text": "terbangkan",
+"say": "terbangkan,",
+"kind": "chunk"
+},
+{
+"id": "msc_c07ef6654057",
+"lang": "ms",
+"text": "terbenam.",
+"say": "terbenam.",
+"kind": "chunk"
+},
+{
+"id": "msc_8660c9220cfc",
+"lang": "ms",
+"text": "terkejut!",
+"say": "terkejut!",
+"kind": "chunk"
+},
+{
+"id": "msc_c82b9b6c3fed",
+"lang": "ms",
+"text": "tiang.",
+"say": "tiang.",
+"kind": "chunk"
+},
+{
+"id": "msc_6480bedb6fda",
+"lang": "ms",
+"text": "tiba!",
+"say": "tiba!",
+"kind": "chunk"
+},
+{
+"id": "msc_f7f9c4fb2aea",
+"lang": "ms",
+"text": "tidur",
+"say": "tidur,",
+"kind": "chunk"
+},
+{
+"id": "msc_162626d4a43e",
+"lang": "ms",
+"text": "tiga!",
+"say": "tiga!",
+"kind": "chunk"
+},
+{
+"id": "msc_a9e94be672e9",
+"lang": "ms",
+"text": "tik,",
+"say": "tik,",
+"kind": "chunk"
+},
+{
+"id": "msc_5f474a1976fe",
+"lang": "ms",
+"text": "timbang",
+"say": "timbang,",
+"kind": "chunk"
+},
+{
+"id": "msc_520c4067a0a2",
+"lang": "ms",
+"text": "tinggal",
+"say": "tinggal,",
+"kind": "chunk"
+},
+{
+"id": "msc_b690c4606ec6",
+"lang": "ms",
+"text": "tinggal,",
+"say": "tinggal,",
+"kind": "chunk"
+},
+{
+"id": "msc_030d61e09bf0",
+"lang": "ms",
+"text": "tinggi!",
+"say": "tinggi!",
+"kind": "chunk"
+},
+{
+"id": "msc_342f424696e4",
+"lang": "ms",
+"text": "tingkap.",
+"say": "tingkap.",
+"kind": "chunk"
+},
+{
+"id": "msc_4d3a4b7edd66",
+"lang": "ms",
+"text": "tiup",
+"say": "tiup,",
+"kind": "chunk"
+},
+{
+"id": "msc_db419629287e",
+"lang": "ms",
+"text": "tolak",
+"say": "tolak,",
+"kind": "chunk"
+},
+{
+"id": "msc_c8c5749ca7ba",
+"lang": "ms",
+"text": "tonton",
+"say": "tonton,",
+"kind": "chunk"
+},
+{
+"id": "msc_128b9cc7319b",
+"lang": "ms",
+"text": "topi keledar.",
+"say": "topi keledar.",
+"kind": "chunk"
+},
+{
+"id": "msc_39c4ee3afbc2",
+"lang": "ms",
+"text": "troli.",
+"say": "troli.",
+"kind": "chunk"
+},
+{
+"id": "msc_05efe7870120",
+"lang": "ms",
+"text": "tunggu",
+"say": "tunggu,",
+"kind": "chunk"
+},
+{
+"id": "msc_7bce8fa49ab2",
+"lang": "ms",
+"text": "tunjuk",
+"say": "tunjuk,",
+"kind": "chunk"
+},
+{
+"id": "msc_07f9da6d1473",
+"lang": "ms",
+"text": "turun",
+"say": "turun,",
+"kind": "chunk"
+},
+{
+"id": "msc_8078dd4c38ef",
+"lang": "ms",
+"text": "turun.",
+"say": "turun.",
+"kind": "chunk"
+},
+{
+"id": "msc_43f2d138474a",
+"lang": "ms",
+"text": "udang",
+"say": "udang,",
+"kind": "chunk"
+},
+{
+"id": "msc_15f5f616454a",
+"lang": "ms",
+"text": "udang.",
+"say": "udang.",
+"kind": "chunk"
+},
+{
+"id": "msc_dd27026b0900",
+"lang": "ms",
+"text": "unggun",
+"say": "unggun,",
+"kind": "chunk"
+},
+{
+"id": "msc_99926a28c20c",
+"lang": "ms",
+"text": "untuk Raef.",
+"say": "untuk Ra-iif.",
+"kind": "chunk"
+},
+{
+"id": "msc_bc712cf8157e",
+"lang": "ms",
+"text": "untuk makan",
+"say": "untuk makan,",
+"kind": "chunk"
+},
+{
+"id": "msc_c9701a6ffff7",
+"lang": "ms",
+"text": "usap",
+"say": "usap,",
+"kind": "chunk"
+},
+{
+"id": "msc_2945cb6ce7c5",
+"lang": "ms",
+"text": "warna-warni!",
+"say": "warna-warni!",
+"kind": "chunk"
+},
+{
+"id": "msc_ee1e724263ab",
+"lang": "ms",
+"text": "wayang!",
+"say": "wayang!",
+"kind": "chunk"
+},
+{
+"id": "enc_8692cb76f171",
+"lang": "en",
+"text": "\"Bye-bye,",
+"say": "Bye-bye,",
+"kind": "chunk"
+},
+{
+"id": "enc_4d6fb2ee6043",
+"lang": "en",
+"text": "\"Good",
+"say": "Good,",
+"kind": "chunk"
+},
+{
+"id": "enc_17bad50296b0",
+"lang": "en",
+"text": "\"Goodbye,",
+"say": "Goodbye,",
+"kind": "chunk"
+},
+{
+"id": "enc_eccd0c1bec21",
+"lang": "en",
+"text": "\"Let's",
+"say": "Let's,",
+"kind": "chunk"
+},
+{
+"id": "enc_9811ac83729c",
+"lang": "en",
+"text": "\"Meow,",
+"say": "Meow,",
+"kind": "chunk"
+},
+{
+"id": "enc_ca99181bd426",
+"lang": "en",
+"text": "\"One",
+"say": "One,",
+"kind": "chunk"
+},
+{
+"id": "enc_b141b2f1dd7c",
+"lang": "en",
+"text": "\"Papa,",
+"say": "Papa,",
+"kind": "chunk"
+},
+{
+"id": "enc_d81a29549ded",
+"lang": "en",
+"text": "\"Thank",
+"say": "Thank,",
+"kind": "chunk"
+},
+{
+"id": "enc_5255763b6538",
+"lang": "en",
+"text": "\"To the park!\"",
+"say": "To the park!",
+"kind": "chunk"
+},
+{
+"id": "enc_a9a4fa35c0a0",
+"lang": "en",
+"text": "\"Yes,",
+"say": "Yes,",
+"kind": "chunk"
+},
+{
+"id": "enc_0dbfce074360",
+"lang": "en",
+"text": "A light",
+"say": "A light,",
+"kind": "chunk"
+},
+{
+"id": "enc_b145fe4f9959",
+"lang": "en",
+"text": "A squid",
+"say": "A squid,",
+"kind": "chunk"
+},
+{
+"id": "enc_bb9b2e8a9a9f",
+"lang": "en",
+"text": "A wave",
+"say": "A wave,",
+"kind": "chunk"
+},
+{
+"id": "enc_df8f214fcf55",
+"lang": "en",
+"text": "All",
+"say": "All,",
+"kind": "chunk"
+},
+{
+"id": "enc_fced38a76765",
+"lang": "en",
+"text": "An ambulance",
+"say": "An ambulance,",
+"kind": "chunk"
+},
+{
+"id": "enc_8fcce0426c4d",
+"lang": "en",
+"text": "An uncle",
+"say": "An uncle,",
+"kind": "chunk"
+},
+{
+"id": "enc_7b98cb363570",
+"lang": "en",
+"text": "Auntie",
+"say": "Auntie,",
+"kind": "chunk"
+},
+{
+"id": "enc_0c9603b32970",
+"lang": "en",
+"text": "Blub,",
+"say": "Blub,",
+"kind": "chunk"
+},
+{
+"id": "enc_eefcf794a3d6",
+"lang": "en",
+"text": "Break",
+"say": "Break,",
+"kind": "chunk"
+},
+{
+"id": "enc_dcf9bbfa4367",
+"lang": "en",
+"text": "Choo,",
+"say": "Choo,",
+"kind": "chunk"
+},
+{
+"id": "enc_551d3c113cb8",
+"lang": "en",
+"text": "Click,",
+"say": "Click,",
+"kind": "chunk"
+},
+{
+"id": "enc_419b763bd509",
+"lang": "en",
+"text": "Cool,",
+"say": "Cool,",
+"kind": "chunk"
+},
+{
+"id": "enc_0cab631fae03",
+"lang": "en",
+"text": "Crabs",
+"say": "Crabs,",
+"kind": "chunk"
+},
+{
+"id": "enc_8b1ce8428b1c",
+"lang": "en",
+"text": "Delicious!",
+"say": "Delicious!",
+"kind": "chunk"
+},
+{
+"id": "enc_d3451ae2ca8c",
+"lang": "en",
+"text": "Ding!",
+"say": "Ding!",
+"kind": "chunk"
+},
+{
+"id": "enc_b665997419bc",
+"lang": "en",
+"text": "Everyone",
+"say": "Everyone,",
+"kind": "chunk"
+},
+{
+"id": "enc_ccf73422415e",
+"lang": "en",
+"text": "First,",
+"say": "First,",
+"kind": "chunk"
+},
+{
+"id": "enc_8f5eeb44a9be",
+"lang": "en",
+"text": "Genting",
+"say": "Genting,",
+"kind": "chunk"
+},
+{
+"id": "enc_eeaa2004c7b3",
+"lang": "en",
+"text": "Genting!\"",
+"say": "Genting!",
+"kind": "chunk"
+},
+{
+"id": "enc_04de678b40c7",
+"lang": "en",
+"text": "Goal!",
+"say": "Goal!",
+"kind": "chunk"
+},
+{
+"id": "enc_bee572af6c37",
+"lang": "en",
+"text": "Good",
+"say": "Good,",
+"kind": "chunk"
+},
+{
+"id": "enc_a421158d7a47",
+"lang": "en",
+"text": "Grandma",
+"say": "Grandma,",
+"kind": "chunk"
+},
+{
+"id": "enc_3716b940cb87",
+"lang": "en",
+"text": "Grandma's",
+"say": "Grandma's,",
+"kind": "chunk"
+},
+{
+"id": "enc_16b6b8e38225",
+"lang": "en",
+"text": "Grandpa",
+"say": "Grandpa,",
+"kind": "chunk"
+},
+{
+"id": "enc_c3d07a10f726",
+"lang": "en",
+"text": "He",
+"say": "He,",
+"kind": "chunk"
+},
+{
+"id": "enc_6b58be1682e6",
+"lang": "en",
+"text": "His cousins",
+"say": "His cousins,",
+"kind": "chunk"
+},
+{
+"id": "enc_6079a9d06f91",
+"lang": "en",
+"text": "His friends",
+"say": "His friends,",
+"kind": "chunk"
+},
+{
+"id": "enc_6e8c5b709846",
+"lang": "en",
+"text": "His teeth",
+"say": "His teeth,",
+"kind": "chunk"
+},
+{
+"id": "enc_1f20d4cecec0",
+"lang": "en",
+"text": "How",
+"say": "How,",
+"kind": "chunk"
+},
+{
+"id": "enc_ad3489a2634d",
+"lang": "en",
+"text": "It",
+"say": "It,",
+"kind": "chunk"
+},
+{
+"id": "enc_950179840d68",
+"lang": "en",
+"text": "Its name",
+"say": "Its name,",
+"kind": "chunk"
+},
+{
+"id": "enc_d6555fe639d3",
+"lang": "en",
+"text": "Lakefront Apartments.",
+"say": "Lakefront Apartments.",
+"kind": "chunk"
+},
+{
+"id": "enc_6bd30666983c",
+"lang": "en",
+"text": "Last,",
+"say": "Last,",
+"kind": "chunk"
+},
+{
+"id": "enc_b4a1428bdc74",
+"lang": "en",
+"text": "Let's",
+"say": "Let's,",
+"kind": "chunk"
+},
+{
+"id": "enc_fb0042f07f96",
+"lang": "en",
+"text": "Look,",
+"say": "Look,",
+"kind": "chunk"
+},
+{
+"id": "enc_9ff771abc128",
+"lang": "en",
+"text": "Nee-naw,",
+"say": "Nee-naw,",
+"kind": "chunk"
+},
+{
+"id": "enc_4fb2cc822a12",
+"lang": "en",
+"text": "Negaraku.",
+"say": "Negaraku.",
+"kind": "chunk"
+},
+{
+"id": "enc_c23876323413",
+"lang": "en",
+"text": "Next",
+"say": "Next,",
+"kind": "chunk"
+},
+{
+"id": "enc_74bdc4063820",
+"lang": "en",
+"text": "Now",
+"say": "Now,",
+"kind": "chunk"
+},
+{
+"id": "enc_f742e8718cfe",
+"lang": "en",
+"text": "Oyen",
+"say": "Oyen,",
+"kind": "chunk"
+},
+{
+"id": "enc_e33fa33a6159",
+"lang": "en",
+"text": "Oyen.",
+"say": "Oyen.",
+"kind": "chunk"
+},
+{
+"id": "enc_82e892c7b359",
+"lang": "en",
+"text": "Papa",
+"say": "Papa,",
+"kind": "chunk"
+},
+{
+"id": "enc_cc04b77258ae",
+"lang": "en",
+"text": "Papa!\"",
+"say": "Papa!",
+"kind": "chunk"
+},
+{
+"id": "enc_dae5c523463d",
+"lang": "en",
+"text": "Papa's",
+"say": "Papa's,",
+"kind": "chunk"
+},
+{
+"id": "enc_dcf86ecfd8df",
+"lang": "en",
+"text": "Papa.",
+"say": "Papa.",
+"kind": "chunk"
+},
+{
+"id": "enc_50cabeaea91c",
+"lang": "en",
+"text": "Prawns",
+"say": "Prawns,",
+"kind": "chunk"
+},
+{
+"id": "enc_c06e1007cf08",
+"lang": "en",
+"text": "Quick,",
+"say": "Quick,",
+"kind": "chunk"
+},
+{
+"id": "enc_cbeb1bad9932",
+"lang": "en",
+"text": "Raef",
+"say": "Ra-iif,",
+"kind": "chunk"
+},
+{
+"id": "enc_d9628468f59a",
+"lang": "en",
+"text": "Raef!",
+"say": "Ra-iif!",
+"kind": "chunk"
+},
+{
+"id": "enc_4534dc67e62a",
+"lang": "en",
+"text": "Raef!\"",
+"say": "Ra-iif!",
+"kind": "chunk"
+},
+{
+"id": "enc_52e34436ab43",
+"lang": "en",
+"text": "Raef's",
+"say": "Ra-iif's,",
+"kind": "chunk"
+},
+{
+"id": "enc_09a465ae3c65",
+"lang": "en",
+"text": "Raef.",
+"say": "Ra-iif.",
+"kind": "chunk"
+},
+{
+"id": "enc_7f7a3014ef1f",
+"lang": "en",
+"text": "She",
+"say": "She,",
+"kind": "chunk"
+},
+{
+"id": "enc_dacbc9394258",
+"lang": "en",
+"text": "So",
+"say": "So,",
+"kind": "chunk"
+},
+{
+"id": "enc_c6df26f8bf4e",
+"lang": "en",
+"text": "Some",
+"say": "Some,",
+"kind": "chunk"
+},
+{
+"id": "enc_db4e70e9e935",
+"lang": "en",
+"text": "Sparks",
+"say": "Sparks,",
+"kind": "chunk"
+},
+{
+"id": "enc_84505b0feeba",
+"lang": "en",
+"text": "Splash,",
+"say": "Splash,",
+"kind": "chunk"
+},
+{
+"id": "enc_5c9d4769357c",
+"lang": "en",
+"text": "Suddenly,",
+"say": "Suddenly,",
+"kind": "chunk"
+},
+{
+"id": "enc_5372e4bb4a46",
+"lang": "en",
+"text": "Tap,",
+"say": "Tap,",
+"kind": "chunk"
+},
+{
+"id": "enc_6dd1f1db11a4",
+"lang": "en",
+"text": "Thank",
+"say": "Thank,",
+"kind": "chunk"
+},
+{
+"id": "enc_19e2935f872b",
+"lang": "en",
+"text": "That",
+"say": "That,",
+"kind": "chunk"
+},
+{
+"id": "enc_4ce45d1aeb70",
+"lang": "en",
+"text": "The bell",
+"say": "The bell,",
+"kind": "chunk"
+},
+{
+"id": "enc_79c9bb33c6cc",
+"lang": "en",
+"text": "The cable car",
+"say": "The cable car,",
+"kind": "chunk"
+},
+{
+"id": "enc_b62836236056",
+"lang": "en",
+"text": "The fish",
+"say": "The fish,",
+"kind": "chunk"
+},
+{
+"id": "enc_41df6444697d",
+"lang": "en",
+"text": "The floor",
+"say": "The floor,",
+"kind": "chunk"
+},
+{
+"id": "enc_29858048062b",
+"lang": "en",
+"text": "The jungle",
+"say": "The jungle,",
+"kind": "chunk"
+},
+{
+"id": "enc_947e4a4b8f55",
+"lang": "en",
+"text": "The kite",
+"say": "The kite,",
+"kind": "chunk"
+},
+{
+"id": "enc_91ece2bdaae8",
+"lang": "en",
+"text": "The light",
+"say": "The light,",
+"kind": "chunk"
+},
+{
+"id": "enc_adfb16be3db6",
+"lang": "en",
+"text": "The rain",
+"say": "The rain,",
+"kind": "chunk"
+},
+{
+"id": "enc_9d443c778744",
+"lang": "en",
+"text": "The road",
+"say": "The road,",
+"kind": "chunk"
+},
+{
+"id": "enc_f4f44811da28",
+"lang": "en",
+"text": "The sand",
+"say": "The sand,",
+"kind": "chunk"
+},
+{
+"id": "enc_824ad7c5c0de",
+"lang": "en",
+"text": "The sandcastle",
+"say": "The sandcastle,",
+"kind": "chunk"
+},
+{
+"id": "enc_fb06ac4ce097",
+"lang": "en",
+"text": "The satay",
+"say": "The satay,",
+"kind": "chunk"
+},
+{
+"id": "enc_2310f2498c9f",
+"lang": "en",
+"text": "The school",
+"say": "The school,",
+"kind": "chunk"
+},
+{
+"id": "enc_e9db9e5748b0",
+"lang": "en",
+"text": "The sun",
+"say": "The sun,",
+"kind": "chunk"
+},
+{
+"id": "enc_7dbaf60d4926",
+"lang": "en",
+"text": "The tent",
+"say": "The tent,",
+"kind": "chunk"
+},
+{
+"id": "enc_b3457ba478ca",
+"lang": "en",
+"text": "The trainer",
+"say": "The trainer,",
+"kind": "chunk"
+},
+{
+"id": "enc_72f904fc3fd4",
+"lang": "en",
+"text": "The uncle",
+"say": "The uncle,",
+"kind": "chunk"
+},
+{
+"id": "enc_6ba4717f993a",
+"lang": "en",
+"text": "The water",
+"say": "The water,",
+"kind": "chunk"
+},
+{
+"id": "enc_b235e0b2af2e",
+"lang": "en",
+"text": "Then",
+"say": "Then,",
+"kind": "chunk"
+},
+{
+"id": "enc_64c7f312fd72",
+"lang": "en",
+"text": "There",
+"say": "There,",
+"kind": "chunk"
+},
+{
+"id": "enc_c70c58eaec2c",
+"lang": "en",
+"text": "These",
+"say": "These,",
+"kind": "chunk"
+},
+{
+"id": "enc_59c9a8b2b4cb",
+"lang": "en",
+"text": "They",
+"say": "They,",
+"kind": "chunk"
+},
+{
+"id": "enc_71747b6af472",
+"lang": "en",
+"text": "This",
+"say": "This,",
+"kind": "chunk"
+},
+{
+"id": "enc_2786c6015708",
+"lang": "en",
+"text": "Today",
+"say": "Today,",
+"kind": "chunk"
+},
+{
+"id": "enc_aeea2d1ffb87",
+"lang": "en",
+"text": "Up,",
+"say": "Up,",
+"kind": "chunk"
+},
+{
+"id": "enc_3200272c6052",
+"lang": "en",
+"text": "Vroom,",
+"say": "Vroom,",
+"kind": "chunk"
+},
+{
+"id": "enc_fd2289e19f0c",
+"lang": "en",
+"text": "Water",
+"say": "Water,",
+"kind": "chunk"
+},
+{
+"id": "enc_898372d5392b",
+"lang": "en",
+"text": "What",
+"say": "What,",
+"kind": "chunk"
+},
+{
+"id": "enc_8d4c67b0162c",
+"lang": "en",
+"text": "Wheee!",
+"say": "Wheee!",
+"kind": "chunk"
+},
+{
+"id": "enc_728394be2e69",
+"lang": "en",
+"text": "Yummy!",
+"say": "Yummy!",
+"kind": "chunk"
+},
+{
+"id": "enc_90b64ace9ece",
+"lang": "en",
+"text": "a big",
+"say": "a big,",
+"kind": "chunk"
+},
+{
+"id": "enc_6847be171678",
+"lang": "en",
+"text": "a blue",
+"say": "a blue,",
+"kind": "chunk"
+},
+{
+"id": "enc_2eb5e5460103",
+"lang": "en",
+"text": "a book.",
+"say": "a book.",
+"kind": "chunk"
+},
+{
+"id": "enc_035219942a3d",
+"lang": "en",
+"text": "a butterfly.",
+"say": "a butterfly.",
+"kind": "chunk"
+},
+{
+"id": "enc_0fd37b1a0a34",
+"lang": "en",
+"text": "a campfire.",
+"say": "a campfire.",
+"kind": "chunk"
+},
+{
+"id": "enc_1feaeb887d04",
+"lang": "en",
+"text": "a drink.",
+"say": "a drink.",
+"kind": "chunk"
+},
+{
+"id": "enc_299078b9b663",
+"lang": "en",
+"text": "a fire",
+"say": "a fire,",
+"kind": "chunk"
+},
+{
+"id": "enc_bacec664a63b",
+"lang": "en",
+"text": "a fire.",
+"say": "a fire.",
+"kind": "chunk"
+},
+{
+"id": "enc_e327cb912980",
+"lang": "en",
+"text": "a holiday.",
+"say": "a holiday.",
+"kind": "chunk"
+},
+{
+"id": "enc_d400c8a7f3e9",
+"lang": "en",
+"text": "a jacket.",
+"say": "a jacket.",
+"kind": "chunk"
+},
+{
+"id": "enc_403d97f931f6",
+"lang": "en",
+"text": "a kite.",
+"say": "a kite.",
+"kind": "chunk"
+},
+{
+"id": "enc_59785d84c764",
+"lang": "en",
+"text": "a leaf",
+"say": "a leaf,",
+"kind": "chunk"
+},
+{
+"id": "enc_c982e242eee4",
+"lang": "en",
+"text": "a light.",
+"say": "a light.",
+"kind": "chunk"
+},
+{
+"id": "enc_d339610aa570",
+"lang": "en",
+"text": "a little",
+"say": "a little,",
+"kind": "chunk"
+},
+{
+"id": "enc_92cdc540c436",
+"lang": "en",
+"text": "a long",
+"say": "a long,",
+"kind": "chunk"
+},
+{
+"id": "enc_3989dfcc147c",
+"lang": "en",
+"text": "a movie!",
+"say": "a movie!",
+"kind": "chunk"
+},
+{
+"id": "enc_4c0fca639538",
+"lang": "en",
+"text": "a peanut",
+"say": "a peanut,",
+"kind": "chunk"
+},
+{
+"id": "enc_c3580936f43b",
+"lang": "en",
+"text": "a police",
+"say": "a police,",
+"kind": "chunk"
+},
+{
+"id": "enc_86ad0e01e665",
+"lang": "en",
+"text": "a projector.",
+"say": "a projector.",
+"kind": "chunk"
+},
+{
+"id": "enc_3fe30dec7248",
+"lang": "en",
+"text": "a root.",
+"say": "a root.",
+"kind": "chunk"
+},
+{
+"id": "enc_85bdcd29ff7e",
+"lang": "en",
+"text": "a sandcastle.",
+"say": "a sandcastle.",
+"kind": "chunk"
+},
+{
+"id": "enc_d8b1139692a5",
+"lang": "en",
+"text": "a squid.",
+"say": "a squid.",
+"kind": "chunk"
+},
+{
+"id": "enc_ac4de3ec1a44",
+"lang": "en",
+"text": "a strawberry",
+"say": "a strawberry,",
+"kind": "chunk"
+},
+{
+"id": "enc_f19af26da8a2",
+"lang": "en",
+"text": "a stream.",
+"say": "a stream.",
+"kind": "chunk"
+},
+{
+"id": "enc_58d1cd29ce36",
+"lang": "en",
+"text": "a stretcher.",
+"say": "a stretcher.",
+"kind": "chunk"
+},
+{
+"id": "enc_fdd7246cd6ef",
+"lang": "en",
+"text": "a triangle!",
+"say": "a triangle!",
+"kind": "chunk"
+},
+{
+"id": "enc_b263b4062f0c",
+"lang": "en",
+"text": "a trishaw.",
+"say": "a trishaw.",
+"kind": "chunk"
+},
+{
+"id": "enc_699554a0f1f7",
+"lang": "en",
+"text": "a waterfall",
+"say": "a waterfall,",
+"kind": "chunk"
+},
+{
+"id": "enc_7a2517a54b87",
+"lang": "en",
+"text": "a white",
+"say": "a white,",
+"kind": "chunk"
+},
+{
+"id": "enc_5642f7f73a51",
+"lang": "en",
+"text": "above",
+"say": "above,",
+"kind": "chunk"
+},
+{
+"id": "enc_8c00ae7a2804",
+"lang": "en",
+"text": "acts",
+"say": "acts,",
+"kind": "chunk"
+},
+{
+"id": "enc_a367c54b279d",
+"lang": "en",
+"text": "again!\"",
+"say": "again!",
+"kind": "chunk"
+},
+{
+"id": "enc_c106e185f691",
+"lang": "en",
+"text": "an umbrella.",
+"say": "an umbrella.",
+"kind": "chunk"
+},
+{
+"id": "enc_36c9dfb07dd4",
+"lang": "en",
+"text": "and Grandpa!\"",
+"say": "and Grandpa!",
+"kind": "chunk"
+},
+{
+"id": "enc_c0f5bc09294d",
+"lang": "en",
+"text": "and Papa",
+"say": "and Papa,",
+"kind": "chunk"
+},
+{
+"id": "enc_11014c0b167b",
+"lang": "en",
+"text": "and cloth.",
+"say": "and cloth.",
+"kind": "chunk"
+},
+{
+"id": "enc_1502674ce868",
+"lang": "en",
+"text": "and corn.",
+"say": "and corn.",
+"kind": "chunk"
+},
+{
+"id": "enc_6dd32a13150c",
+"lang": "en",
+"text": "and kisses",
+"say": "and kisses,",
+"kind": "chunk"
+},
+{
+"id": "enc_c473e1a94ca0",
+"lang": "en",
+"text": "and purrs.",
+"say": "and purrs.",
+"kind": "chunk"
+},
+{
+"id": "enc_c10b5d9ec4d4",
+"lang": "en",
+"text": "apples.",
+"say": "apples.",
+"kind": "chunk"
+},
+{
+"id": "enc_d22ad04c3d59",
+"lang": "en",
+"text": "are",
+"say": "are,",
+"kind": "chunk"
+},
+{
+"id": "enc_14ecbd1db976",
+"lang": "en",
+"text": "around.",
+"say": "around.",
+"kind": "chunk"
+},
+{
+"id": "enc_aad5aef55360",
+"lang": "en",
+"text": "asam",
+"say": "asam,",
+"kind": "chunk"
+},
+{
+"id": "enc_2cdd32025589",
+"lang": "en",
+"text": "at the back.",
+"say": "at the back.",
+"kind": "chunk"
+},
+{
+"id": "enc_d64e646e1910",
+"lang": "en",
+"text": "at the sky.",
+"say": "at the sky.",
+"kind": "chunk"
+},
+{
+"id": "enc_17b74294da61",
+"lang": "en",
+"text": "away.",
+"say": "away.",
+"kind": "chunk"
+},
+{
+"id": "enc_3deca2be8d10",
+"lang": "en",
+"text": "back",
+"say": "back,",
+"kind": "chunk"
+},
+{
+"id": "enc_a836e05a4f8b",
+"lang": "en",
+"text": "bag.",
+"say": "bag.",
+"kind": "chunk"
+},
+{
+"id": "enc_02c143152b54",
+"lang": "en",
+"text": "ball.",
+"say": "ball.",
+"kind": "chunk"
+},
+{
+"id": "enc_cc0081819fce",
+"lang": "en",
+"text": "balloon.",
+"say": "balloon.",
+"kind": "chunk"
+},
+{
+"id": "enc_3111932bbbd2",
+"lang": "en",
+"text": "balloons.",
+"say": "balloons.",
+"kind": "chunk"
+},
+{
+"id": "enc_c07c2b756bb0",
+"lang": "en",
+"text": "bamboo",
+"say": "bamboo,",
+"kind": "chunk"
+},
+{
+"id": "enc_9bdfc3c8d114",
+"lang": "en",
+"text": "big",
+"say": "big,",
+"kind": "chunk"
+},
+{
+"id": "enc_69ccfbb9a092",
+"lang": "en",
+"text": "big!",
+"say": "big!",
+"kind": "chunk"
+},
+{
+"id": "enc_2ddd7d37c5c4",
+"lang": "en",
+"text": "big,",
+"say": "big,",
+"kind": "chunk"
+},
+{
+"id": "enc_8f496baf2842",
+"lang": "en",
+"text": "biscuits?\"",
+"say": "biscuits?",
+"kind": "chunk"
+},
+{
+"id": "enc_ca6ad493b532",
+"lang": "en",
+"text": "blows",
+"say": "blows,",
+"kind": "chunk"
+},
+{
+"id": "enc_911eced1700a",
+"lang": "en",
+"text": "blows!",
+"say": "blows!",
+"kind": "chunk"
+},
+{
+"id": "enc_68f3a691996a",
+"lang": "en",
+"text": "blub!",
+"say": "blub!",
+"kind": "chunk"
+},
+{
+"id": "enc_f34cd2c4c4c0",
+"lang": "en",
+"text": "blub,",
+"say": "blub,",
+"kind": "chunk"
+},
+{
+"id": "enc_8c005a12c028",
+"lang": "en",
+"text": "brave!",
+"say": "brave!",
+"kind": "chunk"
+},
+{
+"id": "enc_7edebb37ad45",
+"lang": "en",
+"text": "bread",
+"say": "bread,",
+"kind": "chunk"
+},
+{
+"id": "enc_dc31a3b44b38",
+"lang": "en",
+"text": "bread.",
+"say": "bread.",
+"kind": "chunk"
+},
+{
+"id": "enc_3b05b9eed243",
+"lang": "en",
+"text": "breakfast.",
+"say": "breakfast.",
+"kind": "chunk"
+},
+{
+"id": "enc_a9066664e6a6",
+"lang": "en",
+"text": "brushes",
+"say": "brushes,",
+"kind": "chunk"
+},
+{
+"id": "enc_51ad68dd11f1",
+"lang": "en",
+"text": "bubbles.",
+"say": "bubbles.",
+"kind": "chunk"
+},
+{
+"id": "enc_8daf22c28bf9",
+"lang": "en",
+"text": "build",
+"say": "build,",
+"kind": "chunk"
+},
+{
+"id": "enc_48b982704814",
+"lang": "en",
+"text": "but",
+"say": "but,",
+"kind": "chunk"
+},
+{
+"id": "enc_49f3ec80c588",
+"lang": "en",
+"text": "buy",
+"say": "buy,",
+"kind": "chunk"
+},
+{
+"id": "enc_effa2ea41c44",
+"lang": "en",
+"text": "buys",
+"say": "buys,",
+"kind": "chunk"
+},
+{
+"id": "enc_6171a4555f23",
+"lang": "en",
+"text": "by.",
+"say": "by.",
+"kind": "chunk"
+},
+{
+"id": "enc_0ecf2a9403ae",
+"lang": "en",
+"text": "camping.",
+"say": "camping.",
+"kind": "chunk"
+},
+{
+"id": "enc_491dc6358547",
+"lang": "en",
+"text": "can",
+"say": "can,",
+"kind": "chunk"
+},
+{
+"id": "enc_edfd4c39c20b",
+"lang": "en",
+"text": "car.",
+"say": "car.",
+"kind": "chunk"
+},
+{
+"id": "enc_22c0aa146d85",
+"lang": "en",
+"text": "carries",
+"say": "carries,",
+"kind": "chunk"
+},
+{
+"id": "enc_cfdfec17b986",
+"lang": "en",
+"text": "carry",
+"say": "carry,",
+"kind": "chunk"
+},
+{
+"id": "enc_84df650e03bb",
+"lang": "en",
+"text": "cat",
+"say": "cat,",
+"kind": "chunk"
+},
+{
+"id": "enc_41f9e3d9f43c",
+"lang": "en",
+"text": "catch",
+"say": "catch,",
+"kind": "chunk"
+},
+{
+"id": "enc_d9453525a62a",
+"lang": "en",
+"text": "chillies",
+"say": "chillies,",
+"kind": "chunk"
+},
+{
+"id": "enc_3d0a9d7c3a34",
+"lang": "en",
+"text": "chocolate.",
+"say": "chocolate.",
+"kind": "chunk"
+},
+{
+"id": "enc_1aaa97bb3dd9",
+"lang": "en",
+"text": "choo!",
+"say": "choo!",
+"kind": "chunk"
+},
+{
+"id": "enc_a25a8c22178c",
+"lang": "en",
+"text": "choo,",
+"say": "choo,",
+"kind": "chunk"
+},
+{
+"id": "enc_84eb36313d5e",
+"lang": "en",
+"text": "class.",
+"say": "class.",
+"kind": "chunk"
+},
+{
+"id": "enc_834d7ad3b831",
+"lang": "en",
+"text": "clean!",
+"say": "clean!",
+"kind": "chunk"
+},
+{
+"id": "enc_4883d68da28e",
+"lang": "en",
+"text": "clear",
+"say": "clear,",
+"kind": "chunk"
+},
+{
+"id": "enc_a8c5a76e7e1a",
+"lang": "en",
+"text": "climbs",
+"say": "climbs,",
+"kind": "chunk"
+},
+{
+"id": "enc_ac2d8fa1cf67",
+"lang": "en",
+"text": "coconut",
+"say": "coconut,",
+"kind": "chunk"
+},
+{
+"id": "enc_b78b7676e074",
+"lang": "en",
+"text": "cold",
+"say": "cold,",
+"kind": "chunk"
+},
+{
+"id": "enc_ba2262b8b6f4",
+"lang": "en",
+"text": "cold!",
+"say": "cold!",
+"kind": "chunk"
+},
+{
+"id": "enc_f6c2eb9249c3",
+"lang": "en",
+"text": "colourful",
+"say": "colourful,",
+"kind": "chunk"
+},
+{
+"id": "enc_488c50ba55bf",
+"lang": "en",
+"text": "colours",
+"say": "colours,",
+"kind": "chunk"
+},
+{
+"id": "enc_16d408e8a9ca",
+"lang": "en",
+"text": "comes",
+"say": "comes,",
+"kind": "chunk"
+},
+{
+"id": "enc_c360be5110df",
+"lang": "en",
+"text": "comes.",
+"say": "comes.",
+"kind": "chunk"
+},
+{
+"id": "enc_45080d3960bb",
+"lang": "en",
+"text": "cook",
+"say": "cook,",
+"kind": "chunk"
+},
+{
+"id": "enc_c02abc53f709",
+"lang": "en",
+"text": "cooks",
+"say": "cooks,",
+"kind": "chunk"
+},
+{
+"id": "enc_7f5cb2aee5e0",
+"lang": "en",
+"text": "cousins",
+"say": "cousins,",
+"kind": "chunk"
+},
+{
+"id": "enc_74919da01111",
+"lang": "en",
+"text": "crab.",
+"say": "crab.",
+"kind": "chunk"
+},
+{
+"id": "enc_507374725d11",
+"lang": "en",
+"text": "cross",
+"say": "cross,",
+"kind": "chunk"
+},
+{
+"id": "enc_78863bc7f573",
+"lang": "en",
+"text": "cuts",
+"say": "cuts,",
+"kind": "chunk"
+},
+{
+"id": "enc_3412a2673bce",
+"lang": "en",
+"text": "day,",
+"say": "day,",
+"kind": "chunk"
+},
+{
+"id": "enc_2c1008642f32",
+"lang": "en",
+"text": "down",
+"say": "down,",
+"kind": "chunk"
+},
+{
+"id": "enc_7cf53f674a6f",
+"lang": "en",
+"text": "down!",
+"say": "down!",
+"kind": "chunk"
+},
+{
+"id": "enc_8d866f98f429",
+"lang": "en",
+"text": "down.",
+"say": "down.",
+"kind": "chunk"
+},
+{
+"id": "enc_3d567c2b2de3",
+"lang": "en",
+"text": "dries",
+"say": "dries,",
+"kind": "chunk"
+},
+{
+"id": "enc_b8ff15de4a89",
+"lang": "en",
+"text": "drink",
+"say": "drink,",
+"kind": "chunk"
+},
+{
+"id": "enc_184298e6c4ab",
+"lang": "en",
+"text": "drinks",
+"say": "drinks,",
+"kind": "chunk"
+},
+{
+"id": "enc_9f515dcd76fd",
+"lang": "en",
+"text": "drips",
+"say": "drips,",
+"kind": "chunk"
+},
+{
+"id": "enc_dcae861b0ed6",
+"lang": "en",
+"text": "drive.",
+"say": "drive.",
+"kind": "chunk"
+},
+{
+"id": "enc_f6e571be8aba",
+"lang": "en",
+"text": "dry.",
+"say": "dry.",
+"kind": "chunk"
+},
+{
+"id": "enc_4dc403827f90",
+"lang": "en",
+"text": "early",
+"say": "early,",
+"kind": "chunk"
+},
+{
+"id": "enc_14050a90e834",
+"lang": "en",
+"text": "eat!",
+"say": "eat!",
+"kind": "chunk"
+},
+{
+"id": "enc_05cf20ac74ad",
+"lang": "en",
+"text": "eats",
+"say": "eats,",
+"kind": "chunk"
+},
+{
+"id": "enc_ced7421a7d3a",
+"lang": "en",
+"text": "evening.",
+"say": "evening.",
+"kind": "chunk"
+},
+{
+"id": "enc_964f181a889b",
+"lang": "en",
+"text": "everyone",
+"say": "everyone,",
+"kind": "chunk"
+},
+{
+"id": "enc_1076074bfaae",
+"lang": "en",
+"text": "falls",
+"say": "falls,",
+"kind": "chunk"
+},
+{
+"id": "enc_e2ecc17593eb",
+"lang": "en",
+"text": "falls!",
+"say": "falls!",
+"kind": "chunk"
+},
+{
+"id": "enc_07e894114d2a",
+"lang": "en",
+"text": "falls.",
+"say": "falls.",
+"kind": "chunk"
+},
+{
+"id": "enc_617852a27cf9",
+"lang": "en",
+"text": "far",
+"say": "far,",
+"kind": "chunk"
+},
+{
+"id": "enc_4ac39fc39fe1",
+"lang": "en",
+"text": "farm.",
+"say": "farm.",
+"kind": "chunk"
+},
+{
+"id": "enc_0387276218d0",
+"lang": "en",
+"text": "feels",
+"say": "feels,",
+"kind": "chunk"
+},
+{
+"id": "enc_e9fafd8f6d0b",
+"lang": "en",
+"text": "fish",
+"say": "fish,",
+"kind": "chunk"
+},
+{
+"id": "enc_e4a1211ac98d",
+"lang": "en",
+"text": "fish!",
+"say": "fish!",
+"kind": "chunk"
+},
+{
+"id": "enc_b23ae371bf82",
+"lang": "en",
+"text": "fish.",
+"say": "fish.",
+"kind": "chunk"
+},
+{
+"id": "enc_7000238799f2",
+"lang": "en",
+"text": "flies",
+"say": "flies,",
+"kind": "chunk"
+},
+{
+"id": "enc_6ded5cb80299",
+"lang": "en",
+"text": "floats!",
+"say": "floats!",
+"kind": "chunk"
+},
+{
+"id": "enc_7641fe589f6b",
+"lang": "en",
+"text": "fly",
+"say": "fly,",
+"kind": "chunk"
+},
+{
+"id": "enc_03cacaccb39a",
+"lang": "en",
+"text": "flying!",
+"say": "flying!",
+"kind": "chunk"
+},
+{
+"id": "enc_708035cf8daf",
+"lang": "en",
+"text": "fog",
+"say": "fog,",
+"kind": "chunk"
+},
+{
+"id": "enc_328c2fc1ff2d",
+"lang": "en",
+"text": "for fifteen",
+"say": "for fifteen,",
+"kind": "chunk"
+},
+{
+"id": "enc_d33904e6bc38",
+"lang": "en",
+"text": "for lunch.",
+"say": "for lunch.",
+"kind": "chunk"
+},
+{
+"id": "enc_ecf48c4bee88",
+"lang": "en",
+"text": "forest.",
+"say": "forest.",
+"kind": "chunk"
+},
+{
+"id": "enc_ef884e37bf81",
+"lang": "en",
+"text": "fried",
+"say": "fried,",
+"kind": "chunk"
+},
+{
+"id": "enc_0c583690680f",
+"lang": "en",
+"text": "friend",
+"say": "friend,",
+"kind": "chunk"
+},
+{
+"id": "enc_cde8105a0aee",
+"lang": "en",
+"text": "fries",
+"say": "fries,",
+"kind": "chunk"
+},
+{
+"id": "enc_4634daf75004",
+"lang": "en",
+"text": "fritters",
+"say": "fritters,",
+"kind": "chunk"
+},
+{
+"id": "enc_9e7ebd0b212f",
+"lang": "en",
+"text": "fun!",
+"say": "fun!",
+"kind": "chunk"
+},
+{
+"id": "enc_60639d15e185",
+"lang": "en",
+"text": "gather.",
+"say": "gather.",
+"kind": "chunk"
+},
+{
+"id": "enc_8b1b6d04a376",
+"lang": "en",
+"text": "gently.",
+"say": "gently.",
+"kind": "chunk"
+},
+{
+"id": "enc_b13d796472fa",
+"lang": "en",
+"text": "get",
+"say": "get,",
+"kind": "chunk"
+},
+{
+"id": "enc_f7d1669e47eb",
+"lang": "en",
+"text": "gets",
+"say": "gets,",
+"kind": "chunk"
+},
+{
+"id": "enc_81f30ea2f72d",
+"lang": "en",
+"text": "glides",
+"say": "glides,",
+"kind": "chunk"
+},
+{
+"id": "enc_af098725facf",
+"lang": "en",
+"text": "go",
+"say": "go,",
+"kind": "chunk"
+},
+{
+"id": "enc_fcbf387f6f87",
+"lang": "en",
+"text": "go!",
+"say": "go!",
+"kind": "chunk"
+},
+{
+"id": "enc_c09695eccc95",
+"lang": "en",
+"text": "goes",
+"say": "goes,",
+"kind": "chunk"
+},
+{
+"id": "enc_f071de993a83",
+"lang": "en",
+"text": "good!",
+"say": "good!",
+"kind": "chunk"
+},
+{
+"id": "enc_955d68bd1b8f",
+"lang": "en",
+"text": "green,",
+"say": "green,",
+"kind": "chunk"
+},
+{
+"id": "enc_9ccbc69bd35c",
+"lang": "en",
+"text": "green.",
+"say": "green.",
+"kind": "chunk"
+},
+{
+"id": "enc_b11dade73fd9",
+"lang": "en",
+"text": "hand.",
+"say": "hand.",
+"kind": "chunk"
+},
+{
+"id": "enc_1db20fc0e95c",
+"lang": "en",
+"text": "hands",
+"say": "hands,",
+"kind": "chunk"
+},
+{
+"id": "enc_1a91947e6f92",
+"lang": "en",
+"text": "hangs",
+"say": "hangs,",
+"kind": "chunk"
+},
+{
+"id": "enc_793e75179b8d",
+"lang": "en",
+"text": "happy!",
+"say": "happy!",
+"kind": "chunk"
+},
+{
+"id": "enc_51be4a408639",
+"lang": "en",
+"text": "happy.",
+"say": "happy.",
+"kind": "chunk"
+},
+{
+"id": "enc_597deea8591d",
+"lang": "en",
+"text": "has",
+"say": "has,",
+"kind": "chunk"
+},
+{
+"id": "enc_6e062c00a71f",
+"lang": "en",
+"text": "have",
+"say": "have,",
+"kind": "chunk"
+},
+{
+"id": "enc_035d92172e06",
+"lang": "en",
+"text": "he",
+"say": "he,",
+"kind": "chunk"
+},
+{
+"id": "enc_0e9ff3cfe89a",
+"lang": "en",
+"text": "heavy",
+"say": "heavy,",
+"kind": "chunk"
+},
+{
+"id": "enc_72aed3f3b5b6",
+"lang": "en",
+"text": "helps",
+"say": "helps,",
+"kind": "chunk"
+},
+{
+"id": "enc_5bfb3275533a",
+"lang": "en",
+"text": "here!",
+"say": "here!",
+"kind": "chunk"
+},
+{
+"id": "enc_efd266d977b2",
+"lang": "en",
+"text": "here.",
+"say": "here.",
+"kind": "chunk"
+},
+{
+"id": "enc_541882fc37b4",
+"lang": "en",
+"text": "high!",
+"say": "high!",
+"kind": "chunk"
+},
+{
+"id": "enc_67cae3669ff5",
+"lang": "en",
+"text": "him.",
+"say": "him.",
+"kind": "chunk"
+},
+{
+"id": "enc_edc701a4f54f",
+"lang": "en",
+"text": "his big",
+"say": "his big,",
+"kind": "chunk"
+},
+{
+"id": "enc_f50e8783ea0b",
+"lang": "en",
+"text": "his dino",
+"say": "his dino,",
+"kind": "chunk"
+},
+{
+"id": "enc_4061457cc7de",
+"lang": "en",
+"text": "his fish.",
+"say": "his fish.",
+"kind": "chunk"
+},
+{
+"id": "enc_1d9a19ed9c1d",
+"lang": "en",
+"text": "his leg.",
+"say": "his leg.",
+"kind": "chunk"
+},
+{
+"id": "enc_31fffaeba6f9",
+"lang": "en",
+"text": "his legs.",
+"say": "his legs.",
+"kind": "chunk"
+},
+{
+"id": "enc_df2eeaba4ee1",
+"lang": "en",
+"text": "his teeth.",
+"say": "his teeth.",
+"kind": "chunk"
+},
+{
+"id": "enc_10f2e547ee36",
+"lang": "en",
+"text": "holds",
+"say": "holds,",
+"kind": "chunk"
+},
+{
+"id": "enc_5fdf7bfa3ef2",
+"lang": "en",
+"text": "holidays",
+"say": "holidays,",
+"kind": "chunk"
+},
+{
+"id": "enc_072747e69a0d",
+"lang": "en",
+"text": "home",
+"say": "home,",
+"kind": "chunk"
+},
+{
+"id": "enc_f058a0c07278",
+"lang": "en",
+"text": "home.",
+"say": "home.",
+"kind": "chunk"
+},
+{
+"id": "enc_5c1b7031b563",
+"lang": "en",
+"text": "hot",
+"say": "hot,",
+"kind": "chunk"
+},
+{
+"id": "enc_f043f6f50536",
+"lang": "en",
+"text": "house.",
+"say": "house.",
+"kind": "chunk"
+},
+{
+"id": "enc_55fac6c5744b",
+"lang": "en",
+"text": "hugs",
+"say": "hugs,",
+"kind": "chunk"
+},
+{
+"id": "enc_047c5d0674c1",
+"lang": "en",
+"text": "hungry.",
+"say": "hungry.",
+"kind": "chunk"
+},
+{
+"id": "enc_dc6083bf87ff",
+"lang": "en",
+"text": "hurt.",
+"say": "hurt.",
+"kind": "chunk"
+},
+{
+"id": "enc_58073820530a",
+"lang": "en",
+"text": "in Melaka.",
+"say": "in Melaka.",
+"kind": "chunk"
+},
+{
+"id": "enc_9f5e5a440836",
+"lang": "en",
+"text": "in line.",
+"say": "in line.",
+"kind": "chunk"
+},
+{
+"id": "enc_5cf2bcf66ccb",
+"lang": "en",
+"text": "in slowly.",
+"say": "in slowly.",
+"kind": "chunk"
+},
+{
+"id": "enc_09a23762d78a",
+"lang": "en",
+"text": "in the basket!",
+"say": "in the basket!",
+"kind": "chunk"
+},
+{
+"id": "enc_11bce556bd7b",
+"lang": "en",
+"text": "in the car.",
+"say": "in the car.",
+"kind": "chunk"
+},
+{
+"id": "enc_06ce579aeac0",
+"lang": "en",
+"text": "in the stream.",
+"say": "in the stream.",
+"kind": "chunk"
+},
+{
+"id": "enc_fa3e6bcd8835",
+"lang": "en",
+"text": "in the water.",
+"say": "in the water.",
+"kind": "chunk"
+},
+{
+"id": "enc_6b405b644038",
+"lang": "en",
+"text": "in.",
+"say": "in.",
+"kind": "chunk"
+},
+{
+"id": "enc_430cfd601c1e",
+"lang": "en",
+"text": "into",
+"say": "into,",
+"kind": "chunk"
+},
+{
+"id": "enc_318cf8092257",
+"lang": "en",
+"text": "is",
+"say": "is,",
+"kind": "chunk"
+},
+{
+"id": "enc_bf7fc00be3b8",
+"lang": "en",
+"text": "it",
+"say": "it,",
+"kind": "chunk"
+},
+{
+"id": "enc_488c520f1fbc",
+"lang": "en",
+"text": "it.",
+"say": "it.",
+"kind": "chunk"
+},
+{
+"id": "enc_79fd82cf2c5c",
+"lang": "en",
+"text": "juice.",
+"say": "juice.",
+"kind": "chunk"
+},
+{
+"id": "enc_659a721a4341",
+"lang": "en",
+"text": "jumps!",
+"say": "jumps!",
+"kind": "chunk"
+},
+{
+"id": "enc_6f8a0da3bee4",
+"lang": "en",
+"text": "just",
+"say": "just,",
+"kind": "chunk"
+},
+{
+"id": "enc_c25c4bf62392",
+"lang": "en",
+"text": "kicks",
+"say": "kicks,",
+"kind": "chunk"
+},
+{
+"id": "enc_5b5107810be6",
+"lang": "en",
+"text": "kilo!\"",
+"say": "kilo!",
+"kind": "chunk"
+},
+{
+"id": "enc_3b19b69a1529",
+"lang": "en",
+"text": "lake.",
+"say": "lake.",
+"kind": "chunk"
+},
+{
+"id": "enc_2f0ff4066d57",
+"lang": "en",
+"text": "leaves.",
+"say": "leaves.",
+"kind": "chunk"
+},
+{
+"id": "enc_16d92a2718e3",
+"lang": "en",
+"text": "legs.",
+"say": "legs.",
+"kind": "chunk"
+},
+{
+"id": "enc_cc2eaf0feedb",
+"lang": "en",
+"text": "lights",
+"say": "lights,",
+"kind": "chunk"
+},
+{
+"id": "enc_168cffd6b72f",
+"lang": "en",
+"text": "lights!",
+"say": "lights!",
+"kind": "chunk"
+},
+{
+"id": "enc_aae90a3a74c6",
+"lang": "en",
+"text": "lights.",
+"say": "lights.",
+"kind": "chunk"
+},
+{
+"id": "enc_8071813bc7b4",
+"lang": "en",
+"text": "like",
+"say": "like,",
+"kind": "chunk"
+},
+{
+"id": "enc_f293387c158e",
+"lang": "en",
+"text": "likes",
+"say": "likes,",
+"kind": "chunk"
+},
+{
+"id": "enc_ad1585a4a88a",
+"lang": "en",
+"text": "live",
+"say": "live,",
+"kind": "chunk"
+},
+{
+"id": "enc_5b794f35ab02",
+"lang": "en",
+"text": "long",
+"say": "long,",
+"kind": "chunk"
+},
+{
+"id": "enc_080d3e240d7a",
+"lang": "en",
+"text": "looks",
+"say": "looks,",
+"kind": "chunk"
+},
+{
+"id": "enc_913f57f89553",
+"lang": "en",
+"text": "lunch.",
+"say": "lunch.",
+"kind": "chunk"
+},
+{
+"id": "enc_8cc714237b13",
+"lang": "en",
+"text": "mackerel.",
+"say": "mackerel.",
+"kind": "chunk"
+},
+{
+"id": "enc_a45774a75d89",
+"lang": "en",
+"text": "make",
+"say": "make,",
+"kind": "chunk"
+},
+{
+"id": "enc_7ba20e2b4a7b",
+"lang": "en",
+"text": "makes",
+"say": "makes,",
+"kind": "chunk"
+},
+{
+"id": "enc_64073f7cdbae",
+"lang": "en",
+"text": "many",
+"say": "many,",
+"kind": "chunk"
+},
+{
+"id": "enc_8c1447fc7f7b",
+"lang": "en",
+"text": "market.",
+"say": "market.",
+"kind": "chunk"
+},
+{
+"id": "enc_43b9ad966409",
+"lang": "en",
+"text": "meow!\"",
+"say": "meow!",
+"kind": "chunk"
+},
+{
+"id": "enc_ff2bfa256689",
+"lang": "en",
+"text": "milk.",
+"say": "milk.",
+"kind": "chunk"
+},
+{
+"id": "enc_92ceb473de03",
+"lang": "en",
+"text": "minutes.",
+"say": "minutes.",
+"kind": "chunk"
+},
+{
+"id": "enc_2102b18a4645",
+"lang": "en",
+"text": "morning,",
+"say": "morning,",
+"kind": "chunk"
+},
+{
+"id": "enc_34ceb08b8abb",
+"lang": "en",
+"text": "morning.",
+"say": "morning.",
+"kind": "chunk"
+},
+{
+"id": "enc_1676a6abd428",
+"lang": "en",
+"text": "motorbike.",
+"say": "motorbike.",
+"kind": "chunk"
+},
+{
+"id": "enc_27385a50eb74",
+"lang": "en",
+"text": "move",
+"say": "move,",
+"kind": "chunk"
+},
+{
+"id": "enc_5d4bd9bb3c4f",
+"lang": "en",
+"text": "muddy.",
+"say": "muddy.",
+"kind": "chunk"
+},
+{
+"id": "enc_4dd9d7437389",
+"lang": "en",
+"text": "nee-naw!",
+"say": "nee-naw!",
+"kind": "chunk"
+},
+{
+"id": "enc_61c6e4751058",
+"lang": "en",
+"text": "next",
+"say": "next,",
+"kind": "chunk"
+},
+{
+"id": "enc_66661abb5f91",
+"lang": "en",
+"text": "night market",
+"say": "night market,",
+"kind": "chunk"
+},
+{
+"id": "enc_f8ce66858ab1",
+"lang": "en",
+"text": "night market!",
+"say": "night market!",
+"kind": "chunk"
+},
+{
+"id": "enc_1ba042852249",
+"lang": "en",
+"text": "night,",
+"say": "night,",
+"kind": "chunk"
+},
+{
+"id": "enc_1e973c4af26e",
+"lang": "en",
+"text": "noodles.",
+"say": "noodles.",
+"kind": "chunk"
+},
+{
+"id": "enc_0e4268e2e290",
+"lang": "en",
+"text": "of bed.",
+"say": "of bed.",
+"kind": "chunk"
+},
+{
+"id": "enc_4f66949f9f2c",
+"lang": "en",
+"text": "on a mountain.",
+"say": "on a mountain.",
+"kind": "chunk"
+},
+{
+"id": "enc_89a3cf9ed4d1",
+"lang": "en",
+"text": "on goggles.",
+"say": "on goggles.",
+"kind": "chunk"
+},
+{
+"id": "enc_2d8b41327ef1",
+"lang": "en",
+"text": "on his armbands.",
+"say": "on his armbands.",
+"kind": "chunk"
+},
+{
+"id": "enc_dca90a6c6a44",
+"lang": "en",
+"text": "on his helmet.",
+"say": "on his helmet.",
+"kind": "chunk"
+},
+{
+"id": "enc_6879d3e570b9",
+"lang": "en",
+"text": "on his swimsuit.",
+"say": "on his swimsuit.",
+"kind": "chunk"
+},
+{
+"id": "enc_905694e250ed",
+"lang": "en",
+"text": "on the bike.",
+"say": "on the bike.",
+"kind": "chunk"
+},
+{
+"id": "enc_dd67464e0143",
+"lang": "en",
+"text": "on the swing.",
+"say": "on the swing.",
+"kind": "chunk"
+},
+{
+"id": "enc_31be25f13b55",
+"lang": "en",
+"text": "one.\"",
+"say": "one.",
+"kind": "chunk"
+},
+{
+"id": "enc_c0f90f1bcc24",
+"lang": "en",
+"text": "opens",
+"say": "opens,",
+"kind": "chunk"
+},
+{
+"id": "enc_e1f729308299",
+"lang": "en",
+"text": "out",
+"say": "out,",
+"kind": "chunk"
+},
+{
+"id": "enc_af264ad6a2a7",
+"lang": "en",
+"text": "out!",
+"say": "out!",
+"kind": "chunk"
+},
+{
+"id": "enc_bd3869a6c7ae",
+"lang": "en",
+"text": "out.",
+"say": "out.",
+"kind": "chunk"
+},
+{
+"id": "enc_0fa2c60543da",
+"lang": "en",
+"text": "outside.",
+"say": "outside.",
+"kind": "chunk"
+},
+{
+"id": "enc_521c1154d1a9",
+"lang": "en",
+"text": "pancake.",
+"say": "pancake.",
+"kind": "chunk"
+},
+{
+"id": "enc_5999e4fc8d9b",
+"lang": "en",
+"text": "park.",
+"say": "park.",
+"kind": "chunk"
+},
+{
+"id": "enc_c41e7f1394ec",
+"lang": "en",
+"text": "pay.",
+"say": "pay.",
+"kind": "chunk"
+},
+{
+"id": "enc_0b0d10d6cd77",
+"lang": "en",
+"text": "pedas.",
+"say": "pedas.",
+"kind": "chunk"
+},
+{
+"id": "enc_1d1eb6da925f",
+"lang": "en",
+"text": "picks",
+"say": "picks,",
+"kind": "chunk"
+},
+{
+"id": "enc_aeb36b7ad253",
+"lang": "en",
+"text": "play",
+"say": "play,",
+"kind": "chunk"
+},
+{
+"id": "enc_01d48b3301b8",
+"lang": "en",
+"text": "play.",
+"say": "play.",
+"kind": "chunk"
+},
+{
+"id": "enc_f74963196d80",
+"lang": "en",
+"text": "plays",
+"say": "plays,",
+"kind": "chunk"
+},
+{
+"id": "enc_a3665be111f8",
+"lang": "en",
+"text": "pond",
+"say": "pond,",
+"kind": "chunk"
+},
+{
+"id": "enc_7caff47c5a07",
+"lang": "en",
+"text": "prawn",
+"say": "prawn,",
+"kind": "chunk"
+},
+{
+"id": "enc_37a1306d3f46",
+"lang": "en",
+"text": "prawns.",
+"say": "prawns.",
+"kind": "chunk"
+},
+{
+"id": "enc_860f24ecea3a",
+"lang": "en",
+"text": "pretty!",
+"say": "pretty!",
+"kind": "chunk"
+},
+{
+"id": "enc_ed529422b767",
+"lang": "en",
+"text": "pushes",
+"say": "pushes,",
+"kind": "chunk"
+},
+{
+"id": "enc_80c6f02e82bf",
+"lang": "en",
+"text": "put",
+"say": "put,",
+"kind": "chunk"
+},
+{
+"id": "enc_2ed934cd6d2e",
+"lang": "en",
+"text": "puts",
+"say": "puts,",
+"kind": "chunk"
+},
+{
+"id": "enc_babd5a14246f",
+"lang": "en",
+"text": "rain",
+"say": "rain,",
+"kind": "chunk"
+},
+{
+"id": "enc_830058e17366",
+"lang": "en",
+"text": "reads",
+"say": "reads,",
+"kind": "chunk"
+},
+{
+"id": "enc_b69bc6828a6b",
+"lang": "en",
+"text": "ready!",
+"say": "ready!",
+"kind": "chunk"
+},
+{
+"id": "enc_9591bd5ec8b9",
+"lang": "en",
+"text": "red",
+"say": "red,",
+"kind": "chunk"
+},
+{
+"id": "enc_47ce4478cb50",
+"lang": "en",
+"text": "red.",
+"say": "red.",
+"kind": "chunk"
+},
+{
+"id": "enc_d167445b6059",
+"lang": "en",
+"text": "ride",
+"say": "ride,",
+"kind": "chunk"
+},
+{
+"id": "enc_793cf9a73b9e",
+"lang": "en",
+"text": "ride,",
+"say": "ride,",
+"kind": "chunk"
+},
+{
+"id": "enc_05f97b5c1306",
+"lang": "en",
+"text": "ride.",
+"say": "ride.",
+"kind": "chunk"
+},
+{
+"id": "enc_af13b8255180",
+"lang": "en",
+"text": "rides",
+"say": "rides,",
+"kind": "chunk"
+},
+{
+"id": "enc_1fbb85f63a9f",
+"lang": "en",
+"text": "rings.",
+"say": "rings.",
+"kind": "chunk"
+},
+{
+"id": "enc_9746be41c13a",
+"lang": "en",
+"text": "rushes",
+"say": "rushes,",
+"kind": "chunk"
+},
+{
+"id": "enc_ecb2ff304a96",
+"lang": "en",
+"text": "safe!",
+"say": "safe!",
+"kind": "chunk"
+},
+{
+"id": "enc_cac31e6dc07a",
+"lang": "en",
+"text": "sausages",
+"say": "sausages,",
+"kind": "chunk"
+},
+{
+"id": "enc_58b45a117a0b",
+"lang": "en",
+"text": "says",
+"say": "says,",
+"kind": "chunk"
+},
+{
+"id": "enc_5fa2573c797b",
+"lang": "en",
+"text": "says,",
+"say": "says,",
+"kind": "chunk"
+},
+{
+"id": "enc_3fb6b6b4ae25",
+"lang": "en",
+"text": "school.",
+"say": "school.",
+"kind": "chunk"
+},
+{
+"id": "enc_b3931acdc9f4",
+"lang": "en",
+"text": "scooter.",
+"say": "scooter.",
+"kind": "chunk"
+},
+{
+"id": "enc_2260a0718aa3",
+"lang": "en",
+"text": "screen!",
+"say": "screen!",
+"kind": "chunk"
+},
+{
+"id": "enc_e1ea47259cf3",
+"lang": "en",
+"text": "seashells.",
+"say": "seashells.",
+"kind": "chunk"
+},
+{
+"id": "enc_552c1ab705fa",
+"lang": "en",
+"text": "see",
+"say": "see,",
+"kind": "chunk"
+},
+{
+"id": "enc_c8c919764e4f",
+"lang": "en",
+"text": "sees",
+"say": "sees,",
+"kind": "chunk"
+},
+{
+"id": "enc_c04bfeb4aa19",
+"lang": "en",
+"text": "sells",
+"say": "sells,",
+"kind": "chunk"
+},
+{
+"id": "enc_9ebae6b9fb02",
+"lang": "en",
+"text": "serves",
+"say": "serves,",
+"kind": "chunk"
+},
+{
+"id": "enc_a1dbfd6a644d",
+"lang": "en",
+"text": "sets",
+"say": "sets,",
+"kind": "chunk"
+},
+{
+"id": "enc_97969e5a17c4",
+"lang": "en",
+"text": "shiny!",
+"say": "shiny!",
+"kind": "chunk"
+},
+{
+"id": "enc_f46173a3e24d",
+"lang": "en",
+"text": "shows",
+"say": "shows,",
+"kind": "chunk"
+},
+{
+"id": "enc_26709719edd5",
+"lang": "en",
+"text": "sideways!",
+"say": "sideways!",
+"kind": "chunk"
+},
+{
+"id": "enc_4053997596c5",
+"lang": "en",
+"text": "signs",
+"say": "signs,",
+"kind": "chunk"
+},
+{
+"id": "enc_7b89954980ba",
+"lang": "en",
+"text": "sing",
+"say": "sing,",
+"kind": "chunk"
+},
+{
+"id": "enc_86513bba358c",
+"lang": "en",
+"text": "sings",
+"say": "sings,",
+"kind": "chunk"
+},
+{
+"id": "enc_7f81818c7373",
+"lang": "en",
+"text": "sits",
+"say": "sits,",
+"kind": "chunk"
+},
+{
+"id": "enc_f33f00532383",
+"lang": "en",
+"text": "sleeps",
+"say": "sleeps,",
+"kind": "chunk"
+},
+{
+"id": "enc_a3ea592a2c73",
+"lang": "en",
+"text": "sleepy.",
+"say": "sleepy.",
+"kind": "chunk"
+},
+{
+"id": "enc_9da2e67585de",
+"lang": "en",
+"text": "slippery.",
+"say": "slippery.",
+"kind": "chunk"
+},
+{
+"id": "enc_45606f9eba09",
+"lang": "en",
+"text": "slowly.",
+"say": "slowly.",
+"kind": "chunk"
+},
+{
+"id": "enc_30f74565d797",
+"lang": "en",
+"text": "small.",
+"say": "small.",
+"kind": "chunk"
+},
+{
+"id": "enc_3d407669b327",
+"lang": "en",
+"text": "smells",
+"say": "smells,",
+"kind": "chunk"
+},
+{
+"id": "enc_cde54db12e87",
+"lang": "en",
+"text": "smiles.",
+"say": "smiles.",
+"kind": "chunk"
+},
+{
+"id": "enc_cb663265e343",
+"lang": "en",
+"text": "snacks.",
+"say": "snacks.",
+"kind": "chunk"
+},
+{
+"id": "enc_70fabde1bf6d",
+"lang": "en",
+"text": "so",
+"say": "so,",
+"kind": "chunk"
+},
+{
+"id": "enc_c429d60b000d",
+"lang": "en",
+"text": "soft.",
+"say": "soft.",
+"kind": "chunk"
+},
+{
+"id": "enc_80015edfb67f",
+"lang": "en",
+"text": "some",
+"say": "some,",
+"kind": "chunk"
+},
+{
+"id": "enc_d491b73e3e1c",
+"lang": "en",
+"text": "spinach.",
+"say": "spinach.",
+"kind": "chunk"
+},
+{
+"id": "enc_99dcdcacdb39",
+"lang": "en",
+"text": "splash!",
+"say": "splash!",
+"kind": "chunk"
+},
+{
+"id": "enc_138ebdfda46a",
+"lang": "en",
+"text": "splash,",
+"say": "splash,",
+"kind": "chunk"
+},
+{
+"id": "enc_a327cef23373",
+"lang": "en",
+"text": "stalls",
+"say": "stalls,",
+"kind": "chunk"
+},
+{
+"id": "enc_f241c0e7238a",
+"lang": "en",
+"text": "stand",
+"say": "stand,",
+"kind": "chunk"
+},
+{
+"id": "enc_384f99b46403",
+"lang": "en",
+"text": "stars!",
+"say": "stars!",
+"kind": "chunk"
+},
+{
+"id": "enc_186a9b12abf8",
+"lang": "en",
+"text": "starter.",
+"say": "starter.",
+"kind": "chunk"
+},
+{
+"id": "enc_6338cdf81078",
+"lang": "en",
+"text": "stay",
+"say": "stay,",
+"kind": "chunk"
+},
+{
+"id": "enc_ec314b92b384",
+"lang": "en",
+"text": "sticks",
+"say": "sticks,",
+"kind": "chunk"
+},
+{
+"id": "enc_cae0ef479147",
+"lang": "en",
+"text": "stops.",
+"say": "stops.",
+"kind": "chunk"
+},
+{
+"id": "enc_69c86bce2dd9",
+"lang": "en",
+"text": "strawberries.",
+"say": "strawberries.",
+"kind": "chunk"
+},
+{
+"id": "enc_bfac01e09ca3",
+"lang": "en",
+"text": "strokes",
+"say": "strokes,",
+"kind": "chunk"
+},
+{
+"id": "enc_d49051b01542",
+"lang": "en",
+"text": "sugarcane",
+"say": "sugarcane,",
+"kind": "chunk"
+},
+{
+"id": "enc_ec28e3dd39a6",
+"lang": "en",
+"text": "sweet!",
+"say": "sweet!",
+"kind": "chunk"
+},
+{
+"id": "enc_11a013e09ae3",
+"lang": "en",
+"text": "swimming.",
+"say": "swimming.",
+"kind": "chunk"
+},
+{
+"id": "enc_4660445b9d91",
+"lang": "en",
+"text": "tag.",
+"say": "tag.",
+"kind": "chunk"
+},
+{
+"id": "enc_9884c7ad088f",
+"lang": "en",
+"text": "take",
+"say": "take,",
+"kind": "chunk"
+},
+{
+"id": "enc_a89675a215fc",
+"lang": "en",
+"text": "takes",
+"say": "takes,",
+"kind": "chunk"
+},
+{
+"id": "enc_b3efc0deb874",
+"lang": "en",
+"text": "tall.",
+"say": "tall.",
+"kind": "chunk"
+},
+{
+"id": "enc_255cb978b662",
+"lang": "en",
+"text": "tap,",
+"say": "tap,",
+"kind": "chunk"
+},
+{
+"id": "enc_149c23b4dcf1",
+"lang": "en",
+"text": "tea.",
+"say": "tea.",
+"kind": "chunk"
+},
+{
+"id": "enc_e6024403b508",
+"lang": "en",
+"text": "teacher!\"",
+"say": "teacher!",
+"kind": "chunk"
+},
+{
+"id": "enc_33a189853538",
+"lang": "en",
+"text": "tent.",
+"say": "tent.",
+"kind": "chunk"
+},
+{
+"id": "enc_27d396f71f7e",
+"lang": "en",
+"text": "the Awana Skyway.",
+"say": "the Awana Skyway.",
+"kind": "chunk"
+},
+{
+"id": "enc_1fc4cb10bfe5",
+"lang": "en",
+"text": "the bag",
+"say": "the bag,",
+"kind": "chunk"
+},
+{
+"id": "enc_0b6e5a6d89c8",
+"lang": "en",
+"text": "the ball.",
+"say": "the ball.",
+"kind": "chunk"
+},
+{
+"id": "enc_0c6b60ab71ef",
+"lang": "en",
+"text": "the cable car.",
+"say": "the cable car.",
+"kind": "chunk"
+},
+{
+"id": "enc_bde0a589e7ba",
+"lang": "en",
+"text": "the fish.",
+"say": "the fish.",
+"kind": "chunk"
+},
+{
+"id": "enc_53829e32795c",
+"lang": "en",
+"text": "the friends",
+"say": "the friends,",
+"kind": "chunk"
+},
+{
+"id": "enc_1abb36babf79",
+"lang": "en",
+"text": "the green",
+"say": "the green,",
+"kind": "chunk"
+},
+{
+"id": "enc_2bf725b1364a",
+"lang": "en",
+"text": "the jungle!",
+"say": "the jungle!",
+"kind": "chunk"
+},
+{
+"id": "enc_cee1498d7398",
+"lang": "en",
+"text": "the lift.",
+"say": "the lift.",
+"kind": "chunk"
+},
+{
+"id": "enc_ab8762a536fd",
+"lang": "en",
+"text": "the net.",
+"say": "the net.",
+"kind": "chunk"
+},
+{
+"id": "enc_0ee3243b5001",
+"lang": "en",
+"text": "the pole.",
+"say": "the pole.",
+"kind": "chunk"
+},
+{
+"id": "enc_4bc583a56bee",
+"lang": "en",
+"text": "the rain.",
+"say": "the rain.",
+"kind": "chunk"
+},
+{
+"id": "enc_aeeba53e89b8",
+"lang": "en",
+"text": "the rope",
+"say": "the rope,",
+"kind": "chunk"
+},
+{
+"id": "enc_8bbe9b07408b",
+"lang": "en",
+"text": "the slide.",
+"say": "the slide.",
+"kind": "chunk"
+},
+{
+"id": "enc_5c380ff7b3f5",
+"lang": "en",
+"text": "the supermarket.",
+"say": "the supermarket.",
+"kind": "chunk"
+},
+{
+"id": "enc_d6876c5fe66c",
+"lang": "en",
+"text": "the table.",
+"say": "the table.",
+"kind": "chunk"
+},
+{
+"id": "enc_8197b8d93ac7",
+"lang": "en",
+"text": "the tent!",
+"say": "the tent!",
+"kind": "chunk"
+},
+{
+"id": "enc_d0f12fd98a74",
+"lang": "en",
+"text": "the tent.",
+"say": "the tent.",
+"kind": "chunk"
+},
+{
+"id": "enc_390ee9c45c46",
+"lang": "en",
+"text": "the theme",
+"say": "the theme,",
+"kind": "chunk"
+},
+{
+"id": "enc_48d5ecfcc88e",
+"lang": "en",
+"text": "the trees.",
+"say": "the trees.",
+"kind": "chunk"
+},
+{
+"id": "enc_14e9917f60ee",
+"lang": "en",
+"text": "the trolley.",
+"say": "the trolley.",
+"kind": "chunk"
+},
+{
+"id": "enc_99bd3f9f31a4",
+"lang": "en",
+"text": "the waterfall.",
+"say": "the waterfall.",
+"kind": "chunk"
+},
+{
+"id": "enc_5c6c0367b693",
+"lang": "en",
+"text": "the wet",
+"say": "the wet,",
+"kind": "chunk"
+},
+{
+"id": "enc_a6e8a7f8771a",
+"lang": "en",
+"text": "the wind",
+"say": "the wind,",
+"kind": "chunk"
+},
+{
+"id": "enc_d4445d15cfa1",
+"lang": "en",
+"text": "the window.",
+"say": "the window.",
+"kind": "chunk"
+},
+{
+"id": "enc_13dfc9925970",
+"lang": "en",
+"text": "they",
+"say": "they,",
+"kind": "chunk"
+},
+{
+"id": "enc_bd1ed68189ab",
+"lang": "en",
+"text": "tight.",
+"say": "tight.",
+"kind": "chunk"
+},
+{
+"id": "enc_53a0d9ecf720",
+"lang": "en",
+"text": "time!",
+"say": "time!",
+"kind": "chunk"
+},
+{
+"id": "enc_98b86f20f93c",
+"lang": "en",
+"text": "tired",
+"say": "tired,",
+"kind": "chunk"
+},
+{
+"id": "enc_77c23d63ab46",
+"lang": "en",
+"text": "tired.",
+"say": "tired.",
+"kind": "chunk"
+},
+{
+"id": "enc_31b68b07f124",
+"lang": "en",
+"text": "to Camp Hutan!",
+"say": "to Camp Hutan!",
+"kind": "chunk"
+},
+{
+"id": "enc_d2468833a6b5",
+"lang": "en",
+"text": "to Cyberjaya.",
+"say": "to Cyberjaya.",
+"kind": "chunk"
+},
+{
+"id": "enc_e38d660ee150",
+"lang": "en",
+"text": "to Genting Highlands.",
+"say": "to Genting Highlands.",
+"kind": "chunk"
+},
+{
+"id": "enc_4b47884c7474",
+"lang": "en",
+"text": "to Grandma's",
+"say": "to Grandma's,",
+"kind": "chunk"
+},
+{
+"id": "enc_0b4f7b4e2643",
+"lang": "en",
+"text": "to Oyen.",
+"say": "to Oyen.",
+"kind": "chunk"
+},
+{
+"id": "enc_f84d973d511b",
+"lang": "en",
+"text": "to camp.",
+"say": "to camp.",
+"kind": "chunk"
+},
+{
+"id": "enc_617289e208ac",
+"lang": "en",
+"text": "to school.",
+"say": "to school.",
+"kind": "chunk"
+},
+{
+"id": "enc_ea101b617d85",
+"lang": "en",
+"text": "to the beach.",
+"say": "to the beach.",
+"kind": "chunk"
+},
+{
+"id": "enc_5375cf04bf66",
+"lang": "en",
+"text": "to the park.",
+"say": "to the park.",
+"kind": "chunk"
+},
+{
+"id": "enc_bf1fe9e55339",
+"lang": "en",
+"text": "to the playground.",
+"say": "to the playground.",
+"kind": "chunk"
+},
+{
+"id": "enc_a72296e4b4bb",
+"lang": "en",
+"text": "to the pool.",
+"say": "to the pool.",
+"kind": "chunk"
+},
+{
+"id": "enc_c8891d8c3c98",
+"lang": "en",
+"text": "together!\"",
+"say": "together!",
+"kind": "chunk"
+},
+{
+"id": "enc_b54ace4e5f30",
+"lang": "en",
+"text": "together.",
+"say": "together.",
+"kind": "chunk"
+},
+{
+"id": "enc_942c41ddfd57",
+"lang": "en",
+"text": "too.",
+"say": "too.",
+"kind": "chunk"
+},
+{
+"id": "enc_fdd056ea3bc4",
+"lang": "en",
+"text": "train.",
+"say": "train.",
+"kind": "chunk"
+},
+{
+"id": "enc_15a5adb7aaac",
+"lang": "en",
+"text": "turn!",
+"say": "turn!",
+"kind": "chunk"
+},
+{
+"id": "enc_71e237da80ef",
+"lang": "en",
+"text": "twelve",
+"say": "twelve,",
+"kind": "chunk"
+},
+{
+"id": "enc_a76799ceeebf",
+"lang": "en",
+"text": "up",
+"say": "up,",
+"kind": "chunk"
+},
+{
+"id": "enc_c79e11648ea8",
+"lang": "en",
+"text": "use",
+"say": "use,",
+"kind": "chunk"
+},
+{
+"id": "enc_85a213f4de7a",
+"lang": "en",
+"text": "uses",
+"say": "uses,",
+"kind": "chunk"
+},
+{
+"id": "enc_3defc3f74d06",
+"lang": "en",
+"text": "vegetables.",
+"say": "vegetables.",
+"kind": "chunk"
+},
+{
+"id": "enc_e869e2689dcb",
+"lang": "en",
+"text": "visit",
+"say": "visit,",
+"kind": "chunk"
+},
+{
+"id": "enc_df2aa8832144",
+"lang": "en",
+"text": "visits",
+"say": "visits,",
+"kind": "chunk"
+},
+{
+"id": "enc_1271704bd81b",
+"lang": "en",
+"text": "wait",
+"say": "wait,",
+"kind": "chunk"
+},
+{
+"id": "enc_69ee370c2a85",
+"lang": "en",
+"text": "waits",
+"say": "waits,",
+"kind": "chunk"
+},
+{
+"id": "enc_98356a09f15b",
+"lang": "en",
+"text": "walk",
+"say": "walk,",
+"kind": "chunk"
+},
+{
+"id": "enc_c054ef428342",
+"lang": "en",
+"text": "walks",
+"say": "walks,",
+"kind": "chunk"
+},
+{
+"id": "enc_75ab005ae34d",
+"lang": "en",
+"text": "warm.",
+"say": "warm.",
+"kind": "chunk"
+},
+{
+"id": "enc_3216c427ece0",
+"lang": "en",
+"text": "watch",
+"say": "watch,",
+"kind": "chunk"
+},
+{
+"id": "enc_73f3df7e3beb",
+"lang": "en",
+"text": "water",
+"say": "water,",
+"kind": "chunk"
+},
+{
+"id": "enc_58e95f7f86b5",
+"lang": "en",
+"text": "water!",
+"say": "water!",
+"kind": "chunk"
+},
+{
+"id": "enc_5d0f0e2ee815",
+"lang": "en",
+"text": "water.",
+"say": "water.",
+"kind": "chunk"
+},
+{
+"id": "enc_cc88ce5ad223",
+"lang": "en",
+"text": "waves.",
+"say": "waves.",
+"kind": "chunk"
+},
+{
+"id": "enc_7b10cf9d3a1b",
+"lang": "en",
+"text": "way.",
+"say": "way.",
+"kind": "chunk"
+},
+{
+"id": "enc_e57374dbb14e",
+"lang": "en",
+"text": "we",
+"say": "we,",
+"kind": "chunk"
+},
+{
+"id": "enc_474124e9d836",
+"lang": "en",
+"text": "wears",
+"say": "wears,",
+"kind": "chunk"
+},
+{
+"id": "enc_5875c97976b5",
+"lang": "en",
+"text": "weighs",
+"say": "weighs,",
+"kind": "chunk"
+},
+{
+"id": "enc_2cab87bbbe80",
+"lang": "en",
+"text": "whiskers!",
+"say": "whiskers!",
+"kind": "chunk"
+},
+{
+"id": "enc_9137a4bf72ac",
+"lang": "en",
+"text": "white",
+"say": "white,",
+"kind": "chunk"
+},
+{
+"id": "enc_9969dcbe3396",
+"lang": "en",
+"text": "winds",
+"say": "winds,",
+"kind": "chunk"
+},
+{
+"id": "enc_2dd81a3a1d61",
+"lang": "en",
+"text": "with a towel.",
+"say": "with a towel.",
+"kind": "chunk"
+},
+{
+"id": "enc_b706ff3e830d",
+"lang": "en",
+"text": "wrap",
+"say": "wrap,",
+"kind": "chunk"
+},
+{
+"id": "enc_e0d5a33ca3e4",
+"lang": "en",
+"text": "you",
+"say": "you,",
+"kind": "chunk"
+},
+{
+"id": "enc_a6a3a05c112a",
+"lang": "en",
+"text": "you,",
+"say": "you,",
+"kind": "chunk"
+},
+{
+"id": "enc_b2499cf5da0e",
+"lang": "en",
+"text": "yummy!",
+"say": "yummy!",
+"kind": "chunk"
 }
 ]

@@ -70,6 +70,7 @@ class _ReaderScreenState extends State<ReaderScreen> {
       _text(lang),
       lang,
       audioAsset: audio == null ? null : resolveText(audio, lang),
+      chunks: book.pages[page].chunksFor(lang),
       onWord: (s, e) {
         if (!mounted || token != _readToken) return;
         setState(() {

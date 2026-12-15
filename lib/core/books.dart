@@ -11,11 +11,18 @@ class BookPage {
   /// between syllables ("It is mor·ning."). Without it the reader splits by rule.
   final dynamic syllables;
 
+  /// The page text cut into short phrases per language (tools/book_chunks.py),
+  /// read with a pause between when idayu has a clip for every phrase.
+  final Map<String, dynamic>? chunks;
+
   BookPage.fromJson(Map<String, dynamic> j)
     : image = j['image'] as String?,
       text = j['text'],
       audio = j['audio'],
-      syllables = j['syllables'];
+      syllables = j['syllables'],
+      chunks = j['chunks'] as Map<String, dynamic>?;
+
+  List<String>? chunksFor(String lang) => (chunks?[lang] as List?)?.cast<String>();
 }
 
 class Book {

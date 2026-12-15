@@ -15,6 +15,20 @@
       },
       "syllables": {
         "en": "Ra·ef and Pa·pa go camp·ing."
+      },
+      "chunks": {
+        "ms": [
+          "Raef",
+          "dan Papa",
+          "pergi",
+          "berkhemah."
+        ],
+        "en": [
+          "Raef",
+          "and Papa",
+          "go",
+          "camping."
+        ]
       }
     },
     {
@@ -25,6 +39,19 @@
       },
       "syllables": {
         "en": "There is a wa·ter·fall here."
+      },
+      "chunks": {
+        "ms": [
+          "Ada",
+          "air terjun",
+          "di sini."
+        ],
+        "en": [
+          "There",
+          "is",
+          "a waterfall",
+          "here."
+        ]
       }
     },
     {
@@ -35,6 +62,17 @@
       },
       "syllables": {
         "en": "The jun·gle is green."
+      },
+      "chunks": {
+        "ms": [
+          "Hutannya",
+          "hijau."
+        ],
+        "en": [
+          "The jungle",
+          "is",
+          "green."
+        ]
       }
     },
     {
@@ -45,6 +83,19 @@
       },
       "syllables": {
         "en": "They put up the tent."
+      },
+      "chunks": {
+        "ms": [
+          "Mereka",
+          "pasang",
+          "khemah."
+        ],
+        "en": [
+          "They",
+          "put",
+          "up",
+          "the tent."
+        ]
       }
     },
     {
@@ -55,6 +106,18 @@
       },
       "syllables": {
         "en": "Ra·ef holds the pole."
+      },
+      "chunks": {
+        "ms": [
+          "Raef",
+          "pegang",
+          "tiang."
+        ],
+        "en": [
+          "Raef",
+          "holds",
+          "the pole."
+        ]
       }
     },
     {
@@ -65,6 +128,19 @@
       },
       "syllables": {
         "en": "Sud·den·ly, heav·y rain falls!"
+      },
+      "chunks": {
+        "ms": [
+          "Tiba-tiba",
+          "hujan",
+          "lebat!"
+        ],
+        "en": [
+          "Suddenly,",
+          "heavy",
+          "rain",
+          "falls!"
+        ]
       }
     },
     {
@@ -75,6 +151,18 @@
       },
       "syllables": {
         "en": "Quick, in·to the tent!"
+      },
+      "chunks": {
+        "ms": [
+          "Cepat,",
+          "masuk",
+          "khemah!"
+        ],
+        "en": [
+          "Quick,",
+          "into",
+          "the tent!"
+        ]
       }
     },
     {
@@ -85,6 +173,20 @@
       },
       "syllables": {
         "en": "Tap, tap, goes the rain."
+      },
+      "chunks": {
+        "ms": [
+          "Tik,",
+          "tik,",
+          "bunyi",
+          "hujan."
+        ],
+        "en": [
+          "Tap,",
+          "tap,",
+          "goes",
+          "the rain."
+        ]
       }
     },
     {
@@ -95,6 +197,19 @@
       },
       "syllables": {
         "en": "Ra·ef and Pa·pa stay dry."
+      },
+      "chunks": {
+        "ms": [
+          "Raef",
+          "dan Papa",
+          "kering."
+        ],
+        "en": [
+          "Raef",
+          "and Papa",
+          "stay",
+          "dry."
+        ]
       }
     },
     {
@@ -105,6 +220,17 @@
       },
       "syllables": {
         "en": "The rain stops."
+      },
+      "chunks": {
+        "ms": [
+          "Hujan",
+          "sudah",
+          "berhenti."
+        ],
+        "en": [
+          "The rain",
+          "stops."
+        ]
       }
     },
     {
@@ -115,6 +241,19 @@
       },
       "syllables": {
         "en": "Pa·pa sets up the ta·ble."
+      },
+      "chunks": {
+        "ms": [
+          "Papa",
+          "susun",
+          "meja."
+        ],
+        "en": [
+          "Papa",
+          "sets",
+          "up",
+          "the table."
+        ]
       }
     },
     {
@@ -125,6 +264,18 @@
       },
       "syllables": {
         "en": "Pa·pa hangs a light."
+      },
+      "chunks": {
+        "ms": [
+          "Papa",
+          "pasang",
+          "lampu."
+        ],
+        "en": [
+          "Papa",
+          "hangs",
+          "a light."
+        ]
       }
     },
     {
@@ -135,6 +286,19 @@
       },
       "syllables": {
         "en": "Pa·pa lights a camp·fire."
+      },
+      "chunks": {
+        "ms": [
+          "Papa",
+          "nyalakan",
+          "unggun",
+          "api."
+        ],
+        "en": [
+          "Papa",
+          "lights",
+          "a campfire."
+        ]
       }
     },
     {
@@ -145,6 +309,20 @@
       },
       "syllables": {
         "en": "Ra·ef sits far a·way."
+      },
+      "chunks": {
+        "ms": [
+          "Raef",
+          "duduk",
+          "jauh",
+          "sedikit."
+        ],
+        "en": [
+          "Raef",
+          "sits",
+          "far",
+          "away."
+        ]
       }
     },
     {
@@ -155,6 +333,20 @@
       },
       "syllables": {
         "en": "They cook sau·sa·ges and corn."
+      },
+      "chunks": {
+        "ms": [
+          "Mereka",
+          "masak",
+          "sosej",
+          "dan jagung."
+        ],
+        "en": [
+          "They",
+          "cook",
+          "sausages",
+          "and corn."
+        ]
       }
     },
     {
@@ -165,6 +357,19 @@
       },
       "syllables": {
         "en": "It smells so good!"
+      },
+      "chunks": {
+        "ms": [
+          "Baunya",
+          "sedap",
+          "sekali!"
+        ],
+        "en": [
+          "It",
+          "smells",
+          "so",
+          "good!"
+        ]
       }
     },
     {
@@ -175,6 +380,19 @@
       },
       "syllables": {
         "en": "Pa·pa sets up a pro·jec·tor."
+      },
+      "chunks": {
+        "ms": [
+          "Papa",
+          "pasang",
+          "projektor."
+        ],
+        "en": [
+          "Papa",
+          "sets",
+          "up",
+          "a projector."
+        ]
       }
     },
     {
@@ -185,6 +403,19 @@
       },
       "syllables": {
         "en": "Look, a white screen!"
+      },
+      "chunks": {
+        "ms": [
+          "Lihat,",
+          "ada",
+          "skrin",
+          "putih!"
+        ],
+        "en": [
+          "Look,",
+          "a white",
+          "screen!"
+        ]
       }
     },
     {
@@ -195,6 +426,18 @@
       },
       "syllables": {
         "en": "They watch a mov·ie!"
+      },
+      "chunks": {
+        "ms": [
+          "Mereka",
+          "tonton",
+          "wayang!"
+        ],
+        "en": [
+          "They",
+          "watch",
+          "a movie!"
+        ]
       }
     },
     {
@@ -205,6 +448,18 @@
       },
       "syllables": {
         "en": "Ra·ef looks at the sky."
+      },
+      "chunks": {
+        "ms": [
+          "Raef",
+          "pandang",
+          "ke langit."
+        ],
+        "en": [
+          "Raef",
+          "looks",
+          "at the sky."
+        ]
       }
     },
     {
@@ -215,6 +470,17 @@
       },
       "syllables": {
         "en": "So ma·ny stars!"
+      },
+      "chunks": {
+        "ms": [
+          "Banyaknya",
+          "bintang!"
+        ],
+        "en": [
+          "So",
+          "many",
+          "stars!"
+        ]
       }
     },
     {
@@ -225,6 +491,21 @@
       },
       "syllables": {
         "en": "Next mor·ning, they play."
+      },
+      "chunks": {
+        "ms": [
+          "Pagi",
+          "esok,",
+          "mereka",
+          "main",
+          "air."
+        ],
+        "en": [
+          "Next",
+          "morning,",
+          "they",
+          "play."
+        ]
       }
     },
     {
@@ -235,6 +516,17 @@
       },
       "syllables": {
         "en": "This is the wa·ter·fall."
+      },
+      "chunks": {
+        "ms": [
+          "Ini",
+          "air terjun."
+        ],
+        "en": [
+          "This",
+          "is",
+          "the waterfall."
+        ]
       }
     },
     {
@@ -245,6 +537,18 @@
       },
       "syllables": {
         "en": "Cool, clear wa·ter!"
+      },
+      "chunks": {
+        "ms": [
+          "Airnya",
+          "sejuk",
+          "dan jernih!"
+        ],
+        "en": [
+          "Cool,",
+          "clear",
+          "water!"
+        ]
       }
     }
   ],

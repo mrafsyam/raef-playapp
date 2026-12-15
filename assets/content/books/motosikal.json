@@ -15,6 +15,20 @@
       },
       "syllables": {
         "en": "Pa·pa has a big scoot·er."
+      },
+      "chunks": {
+        "ms": [
+          "Papa",
+          "ada",
+          "skuter",
+          "besar."
+        ],
+        "en": [
+          "Papa",
+          "has",
+          "a big",
+          "scooter."
+        ]
       }
     },
     {
@@ -25,6 +39,22 @@
       },
       "syllables": {
         "en": "\"Let's ride, Ra·ef!\" says Pa·pa."
+      },
+      "chunks": {
+        "ms": [
+          "\"Jom",
+          "naik,",
+          "Raef!\"",
+          "kata",
+          "Papa."
+        ],
+        "en": [
+          "\"Let's",
+          "ride,",
+          "Raef!\"",
+          "says",
+          "Papa."
+        ]
       }
     },
     {
@@ -35,6 +65,18 @@
       },
       "syllables": {
         "en": "Ra·ef puts on his hel·met."
+      },
+      "chunks": {
+        "ms": [
+          "Raef",
+          "pakai",
+          "topi keledar."
+        ],
+        "en": [
+          "Raef",
+          "puts",
+          "on his helmet."
+        ]
       }
     },
     {
@@ -45,6 +87,16 @@
       },
       "syllables": {
         "en": "Click, safe!"
+      },
+      "chunks": {
+        "ms": [
+          "Klik,",
+          "selamat!"
+        ],
+        "en": [
+          "Click,",
+          "safe!"
+        ]
       }
     },
     {
@@ -55,6 +107,18 @@
       },
       "syllables": {
         "en": "Ra·ef sits at the back."
+      },
+      "chunks": {
+        "ms": [
+          "Raef",
+          "duduk",
+          "di belakang."
+        ],
+        "en": [
+          "Raef",
+          "sits",
+          "at the back."
+        ]
       }
     },
     {
@@ -65,6 +129,20 @@
       },
       "syllables": {
         "en": "He hugs Pa·pa tight."
+      },
+      "chunks": {
+        "ms": [
+          "Dia",
+          "peluk",
+          "Papa",
+          "erat-erat."
+        ],
+        "en": [
+          "He",
+          "hugs",
+          "Papa",
+          "tight."
+        ]
       }
     },
     {
@@ -75,6 +153,18 @@
       },
       "syllables": {
         "en": "Vroom, the wind blows!"
+      },
+      "chunks": {
+        "ms": [
+          "Vroom,",
+          "angin",
+          "bertiup!"
+        ],
+        "en": [
+          "Vroom,",
+          "the wind",
+          "blows!"
+        ]
       }
     },
     {
@@ -85,6 +175,15 @@
       },
       "syllables": {
         "en": "What fun!"
+      },
+      "chunks": {
+        "ms": [
+          "Seronoknya!"
+        ],
+        "en": [
+          "What",
+          "fun!"
+        ]
       }
     },
     {
@@ -95,6 +194,18 @@
       },
       "syllables": {
         "en": "The light is red."
+      },
+      "chunks": {
+        "ms": [
+          "Lampu",
+          "isyarat",
+          "merah."
+        ],
+        "en": [
+          "The light",
+          "is",
+          "red."
+        ]
       }
     },
     {
@@ -105,6 +216,16 @@
       },
       "syllables": {
         "en": "Pa·pa stops."
+      },
+      "chunks": {
+        "ms": [
+          "Papa",
+          "berhenti."
+        ],
+        "en": [
+          "Papa",
+          "stops."
+        ]
       }
     },
     {
@@ -115,6 +236,19 @@
       },
       "syllables": {
         "en": "The light is green, go!"
+      },
+      "chunks": {
+        "ms": [
+          "Lampu",
+          "hijau,",
+          "jalan!"
+        ],
+        "en": [
+          "The light",
+          "is",
+          "green,",
+          "go!"
+        ]
       }
     },
     {
@@ -125,6 +259,20 @@
       },
       "syllables": {
         "en": "Ra·ef sees a po·lice car."
+      },
+      "chunks": {
+        "ms": [
+          "Raef",
+          "nampak",
+          "kereta",
+          "polis."
+        ],
+        "en": [
+          "Raef",
+          "sees",
+          "a police",
+          "car."
+        ]
       }
     },
     {
@@ -135,6 +283,16 @@
       },
       "syllables": {
         "en": "Nee-naw, nee-naw!"
+      },
+      "chunks": {
+        "ms": [
+          "Ninu,",
+          "ninu!"
+        ],
+        "en": [
+          "Nee-naw,",
+          "nee-naw!"
+        ]
       }
     },
     {
@@ -145,6 +303,18 @@
       },
       "syllables": {
         "en": "An am·bu·lance rush·es by."
+      },
+      "chunks": {
+        "ms": [
+          "Ambulans",
+          "lalu",
+          "dengan laju."
+        ],
+        "en": [
+          "An ambulance",
+          "rushes",
+          "by."
+        ]
       }
     },
     {
@@ -155,6 +325,18 @@
       },
       "syllables": {
         "en": "Pa·pa makes way."
+      },
+      "chunks": {
+        "ms": [
+          "Papa",
+          "beri",
+          "laluan."
+        ],
+        "en": [
+          "Papa",
+          "makes",
+          "way."
+        ]
       }
     },
     {
@@ -165,6 +347,18 @@
       },
       "syllables": {
         "en": "They get home."
+      },
+      "chunks": {
+        "ms": [
+          "Mereka",
+          "sampai",
+          "di rumah."
+        ],
+        "en": [
+          "They",
+          "get",
+          "home."
+        ]
       }
     },
     {
@@ -175,6 +369,18 @@
       },
       "syllables": {
         "en": "\"Thank you, Pa·pa!\""
+      },
+      "chunks": {
+        "ms": [
+          "\"Terima",
+          "kasih,",
+          "Papa!\""
+        ],
+        "en": [
+          "\"Thank",
+          "you,",
+          "Papa!\""
+        ]
       }
     }
   ],
