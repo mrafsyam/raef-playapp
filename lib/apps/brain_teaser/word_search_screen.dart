@@ -190,7 +190,7 @@ class _WordSearchScreenState extends State<WordSearchScreen> with SingleTickerPr
           ),
         SizedBox(height: 6 * sc),
         Center(
-          child: Text('${_found.length} / ${d.words.length} ✔', style: txt(18 * sc, color: Palette.green)),
+          child: DoneDots(done: _found.length, total: d.words.length, size: 18 * sc),
         ),
       ],
     );

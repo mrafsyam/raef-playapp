@@ -1,5 +1,3 @@
-import 'dart:math';
-
 import 'package:flutter/material.dart';
 
 import '../core/models.dart';
@@ -124,7 +122,8 @@ class _MatchGameState extends State<MatchGame> {
       builder: (context, c) {
         final n = pairs.length;
         final gap = 10 * sc;
-        final h = ((c.maxHeight - gap * (n - 1)) / n).clamp(40.0, 150.0 * sc);
+        // A little room under the last row so it never touches the screen edge.
+        final h = ((c.maxHeight - 10 * sc - gap * (n - 1)) / n).clamp(40.0, 150.0 * sc);
         final mid = (c.maxWidth * 0.1).clamp(28.0, 120.0 * sc);
         final colW = ((c.maxWidth - mid) / 2).clamp(100.0, 340.0 * sc);
         Widget col(List<int> order, bool left) => SizedBox(
@@ -140,14 +139,8 @@ class _MatchGameState extends State<MatchGame> {
           mainAxisAlignment: MainAxisAlignment.center,
           children: [
             col(leftOrder, true),
-            SizedBox(
-              width: mid,
-              child: Icon(
-                Icons.swap_horiz_rounded,
-                color: Colors.white.withValues(alpha: 0.8),
-                size: min(48 * sc, mid),
-              ),
-            ),
+            // Just a gap: the old ⇄ arrows read as a button but did nothing.
+            SizedBox(width: mid),
             col(rightOrder, false),
           ],
         );

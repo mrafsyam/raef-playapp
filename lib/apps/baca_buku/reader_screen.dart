@@ -480,7 +480,10 @@ class _PageDots extends StatelessWidget {
           constraints: BoxConstraints(maxWidth: 420 * sc),
           height: 28 * sc,
           padding: EdgeInsets.all(8 * sc),
-          decoration: BoxDecoration(color: Colors.white.withValues(alpha: 0.85), borderRadius: BorderRadius.circular(20)),
+          decoration: BoxDecoration(
+            color: Colors.white.withValues(alpha: 0.85),
+            borderRadius: BorderRadius.circular(20),
+          ),
           child: ClipRRect(
             borderRadius: BorderRadius.circular(8),
             child: Stack(

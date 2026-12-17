@@ -534,6 +534,8 @@ class _ConfettiState extends State<Confetti> with SingleTickerProviderStateMixin
 
   @override
   Widget build(BuildContext context) {
+    // Phone set to "remove animations": no falling confetti.
+    if (MediaQuery.disableAnimationsOf(context)) return const SizedBox.shrink();
     return IgnorePointer(
       child: AnimatedBuilder(
         animation: _c,
@@ -758,4 +760,68 @@ class ClockPainter extends CustomPainter {
 
   @override
   bool shouldRepaint(ClockPainter o) => o.hour != hour;
+}
+
+/// Shrinks its child to fit the space instead of scrolling, so a win screen's
+/// buttons never end up below the bottom edge on a phone on its side.
+class FitBox extends StatelessWidget {
+  const FitBox({super.key, this.padding = EdgeInsets.zero, required this.child});
+  final EdgeInsetsGeometry padding;
+  final Widget child;
+  @override
+  Widget build(BuildContext context) => Padding(
+    padding: padding,
+    child: FittedBox(fit: BoxFit.scaleDown, child: child),
+  );
+}
+
+/// How many are done, as pictures a pre-reader can count: a filled dot for each
+/// one done, an empty dot for each one left. More than 12 becomes a short bar.
+class DoneDots extends StatelessWidget {
+  const DoneDots({super.key, required this.done, required this.total, this.size = 14, this.onDark = false});
+  final int done;
+  final int total;
+  final double size;
+  final bool onDark;
+  @override
+  Widget build(BuildContext context) {
+    final fill = onDark ? Colors.white : Palette.green;
+    final empty = onDark ? Colors.white.withValues(alpha: 0.35) : Colors.white;
+    final edge = onDark ? Colors.white : Palette.green.withValues(alpha: 0.6);
+    if (total <= 0) return const SizedBox.shrink();
+    if (total > 12) {
+      return Container(
+        width: size * 9,
+        height: size,
+        decoration: BoxDecoration(
+          color: empty,
+          borderRadius: BorderRadius.circular(size),
+          border: Border.all(color: edge, width: 1.5),
+        ),
+        alignment: Alignment.centerLeft,
+        child: FractionallySizedBox(
+          widthFactor: (done / total).clamp(0.0, 1.0),
+          child: Container(
+            decoration: BoxDecoration(color: fill, borderRadius: BorderRadius.circular(size)),
+          ),
+        ),
+      );
+    }
+    return Row(
+      mainAxisSize: MainAxisSize.min,
+      children: [
+        for (var i = 0; i < total; i++)
+          Container(
+            width: size,
+            height: size,
+            margin: EdgeInsets.symmetric(horizontal: size * 0.14),
+            decoration: BoxDecoration(
+              shape: BoxShape.circle,
+              color: i < done ? fill : empty,
+              border: Border.all(color: edge, width: 1.5),
+            ),
+          ),
+      ],
+    );
+  }
 }

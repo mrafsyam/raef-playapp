@@ -421,9 +421,12 @@ class _ShadowScreenState extends State<ShadowScreen> with TickerProviderStateMix
             child: FittedBox(
               fit: BoxFit.scaleDown,
               alignment: Alignment.centerLeft,
-              child: Text(
-                '${resolveText(_level.name, lang)} · $idx/${inLevel.length} · ${resolveText(widget.def.title, lang)}',
-                style: txt(19 * sc, weight: 700),
+              child: Row(
+                children: [
+                  Text(resolveText(widget.def.title, lang), style: txt(19 * sc, weight: 700)),
+                  SizedBox(width: 10 * sc),
+                  DoneDots(done: idx, total: inLevel.length, size: 12 * sc),
+                ],
               ),
             ),
           ),
@@ -433,7 +436,7 @@ class _ShadowScreenState extends State<ShadowScreen> with TickerProviderStateMix
             label: tr('hint', lang),
             onTap: _useHint,
             active: _hint != null,
-            compact: MediaQuery.sizeOf(context).width < 600,
+            compact: MediaQuery.sizeOf(context).width < 1000,
           ),
           SizedBox(width: 8 * sc),
           RoundButton(icon: Icons.volume_up_rounded, color: Palette.yellow, size: btn, onTap: _sayIt),

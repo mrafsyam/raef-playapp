@@ -92,7 +92,7 @@ class _ResultScreenState extends State<ResultScreen> {
                   Expanded(
                     flex: 6,
                     child: Center(
-                      child: SingleChildScrollView(
+                      child: FitBox(
                         padding: EdgeInsets.all(12 * sc),
                         child: ConstrainedBox(
                           constraints: BoxConstraints(maxWidth: 520 * sc),

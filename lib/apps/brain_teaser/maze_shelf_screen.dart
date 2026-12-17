@@ -52,7 +52,7 @@ class _MazeShelfScreenState extends State<MazeShelfScreen> {
         child: SafeArea(
           child: Column(
             children: [
-              ShelfTopBar(title: tr('brainTeaser', lang)),
+              ShelfTopBar(title: tr('maze', lang)),
               Expanded(
                 child: LayoutBuilder(
                   builder: (context, c) {

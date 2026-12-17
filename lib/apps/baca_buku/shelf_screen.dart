@@ -74,7 +74,16 @@ class _ShelfScreenState extends State<ShelfScreen> {
                         size: btn,
                         onTap: () => Navigator.of(context).pop(),
                       ),
-                      const Spacer(),
+                      SizedBox(width: 10 * sc),
+                      // Same title pill as the other shelves.
+                      Container(
+                        padding: EdgeInsets.symmetric(horizontal: 16 * sc, vertical: 4 * sc),
+                        decoration: BoxDecoration(color: Colors.white, borderRadius: BorderRadius.circular(30)),
+                        child: Text(
+                          tr('bacaBuku', lang),
+                          style: txt(26 * sc.clamp(1.0, 1.3), weight: 700, color: Palette.ink),
+                        ),
+                      ),
                       const Spacer(),
                       GiftButton(pending: st.giftsPending, size: btn, onTap: () => openGifts(context)),
                     ],
@@ -170,14 +179,12 @@ class _LevelHeader extends StatelessWidget {
       child: Row(
         children: [
           if (!open) ...[Icon(Icons.lock_rounded, size: 24 * sc, color: Colors.black54), SizedBox(width: 6 * sc)],
-          Text(tr('level', st.lang, args: {'n': '$level'}), style: txt(22 * sc, weight: 700)),
-          SizedBox(width: 8 * sc),
-          Text('⭐' * level.clamp(1, 3), style: TextStyle(fontSize: 18 * sc)),
+          Text('⭐' * level.clamp(1, 3), style: TextStyle(fontSize: 20 * sc)),
           SizedBox(width: 6 * sc),
           Expanded(
             child: Text(name, style: txt(20 * sc, weight: 500), overflow: TextOverflow.ellipsis),
           ),
-          if (open) Text('$done/${inLevel.length} ✔', style: txt(18 * sc, color: Palette.green)),
+          if (open) DoneDots(done: done, total: inLevel.length, size: 14 * sc),
         ],
       ),
     );
@@ -293,11 +300,14 @@ class _CoverState extends State<_Cover> with SingleTickerProviderStateMixin {
               style: txt((w * 0.095).clamp(13.0, 22.0), height: 1.15),
             ),
           ),
-          if (widget.done)
-            Padding(
-              padding: const EdgeInsets.only(bottom: 6),
+          // The star row's space is kept on every card, so the row of books lines up.
+          Padding(
+            padding: const EdgeInsets.only(bottom: 6),
+            child: Opacity(
+              opacity: widget.done ? 1 : 0,
               child: StarRow(stars: widget.stars, size: (w * 0.1).clamp(14.0, 24.0)),
             ),
+          ),
         ],
       ),
     );
