@@ -179,7 +179,7 @@ class _StoryColumn extends StatelessWidget {
               child: Column(
                 children: [
                   Expanded(
-                    child: SingleChildScrollView(child: Text(text, style: txt(17 * sc, height: 1.25))),
+                    child: SingleChildScrollView(child: Text(text, style: txt(19 * sc, height: 1.25))),
                   ),
                   Align(
                     alignment: Alignment.centerRight,
@@ -227,6 +227,8 @@ class _GameCard extends StatelessWidget {
                 alignment: Alignment.center,
                 children: [
                   FittedBox(child: Text(pack.icon, style: const TextStyle(fontSize: 80))),
+                  if (pack.lang != null && pack.lang != st.lang)
+                    Positioned(left: 0, top: 0, child: LangBadge(lang: pack.lang!)),
                   if (next)
                     Positioned(
                       right: 0,
@@ -248,14 +250,18 @@ class _GameCard extends StatelessWidget {
             ),
             Expanded(
               flex: 2,
-              child: LayoutBuilder(
-                builder: (context, c) => Center(
-                  child: Text(
-                    resolveText(pack.title, st.lang),
-                    textAlign: TextAlign.center,
-                    maxLines: 2,
-                    overflow: TextOverflow.ellipsis,
-                    style: txt(min(19 * sc, c.maxWidth * 0.12), height: 1.1),
+              child: Center(
+                // Whole name, shrunk to fit: never "Eja Perkataan …".
+                child: FittedBox(
+                  fit: BoxFit.scaleDown,
+                  child: ConstrainedBox(
+                    constraints: BoxConstraints(maxWidth: 200 * sc),
+                    child: Text(
+                      cardTitle(resolveText(pack.title, st.lang)),
+                      textAlign: TextAlign.center,
+                      maxLines: 2,
+                      style: txt(19 * sc, height: 1.1),
+                    ),
                   ),
                 ),
               ),
@@ -264,6 +270,35 @@ class _GameCard extends StatelessWidget {
           ],
         ),
       ),
+    );
+  }
+}
+
+/// A game name without its "(English)" / "(Cina)" tail: the card shows a
+/// language badge instead, so the name itself fits.
+String cardTitle(String t) => t.replaceFirst(RegExp(r'\s*[(（][^)）]*[)）]\s*$'), '');
+
+/// Small "EN" / "BM" / "中文" pill on a game card in another language.
+class LangBadge extends StatelessWidget {
+  const LangBadge({super.key, required this.lang});
+  final String lang;
+  @override
+  Widget build(BuildContext context) {
+    final sc = uiScale(context);
+    final label = switch (lang) {
+      'en' => 'EN',
+      'zh' => '中文',
+      'ms' => 'BM',
+      _ => lang.toUpperCase(),
+    };
+    return Container(
+      padding: EdgeInsets.symmetric(horizontal: 8 * sc, vertical: 2 * sc),
+      decoration: BoxDecoration(
+        color: Colors.white,
+        borderRadius: BorderRadius.circular(12 * sc),
+        border: Border.all(color: Palette.ink.withValues(alpha: 0.25), width: 1.5),
+      ),
+      child: Text(label, style: txt(13 * sc, color: Palette.ink)),
     );
   }
 }

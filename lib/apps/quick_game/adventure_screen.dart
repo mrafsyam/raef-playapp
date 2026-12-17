@@ -37,7 +37,9 @@ class _AdventureScreenState extends State<AdventureScreen> with TickerProviderSt
     ..repeat(reverse: true);
 
   List<Offset> _positions = const [];
-  double _viewW = 0;
+  // Width of one place on the road, and how many places fit on screen at once.
+  double _stepW = 1;
+  int _perView = 1;
 
   @override
   void initState() {
@@ -105,7 +107,9 @@ class _AdventureScreenState extends State<AdventureScreen> with TickerProviderSt
 
   void _centerOn(int i, {bool jump = false}) {
     if (!_scroll.hasClients || i >= _positions.length) return;
-    final target = (_positions[i].dx - _viewW / 2).clamp(0.0, _scroll.position.maxScrollExtent);
+    // Scroll by whole places so no place is ever cut by the edge or hidden under an arrow.
+    final first = (i - (_perView - 1) ~/ 2).clamp(0, max(0, _positions.length - _perView));
+    final target = (first * _stepW).clamp(0.0, _scroll.position.maxScrollExtent);
     jump
         ? _scroll.jumpTo(target)
         : _scroll.animateTo(target, duration: const Duration(milliseconds: 1200), curve: Curves.easeInOut);
@@ -113,7 +117,9 @@ class _AdventureScreenState extends State<AdventureScreen> with TickerProviderSt
 
   void _page(int dir) {
     if (!_scroll.hasClients) return;
-    final t = (_scroll.offset + dir * _viewW * 0.7).clamp(0.0, _scroll.position.maxScrollExtent);
+    final now = (_scroll.offset / _stepW).round();
+    final step = max(1, _perView - 1);
+    final t = ((now + dir * step) * _stepW).clamp(0.0, _scroll.position.maxScrollExtent);
     _scroll.animateTo(t, duration: const Duration(milliseconds: 500), curve: Curves.easeOut);
   }
 
@@ -189,11 +195,16 @@ class _AdventureScreenState extends State<AdventureScreen> with TickerProviderSt
                     // The road runs sideways and fills the height between the bars.
                     final ns = (c.maxHeight / 340).clamp(0.75, 1.5);
                     final n = stops.length;
-                    final stepW = 190.0 * ns;
-                    final w = max(c.maxWidth, stepW * n + 120 * ns);
+                    // Whole places per screen, with room for the edge arrows on both sides.
+                    final x0 = 48 * uiScale(context).clamp(1.0, 1.3);
+                    final avail = c.maxWidth - 2 * x0;
+                    // A step is wide enough that the place before the first one is fully off screen.
+                    final perView = max(1, min(n, (avail / max(190.0 * ns, 2 * (x0 + 82 * ns))).floor()));
+                    final stepW = avail / perView;
+                    final w = max(c.maxWidth, stepW * n + 2 * x0);
                     final h = c.maxHeight;
-                    final x0 = 70 * ns;
-                    _viewW = c.maxWidth;
+                    _stepW = stepW;
+                    _perView = perView;
                     _positions = [
                       for (var i = 0; i < n; i++) Offset(x0 + stepW * i + stepW / 2, h * (i.isEven ? 0.3 : 0.64)),
                     ];

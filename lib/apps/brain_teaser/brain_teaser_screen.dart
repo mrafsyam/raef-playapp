@@ -44,10 +44,10 @@ class _BrainTeaserScreenState extends State<BrainTeaserScreen> {
     final lang = st.lang;
     final p = st.puzzles;
     final words = p.wordSearchesFor(lang);
-    final cards = <(String, String, Color, Widget, Widget Function())>[
+    final cards = <(String, (int, int), Color, Widget, Widget Function())>[
       (
         tr('maze', lang),
-        '${st.mazesDone}/${p.mazes.length}',
+        (st.mazesDone, p.mazes.length),
         Palette.green,
         p.mazes.isEmpty
             ? const SizedBox()
@@ -59,21 +59,21 @@ class _BrainTeaserScreenState extends State<BrainTeaserScreen> {
       ),
       (
         tr('wordSearch', lang),
-        '${words.where((w) => st.wordStars(w.id) > 0).length}/${words.length}',
+        (words.where((w) => st.wordStars(w.id) > 0).length, words.length),
         Palette.blue,
         const _LettersPicture(),
         () => const WordSearchShelfScreen(),
       ),
       (
         tr('jigsaw', lang),
-        '${st.jigsawsDone}/${p.jigsaws.length}',
+        (st.jigsawsDone, p.jigsaws.length),
         Palette.orange,
         p.jigsaws.isEmpty ? const SizedBox() : _JigsawPicture(def: p.jigsaws.first),
         () => const JigsawShelfScreen(),
       ),
       (
         tr('shadow', lang),
-        '${st.shadowsDone}/${p.shadows.length}',
+        (st.shadowsDone, p.shadows.length),
         const Color(0xFF7E6BC4),
         const _ShadowPicture(),
         () => const ShadowShelfScreen(),
@@ -152,7 +152,8 @@ class _TypeCard extends StatelessWidget {
     required this.picture,
     required this.onTap,
   });
-  final String name, progress;
+  final String name;
+  final (int, int) progress;
   final Color color;
   final Widget picture;
   final VoidCallback onTap;
@@ -178,7 +179,13 @@ class _TypeCard extends StatelessWidget {
               padding: EdgeInsets.symmetric(horizontal: 8 * sc, vertical: 6 * sc),
               child: FittedBox(
                 fit: BoxFit.scaleDown,
-                child: Text('$name  ·  $progress ✔', style: txt(22 * sc, weight: 700, color: Colors.white)),
+                child: Column(
+                  children: [
+                    Text(name, style: txt(22 * sc, weight: 700, color: Colors.white)),
+                    SizedBox(height: 4 * sc),
+                    DoneDots(done: progress.$1, total: progress.$2, size: 12 * sc, onDark: true),
+                  ],
+                ),
               ),
             ),
           ],

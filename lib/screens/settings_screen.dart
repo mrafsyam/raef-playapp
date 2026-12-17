@@ -170,7 +170,7 @@ class SettingsScreen extends StatelessWidget {
               group(null, [
                 ListTile(
                   title: Text(tr('language', l), style: style),
-                  trailing: const LangSwitch(),
+                  trailing: const FittedBox(fit: BoxFit.scaleDown, child: LangSwitch()),
                 ),
               ]),
               group(tr('soundGroup', l), [

@@ -157,12 +157,18 @@ class _HomeScreenState extends State<HomeScreen> {
                       // Biggest tile size that fits every app on screen.
                       final n = subApps.length;
                       var tile = 0.0;
+                      var rowsUsed = 1;
                       for (var perRow = 1; perRow <= n; perRow++) {
                         final rows = (n / perRow).ceil();
                         final t = min((w - gap * (perRow - 1)) / perRow, (h - gap * (rows - 1)) / rows / 1.12);
-                        tile = max(tile, t);
+                        if (t > tile) {
+                          tile = t;
+                          rowsUsed = rows;
+                        }
                       }
                       tile = tile.clamp(90.0, 240.0 * sc);
+                      // On a tablet the tiles grow taller to use the empty space below them.
+                      final aspect = ((h - gap * (rowsUsed - 1)) / rowsUsed / tile).clamp(1.12, 1.35);
                       return Row(
                         crossAxisAlignment: CrossAxisAlignment.start,
                         children: [
@@ -170,12 +176,20 @@ class _HomeScreenState extends State<HomeScreen> {
                             width: w,
                             height: h,
                             child: SingleChildScrollView(
-                              child: Wrap(
-                                spacing: gap,
-                                runSpacing: gap,
-                                children: [
-                                  for (final a in subApps) _AppTile(app: a, size: tile, onTap: () => _open(a)),
-                                ],
+                              // Tablet: the tiles sit in the middle of the free space, not stuck to the top.
+                              child: ConstrainedBox(
+                                constraints: BoxConstraints(minHeight: h),
+                                child: Align(
+                                  alignment: Alignment.centerLeft,
+                                  child: Wrap(
+                                    spacing: gap,
+                                    runSpacing: gap,
+                                    children: [
+                                      for (final a in subApps)
+                                        _AppTile(app: a, size: tile, aspect: aspect, onTap: () => _open(a)),
+                                    ],
+                                  ),
+                                ),
                               ),
                             ),
                           ),
@@ -266,9 +280,10 @@ class _Logo extends StatelessWidget {
 }
 
 class _AppTile extends StatelessWidget {
-  const _AppTile({required this.app, required this.size, required this.onTap});
+  const _AppTile({required this.app, required this.size, this.aspect = 1.12, required this.onTap});
   final SubApp app;
   final double size;
+  final double aspect;
   final VoidCallback onTap;
   @override
   Widget build(BuildContext context) {
@@ -277,7 +292,7 @@ class _AppTile extends StatelessWidget {
       onTap: onTap,
       child: Container(
         width: size,
-        height: size * 1.12,
+        height: size * aspect,
         decoration: BoxDecoration(
           color: app.color,
           borderRadius: BorderRadius.circular(size * 0.14),
@@ -323,12 +338,24 @@ class _Stat extends StatelessWidget {
             if (label != null)
               TextSpan(
                 text: '$label  ',
-                style: txt(15 * sc, weight: 700, color: color ?? Colors.black87),
+                // Darker shade of the tile colour so the small word stays readable on white.
+                style: txt(16 * sc, weight: 700, color: color == null ? Colors.black87 : _darker(color!)),
               ),
-            TextSpan(text: '$icon $text', style: txt(18 * sc)),
+            // ⭐ as a drawn star: some fonts show the emoji as a thin outline ☆.
+            if (icon == '⭐')
+              WidgetSpan(
+                alignment: PlaceholderAlignment.middle,
+                child: Icon(Icons.star_rounded, color: Palette.yellow, size: 22 * sc),
+              ),
+            TextSpan(text: icon == '⭐' ? ' $text' : '$icon $text', style: txt(18 * sc)),
           ],
         ),
       ),
     );
   }
+}
+
+Color _darker(Color c) {
+  final h = HSLColor.fromColor(c);
+  return h.withLightness((h.lightness * 0.72).clamp(0.0, 1.0)).toColor();
 }

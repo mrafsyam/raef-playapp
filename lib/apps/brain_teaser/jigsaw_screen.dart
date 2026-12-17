@@ -315,9 +315,12 @@ class _JigsawScreenState extends State<JigsawScreen> with TickerProviderStateMix
             child: FittedBox(
               fit: BoxFit.scaleDown,
               alignment: Alignment.centerLeft,
-              child: Text(
-                '${tr('level', lang, args: {'n': '${widget.def.level}'})} · $idx/${inLevel.length} · ${resolveText(widget.def.title, lang)}',
-                style: txt(19 * sc, weight: 700),
+              child: Row(
+                children: [
+                  Text(resolveText(widget.def.title, lang), style: txt(19 * sc, weight: 700)),
+                  SizedBox(width: 10 * sc),
+                  DoneDots(done: idx, total: inLevel.length, size: 12 * sc),
+                ],
               ),
             ),
           ),
@@ -326,7 +329,7 @@ class _JigsawScreenState extends State<JigsawScreen> with TickerProviderStateMix
             label: tr('hint', lang),
             onTap: _useHint,
             active: _hint != null,
-            compact: MediaQuery.sizeOf(context).width < 600,
+            compact: MediaQuery.sizeOf(context).width < 1000,
           ),
           SizedBox(width: 8 * sc),
           PillButton(
@@ -334,7 +337,7 @@ class _JigsawScreenState extends State<JigsawScreen> with TickerProviderStateMix
             label: tr('peek', lang),
             onTap: _usePeek,
             active: _peek,
-            compact: MediaQuery.sizeOf(context).width < 600,
+            compact: MediaQuery.sizeOf(context).width < 1000,
           ),
           SizedBox(width: 8 * sc),
           RoundButton(icon: Icons.volume_up_rounded, color: Palette.yellow, size: btn, onTap: _sayIt),
@@ -372,8 +375,21 @@ class _JigsawScreenState extends State<JigsawScreen> with TickerProviderStateMix
     final tab = JigsawCut.tabFor(_cell);
     final boxW = _cell.width + tab * 2, boxH = _cell.height + tab * 2;
     final dockInner = dockW - pad * 2 - 16 * sc;
-    final item = (dockInner - 8 * sc) / 2;
-    _dockScale = min(0.8, min(item / boxW, item / boxH));
+    final dockInnerH = size.height - pad * 2 - 16 * sc - 6;
+    // Pick the column count that shows EVERY piece without scrolling, as big as possible.
+    final total = _level.cols * _level.rows;
+    var item = dockInner;
+    _dockScale = 0;
+    for (var k = 1; k <= 4; k++) {
+      final w = (dockInner - 8 * sc * (k - 1)) / k;
+      final rows = (total / k).ceil();
+      final hEach = (dockInnerH - 8 * sc * (rows - 1)) / rows;
+      final scale = min(0.8, min(w / boxW, hEach / boxH));
+      if (scale > _dockScale) {
+        _dockScale = scale;
+        item = w;
+      }
+    }
 
     Widget piece(int id, double scale, {bool lifted = false, bool glow = false}) => CustomPaint(
       size: Size(boxW * scale, boxH * scale),

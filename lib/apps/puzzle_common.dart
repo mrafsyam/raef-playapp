@@ -80,36 +80,39 @@ class PuzzleLevelHeader extends StatelessWidget {
   Widget build(BuildContext context) {
     final lang = AppScope.of(context).lang;
     final sc = uiScale(context).clamp(1.0, 1.3);
-    return Column(
-      crossAxisAlignment: CrossAxisAlignment.stretch,
-      children: [
-        Container(
-          padding: EdgeInsets.symmetric(horizontal: 14 * sc, vertical: 8 * sc),
-          decoration: BoxDecoration(
-            color: open ? const Color(0xFFD7F5D0) : const Color(0xFFE6E6E6),
-            borderRadius: BorderRadius.circular(18),
-            border: Border.all(color: open ? Palette.green : Colors.black26, width: 2),
+    // A locked level says why when tapped (Raef can't read the small line).
+    return GestureDetector(
+      behavior: HitTestBehavior.opaque,
+      onTap: !open && lockedText != null ? () => Sound.I.say([Speech(lockedText!, lang)]) : null,
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: [
+          Container(
+            padding: EdgeInsets.symmetric(horizontal: 14 * sc, vertical: 8 * sc),
+            decoration: BoxDecoration(
+              color: open ? const Color(0xFFD7F5D0) : const Color(0xFFE6E6E6),
+              borderRadius: BorderRadius.circular(18),
+              border: Border.all(color: open ? Palette.green : Colors.black26, width: 2),
+            ),
+            child: Row(
+              children: [
+                if (!open) ...[Icon(Icons.lock_rounded, size: 24 * sc, color: Colors.black54), SizedBox(width: 6 * sc)],
+                Text('⭐' * level.clamp(1, 3), style: TextStyle(fontSize: 20 * sc)),
+                SizedBox(width: 6 * sc),
+                Expanded(
+                  child: Text(name, style: txt(20 * sc, weight: 500), overflow: TextOverflow.ellipsis),
+                ),
+                if (open) DoneDots(done: done, total: total, size: 14 * sc),
+              ],
+            ),
           ),
-          child: Row(
-            children: [
-              if (!open) ...[Icon(Icons.lock_rounded, size: 24 * sc, color: Colors.black54), SizedBox(width: 6 * sc)],
-              Text(tr('level', lang, args: {'n': '$level'}), style: txt(22 * sc, weight: 700)),
-              SizedBox(width: 8 * sc),
-              Text('⭐' * level.clamp(1, 3), style: TextStyle(fontSize: 18 * sc)),
-              SizedBox(width: 6 * sc),
-              Expanded(
-                child: Text(name, style: txt(20 * sc, weight: 500), overflow: TextOverflow.ellipsis),
-              ),
-              if (open) Text('$done/$total ✔', style: txt(18 * sc, color: Palette.green)),
-            ],
-          ),
-        ),
-        if (!open && lockedText != null)
-          Padding(
-            padding: EdgeInsets.only(top: 6 * sc),
-            child: Text(lockedText!, style: txt(16 * sc, weight: 500, color: Palette.ink.withValues(alpha: 0.8))),
-          ),
-      ],
+          if (!open && lockedText != null)
+            Padding(
+              padding: EdgeInsets.only(top: 6 * sc),
+              child: Text(lockedText!, style: txt(16 * sc, weight: 500, color: Palette.ink.withValues(alpha: 0.8))),
+            ),
+        ],
+      ),
     );
   }
 }
@@ -325,11 +328,9 @@ class _PuzzleDoneScreenState extends State<PuzzleDoneScreen> {
     final st = AppScope.of(context);
     final sc = uiScale(context);
     final size = MediaQuery.sizeOf(context);
-    final wide = size.width > size.height * 1.2;
-    // Phone on its side: everything a bit smaller so it fits without scrolling.
-    final k = wide && size.height < 500 ? 0.72 : 1.0;
+    const k = 1.0;
     final lang = st.lang;
-    final raef = RaefCelebrate(height: min(240 * sc, size.height * (wide ? 0.7 : 0.26)));
+    final raef = RaefCelebrate(height: size.height * 0.78);
     final card = Container(
       padding: EdgeInsets.all(14 * sc * k),
       decoration: BoxDecoration(
@@ -435,42 +436,30 @@ class _PuzzleDoneScreenState extends State<PuzzleDoneScreen> {
         child: SafeArea(
           child: Stack(
             children: [
-              Center(
-                child: SingleChildScrollView(
-                  padding: EdgeInsets.all(10 * sc),
-                  child: wide
-                      ? Row(
-                          mainAxisSize: MainAxisSize.min,
-                          children: [
-                            raef,
-                            SizedBox(width: 16 * sc),
-                            ConstrainedBox(
-                              constraints: BoxConstraints(maxWidth: 420 * sc),
-                              child: Column(
-                                mainAxisSize: MainAxisSize.min,
-                                children: [
-                                  card,
-                                  SizedBox(height: 10 * sc * k),
-                                  actions,
-                                ],
-                              ),
-                            ),
-                          ],
-                        )
-                      : ConstrainedBox(
-                          constraints: BoxConstraints(maxWidth: 560 * sc),
+              // Same layout as the other win screens: Raef on the left, the result on the right.
+              Row(
+                children: [
+                  Expanded(flex: 4, child: Center(child: raef)),
+                  Expanded(
+                    flex: 6,
+                    child: Center(
+                      child: FitBox(
+                        padding: EdgeInsets.all(12 * sc),
+                        child: ConstrainedBox(
+                          constraints: BoxConstraints(maxWidth: 520 * sc),
                           child: Column(
                             mainAxisSize: MainAxisSize.min,
                             children: [
-                              raef,
-                              SizedBox(height: 10 * sc),
                               card,
-                              SizedBox(height: 14 * sc),
+                              SizedBox(height: 16 * sc),
                               actions,
                             ],
                           ),
                         ),
-                ),
+                      ),
+                    ),
+                  ),
+                ],
               ),
               const Positioned.fill(child: IgnorePointer(child: Confetti())),
             ],
@@ -509,7 +498,9 @@ class PillButton extends StatelessWidget {
     return Bouncy(
       onTap: onTap,
       child: Container(
-        height: 42 * sc,
+        height: 48 * sc,
+        constraints: BoxConstraints(minWidth: 56 * sc),
+        alignment: Alignment.center,
         padding: EdgeInsets.symmetric(horizontal: 12 * sc),
         decoration: BoxDecoration(
           color: active ? Palette.yellow : const Color(0xFFFFF6E3),
@@ -520,8 +511,9 @@ class PillButton extends StatelessWidget {
         child: Row(
           mainAxisSize: MainAxisSize.min,
           children: [
-            Text(icon, style: TextStyle(fontSize: 20 * sc)),
-            if (!compact) ...[SizedBox(width: 6 * sc), Text(label, style: txt(17 * sc, weight: 600))],
+            // Picture first: the word is only a small extra on big screens.
+            Text(icon, style: TextStyle(fontSize: 26 * sc)),
+            if (!compact) ...[SizedBox(width: 6 * sc), Text(label, style: txt(15 * sc, weight: 600))],
           ],
         ),
       ),

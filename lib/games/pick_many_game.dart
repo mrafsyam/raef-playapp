@@ -88,7 +88,7 @@ class _PickManyGameState extends State<PickManyGame> {
                         for (var k = 0; k < answers.length; k++)
                           Icon(
                             k < found.length ? Icons.star_rounded : Icons.star_outline_rounded,
-                            color: k < found.length ? Palette.yellow : Colors.black26,
+                            color: k < found.length ? Palette.yellow : Colors.black38,
                             size: 60,
                           ),
                       ],

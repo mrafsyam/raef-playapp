@@ -968,7 +968,8 @@ class _PlaceTab extends StatelessWidget {
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
                   Text(resolveText(place.short, lang), style: txt(height * 0.34, color: ink)),
-                  Text('$have/$total', style: txt(height * 0.26, color: ink.withValues(alpha: 0.75))),
+                  SizedBox(height: height * 0.06),
+                  DoneDots(done: have, total: total, size: height * 0.16),
                 ],
               ),
             ],
